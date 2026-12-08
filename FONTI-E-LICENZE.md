@@ -79,6 +79,17 @@ Sono state **respinte** otto immagini perché non ritraevano la persona (tra cui
   - L'edizione del 1928 **modernizza la grafia** (sciolto, né, v'è) e conserva la *rima extranea* (sette versi invece di otto). Le **parafrasi, i temi, i moti e le emozioni sono di questo progetto**, non del testo: non sono una traduzione e non possono essere citate come versi dell'Ariosto.
   - **Non è la princeps del 1516.** Il riscontro con l'edizione di Project Gutenberg (che contiene i soli canti 1-16) ha trovato tre differenze sulle 23 citazioni confrontabili: un verso in più nel canto 5 ottava 23, l'apostrofo eliso in 1,9 e una variante di accordo in 5,18. Nessuna cambia l'insegnamento della tappa.
 
+## Testi di riferimento scaricati (`fonti/`)
+
+Testi in pubblico dominio, scaricati in OCR per verificare le voci delle lingue (`docs/videogioco-5-duchi-fonti-di-verita.md`). Ogni cartella ha un `README.md` con l'elenco dei file, la provenienza e il modo di citare.
+
+- `fonti/dialetto/`: vocabolari ferraresi di Ferri (1889), Azzi (1857), Nannini (1805), da archive.org (scansioni Google Books e University of Toronto).
+- `fonti/italiano/`: Messisbugo (1549, 1556), Michele Savonarola (1554, 1576), Ortensio Lando (1553), da archive.org; Artusi nella trascrizione di Liber Liber, senza diritti d'autore.
+- `fonti/greco/`: Brasavola, Michele Savonarola (1532), Campana, *Farmacopea ferrarese* (1808, 1825), da archive.org.
+- `fonti/latino/`: autori latini da The Latin Library e da archive.org (Plinio ed. Mayhoff, Calcagnini, Giraldi, Statuti di Ferrara 1567 e altri).
+
+Le scansioni Google Books chiedono un uso non commerciale e l'attribuzione: il progetto è didattico e non commerciale, e ogni file indica la sua provenienza.
+
 ## Testi normativi citati
 
 - Indicazioni nazionali per i licei, DPR 89/2010.

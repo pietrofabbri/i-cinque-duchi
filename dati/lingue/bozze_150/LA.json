@@ -21,7 +21,9 @@
     "Po river Ferrara",
     "Roman amber necklace"
    ],
-   "nota_verifica": "Riscontrato nel testo latino (Mayhoff, vol. 5, archive.org): «Transpadanorum agrestibus feminis monilium vice sucina gestantibus, maxume decoris gratia, sed et medicinae, creditur quippe tonsillis resistere et faucium vitiis» è NH 37.44. Il «37.11» del Getty è un'altra numerazione (per capitoli) e non è riscontrabile nel testo aperto: il riferimento corretto da usare è 37.44."
+   "nota_verifica": "Riscontrato nel testo latino (Mayhoff, vol. 5, archive.org): «Transpadanorum agrestibus feminis monilium vice sucina gestantibus, maxume decoris gratia, sed et medicinae, creditur quippe tonsillis resistere et faucium vitiis» è NH 37.44. Il «37.11» del Getty è un'altra numerazione (per capitoli) e non è riscontrabile nel testo aperto: il riferimento corretto da usare è 37.44.",
+   "latino_testo": "Plinio il Vecchio, NH 37.44: «Pado vero adnexa fabula est evidente causa, hodieque Transpadanorum agrestibus feminis monilium vice sucina gestantibus, maxume decoris gratia, sed et medicinae, creditur quippe tonsillis resistere et faucium vitiis»; NH 37.31: «iuxta Eridanum amnem quem Padum vocavimus»; Ovidio, Met. 2.364-366: «inde fluunt lacrimae, stillataque sole rigescunt / de ramis electra novis, quae lucidus amnis / excipit et nuribus mittit gestanda Latinis».",
+   "verifica_testi_locali": "Passi riscontrati nei testi locali (Mayhoff vol. V, OCR; Latin Library per Ovidio). Il legame col luogo (Eridano = Po, ambra transpadana) è sostenuto dal testo stesso di Plinio. Riferimenti esatti: 37.31 e 37.44."
   },
   {
    "tappa": "1-2",
@@ -41,7 +43,9 @@
    "termini_immagine": [
     "Abbazia di Pomposa",
     "Pomposa abbey Codigoro"
-   ]
+   ],
+   "latino_testo": "Varrone, Rerum rusticarum 1.12.2: «crescunt animalia quaedam minuta, quae non possunt oculi consequi, et per aera intus in corpus per os ac nares perveniunt atque efficiunt difficilis morbos».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library, libro 1, cap. 12). Resta non verificato il legame con Pomposa: nessun testo locale sulle paludi del delta."
   },
   {
    "tappa": "1-3",
@@ -60,7 +64,9 @@
     "Bibbia di Borso d'Este unicorno",
     "unicorn Borso d'Este impresa"
    ],
-   "nota_verifica": "Plinio, NH 8.76 (Mayhoff; cap. 8.31) riscontrato nel testo latino: «asperrimam autem feram monocerotem, reliquo corpore equo similem; capite cervo; pedibus elephanto; cauda apro; ... uno cornu nigro media fronte». Il passo descrive il monoceros ma non dice che il corno neutralizzi i veleni (questo è in Ctesia/Eliano, non riaperti)."
+   "nota_verifica": "Plinio, NH 8.76 (Mayhoff; cap. 8.31) riscontrato nel testo latino: «asperrimam autem feram monocerotem, reliquo corpore equo similem; capite cervo; pedibus elephanto; cauda apro; ... uno cornu nigro media fronte». Il passo descrive il monoceros ma non dice che il corno neutralizzi i veleni (questo è in Ctesia/Eliano, non riaperti).",
+   "latino_testo": "Plinio il Vecchio, NH 8.76 (cap. 31): «asperrimam autem feram monocerotem, reliquo corpore equo similem; capite cervo; pedibus elephanto; cauda apro; mugitu gravi; uno cornu nigro media fronte cubitorum duum eminente. hanc feram vivam negant capi».",
+   "verifica_testi_locali": "Passo riscontrato (Mayhoff vol. II, OCR). Plinio non dice che il corno purifichi l'acqua o neutralizzi i veleni: quel tratto è in Ctesia/Eliano (greco, non scaricati). Il legame estense passa da fonti non latine."
   },
   {
    "tappa": "1-4",
@@ -77,7 +83,8 @@
    "termini_immagine": [
     "Piazza delle Erbe Ferrara",
     "Hypericum perforatum"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato. Nei testi locali (Plinio NH 26, Isidoro, Etymologiae) «hypericon» compare solo come pianta medicinale (NH 26.53-54, contro i disturbi della vescica), senza il nome «fuga daemonum» né l'uso di San Giovanni: la locuzione è medievale e non è in fonti/latino."
   },
   {
    "tappa": "1-5",
@@ -94,7 +101,9 @@
    "termini_immagine": [
     "Sant'Antonio in Polesine Ferrara",
     "ergotism St Anthony's fire"
-   ]
+   ],
+   "latino_testo": "Virgilio, Georgiche 3.566: «tempore contactos artus sacer ignis edebat».",
+   "verifica_testi_locali": "Il nome latino «sacer ignis» è attestato (Georg. 3.566, a proposito di un morbo del bestiame); l'identificazione con l'ergotismo e il legame con sant'Antonio abate sono medievali e non compaiono nei testi locali. Per Celso, De medicina 5.28.4 non c'è testo scaricato."
   },
   {
    "tappa": "1-6",
@@ -116,7 +125,8 @@
     "Palazzo Ducale Ferrara",
     "Pellegrino Prisciani medal"
    ],
-   "sostituita": "Vecchia voce: «L'astrologo di corte di Borso» (mathematicus, Pietro Bono Avogario). Sostituita perché il ruolo di Avogario alla corte di Borso non ha trovato conferma in nessuna fonte aperta; Prisciani, invece, è documentato."
+   "sostituita": "Vecchia voce: «L'astrologo di corte di Borso» (mathematicus, Pietro Bono Avogario). Sostituita perché il ruolo di Avogario alla corte di Borso non ha trovato conferma in nessuna fonte aperta; Prisciani, invece, è documentato.",
+   "verifica_testi_locali": "Passo non trovato: gli scritti di Prisciani (Historiae Ferrarienses, Spectacula) non sono su archive.org in testo; né Calcagnini né Giraldi (scaricati) lo nominano. Verifica fatta solo sulle fonti secondarie già elencate."
   },
   {
    "tappa": "1-7",
@@ -134,7 +144,9 @@
    "termini_immagine": [
     "Castello Estense Ferrara",
     "Parisina Ugo Este"
-   ]
+   ],
+   "latino_testo": "Ovidio, Fasti 5.483: «mox etiam lemures animas dixere silentum»; Fasti 5.421: «ritus erit veteris, nocturna Lemuria, sacri».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con il fantasma di Parisina nel Castello è tradizione locale, non in fonti/latino: voce non verificata."
   },
   {
    "tappa": "1-8",
@@ -153,7 +165,9 @@
     "Celio Calcagnini",
     "Università di Ferrara Palazzo Paradiso"
    ],
-   "sostituita": "Vecchia voce: «Le sorti virgiliane» (sortes Vergilianae). Sostituita perché non esiste alcuna fonte che le colleghi allo Studio ferrarese: il legame era solo di analogia (uso attestato per Adriano, non per Ferrara). Sostituita con un testo latino scritto da un docente dello Studio."
+   "sostituita": "Vecchia voce: «Le sorti virgiliane» (sortes Vergilianae). Sostituita perché non esiste alcuna fonte che le colleghi allo Studio ferrarese: il legame era solo di analogia (uso attestato per Adriano, non per Ferrara). Sostituita con un testo latino scritto da un docente dello Studio.",
+   "latino_testo": "Calcagnini, «Amatoriae magiae compendium», dedicato a Niccolò da Correggio (Opera aliquot, Basilea 1544, inizio alla pagina che l'OCR numera «49 7», verosimilmente p. 497), cap. «Quid et qualis magia»: la magia è divisa in una «divinorum atque humanorum miraculorum exploratrix» e in una «execrabilium superstitionum sediatrix» (trascrizione normalizzata dall'OCR, che confonde s/f).",
+   "verifica_testi_locali": "Opera e distinzione riscontrate nell'OCR dell'edizione 1544. Il passo sugli starnuti, gli orecchi che ronzano e gli occhi che sussultano citato nella curiosità non è stato ritrovato: va riscontrato sulla scansione. L'indice dell'OCR registra «Sternutantes cur salutemus» a p. 585 (altra opera della raccolta)."
   },
   {
    "tappa": "1-9",
@@ -173,7 +187,8 @@
    "termini_immagine": [
     "Michele Savonarola",
     "Ferrara court physician"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: lo «Speculum physionomiae» di Michele Savonarola non risulta in testo su archive.org (non ha edizione a stampa antica); nessun testo locale."
   },
   {
    "tappa": "1-10",
@@ -192,7 +207,9 @@
    "termini_immagine": [
     "credenza Este banchetto",
     "Roman praegustator poison"
-   ]
+   ],
+   "latino_testo": "Tacito, Annales 12.66: «cuius minister e spadonibus fuit Halotus, inferre epulas et explorare gustu solitus»; Svetonio, Claudio 44.2: «per Halotum spadonem praegustatorem».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con la corte di Ferrara è generico (usanza dei principi) e non è sostenuto da un testo locale."
   },
   {
    "tappa": "1-11",
@@ -210,7 +227,9 @@
    "termini_immagine": [
     "MEIS Ferrara",
     "Museo nazionale dell'ebraismo italiano"
-   ]
+   ],
+   "latino_testo": "Cicerone, Pro Flacco 28.67: «Huic autem barbarae superstitioni resistere severitatis, multitudinem Iudaeorum flagrantem non numquam in contionibus pro re publica contemnere gravitatis summae fuit».",
+   "verifica_testi_locali": "Passo riscontrato (il testo scaricato numera il paragrafo 67). Il legame col Museo dell'ebraismo è tematico, non provato da un testo locale."
   },
   {
    "tappa": "1-12",
@@ -229,7 +248,8 @@
    "termini_immagine": [
     "Salone dei Mesi Schifanoia",
     "Schifanoia decans"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: i decani si descrivono in Manilio (Astronomica 4) e in Firmico Materno (Mathesis 2.4), non scaricati; nessun testo locale li nomina."
   },
   {
    "tappa": "1-13",
@@ -248,7 +268,9 @@
    "termini_immagine": [
     "Certosa di Ferrara",
     "Roman tombstone STTL"
-   ]
+   ],
+   "latino_testo": "Marziale 5.34.9-10: «Mollia non rigidus caespes tegat ossa nec illi, / terra, grauis fueris: non fuit illa tibi»; Marziale 9.29.11: «Sit tibi terra levis mollique tegaris harena».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). La sigla epigrafica S.T.T.L. non è in fonti/latino; Marziale ne dà la formula letteraria. Il rimando «mart5» della bozza corrisponde a 5.34."
   },
   {
    "tappa": "1-14",
@@ -267,7 +289,9 @@
    "termini_immagine": [
     "Addizione Erculea Ferrara",
     "pomerium plough furrow Rome"
-   ]
+   ],
+   "latino_testo": "Varrone, De lingua latina 5.143: «Oppida condebant in Latio Etrusco ritu multi, id est iunctis bobus, tauro et vacca interiore, aratro circumagebant sulcum (hoc faciebant religionis causa die auspicato), ut fossa et muro essent muniti ... qui quod erat post murum, postmoerium dictum, eo usque auspicia urbana finiuntur».",
+   "verifica_testi_locali": "Passo riscontrato (nel testo scaricato è il capitolo XXXII del libro 5). Il legame con l'Addizione Erculea è un'analogia, non una fonte."
   },
   {
    "tappa": "1-15",
@@ -284,7 +308,8 @@
    "termini_immagine": [
     "Biblioteca Ariostea",
     "medieval book curse manuscript"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: la formula «anathema sit» è medievale e non figura nei testi locali."
   },
   {
    "tappa": "1-16",
@@ -306,7 +331,8 @@
     "Lucia da Narni",
     "Castello Estense Ferrara"
    ],
-   "sostituita": "Vecchia voce: «Hocus pocus e il Corpus Domini» (hoc est corpus). Sostituita perché l'etimologia di «hocus pocus» è solo un'ipotesi e il legame con il monastero è di sola assonanza col nome."
+   "sostituita": "Vecchia voce: «Hocus pocus e il Corpus Domini» (hoc est corpus). Sostituita perché l'etimologia di «hocus pocus» è solo un'ipotesi e il legame con il monastero è di sola assonanza col nome.",
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale sulle stimmate di Lucia da Narni."
   },
   {
    "tappa": "1-17",
@@ -323,7 +349,9 @@
    "termini_immagine": [
     "Casa di Ariosto Ferrara",
     "Ariosto Il negromante"
-   ]
+   ],
+   "latino_testo": "Isidoro, Etymologiae 8.9.11: «Necromantii sunt, quorum praecantationibus videntur resuscitati mortui divinare, et ad interrogata respondere».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library). La commedia di Ariosto è in italiano: nessun testo locale la riguarda."
   },
   {
    "tappa": "1-18",
@@ -343,7 +371,9 @@
    "termini_immagine": [
     "Castello Estense",
     "Este investiture oath"
-   ]
+   ],
+   "latino_testo": "Livio 2.32.2: «in consulum verba iurassent sacramento teneri militem rati»; Cicerone, De officiis 3.104: «Est enim ius iurandum affirmatio religiosa; quod autem affirmate, quasi deo teste promiseris, id tenendum est».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con il giuramento al signore nel Castello è generico, non provato da testi locali."
   },
   {
    "tappa": "1-19",
@@ -361,7 +391,9 @@
    "termini_immagine": [
     "Palazzo Paradiso Ferrara",
     "owl omen Rome"
-   ]
+   ],
+   "latino_testo": "Virgilio, Eneide 4.462: «solaque culminibus ferali carmine bubo / saepe queri et longas in fletum ducere voces»; Plinio il Vecchio, NH 10.34: «bubo funebris et maxime abominatus publicis ... auspiciis» (OCR).",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library; Mayhoff vol. II, OCR, paragrafi 34-35)."
   },
   {
    "tappa": "1-20",
@@ -378,7 +410,8 @@
    "termini_immagine": [
     "campana Castello Estense",
     "bell inscription fulgura frango"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: «fulgura frango» è un'iscrizione medievale, non in fonti/latino."
   },
   {
    "tappa": "1-21",
@@ -395,7 +428,8 @@
    "termini_immagine": [
     "Ospedale Sant'Anna Ferrara",
     "Tasso Sant'Anna"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: lo spirito di Tasso è in un dialogo italiano; nessun testo latino locale cita il «genius» in rapporto a lui."
   },
   {
    "tappa": "1-22",
@@ -412,7 +446,9 @@
    "termini_immagine": [
     "Mura di Ferrara",
     "Porta Carmentalis Rome"
-   ]
+   ],
+   "latino_testo": "Livio 2.49.8: «Infelici via, dextro iano portae Carmentalis, profecti ad Cremeram flumen perveniunt».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library). Livio dice «infelici via», non «porta scelerata»: l'espressione «porta scelerata» è di Festo e Servio, non scaricati; Livio e Varrone (LL 5.159) usano «Sceleratus vicus» per altro luogo."
   },
   {
    "tappa": "1-23",
@@ -430,7 +466,9 @@
    "termini_immagine": [
     "vicolo Chiozzino Ferrara",
     "Lares compitales"
-   ]
+   ],
+   "latino_testo": "Ovidio, Fasti 2.615-616: «geminosque parit, qui compita servant / et vigilant nostra semper in urbe Lares»; Fasti 5.140: «compita grata deo, compita grata cani»; Varrone, LL 6.25: «Compitalia dies attributus Laribus vialibus: ideo ubi viae competunt tum in competis sacrificatur»; Svetonio, Augusto 31.4: «Compitales Lares ornari bis anno instituit vernis floribus et aestivis».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con i vicoli di Ferrara è un'analogia."
   },
   {
    "tappa": "1-24",
@@ -448,7 +486,9 @@
    "termini_immagine": [
     "Po river flood",
     "Certosa Ferrara"
-   ]
+   ],
+   "latino_testo": "Virgilio, Georgiche 1.481-482: «proluit insano contorquens uertice siluas / fluuiorum rex Eridanus camposque per omnis»; Plinio il Vecchio, NH 37.31: «iuxta Eridanum amnem quem Padum vocavimus».",
+   "verifica_testi_locali": "Passi riscontrati; l'identificazione Eridano = Po è nel testo di Plinio. Il legame con il territorio ferrarese passa dal Po."
   },
   {
    "tappa": "1-25",
@@ -466,7 +506,9 @@
    "termini_immagine": [
     "Teatro Comunale Ferrara",
     "Roman ritual silence"
-   ]
+   ],
+   "latino_testo": "Orazio, Carmina 3.1.2: «Favete linguis: carmina non prius / audita Musarum sacerdos»; Cicerone, De divinatione 1.102: «rebusque divinis, quae publice fierent, ut 'faverent linguis' imperabatur»; De div. 2.83: «Iam illa: 'Favete linguis' et 'praerogativam, omen comitiorum'».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). «In bocca al lupo» è un uso teatrale moderno, non in fonti/latino."
   },
   {
    "tappa": "1-26",
@@ -485,7 +527,9 @@
    "termini_immagine": [
     "Museo del Risorgimento Ferrara",
     "Pius IX"
-   ]
+   ],
+   "latino_testo": "Virgilio, Ecloghe 3.103: «nescio quis teneros oculus mihi fascinat agnos».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library): attesta il verbo «fascinare» (malocchio). La fama di Pio IX come iettatore è ottocentesca e non è in fonti/latino."
   },
   {
    "tappa": "1-27",
@@ -502,7 +546,8 @@
    "termini_immagine": [
     "polo chimico Ferrara",
     "alchemy lapis philosophorum"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: «lapis philosophorum» è medievale; nessun testo locale."
   },
   {
    "tappa": "1-28",
@@ -519,7 +564,8 @@
    "termini_immagine": [
     "cimitero ebraico Ferrara",
     "Roman tombstone D.M."
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: «Dis Manibus» è formula epigrafica; non è in fonti/latino un passo letterario che la spieghi."
   },
   {
    "tappa": "1-29",
@@ -536,7 +582,9 @@
    "termini_immagine": [
     "Largo Vancini Ferrara",
     "sneeze Roman"
-   ]
+   ],
+   "latino_testo": "Plinio il Vecchio, NH 28.23: «cur sternuentes salutamus? quod etiam Tiberium Caesarem, tristissimum ut constat hominum, in vehiculo exegisse tradunt»; Petronio, Satyricon 98: «Giton ... ter continuo ita sternutavit ... Ad quem motum Eumolpus conversus salvere Gitona iubet».",
+   "verifica_testi_locali": "Passi riscontrati (Mayhoff vol. IV, OCR con «sternuentes» letto «stemuentes»; Latin Library per Petronio). Plinio dà il paragrafo 23, non 22-23. Legame col luogo non provato da testi locali."
   },
   {
    "tappa": "1-30",
@@ -553,7 +601,9 @@
    "termini_immagine": [
     "Spina Etruscan city",
     "Lido di Spina"
-   ]
+   ],
+   "latino_testo": "Cicerone, De haruspicum responso 18: «portentorum expiationes Etruscorum disciplina contineri putaverunt»; Plinio il Vecchio, NH 3.120: «ab aliis Spineticum ab urbe Spina, quae fuit iuxta, praevalens, ut Delphicis creditum est thesauris, condita a Diomede».",
+   "verifica_testi_locali": "Passi riscontrati. Plinio colloca Spina presso la foce del Po e la dice fondata da Diomede: il carattere etrusco della città viene da fonti non latine; voce non verificata."
   },
   {
    "tappa": "2-1",
@@ -570,7 +620,8 @@
    "termini_immagine": [
     "Ötzi Museo archeologico Bolzano",
     "Iceman Similaun"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: l'errore logico «post hoc ergo propter hoc» è medievale, non in fonti/latino; nessun testo latino locale su Ötzi."
   },
   {
    "tappa": "2-2",
@@ -587,7 +638,9 @@
    "termini_immagine": [
     "Crotone Pythagoras",
     "fava beans"
-   ]
+   ],
+   "latino_testo": "Orazio, Sermones 2.6.63-64: «o quando faba Pythagorae cognata simulque / uncta satis pingui ponentur holuscula lardo?»",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library): Orazio allude al divieto pitagorico delle fave («faba Pythagorae cognata»). Il passo di Plinio sul divieto non è stato ritrovato nell'OCR (NH 18.118-119 da riscontrare). Il legame con Crotone (dove visse Pitagora) non è in un testo locale: voce non verificata."
   },
   {
    "tappa": "2-3",
@@ -600,11 +653,13 @@
    "fonti_da_controllare": [
     "Livio 1.55; Ovidio, Fasti 2.667-670"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Capitoline Hill",
     "Terminus god boundary stone"
-   ]
+   ],
+   "latino_testo": "Ovidio, Fasti 2.667-670: «Terminus, ut veteres memorant, inventus in aede / restitit et magno cum Iove templa tenet»; Livio 1.55.3: «in Termini fano non addixere; idque omen auguriumque ita acceptum est non motam Termini sedem unumque eum deorum non evocatum sacratis sibi finibus firma stabiliaque cuncta portendere».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). Livio colloca l'episodio durante la costruzione del tempio di Giove sul Campidoglio (1.55.1-2) e Ovidio parla dei «nova Capitolia»: voce e luogo sono sostenuti dal testo. Livio 5.54.7 ricorda ancora «Iuventas Terminusque» sul colle."
   },
   {
    "tappa": "2-4",
@@ -621,7 +676,9 @@
    "termini_immagine": [
     "Vivarium Squillace",
     "Cassiodorus"
-   ]
+   ],
+   "latino_testo": "Cassiodoro, Variae 12.25.6: «hinc est quod diutius radii siderum insolito colore fuscati sunt, quod novum frigus messor expavit, quod accessu temporis poma duruerunt, quod uvarum senectus acerba est».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library; lettera 25 del libro 12, con la spiegazione del sole offuscato e dell'inverno freddo e secco nei §5-6). Il testo non nomina Squillace in questa lettera: l'idea che Cassiodoro avesse raccolto le Variae dopo il ritiro a Squillace non è confermata dal testo locale (le Variae sono una raccolta di lettere di governo): voce non verificata."
   },
   {
    "tappa": "2-5",
@@ -634,11 +691,13 @@
    "fonti_da_controllare": [
     "Livio 1.6-7; Cicerone, De re publica 2.10"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Romulus Remus vultures",
     "Roman augur"
-   ]
+   ],
+   "latino_testo": "Livio 1.7.1: «Priori Remo augurium venisse fertur, sex voltures; iamque nuntiato augurio cum duplex numerus Romulo se ostendisset, utrumque regem sua multitudo consalutaverat»; Livio 1.6.4: «Palatium Romulus, Remus Aventinum ad inaugurandum templa capiunt».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library); il testo di Livio sostiene sia i sei e dodici avvoltoi sia il luogo (Palatino e Aventino a Roma)."
   },
   {
    "tappa": "2-6",
@@ -651,11 +710,13 @@
    "fonti_da_controllare": [
     "Virgilio, Eneide 6.325-383"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Velia Elea",
     "Capo Palinuro"
-   ]
+   ],
+   "latino_testo": "Virgilio, Eneide 6.325: «haec omnis, quam cernis, inops inhumataque turba est»; 6.365-371 (Palinuro): «... portusque require Velinos; ... sedibus ut saltem placidis in morte quiescam».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library): l'insepolto non passa lo Stige (6.325-330) e Palinuro chiede sepoltura presso i «portus Velini», cioè Velia, in greco Elea (identificazione dei commentatori, non scritta nel testo)."
   },
   {
    "tappa": "2-7",
@@ -668,11 +729,13 @@
    "fonti_da_controllare": [
     "Cicerone, De divinatione 1-2"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Tusculum",
     "Cicero villa Tusculum"
-   ]
+   ],
+   "latino_testo": "Cicerone, De divinatione 1.8: «cum essem cum Q. fratre in Tusculano» (la disputa del dialogo si svolge nella villa di Tuscolo, nel «Liceo»).",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library). Cicerone colloca nel Tusculano la conversazione che il De divinatione riporta: la voce («lo scrisse vicino al Tuscolo») va intesa così, perché il testo non dice dove scrisse l'opera."
   },
   {
    "tappa": "2-8",
@@ -689,7 +752,8 @@
    "termini_immagine": [
     "Ludovico Sforza",
     "Milan astrologer"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale su Ludovico il Moro e Ambrogio da Rosate; «horoscopus» non compare in fonti/latino con quel senso."
   },
   {
    "tappa": "2-9",
@@ -706,7 +770,9 @@
    "termini_immagine": [
     "Curia Julia",
     "Roman augur"
-   ]
+   ],
+   "latino_testo": "Cicerone, De divinatione 1.29-30: «M. Crasso quid acciderit videmus, dirarum obnuntiatione neglecta ... Veram enim fuisse obnuntiationem, ut ait idem augur et censor, exitus adprobavit».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library): attesta la «obnuntiatio» (denuncia di presagi sfavorevoli). Il testo non dice che sospendesse le assemblee del Senato né che avvenisse nella Curia: legame col luogo non provato."
   },
   {
    "tappa": "2-10",
@@ -723,7 +789,9 @@
    "termini_immagine": [
     "Gracchi",
     "Roman snakes"
-   ]
+   ],
+   "latino_testo": "Cicerone, De divinatione 1.36: «Ti. Gracchus Publi filius ... duobus anguibus domi comprehensis haruspices convocavit. Qui cum respondissent, si marem emisisset, uxori brevi tempore esse moriendum, si feminam, ipsi ... feminam emisit, ipse paucis post diebus est mortuus»; Valerio Massimo 4.6.1: «Ti. Gracchus anguibus domi suae mare <ac> femina deprehensis, certior factus ab aruspice ...».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). Correzione: il testo dice che a rischiare era il marito se avesse lasciato libera la femmina (Gracco fece uccidere il maschio, per salvare la moglie) e che morì egli stesso: «uno dei due coniugi» è corretto. Valerio Massimo 1.6.8 ricorda un altro presagio di Ti. Gracco (serpenti che mangiano il fegato della vittima). La «villa dei Gracchi» non è nei testi: Cicerone e Valerio dicono soltanto «domi»."
   },
   {
    "tappa": "2-11",
@@ -740,7 +808,9 @@
    "termini_immagine": [
     "Velia",
     "incubation temple"
-   ]
+   ],
+   "latino_testo": "Virgilio, Eneide 7.86-91: «huc dona sacerdos / cum tulit et caesarum ovium sub nocte silenti / pellibus incubuit stratis somnosque petivit, / multa modis simulacra videt volitantia miris / et varias audit voces fruiturque deorum / conloquio».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library): descrive l'incubazione, ma nel bosco dell'oracolo di Fauno ad Albunea (Lazio), non a Elea. Legame con Velia non provato da testi locali."
   },
   {
    "tappa": "2-12",
@@ -757,7 +827,9 @@
    "termini_immagine": [
     "Porta Ferrara",
     "Roman threshold"
-   ]
+   ],
+   "latino_testo": "Petronio, Satyricon 30: «exclamavit unus ex pueris, qui super hoc officium erat positus: 'Dextro pede!'»",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library). Il legame con la porta ferrarese è un'analogia, non una fonte."
   },
   {
    "tappa": "2-13",
@@ -770,11 +842,13 @@
    "fonti_da_controllare": [
     "Livio 5.47"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Capitoline geese",
     "Juno geese"
-   ]
+   ],
+   "latino_testo": "Livio 5.47.4: «Anseres non fefellere quibus sacris Iunonis in summa inopia cibi tamen abstinebatur. Quae res saluti fuit; namque clangore eorum alarumque crepitu excitus M. Manlius ...».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library): le oche sacre a Giunone salvano il Campidoglio dall'assalto dei Galli (390 a.C.)."
   },
   {
    "tappa": "2-14",
@@ -791,7 +865,8 @@
    "termini_immagine": [
     "Duomo Firenze",
     "Lorenzo de' Medici"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo latino locale sul fulmine del 1492 a Firenze (la fonte è un'epistola di Poliziano, non scaricata)."
   },
   {
    "tappa": "2-15",
@@ -808,7 +883,8 @@
    "termini_immagine": [
     "Genio di Palermo",
     "Palermo"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: il motto «Panormus conca aurea suos devorat alienos nutrit» non è in fonti/latino."
   },
   {
    "tappa": "2-16",
@@ -825,7 +901,8 @@
    "termini_immagine": [
     "Taranto",
     "tarantism"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: «tarantula» e il tarantismo non compaiono nei testi locali (cercati Gellio, Isidoro, Plinio libri 7-15)."
   },
   {
    "tappa": "2-17",
@@ -842,7 +919,8 @@
    "termini_immagine": [
     "Mundus Rome",
     "Roman ritual"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: la formula «mundus cum patet» è in Macrobio (Saturnalia 1.16.18, che cita Varrone) e in Festo, non scaricati; non compare nei testi locali (cercati Gellio, Varrone LL, Isidoro)."
   },
   {
    "tappa": "2-18",
@@ -855,11 +933,13 @@
    "fonti_da_controllare": [
     "Cicerone, De divinatione 2.71-72"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "sacred chickens",
     "augur"
-   ]
+   ],
+   "latino_testo": "Cicerone, De divinatione 1.27-28: «quod autem scriptum habetis, [aut] tripudium fieri, si ex ea quid in solidum ceciderit, hoc quoque ... coactum tripudium solistimum dicitis»; Livio 10.40.2-3: «nam cum pulli non pascerentur, pullarius auspicium mentiri ausus tripudium solistimum consuli nuntiavit».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library): gli auspici dai polli sacri erano romani."
   },
   {
    "tappa": "2-19",
@@ -876,7 +956,9 @@
    "termini_immagine": [
     "Chiusi",
     "Porsenna"
-   ]
+   ],
+   "latino_testo": "Plinio il Vecchio, NH 2.140: «... impetratum Volsinios urbem depopulatis agris subeunte monstro, quod vocavere Oltam, evocatum a Porsina suo rege» (OCR di Mayhoff vol. I); Livio 2.9.1: «Iam Tarquinii ad Lartem Porsennam, Clusinum regem, perfugerant».",
+   "verifica_testi_locali": "Passi riscontrati. Correzione: in Plinio l'evento riguarda Volsinii (Bolsena), la cui città è devastata da un mostro evocato con rito e poi colpito dal fulmine «a Porsina suo rege»; Porsenna è «rex Clusinorum» (Chiusi) solo in Livio 2.9.1. Plinio non dice dunque che il re sia di Chiusi."
   },
   {
    "tappa": "2-20",
@@ -893,7 +975,9 @@
    "termini_immagine": [
     "Vestal temple",
     "Vesta"
-   ]
+   ],
+   "latino_testo": "Livio 5.52.7: «Quid de aeternis Vestae ignibus signoque quod imperii pignus custodia eius templi tenetur loquar?»; Valerio Massimo 1.1.6-7: «virgo Vestalis, quia quadam nocte parum diligens ignis aeterni custos fuisset, digna visa est quae flagro admoneretur ... extincto igne ... Vestae numen praestitit».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library): il fuoco eterno e la pena per la Vestale che lo lascia spegnere (Valerio Massimo). Il testo non dice che lo spegnimento fosse un presagio funesto (la fonte è altrove, ad es. Livio 28.11.6, non ritrovato): voce non verificata."
   },
   {
    "tappa": "2-21",
@@ -910,7 +994,9 @@
    "termini_immagine": [
     "Janus temple",
     "Ferrara gate"
-   ]
+   ],
+   "latino_testo": "Livio 1.19.2: «Ianum ad infimum Argiletum indicem pacis bellique fecit, apertus ut in armis esse civitatem, clausus pacatos circa omnes populos significaret»; Virgilio, Eneide 1.293-294: «dirae ferro et compagibus artis / claudentur Belli portae».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con la porta ferrarese è un'analogia."
   },
   {
    "tappa": "2-22",
@@ -927,7 +1013,8 @@
    "termini_immagine": [
     "Lion of St Mark",
     "Venice"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: il motto del leone di San Marco non è in fonti/latino."
   },
   {
    "tappa": "2-23",
@@ -940,11 +1027,13 @@
    "fonti_da_controllare": [
     "Svetonio, Iulius 81"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Ides of March",
     "Curia Pompey"
-   ]
+   ],
+   "latino_testo": "Svetonio, Divus Iulius 81.4: «Et immolantem haruspex Spurinna monuit, caveret periculum, quod non ultra Martias Idus proferretur»; 81.4: «Spurinnamque irridens ... quod sine ulla sua noxa Idus Martiae adessent: quanquam is venisse quidem eas diceret, sed non praeterisse».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library; il testo scaricato numera il capitolo 81). Svetonio colloca la scena nella curia di Pompeo («Pompeianae curiae», 81.3-82)."
   },
   {
    "tappa": "2-24",
@@ -961,7 +1050,8 @@
    "termini_immagine": [
     "Pico della Mirandola",
     "Florence"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: le Disputationes adversus astrologiam di Pico non sono in fonti/latino."
   },
   {
    "tappa": "2-25",
@@ -978,7 +1068,8 @@
    "termini_immagine": [
     "Leoniceno",
     "syphilis"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: lo scritto di Leoniceno sul morbo gallico non è in fonti/latino."
   },
   {
    "tappa": "2-26",
@@ -997,7 +1088,8 @@
    "termini_immagine": [
     "Tarocchi Este",
     "trionfi"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo latino locale sui tarocchi della corte estense (fonte d'archivio, non scaricata)."
   },
   {
    "tappa": "2-27",
@@ -1014,7 +1106,9 @@
    "termini_immagine": [
     "Cave canem Pompeii",
     "Ferrara gate"
-   ]
+   ],
+   "latino_testo": "Petronio, Satyricon 29.1: «canis ingens, catena vinctus, in pariete erat pictus superque quadrata littera scriptum CAVE CANEM».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library). Il legame con la porta ferrarese è un'analogia."
   },
   {
    "tappa": "2-28",
@@ -1031,7 +1125,8 @@
    "termini_immagine": [
     "Girolamo Savonarola",
     "Ferrara"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo di Girolamo Savonarola in fonti/latino."
   },
   {
    "tappa": "2-29",
@@ -1048,7 +1143,9 @@
    "termini_immagine": [
     "coral amulet",
     "Renaissance child coral"
-   ]
+   ],
+   "latino_testo": "Plinio il Vecchio, NH 32.23: «auctoritas bacarum eius non minus Indorum viris quoque pretiosa est quam feminis nostris uniones Indici, haruspices eorum vatesque inprimis religiosum id gestamen amoliendis periculis arbitrantur» (OCR di Mayhoff vol. V).",
+   "verifica_testi_locali": "Il passo ritrovato riguarda il corallo come amuleto degli Indiani contro i pericoli; la parte sui bambini (NH 32.24) non è leggibile nell'OCR. Altro: NH 37.44 attesta l'ambra come amuleto per i bambini. Legame con la porta ferrarese: analogia."
   },
   {
    "tappa": "2-30",
@@ -1065,7 +1162,9 @@
    "termini_immagine": [
     "Robigalia",
     "wheat rust"
-   ]
+   ],
+   "latino_testo": "Ovidio, Fasti 4.907-908: «flamen in antiquae lucum Robiginis ibat, / exta canis flammis, exta daturus ovis»; 4.911: «aspera Robigo, parcas Cerialibus herbis».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library): il sacrificio del cane e della pecora alla Robigine contro la ruggine del grano. Ovidio non dice «rosso» (l'aggettivo viene da Plinio 18.14 e da Festo, non ritrovati). Legame con la corte di Ferrara: analogia."
   },
   {
    "tappa": "3-1",
@@ -1078,11 +1177,13 @@
    "fonti_da_controllare": [
     "Tacito, Hist. 4.81-82; Svetonio, Vesp. 7"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Serapeum Alexandria",
     "Vespasian"
-   ]
+   ],
+   "latino_testo": "Tacito, Historiae 4.81.1: «e plebe Alexandrina quidam oculorum tabe notus genua eius advolvitur, remedium caecitatis exposcens gemitu, monitu Serapidis dei»; Svetonio, Vespasiano 7.2: «E plebe quidam luminibus orbatus, item alius debili crure sedentem pro tribunali pariter adierunt, orantes opem valitudini demonstratam a Serapide per quietem: restituturum oculos, si inspuisset; confirmaturum crus, si dignaretur calce contingere».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). Entrambi collocano i due miracoli ad Alessandria, nel nome del dio Serapide."
   },
   {
    "tappa": "3-2",
@@ -1099,7 +1200,9 @@
    "termini_immagine": [
     "Carta marina",
     "Olaus Magnus"
-   ]
+   ],
+   "latino_testo": "Olao Magno, Historiae de gentibus septentrionalibus (Epitome, 1557), libro 3, capitolo 'De magis et maleficiis Finnorum': i marinai ricevevano dai Finni «tres nodos magicos ... loro constrictos» e, sciolto il primo, avrebbero avuto «ventos placidos», sciolto il secondo venti più forti, sciolto il terzo tempeste (trascrizione normalizzata dall'OCR, molto scadente).",
+   "verifica_testi_locali": "Passo riscontrato nell'Epitome (OCR con molti errori; il numero del capitolo non è leggibile). Il legame con Frombork (dove Olao Magno non risulta e dove visse Copernico) non è in fonti/latino: voce non verificata."
   },
   {
    "tappa": "3-3",
@@ -1116,7 +1219,8 @@
    "termini_immagine": [
     "Ara Coeli",
     "Sibyl Augustus"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: la leggenda della Sibilla e di Augusto sull'Ara Coeli è medievale (Mirabilia Urbis Romae); nessun testo locale la contiene."
   },
   {
    "tappa": "3-4",
@@ -1133,7 +1237,8 @@
    "termini_immagine": [
     "Socrates",
     "Athens"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: il «daimonion» di Socrate non è nominato nei testi locali (il De divinatione di Cicerone cita Socrate solo per il sogno di Critone, 1.52, e non usa il termine). Le fonti sono Platone e Senofonte, in greco."
   },
   {
    "tappa": "3-5",
@@ -1146,11 +1251,13 @@
    "fonti_da_controllare": [
     "Cornelio Nepote, Alcibiades 3"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Herm",
     "Athens"
-   ]
+   ],
+   "latino_testo": "Cornelio Nepote, Alcibiade 3.2: «accidit, ut una nocte omnes Hermae, qui in oppido erant Athenis, deicerentur praeter unum, qui ante ianuam erat Andocidi».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library). Nepote non dà la data 415 a.C. (è in Tucidide, greco); la data è già nel legame e non è contraddetta."
   },
   {
    "tappa": "3-6",
@@ -1169,7 +1276,9 @@
    "termini_immagine": [
     "Athens ghost",
     "Pliny"
-   ]
+   ],
+   "latino_testo": "Plinio il Giovane, Epistulae 7.27.5-11: «Erat Athenis spatiosa et capax domus sed infamis et pestilens ... mox apparebat idolon, senex macie et squalore confectus, promissa barba horrenti capillo; cruribus compedes, manibus catenas gerebat quatiebatque»; il filosofo Atenodoro la prende in affitto e fa scavare dove la figura svanisce: «Inveniuntur ossa inserta catenis et implicita».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library): passi 7.27.5-11, voce e luogo (Atene) sostenuti dal testo."
   },
   {
    "tappa": "3-7",
@@ -1186,7 +1295,8 @@
    "termini_immagine": [
     "Mausoleum Theodoric",
     "Ravenna"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: i Dialoghi di Gregorio Magno (4.31-36) non sono in fonti/latino; l'incunabolo di archive.org (id 202137) e l'altra scansione (id dialogorum_gregorii_pape_orbis_rome) non hanno un OCR leggibile."
   },
   {
    "tappa": "3-8",
@@ -1203,7 +1313,8 @@
    "termini_immagine": [
     "Castel del Monte",
     "Frederick II"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: la profezia «sub flore» è nelle cronache medievali (Salimbene, Cronica), non scaricate."
   },
   {
    "tappa": "3-9",
@@ -1220,7 +1331,9 @@
    "termini_immagine": [
     "Pella",
     "Artemision"
-   ]
+   ],
+   "latino_testo": "Cicerone, De divinatione 1.47: «Qua nocte templum Ephesiae Dianae deflagravit, eadem, constat ex Olympiade natum esse Alexandrum, atque, ubi lucere coepisset, clamitasse magos pestem ac perniciem Asiae proxuma nocte natam»; De natura deorum 2.69: Timeo «qui cum in historia dixisset qua nocte natus Alexander esset eadem Dianae Ephesiae templum deflagravisse».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). Cicerone non nomina Pella: il legame con la città natale di Alessandro non è provato da testi locali."
   },
   {
    "tappa": "3-10",
@@ -1237,7 +1350,8 @@
    "termini_immagine": [
     "Santa Barbara",
     "cannon"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale su santa Barbara e gli artiglieri."
   },
   {
    "tappa": "3-11",
@@ -1254,7 +1368,9 @@
    "termini_immagine": [
     "Alfonso Lucrezia",
     "Ovid"
-   ]
+   ],
+   "latino_testo": "Ovidio, Fasti 5.489-490: «hac quoque de causa, si te proverbia tangunt, / mense malas Maio nubere volgus ait».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library). Il legame con la corte di Ferrara è un'analogia."
   },
   {
    "tappa": "3-12",
@@ -1273,7 +1389,9 @@
    "termini_immagine": [
     "Aachen Cathedral",
     "Charlemagne"
-   ]
+   ],
+   "latino_testo": "Einardo, Vita Karoli 32: «Per tres continuos vitaeque termino proximos annos et solis et lunae creberrima defectio ... Porticus, quam inter basilicam et regiam operosa mole construxerat, die ascensionis Domini subita ruina usque ad fundamenta conlapsa ... cuius in extremo versu legebatur: KAROLUS PRINCEPS. Notatum est a quibusdam ... eas, quae PRINCEPS exprimebant, litteras ita esse deletas, ut penitus non apparerent».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library). Einardo colloca basilica e reggia ad Aquisgrana (17, 22, 26) e parla del «creber Aquensis palatii tremor» (32)."
   },
   {
    "tappa": "3-13",
@@ -1290,7 +1408,9 @@
    "termini_immagine": [
     "Ambrose bees",
     "Milan"
-   ]
+   ],
+   "latino_testo": "Cicerone, De divinatione 1.78: «At Platoni cum in cunis parvulo dormienti apes in labellis consedissent, responsum est singolari illum suavitate orationis fore».",
+   "verifica_testi_locali": "Il testo riscontrato è il topos classico dello sciame di api sulla bocca del neonato che prevede l'eloquenza (Platone); la Vita Ambrosii di Paolino (3), che lo applica ad Ambrogio, non è in fonti/latino. Legame con Milano non provato."
   },
   {
    "tappa": "3-14",
@@ -1307,7 +1427,9 @@
    "termini_immagine": [
     "Ficino",
     "Florence"
-   ]
+   ],
+   "latino_testo": "Ficino, De vita libri tres, libro 3 «De vita coelitus comparanda» (edizione 1529, intestazione di pagina «LIB. 3. DE VITA COELITVS», con il capitolo «De concordia mutua»).",
+   "verifica_testi_locali": "Opera e libro riscontrati; l'OCR è troppo guasto per una citazione esatta (da riscontrare sulla scansione). Il legame con Firenze (Ficino dedica il De vita a Lorenzo de' Medici nel proemio) è nel testo, ma voce non verificata."
   },
   {
    "tappa": "3-15",
@@ -1324,7 +1446,9 @@
    "termini_immagine": [
     "Bacchanal Titian",
     "Camerino d'alabastro"
-   ]
+   ],
+   "latino_testo": "Livio 39.14: «quaestionem deinde de Bacchanalibus sacrisque nocturnis extra ordinem consulibus mandant»; per l'inizio dei riti 39.9 («via una corruptelae Bacchanalia erant») e per la deposizione della liberta Hispala 39.12.",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library, libro 39). Il Baccanale di Tiziano nel Camerino d'alabastro non è in testi locali: voce non verificata."
   },
   {
    "tappa": "3-16",
@@ -1343,7 +1467,8 @@
    "termini_immagine": [
     "Indiculus",
     "Mainz"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: l'Indiculus superstitionum et paganiarum non è in fonti/latino."
   },
   {
    "tappa": "3-17",
@@ -1360,7 +1485,8 @@
    "termini_immagine": [
     "Tritone",
     "Josquin"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale sul tritono e il «diabolus in musica»; non c'è fonte medievale sul divieto."
   },
   {
    "tappa": "3-18",
@@ -1377,7 +1503,8 @@
    "termini_immagine": [
     "Alcalá",
     "Ciruelo"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: Ciruelo (Apotelesmata astrologiae christianae, 1521) non è in fonti/latino."
   },
   {
    "tappa": "3-19",
@@ -1394,7 +1521,9 @@
    "termini_immagine": [
     "Basel rooster",
     "basilisk"
-   ]
+   ],
+   "latino_testo": "Plinio il Vecchio, NH 8.78: «Eadem et basilisci serpentis est vis. Cyrenaica hunc generat provincia; duodecim non amplius digitorum magnitudine; candida in capite macula ut quodam diademate insignem» (OCR di Mayhoff vol. II).",
+   "verifica_testi_locali": "Il testo riscontrato descrive il basilisco come serpente: il basilisco nato da un uovo di gallo e il processo del gallo di Basilea (1474) sono medievali e non sono in fonti/latino."
   },
   {
    "tappa": "3-20",
@@ -1411,7 +1540,9 @@
    "termini_immagine": [
     "Dosso Dossi Circe",
     "Circe"
-   ]
+   ],
+   "latino_testo": "Virgilio, Eneide 7.19-20: «quos hominum ex facie dea saeva potentibus herbis / induerat Circe in vultus ac terga ferarum»; Eneide 7.189-191: «Picus ... quem capta cupidine coniunx / aurea percussum virga versumque venenis / fecit avem Circe».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library): Virgilio parla di «herbae» e «venena», non di «carmina»; i «carmina» di Circe sono in Ovidio, Metamorfosi 14, non ritrovati con precisione nel testo scaricato. La Circe di Dosso Dossi nel Camerino non è in testi locali."
   },
   {
    "tappa": "3-21",
@@ -1428,7 +1559,8 @@
    "termini_immagine": [
     "Aachen springs",
     "Grannus"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: Apollo Granno non compare nei testi locali (cercati Tacito, Svetonio, Gellio, Isidoro e Giraldi)."
   },
   {
    "tappa": "3-22",
@@ -1445,7 +1577,9 @@
    "termini_immagine": [
     "Certaldo",
     "Calandrino"
-   ]
+   ],
+   "latino_testo": "Plinio il Vecchio, NH 37.165: «Heliotropium nascitur in Aethiopia, Africa, Cypro, porraceo colore, sanguineis venis distincta ... Magorum inpudentiae vel manifestissimum in hac quoque exemplum est, quoniam admixta herba heliotropio, quibusdam additis precationibus, gerentem conspici negent».",
+   "verifica_testi_locali": "Passo riscontrato (Mayhoff vol. V, due OCR). Il Decameron (8.3), che mette la pietra in bocca a Calandrino, non è in fonti/latino: legame con Certaldo non provato."
   },
   {
    "tappa": "3-23",
@@ -1462,7 +1596,8 @@
    "termini_immagine": [
     "Sorbonne",
     "Paris 1398"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: la Determinatio della Sorbona (1398) non è in fonti/latino."
   },
   {
    "tappa": "3-24",
@@ -1479,7 +1614,8 @@
    "termini_immagine": [
     "Melencolia I",
     "Nuremberg"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale su Dürer e il quadrato magico."
   },
   {
    "tappa": "3-25",
@@ -1496,7 +1632,8 @@
    "termini_immagine": [
     "Scuola San Rocco",
     "plague"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale su san Rocco."
   },
   {
    "tappa": "3-26",
@@ -1513,7 +1650,8 @@
    "termini_immagine": [
     "Stone of Scone",
     "Westminster"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: il verso «Ni fallat fatum» non è in fonti/latino."
   },
   {
    "tappa": "3-27",
@@ -1530,7 +1668,8 @@
    "termini_immagine": [
     "Henry II",
     "Gauricus"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: il Tractatus astrologicus di Gaurico (1552) non è in fonti/latino."
   },
   {
    "tappa": "3-28",
@@ -1547,7 +1686,8 @@
    "termini_immagine": [
     "Shroud of Turin",
     "Turin"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale sulla Sindone."
   },
   {
    "tappa": "3-29",
@@ -1564,7 +1704,8 @@
    "termini_immagine": [
     "Sixtus V",
     "Curia"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: la bolla «Coeli et terrae» di Sisto V non è in fonti/latino."
   },
   {
    "tappa": "3-30",
@@ -1581,7 +1722,9 @@
    "termini_immagine": [
     "Virgil magician",
     "Mantua"
-   ]
+   ],
+   "latino_testo": "Svetonio-Donato, Vita Vergili: «P. VERGILIUS MARO Mantuanus parentibus modicis fuit ... Natus est ... in pago qui Andes dicitur et abest a Mantua non procul».",
+   "verifica_testi_locali": "Il testo riscontrato prova solo il legame di Virgilio con Mantova (Andes presso Mantova); la leggenda medievale di Virgilio mago e il «Salvatio Romae» non sono in fonti/latino: voce non verificata."
   },
   {
    "tappa": "4-1",
@@ -1598,7 +1741,9 @@
    "termini_immagine": [
     "Uruk",
     "Chaldean astrologer"
-   ]
+   ],
+   "latino_testo": "Cicerone, De divinatione 1.2: «Qua in natione Chaldaei, non ex artis sed ex gentis vocabulo nominati, diuturna observatione siderum scientiam putantur effecisse, ut praedici posset, quid cuique eventurum et quo quisque fato natus esset»; 1.91: «In Syria Chaldaei cognitione astrorum sollertiaque ingeniorum antecellunt»; Gellio, Noctes Atticae 3.10.9: «quae 'climacteras' Chaldaei appellant».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). Nessun testo locale nomina Uruk: Plinio colloca i Caldei a Babilonia e a Orchoe (Uruk) in NH 6.123, ma il passo non è leggibile nell'OCR; legame con Uruk non provato."
   },
   {
    "tappa": "4-2",
@@ -1615,7 +1760,9 @@
    "termini_immagine": [
     "Cairo cats",
     "Egyptian animal cult"
-   ]
+   ],
+   "latino_testo": "Giovenale, Saturae 15.2-3: «crocodilon adorat / pars haec, illa pavet saturam serpentibus ibin» (l'attacco, 15.1-2, nomina «Aegyptos»: «qualia demens / Aegyptos portenta colat»).",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library). Correzione: i versi 2-3 nominano coccodrillo e ibis; la satira non è ambientata al Cairo (che non esisteva) ma tra Ombi e Tentira nell'Alto Egitto: legame con Il Cairo non provato."
   },
   {
    "tappa": "4-3",
@@ -1632,7 +1779,8 @@
    "termini_immagine": [
     "Qin Shi Huang",
     "Xianyang"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo latino locale sul primo imperatore Qin (Svetonio e Curzio Rufo non ne parlano)."
   },
   {
    "tappa": "4-4",
@@ -1645,11 +1793,13 @@
    "fonti_da_controllare": [
     "Plinio, NH 36.58; Giovenale 15.5"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Colossi of Memnon",
     "Thebes"
-   ]
+   ],
+   "latino_testo": "Giovenale, Saturae 15.5-6: «dimidio magicae resonant ubi Memnone chordae / atque vetus Thebe centum iacet obruta portis»; Plinio il Vecchio, NH 36.58: «Memnonis statuae dicatus, quem cotidiano solis ortu contactum radiis crepare tradunt» (OCR di Mayhoff vol. V).",
+   "verifica_testi_locali": "Passi riscontrati; Giovenale nomina Tebe («vetus Thebe centum ... portis») accanto alla statua di Memnone."
   },
   {
    "tappa": "4-5",
@@ -1666,7 +1816,9 @@
    "termini_immagine": [
     "Koh-i-Noor",
     "Agra"
-   ]
+   ],
+   "latino_testo": "Plinio il Vecchio, NH 37.55: «Maximum in rebus humanis, non solum inter gemmas, pretium habet adamas, diu non nisi regibus et iis admodum paucis cognitus»; NH 37.61: «adamas et venena vincit atque inrita facit et lymphationes abigit metusque vanos expellit a mente».",
+   "verifica_testi_locali": "Passi riscontrati (Mayhoff vol. V, OCR; paragrafi 55 e 61). Plinio non nomina Agra né il Koh-i-Noor e non parla di sventura: attribuisce all'adamante la virtù opposta (scaccia i «metus vani»). Legame con Agra non provato; la sventura del Koh-i-Noor è tradizione moderna."
   },
   {
    "tappa": "4-6",
@@ -1683,7 +1835,8 @@
    "termini_immagine": [
     "Karakorum",
     "Mongol yurt"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: Giovanni da Pian del Carpine e Guglielmo di Rubruck non sono in fonti/latino."
   },
   {
    "tappa": "4-7",
@@ -1700,7 +1853,8 @@
    "termini_immagine": [
     "Royal touch",
     "Hannover"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale sul tocco regale contro le scrofole."
   },
   {
    "tappa": "4-8",
@@ -1719,7 +1873,9 @@
    "termini_immagine": [
     "Gamla Uppsala",
     "Temple Uppsala"
-   ]
+   ],
+   "latino_testo": "Adamo di Brema, Gesta Hammaburgensis 4.27: «Solet quoque post novem annos communis omnium Sueoniae provinciarum sollempnitas in Ubsola celebrari ... Ex omni animante, quod masculinum est, novem capita offeruntur, quorum sanguine deos placari mos est. Corpora autem suspenduntur in lucum, qui proximus est templo».",
+   "verifica_testi_locali": "Passo riscontrato (OCR dell'edizione Lappenberg/Schmeidler, 1876). Adamo precisa che le vittime sono «ex omni animante» e che nel bosco pendono insieme «canes et equi ... cum hominibus»: i nove maschi non sono dunque tutti uomini."
   },
   {
    "tappa": "4-9",
@@ -1736,7 +1892,8 @@
    "termini_immagine": [
     "Timbuktu",
     "Leo Africanus"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: l'OCR del De totius Africae descriptione (1556) è scaricato, ma i passi sul Cairo e Timbuctù non sono stati individuati con certezza (s lunga letta «f», indici confusi); da riscontrare sulla scansione."
   },
   {
    "tappa": "4-10",
@@ -1753,7 +1910,8 @@
    "termini_immagine": [
     "Calvin Ferrara",
     "Renée de France"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo di Calvino in fonti/latino (il soggiorno a Ferrara del 1536 non è in testi locali)."
   },
   {
    "tappa": "4-11",
@@ -1770,7 +1928,8 @@
    "termini_immagine": [
     "Abu Ma'shar",
     "Baghdad"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: l'Introductorium di Abu Ma'shar (traduzione di Ermanno di Dalmazia, 1489) è scaricato, ma l'OCR gotico è troppo scadente per riscontrare un passo."
   },
   {
    "tappa": "4-12",
@@ -1787,7 +1946,8 @@
    "termini_immagine": [
     "Qufu Confucius temple",
     "Chinese rites"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale sulla controversia dei riti cinesi."
   },
   {
    "tappa": "4-13",
@@ -1804,7 +1964,8 @@
    "termini_immagine": [
     "Hermes Trismegistus",
     "Alexandria"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: l'Asclepius ermetico latino non è in fonti/latino (non è sul sito The Latin Library)."
   },
   {
    "tappa": "4-14",
@@ -1821,7 +1982,8 @@
    "termini_immagine": [
     "Tenochtitlan",
     "omens"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: Pietro Martire d'Anghiera (De orbe novo) non è in fonti/latino."
   },
   {
    "tappa": "4-15",
@@ -1834,11 +1996,13 @@
    "fonti_da_controllare": [
     "Cicerone, De divinatione 2.111"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Erythrae",
     "Sibyl"
-   ]
+   ],
+   "latino_testo": "Cicerone, De divinatione 1.34: «ut Sibylla Erythrea»; 2.112: «Atque in Sibyllinis ex primo versu cuiusque sententiae primis litteris illius sententiae carmen omne praetexitur. Hoc scriptoris est, non furentis, adhibentis diligentiam, non insani».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). La posizione di Eritre di fronte a Chio è nota geografica, non scritta da Cicerone."
   },
   {
    "tappa": "4-16",
@@ -1855,7 +2019,9 @@
    "termini_immagine": [
     "Pataliputra",
     "Pliny monstrous races"
-   ]
+   ],
+   "latino_testo": "Plinio il Vecchio, NH 6.68: «Prasi amplissima urbe ditissimaque Palibothra»; NH 7.22-23: «homines esse aversis plantis octonos digitos in singulis habentes auctor est Megasthenes ... in multis autem montibus genus hominum capitibus caninis ferarum pellibus velari, pro voce latratum edere».",
+   "verifica_testi_locali": "Passi riscontrati (Mayhoff vol. I e II, OCR). Pataliputra = Palibothra è identificazione dei moderni, non nel testo; Megastene è citato anche in NH 6.58 e 8.35."
   },
   {
    "tappa": "4-17",
@@ -1872,7 +2038,8 @@
    "termini_immagine": [
     "Bezoar",
     "Garcia da Orta"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: Garcia da Orta tradotto da Clusius non è in fonti/latino."
   },
   {
    "tappa": "4-18",
@@ -1889,7 +2056,8 @@
    "termini_immagine": [
     "Column of Constantine",
     "Palladium"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: il Palladio sotto la colonna di Costantino non è in fonti/latino (Ovidio, Fasti 6.419-436, parla del Palladio nel tempio di Vesta a Roma, ma il passo non è stato ritrovato con precisione nel testo scaricato)."
   },
   {
    "tappa": "4-19",
@@ -1906,7 +2074,8 @@
    "termini_immagine": [
     "Mumia",
     "Egyptian mummy"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale sulla «mumia» come medicina."
   },
   {
    "tappa": "4-20",
@@ -1923,7 +2092,9 @@
    "termini_immagine": [
     "Ferrara court",
     "climacteric"
-   ]
+   ],
+   "latino_testo": "Gellio, Noctes Atticae 3.10.9: «Pericula quoque vitae fortunarumque hominum, quae 'climacteras' Chaldaei appellant, gravissimos quosque fieri affirmat septenarios».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library; Gellio riferisce Varrone, Hebdomades). L'aggettivo «climactericus» non è ritrovato nei testi locali. Legame con Ferrara: analogia."
   },
   {
    "tappa": "4-21",
@@ -1940,7 +2111,8 @@
    "termini_immagine": [
     "Toledo",
     "necromancy"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: Cesario di Heisterbach (Dialogus miraculorum) non è in fonti/latino."
   },
   {
    "tappa": "4-22",
@@ -1953,11 +2125,13 @@
    "fonti_da_controllare": [
     "Orazio, Odi 1.11"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Babylon",
     "Horace"
-   ]
+   ],
+   "latino_testo": "Orazio, Carmina 1.11.2-3: «Tu ne quaesieris (scire nefas) quem mihi, quem tibi / finem di dederint, Leuconoe, nec Babylonios / temptaris numeros».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library): i «Babylonii numeri» sono i calcoli astrologici dei Caldei."
   },
   {
    "tappa": "4-23",
@@ -1974,7 +2148,8 @@
    "termini_immagine": [
     "St Elmo's fire",
     "caravel"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: NH 2.101 sui fuochi di sant'Elmo («Castores») non è leggibile nell'OCR di Mayhoff vol. I; nessun altro testo locale."
   },
   {
    "tappa": "4-24",
@@ -1991,7 +2166,8 @@
    "termini_immagine": [
     "Matteo Ricci",
     "Nanchang"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale su Matteo Ricci e la geomanzia."
   },
   {
    "tappa": "4-25",
@@ -2008,7 +2184,8 @@
    "termini_immagine": [
     "Tecumseh USNA",
     "Annapolis"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: il motto «Ex scientia tridens» è moderno, non in fonti/latino."
   },
   {
    "tappa": "4-26",
@@ -2025,7 +2202,8 @@
    "termini_immagine": [
     "Tomato",
     "history"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: «Solanum lycopersicum» è nome linneano, non in testi latini antichi."
   },
   {
    "tappa": "4-27",
@@ -2042,7 +2220,9 @@
    "termini_immagine": [
     "Nazar",
     "Istanbul"
-   ]
+   ],
+   "latino_testo": "Cicerone, Tusculanae disputationes 3.20: «ab incidendo autem invidentia recte dici potest, ut effugiamus ambiguum nomen invidiae. Quod verbum ductum est a nimis intuendo fortunam alterius».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library). Il nazar turco non è in testi locali: legame con Scutari/Costantinopoli non provato."
   },
   {
    "tappa": "4-28",
@@ -2059,7 +2239,8 @@
    "termini_immagine": [
     "Friday sailing",
     "Motihari"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale sul venerdì dei marinai."
   },
   {
    "tappa": "4-29",
@@ -2076,7 +2257,8 @@
    "termini_immagine": [
     "Radium",
     "Curie"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: «radium» e i Curie sono moderni, non in testi latini antichi."
   },
   {
    "tappa": "4-30",
@@ -2093,7 +2275,8 @@
    "termini_immagine": [
     "Medieval calendar",
     "Archive Ferrara"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: i «dies Aegyptiaci» non compaiono nei testi locali (cercati Gellio, Isidoro, Cassiodoro)."
   },
   {
    "tappa": "5-1",
@@ -2110,7 +2293,8 @@
    "termini_immagine": [
     "Wrigley Field",
     "Billy goat"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: «caper emissarius» è il capro espiatorio della Vulgata (Levitico 16), non in fonti/latino."
   },
   {
    "tappa": "5-2",
@@ -2127,7 +2311,9 @@
    "termini_immagine": [
     "Freud Vienna",
     "Aeneid"
-   ]
+   ],
+   "latino_testo": "Virgilio, Eneide 4.625: «exoriare aliquis nostris ex ossibus ultor».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library): è il verso che Freud cita dimenticando «aliquis» (Psicopatologia della vita quotidiana). Il legame con Vienna non è in un testo locale."
   },
   {
    "tappa": "5-3",
@@ -2144,7 +2330,8 @@
    "termini_immagine": [
     "John Dee",
     "Elizabeth I"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: la Monas hieroglyphica di John Dee non è in fonti/latino."
   },
   {
    "tappa": "5-4",
@@ -2161,7 +2348,8 @@
    "termini_immagine": [
     "NIH Bethesda",
     "placebo"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: «placebo» viene dalla Vulgata (Salmo 114,9), non in fonti/latino."
   },
   {
    "tappa": "5-5",
@@ -2178,7 +2366,9 @@
    "termini_immagine": [
     "Los Alamos",
     "Monte Carlo"
-   ]
+   ],
+   "latino_testo": "Svetonio, Divus Iulius 32: «'eatur,' inquit, 'quo deorum ostenta et inimicorum iniquitas vocat. Iacta alea est,' inquit».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library). Correzione: Svetonio scrive «iacta alea est» (nell'ordine «alea iacta est» la frase è la forma corrente). Il Monte Carlo di Los Alamos non è in testi locali."
   },
   {
    "tappa": "5-6",
@@ -2195,7 +2385,8 @@
    "termini_immagine": [
     "Babylon",
     "666"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: «numerus bestiae» è nell'Apocalisse (13,18), non in fonti/latino."
   },
   {
    "tappa": "5-7",
@@ -2212,7 +2403,8 @@
    "termini_immagine": [
     "Tower ravens",
     "London"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale sui corvi della Torre di Londra."
   },
   {
    "tappa": "5-8",
@@ -2229,7 +2421,8 @@
    "termini_immagine": [
     "Baikonur",
     "cosmonaut"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: il motto «per aspera ad astra» non figura in forma letterale nei testi locali (Seneca, Hercules furens 437, «non est ad astra mollis e terris via», non ritrovato nell'OCR del sito)."
   },
   {
    "tappa": "5-9",
@@ -2246,7 +2439,8 @@
    "termini_immagine": [
     "Broad Street pump",
     "John Snow"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: «semina morbi» non compare nel De rerum natura scaricato (cercate le forme «semina morbi», «morbi semina»); la locuzione non è attribuibile con i testi locali."
   },
   {
    "tappa": "5-10",
@@ -2263,7 +2457,8 @@
    "termini_immagine": [
     "Walpurgis Stockholm",
     "bonfire"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale sulla notte di Valpurga."
   },
   {
    "tappa": "5-11",
@@ -2280,7 +2475,8 @@
    "termini_immagine": [
     "FitzRandolph Gate",
     "Princeton"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: il motto di Princeton è moderno, non in fonti/latino."
   },
   {
    "tappa": "5-12",
@@ -2297,7 +2493,8 @@
    "termini_immagine": [
     "Buenos Aires",
     "martes 13"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale sul martedì 13 («dies Martis» non attestato in senso superstizioso)."
   },
   {
    "tappa": "5-13",
@@ -2314,7 +2511,8 @@
    "termini_immagine": [
     "Newton",
     "Trinity College"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: l'anagramma «Jeova sanctus unus» di Newton è moderno, non in fonti/latino."
   },
   {
    "tappa": "5-14",
@@ -2331,7 +2529,8 @@
    "termini_immagine": [
     "Hilbert",
     "Princeton IAS"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: l'«ignorabimus» di Du Bois-Reymond e Hilbert è moderno, non in fonti/latino."
   },
   {
    "tappa": "5-15",
@@ -2348,7 +2547,8 @@
    "termini_immagine": [
     "Elevator 13",
     "New York"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale sul tredicesimo piano."
   },
   {
    "tappa": "5-16",
@@ -2365,7 +2565,9 @@
    "termini_immagine": [
     "First Salmon",
     "Seattle"
-   ]
+   ],
+   "latino_testo": "Plinio il Vecchio, NH 9.68: «in Aquitania salmo fluviatilis marinis omnibus praefertur» (OCR di Mayhoff vol. II).",
+   "verifica_testi_locali": "Passo riscontrato: è l'unica attestazione di «salmo» nei testi locali. La cerimonia del primo salmone a Seattle non è in testi locali."
   },
   {
    "tappa": "5-17",
@@ -2382,7 +2584,8 @@
    "termini_immagine": [
     "earthquake",
     "Los Angeles"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: i segni dei terremoti di Plinio (NH 2.191-196) non sono leggibili nell'OCR; nessun testo locale sul «tempo da terremoto»."
   },
   {
    "tappa": "5-18",
@@ -2399,7 +2602,8 @@
    "termini_immagine": [
     "Winchester Mystery House",
     "San Jose"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: «requiescat in pace» è liturgico, non in fonti/latino."
   },
   {
    "tappa": "5-19",
@@ -2418,7 +2622,8 @@
    "termini_immagine": [
     "Roman curse tablet",
     "Londinium"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: la tavoletta di Tretia Maria (Londinium, 1934) è un'iscrizione, non in fonti/latino."
   },
   {
    "tappa": "5-20",
@@ -2435,7 +2640,9 @@
    "termini_immagine": [
     "laurea",
     "Ferrara"
-   ]
+   ],
+   "latino_testo": "Plinio il Vecchio, NH 2.146: «ex iis, quae terra gignuntur, lauri fruticem non icit nec umquam quinque altius pedibus descendit in terram» (OCR di Mayhoff vol. I).",
+   "verifica_testi_locali": "Passo riscontrato: il fulmine non colpisce l'alloro. Il testo non parla della corona dei laureati: legame con Ferrara non provato."
   },
   {
    "tappa": "5-21",
@@ -2452,7 +2659,8 @@
    "termini_immagine": [
     "Erasmus Rotterdam",
     "Holbein"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: l'Elogio della follia di Erasmo non è in fonti/latino."
   },
   {
    "tappa": "5-22",
@@ -2469,7 +2677,9 @@
    "termini_immagine": [
     "Hinoeuma",
     "Japan"
-   ]
+   ],
+   "verifica_testi_locali": "Passo riscontrato (Latin Library): è la formula latina «nomen omen». Il legame con l'anno del Cavallo di fuoco (1966) non è in testi locali.",
+   "latino_testo": "Plauto, Persa 625: «Nomen atque omen quantivis iam est preti»."
   },
   {
    "tappa": "5-23",
@@ -2486,7 +2696,8 @@
    "termini_immagine": [
     "CERN",
     "LHC"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: «dies irae» è un inno medievale, non in fonti/latino."
   },
   {
    "tappa": "5-24",
@@ -2503,7 +2714,9 @@
    "termini_immagine": [
     "Cheltenham",
     "horse racing"
-   ]
+   ],
+   "latino_testo": "Terenzio, Phormio 203: «tanto mage te advigilare aequomst: fortis fortuna adiuvat»; Livio 8.29.5: «eventus docuit fortes fortunam iuvare».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con Cheltenham non è in testi locali."
   },
   {
    "tappa": "5-25",
@@ -2520,7 +2733,8 @@
    "termini_immagine": [
     "Bell Labs",
     "coin toss"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: «capita aut navia» è in Macrobio (Saturnalia 1.7.22), non scaricato."
   },
   {
    "tappa": "5-26",
@@ -2537,7 +2751,8 @@
    "termini_immagine": [
     "John Harvard statue",
     "Boston"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: il motto «Veritas» di Harvard è moderno."
   },
   {
    "tappa": "5-27",
@@ -2554,7 +2769,8 @@
    "termini_immagine": [
     "Maya 2012",
     "Toronto"
-   ]
+   ],
+   "verifica_testi_locali": "Passo non trovato: «apocalypsis» è greco biblico, non in fonti/latino."
   },
   {
    "tappa": "5-28",
@@ -2571,7 +2787,9 @@
    "termini_immagine": [
     "Seattle",
     "AI"
-   ]
+   ],
+   "latino_testo": "Cicerone, De natura deorum 1.53: «ut tragici poetae cum explicare argumenti exitum non potestis, confugitis ad deum»; Orazio, Ars poetica 191-192: «nec deus intersit, nisi dignus vindice nodus / inciderit».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library): la formula «deus ex machina» non compare letteralmente nei testi locali; attestano la «soluzione per mezzo di un dio» nel teatro. Il legame con l'IA non è in testi locali."
   },
   {
    "tappa": "5-29",
@@ -2588,7 +2806,9 @@
    "termini_immagine": [
     "5G mast",
     "London"
-   ]
+   ],
+   "latino_testo": "Cicerone, Pro Sexto Roscio Amerino 84: «populus Romanus verissimum et sapientissimum iudicem putabat identidem in causis quaerere solebat 'cui bono' fuisset».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library). Il legame con il 5G è un'analogia."
   },
   {
    "tappa": "5-30",
@@ -2605,7 +2825,9 @@
    "termini_immagine": [
     "Friday 17",
     "Ferrara"
-   ]
+   ],
+   "latino_testo": "Virgilio, Eneide 4.653: «vixi et quem dederat cursum Fortuna peregi».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library): attesta «vixi» come parola di chi muore. L'anagramma XVII = VIXI e l'uso romano di «vixit/vixerunt» come annuncio di morte non sono in testi locali (Cicerone, Philippicae e Plutarco non scaricati): voce non verificata."
   }
  ]
 }
