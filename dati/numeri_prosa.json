@@ -8317,58 +8317,58 @@
    "soggetto": "errori"
   },
   {
-   "numero": 30,
+   "numero": 101,
    "riga": 243,
+   "scritto": "101",
+   "soggetto": "campi"
+  },
+  {
+   "numero": 30,
+   "riga": 245,
    "scritto": "trenta",
    "soggetto": "voci"
   },
   {
    "numero": 5,
-   "riga": 243,
+   "riga": 245,
    "scritto": "cinque",
    "soggetto": "anni"
   },
   {
    "numero": 30,
-   "riga": 243,
+   "riga": 245,
    "scritto": "trenta",
    "soggetto": "era"
   },
   {
    "numero": 30,
-   "riga": 245,
+   "riga": 247,
    "scritto": "trenta",
    "soggetto": "voci"
   },
   {
    "numero": 48,
-   "riga": 245,
+   "riga": 247,
    "scritto": "48",
    "soggetto": "tappe"
   },
   {
    "numero": 1,
-   "riga": 245,
+   "riga": 247,
    "scritto": "1",
    "soggetto": "usa"
   },
   {
    "numero": 3,
-   "riga": 245,
+   "riga": 247,
    "scritto": "tre",
    "soggetto": "campi"
   },
   {
    "numero": 5,
-   "riga": 245,
+   "riga": 247,
    "scritto": "cinque",
    "soggetto": "lingue"
-  },
-  {
-   "numero": 30,
-   "riga": 245,
-   "scritto": "trenta",
-   "soggetto": "voci"
   },
   {
    "numero": 30,
@@ -8401,440 +8401,446 @@
    "soggetto": "voci"
   },
   {
+   "numero": 30,
+   "riga": 257,
+   "scritto": "trenta",
+   "soggetto": "voci"
+  },
+  {
    "numero": 900,
-   "riga": 263,
+   "riga": 265,
    "scritto": "900",
    "soggetto": "record"
   },
   {
    "numero": null,
-   "riga": 283,
+   "riga": 285,
    "scritto": "uno",
    "soggetto": "per"
   },
   {
    "numero": null,
-   "riga": 285,
+   "riga": 287,
    "scritto": "due",
    "soggetto": "liste"
   },
   {
    "numero": 5,
-   "riga": 289,
+   "riga": 291,
    "scritto": "cinque",
    "soggetto": "blocchi"
   },
   {
    "numero": 5,
-   "riga": 326,
+   "riga": 328,
    "scritto": "cinque",
    "soggetto": "blocchi"
   },
   {
    "numero": 5,
-   "riga": 363,
+   "riga": 365,
    "scritto": "cinque",
    "soggetto": "blocchi"
   },
   {
    "numero": 5,
-   "riga": 400,
+   "riga": 402,
    "scritto": "cinque",
    "soggetto": "blocchi"
   },
   {
    "numero": 5,
-   "riga": 437,
+   "riga": 439,
    "scritto": "cinque",
    "soggetto": "blocchi"
   },
   {
    "numero": 5,
-   "riga": 474,
+   "riga": 476,
    "scritto": "cinque",
    "soggetto": "blocchi"
   },
   {
    "numero": 6,
-   "riga": 515,
+   "riga": 517,
    "scritto": "sei",
    "soggetto": "lingue"
   },
   {
    "numero": 7,
-   "riga": 515,
+   "riga": 517,
    "scritto": "sette",
    "soggetto": "livelli"
   },
   {
    "numero": 150,
-   "riga": 515,
+   "riga": 517,
    "scritto": "150",
    "soggetto": "livelli"
   },
   {
    "numero": 900,
-   "riga": 515,
+   "riga": 517,
    "scritto": "900",
    "soggetto": "linguistici"
   },
   {
    "numero": null,
-   "riga": 515,
+   "riga": 517,
    "scritto": "due",
    "soggetto": "sistemi"
   },
   {
    "numero": 150,
-   "riga": 520,
+   "riga": 522,
    "scritto": "150",
    "soggetto": "livelli"
   },
   {
    "numero": 900,
-   "riga": 520,
+   "riga": 522,
    "scritto": "900",
    "soggetto": "livelli"
   },
   {
    "numero": null,
-   "riga": 520,
+   "riga": 522,
    "scritto": "due",
    "soggetto": "cose"
   },
   {
    "numero": 38,
-   "riga": 532,
+   "riga": 534,
    "scritto": "38",
    "soggetto": "voci"
   },
   {
    "numero": 5,
-   "riga": 532,
+   "riga": 534,
    "scritto": "cinque",
    "soggetto": "lingue"
   },
   {
    "numero": 150,
-   "riga": 532,
+   "riga": 534,
    "scritto": "150",
    "soggetto": "voci"
   },
   {
    "numero": 30,
-   "riga": 535,
+   "riga": 537,
    "scritto": "trenta",
    "soggetto": "voci"
   },
   {
    "numero": 150,
-   "riga": 537,
+   "riga": 539,
    "scritto": "150",
    "soggetto": "voci"
   },
   {
    "numero": 5,
-   "riga": 537,
+   "riga": 539,
    "scritto": "cinque",
    "soggetto": "lingue"
   },
   {
    "numero": 6,
-   "riga": 557,
+   "riga": 559,
    "scritto": "sei",
    "soggetto": "lingue"
   },
   {
    "numero": null,
-   "riga": 557,
+   "riga": 559,
    "scritto": "due",
    "soggetto": "problemi"
   },
   {
    "numero": 30,
-   "riga": 567,
+   "riga": 569,
    "scritto": "trenta",
    "soggetto": "livelli"
   },
   {
    "numero": null,
-   "riga": 573,
+   "riga": 575,
    "scritto": "due",
    "soggetto": "problemi"
   },
   {
    "numero": 55,
-   "riga": 575,
+   "riga": 577,
    "scritto": "55",
    "soggetto": "video"
   },
   {
    "numero": null,
-   "riga": 575,
+   "riga": 577,
    "scritto": "zero",
    "soggetto": "non"
   },
   {
    "numero": 49,
-   "riga": 575,
+   "riga": 577,
    "scritto": "49",
    "soggetto": "hanno"
   },
   {
    "numero": 49,
-   "riga": 575,
+   "riga": 577,
    "scritto": "49",
    "soggetto": "articoli"
   },
   {
    "numero": 49,
-   "riga": 577,
+   "riga": 579,
    "scritto": "49",
    "soggetto": "sono"
   },
   {
    "numero": 180,
-   "riga": 577,
+   "riga": 579,
    "scritto": "180",
    "soggetto": "immagini"
   },
   {
    "numero": null,
-   "riga": 579,
+   "riga": 581,
    "scritto": "due",
    "soggetto": "progetti"
   },
   {
    "numero": 0,
-   "riga": 582,
+   "riga": 584,
    "scritto": "000",
    "soggetto": "segni"
   },
   {
    "numero": 23,
-   "riga": 582,
+   "riga": 584,
    "scritto": "23",
    "soggetto": "lingue"
   },
   {
    "numero": null,
-   "riga": 591,
+   "riga": 593,
    "scritto": "due",
    "soggetto": "lezioni"
   },
   {
    "numero": 3,
-   "riga": 594,
+   "riga": 596,
    "scritto": "tre",
    "soggetto": "anni"
   },
   {
    "numero": null,
-   "riga": 594,
+   "riga": 596,
    "scritto": "due",
    "soggetto": "anni"
   },
   {
    "numero": 3,
-   "riga": 594,
+   "riga": 596,
    "scritto": "tre",
    "soggetto": "siano"
   },
   {
    "numero": 30,
-   "riga": 594,
+   "riga": 596,
    "scritto": "trenta",
    "soggetto": "livelli"
   },
   {
    "numero": 2,
-   "riga": 598,
+   "riga": 600,
    "scritto": "2",
    "soggetto": "dice"
   },
   {
    "numero": 30,
-   "riga": 598,
+   "riga": 600,
    "scritto": "30",
    "soggetto": "livelli"
   },
   {
    "numero": 30,
-   "riga": 609,
+   "riga": 611,
    "scritto": "trenta",
    "soggetto": "per"
   },
   {
    "numero": null,
-   "riga": 609,
+   "riga": 611,
    "scritto": "due",
    "soggetto": "personaggi"
   },
   {
    "numero": 4,
-   "riga": 609,
+   "riga": 611,
    "scritto": "quattro",
    "soggetto": "domande"
   },
   {
    "numero": 7,
-   "riga": 609,
+   "riga": 611,
    "scritto": "sette",
    "soggetto": "ambiti"
   },
   {
    "numero": 30,
-   "riga": 612,
+   "riga": 614,
    "scritto": "trenta",
    "soggetto": "voci"
   },
   {
    "numero": 20,
-   "riga": 612,
+   "riga": 614,
    "scritto": "20",
    "soggetto": "esercizi"
   },
   {
    "numero": 600,
-   "riga": 612,
+   "riga": 614,
    "scritto": "600",
    "soggetto": "esercizi"
   },
   {
    "numero": 600,
-   "riga": 612,
+   "riga": 614,
    "scritto": "600",
    "soggetto": "per"
   },
   {
    "numero": 30,
-   "riga": 612,
+   "riga": 614,
    "scritto": "trenta",
    "soggetto": "voci"
   },
   {
    "numero": 900,
-   "riga": 616,
+   "riga": 618,
    "scritto": "900",
    "soggetto": "livelli"
   },
   {
    "numero": 7,
-   "riga": 625,
+   "riga": 627,
    "scritto": "sette",
    "soggetto": "livelli"
   },
   {
    "numero": 6,
-   "riga": 625,
+   "riga": 627,
    "scritto": "sei",
    "soggetto": "linguistici"
   },
   {
    "numero": 7,
-   "riga": 629,
+   "riga": 631,
    "scritto": "sette",
    "soggetto": "livelli"
   },
   {
    "numero": null,
-   "riga": 629,
+   "riga": 631,
    "scritto": "uno",
    "soggetto": "per"
   },
   {
    "numero": 7,
-   "riga": 632,
+   "riga": 634,
    "scritto": "sette",
    "soggetto": "livelli"
   },
   {
    "numero": 20,
-   "riga": 632,
+   "riga": 634,
    "scritto": "20",
    "soggetto": "minuti"
   },
   {
    "numero": 7,
-   "riga": 632,
+   "riga": 634,
    "scritto": "sette",
    "soggetto": "livelli"
   },
   {
    "numero": 900,
-   "riga": 647,
+   "riga": 649,
    "scritto": "900",
    "soggetto": "titoli"
   },
   {
    "numero": 6,
-   "riga": 647,
+   "riga": 649,
    "scritto": "sei",
    "soggetto": "parti"
   },
   {
    "numero": 6,
-   "riga": 647,
+   "riga": 649,
    "scritto": "sei",
    "soggetto": "sistemi"
   },
   {
    "numero": 6,
-   "riga": 647,
+   "riga": 649,
    "scritto": "sei",
    "soggetto": "lingue"
   },
   {
    "numero": 5,
-   "riga": 671,
+   "riga": 673,
    "scritto": "cinque",
    "soggetto": "controlli"
   },
   {
    "numero": 900,
-   "riga": 671,
+   "riga": 673,
    "scritto": "900",
    "soggetto": "titoli"
   },
   {
    "numero": 0,
-   "riga": 671,
+   "riga": 673,
    "scritto": "0",
    "soggetto": "problemi"
   },
   {
    "numero": 6,
-   "riga": 681,
+   "riga": 683,
    "scritto": "sei",
    "soggetto": "parti"
   },
   {
    "numero": 93,
-   "riga": 689,
+   "riga": 691,
    "scritto": "93",
    "soggetto": "righe"
   },
   {
    "numero": null,
-   "riga": 689,
+   "riga": 691,
    "scritto": "due",
    "soggetto": "titoli"
   },
   {
    "numero": 150,
-   "riga": 693,
+   "riga": 695,
    "scritto": "150",
    "soggetto": "livelli"
   },
   {
    "numero": 900,
-   "riga": 693,
+   "riga": 695,
    "scritto": "900",
    "soggetto": "linguistici"
   },
   {
    "numero": 900,
-   "riga": 694,
+   "riga": 696,
    "scritto": "novecento",
    "soggetto": "livelli"
   }

@@ -1,8 +1,8 @@
 ---
 titolo: Videogioco "I cinque duchi" — il sistema linguistico: sei lingue, novecento livelli
 tipo: normativo
-versione: 0.9
-data: 2026-11-20
+versione: 0.10
+data: 2026-12-08
 autore: Pietro Fabbri (con Claude)
 fonte: indicazioni di Pietro del 02/10/2026
 documenti collegati: videogioco-5-duchi-schema-livelli.md (v1.2), videogioco-5-duchi-esercizi.md (v0.3), videogioco-5-duchi-quadro-trasversale.md (v0.2), videogioco-5-duchi-anno1-ferrara.md (v0.3), AGENTS.md
@@ -239,6 +239,8 @@ Le famiglie di esercizi, con l'esempio in italiano (cibi):
 **Le stesse regole degli esercizi informatici valgono qui.** La pool per gradino, i quattro esercizi giusti, la coerenza al 70% nell'ultimo gradino, la pausa di autoregolazione dopo due errori, il seme diverso per studente: tutto identico (`videogioco-5-duchi-esercizi.md` §1). Nessun meccanismo richiede di scrivere testo, quindi non si può incollare una risposta presa da un'IA.
 
 ### 5.4 Le trenta voci di ogni associazione
+
+**Il ferrarese ha una fonte di verità: il traduttore** (decisione di Pietro dell'08/12/2026). Il repository [`pietrofabbri/traduttore-ferrarese`](https://github.com/pietrofabbri/traduttore-ferrarese), costruito per questo gioco, ha un glossario di circa 19000 voci con la fonte di ciascuna (Ferri 1889, Bigoni, Musacchi e altri), un elenco di proverbi con l'attestazione e una pagina che funziona senza rete; il repository fratello [`pietrofabbri/ascolto-ferrarese`](https://github.com/pietrofabbri/ascolto-ferrarese) ragiona sul ferrarese parlato. Ogni parola ferrarese che compare nel gioco si controlla sul glossario del traduttore, e ogni detto dei campi del ferrarese (`dati/lingue/bozze_150/FE.json`, trovati in Ferri l'08/12/2026: 101 campi su 150) è un candidato per l'elenco dei proverbi del traduttore, dove entra con le sue regole (`CONTRIBUTING.md` di quel repository, ramo e pull request). Come il gioco usi il motore del traduttore nei livelli si decide livello per livello.
 
 **Tutte le lingue hanno una voce per tappa, legata al luogo** (decisione di Pietro del 10/10/2026). Come i cibi dell'italiano, anche detti, superstizioni, musiche, mestieri e bevande hanno **centocinquanta voci, una per tappa**, scelte sul luogo della tappa (e sulla sua epoca, quando il luogo è antico); le liste di trenta voci ripetute nei cinque anni sono superate e restano come storia. Il greco si rifà con **bevande del luogo e dell'epoca**, perché la lista di trenta era quasi tutta sul vino e Pietro l'ha giudicata «quasi tutto sbagliato e ripetitivo». **Ogni voce si orienta e si valida su testi di riferimento del suo campo** (richiesta di Pietro del 10/10/2026): per i cibi, ricettari e registri ufficiali (Messisbugo, Artusi, elenchi PAT, DOP/IGP, Presìdi Slow Food); per le altre, enciclopedie, registri, musei e fonti antiche con il passo preciso. Le bozze per lingua sono in `dati/lingue/bozze_150/`.
 
@@ -700,6 +702,7 @@ python3 sorgenti/lingue/compila_titoli.py --verifica  # conta i titoli per fonte
 
 | Data | Versione | Che cosa è cambiato |
 |---|---|---|
+| 08/12/2026 | 0.10 | Il ferrarese ha come fonte di verità il traduttore pietrofabbri/traduttore-ferrarese (decisione di Pietro dell'08/12/2026); i detti dei campi, trovati in Ferri, si propongono al suo elenco di proverbi. |
 | 20/11/2026 | 0.9 | Tutte le lingue hanno una voce per tappa, legata al luogo (decisione di Pietro del 10/10/2026); il greco con bevande del luogo e dell'epoca; ogni voce si valida su testi di riferimento del suo campo. |
 | 08/10/2026 | 0.8 | B2 chiusa (revisione di Pietro dell'08/10/2026): confermato ciò che Pietro non ha commentato; 38 voci segnalate dal progetto risolte nelle cinque lingue non italiane (associazioni.json v2, con le curiosità verificate); liste del §5.4 aggiornate. |
 | 08/10/2026 | 0.7 | Revisione di Pietro dell'08/10/2026 dei cibi per tappa: confermate le voci senza nota, nessun piatto ripetuto (Ferrara in 48 tappe), proposte le voci mancanti, curiosità verificate separate dalle segnalazioni (dati/lingue/cibi_per_tappa.json v2). |
