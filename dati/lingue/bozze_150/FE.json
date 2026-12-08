@@ -158,11 +158,18 @@
     "Palazzo Ducale Ferrara",
     "Este Ferrara"
    ],
-   "esempio_noto": {
-    "detto": "Tgnir cort bandida",
-    "significato": "Far continuamente feste e banchetti; scialare.",
-    "fonte": "Ferri 1889, s.v. Còrt"
-   }
+   "esempio_noto": [
+    {
+     "detto": "S. Ruman fa carità al Dòm",
+     "significato": "Il povero soccorre (aiuta) il ricco, e simili (proverbio).",
+     "fonte": "Ferri 1889, s.v. Dòm (aggiunte)"
+    },
+    {
+     "detto": "Darss di'aria",
+     "significato": "Avere albagia, pavoneggiarsi; ostentare, mettersi in mostra.",
+     "fonte": "Ferri 1889, s.v. Aria"
+    }
+   ]
   },
   {
    "tappa": "1-7",
@@ -216,11 +223,18 @@
     "Palazzo Paradiso Ferrara",
     "Studium Ferrara"
    ],
-   "esempio_noto": {
-    "detto": "Imparar a ment",
-    "significato": "Mandare a memoria.",
-    "fonte": "Ferri 1889, s.v. Imparar"
-   }
+   "esempio_noto": [
+    {
+     "detto": "Imparar a ment",
+     "significato": "Mandare a memoria.",
+     "fonte": "Ferri 1889, s.v. Imparar"
+    },
+    {
+     "detto": "Inssgnàr o imparar l'alzziòn",
+     "significato": "In senso figurato, istruire di nascosto su quanto si ha da dire o da fare: dare o prendere l'imbeccata.",
+     "fonte": "Ferri 1889, s.v. Alzziòn (aggiunte)"
+    }
+   ]
   },
   {
    "tappa": "1-9",
@@ -302,11 +316,18 @@
     "Via Mazzini Ferrara",
     "MEIS Ferrara"
    ],
-   "esempio_noto": {
-    "detto": "Essar cui e camisa",
-    "significato": "Essere carne ed ugna con alcuno (modo di dire).",
-    "fonte": "Ferri 1889, s.v. Camisa"
-   }
+   "esempio_noto": [
+    {
+     "detto": "Essar cui e camisa",
+     "significato": "Essere carne ed ugna con alcuno (modo di dire).",
+     "fonte": "Ferri 1889, s.v. Camisa"
+    },
+    {
+     "detto": "Mètar al nas da par tut",
+     "significato": "Volersi ingerire in cose che non ci spettano: mettere, cacciare o ficcare il naso (chi lo fa è un ficcanaso).",
+     "fonte": "Ferri 1889, s.v. Nas (aggiunte)"
+    }
+   ]
   },
   {
    "tappa": "1-12",
@@ -344,7 +365,7 @@
    "voce": "i detti sui colori e la pittura",
    "legame": "La Pinacoteca nazionale ospita la pittura ferrarese: il campo raccoglie i detti sul colore e il dipingere.",
    "curiosita": "",
-   "segnalazione": "Legame debole con colori e pittura: il detto parla della luce di candela che abbellisce ogni cosa. Nei vocabolari non c'è un detto sui colori.",
+   "segnalazione": "Legame debole con colori e pittura: il detto parla delle penne del pavone (apparenza, ornamento). Nei vocabolari non c'è un detto sui colori o la pittura.",
    "fonti": [
     "https://archive.org/details/vocabolarioferr00ferrgoog"
    ],
@@ -357,9 +378,9 @@
     "Palazzo dei Diamanti"
    ],
    "esempio_noto": {
-    "detto": "A lusor 'd candlina al remai par farina",
-    "significato": "Al lume di lucerna ogni rustica par bella.",
-    "fonte": "Ferri 1889, s.v. Candéla"
+    "detto": "Far figura con la ròba dj'aitar",
+    "significato": "Farsi bello delle penne del pavone.",
+    "fonte": "Ferri 1889, s.v. Figura (aggiunte)"
    }
   },
   {
@@ -384,30 +405,24 @@
    "voce": "i detti sulla lettura e la carta",
    "legame": "Palazzo Paradiso ospita la Biblioteca Ariostea: il campo raccoglie i detti su libri e lettura.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [
-    "https://archive.org/details/vocabolarioferr00ferrgoog"
-   ],
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo.",
+   "fonti": [],
    "fonti_da_controllare": [
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": true,
+   "verificata": false,
    "termini_immagine": [
     "Biblioteca Ariostea",
     "Palazzo Paradiso"
    ],
-   "esempio_noto": {
-    "detto": "Carta canta e vilàn dorm",
-    "significato": "Carta canti e villan dorma; oppure: Lettere in carta, denari in arca.",
-    "fonte": "Ferri 1889, s.v. Carta"
-   }
+   "esempio_noto": ""
   },
   {
    "tappa": "1-16",
    "voce": "i detti sulla preghiera",
    "legame": "Il monastero del Corpus Domini è luogo di preghiera: il campo raccoglie i detti sul pregare, senza derisione.",
    "curiosita": "",
-   "segnalazione": "Il vocabolario dà un detto con «processione» e «candela»; il suo significato figurato (sul matrimonio) non riguarda la preghiera. Il detto prima indicato, «la benedizióƞ la pàsa sèt mur», non compare in Ferri/Azzi/Nannini e resta noto solo dalla Biblioteca Ariostea (https://archibiblio.comune.fe.it/2290/qual-la).",
+   "segnalazione": "Il secondo detto parla di processione e candela ma il suo significato figurato (sul matrimonio) non riguarda la preghiera. Il detto prima indicato, «la benedizióƞ la pàsa sèt mur», non compare in Ferri/Azzi/Nannini e resta noto solo dalla Biblioteca Ariostea (https://archibiblio.comune.fe.it/2290/qual-la).",
    "fonti": [
     "https://archibiblio.comune.ferrara.it/modules/core/lib/d.php?c=swQSX",
     "https://archibiblio.comune.fe.it/2290/qual-la",
@@ -421,11 +436,18 @@
     "Corpus Domini Ferrara",
     "monastero Corpus Domini"
    ],
-   "esempio_noto": {
-    "detto": "Pruzzission lunga e candela curta",
-    "significato": "Chi piglia moglie e non sa l'uso, assottiglia le gambe e allunga il muso.",
-    "fonte": "Ferri 1889, s.v. Candéla"
-   }
+   "esempio_noto": [
+    {
+     "detto": "Tutt i salm finiss in gloria",
+     "significato": "Ogni salmo finisce in gloria (proverbio).",
+     "fonte": "Ferri 1889, s.v. Salm"
+    },
+    {
+     "detto": "Pruzzission lunga e candela curta",
+     "significato": "Chi piglia moglie e non sa l'uso, assottiglia le gambe e allunga il muso.",
+     "fonte": "Ferri 1889, s.v. Candéla"
+    }
+   ]
   },
   {
    "tappa": "1-17",
@@ -455,7 +477,7 @@
    "voce": "i detti sulla musica e il ballo",
    "legame": "Alla corte estense la musica e il ballo erano parte della vita di corte.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Il legame con la musica passa dai pifferi (suonatori) della traduzione italiana.",
    "fonti": [
     "https://archive.org/details/vocabolarioferr00ferrgoog"
    ],
@@ -467,18 +489,11 @@
     "Musica estense",
     "Castello Estense"
    ],
-   "esempio_noto": [
-    {
-     "detto": "Ciapàrli invèzz ad darli",
-     "significato": "Far come i pifferi di montagna che andarono per suonare e furono sonati.",
-     "fonte": "Ferri 1889, s.v. Ciapàr"
-    },
-    {
-     "detto": "Arstàr buzarà mèntar ass'vleva buzaràr j'aitar",
-     "significato": "Restare colle pive o colle trombe nel sacco; far come i pifferi di montagna che andarono per sonare e furono suonati.",
-     "fonte": "Ferri 1889, s.v. Buzaràr"
-    }
-   ]
+   "esempio_noto": {
+    "detto": "Ciapàrli invèzz ad darli",
+    "significato": "Far come i pifferi di montagna che andarono per suonare e furono sonati.",
+    "fonte": "Ferri 1889, s.v. Ciapàr"
+   }
   },
   {
    "tappa": "1-19",
@@ -796,19 +811,23 @@
    "voce": "i detti sulla montagna",
    "legame": "Bolzano è alle porte delle Dolomiti: il campo raccoglie come i ferraresi, gente di pianura, parlano della montagna.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Il legame con la montagna passa dalla traduzione italiana (i pifferi di montagna); nessun detto ferrarese ha la montagna come tema.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Museo archeologico Alto Adige",
     "Bolzano"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Arstàr buzarà mèntar ass'vleva buzaràr j'aitar",
+    "significato": "Restare colle pive o colle trombe nel sacco; far come i pifferi di montagna che andarono per sonare e furono suonati.",
+    "fonte": "Ferri 1889, s.v. Buzaràr"
+   }
   },
   {
    "tappa": "2-2",
@@ -816,37 +835,52 @@
    "legame": "Crotone, in Calabria, evoca per un ferrarese il caldo del Sud: il campo copre i detti sul sole.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Crotone Calabria",
     "Capo Colonna"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "San Lurenzz da la gran caldura e San Antoni da la gran fardura",
+     "significato": "Da quei giorni in poi il caldo e il freddo passano presto: San Lorenzo la gran caldura, Sant'Antonio la gran freddura, l'una e l'altra poco dura (proverbio).",
+     "fonte": "Ferri 1889, s.v. Caldura"
+    },
+    {
+     "detto": "Ora brusà",
+     "significato": "Ore meridiane caldissime; in senso figurato, intempestivamente.",
+     "fonte": "Ferri 1889, s.v. Ora (aggiunte)"
+    }
+   ]
   },
   {
    "tappa": "2-3",
    "voce": "i detti sulle strade che portano a Roma",
    "legame": "Il Campidoglio è il cuore di Roma: il campo raccoglie i detti sul viaggio a Roma.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame debole con le strade verso Roma: il modo di dire riguarda «aprire la strada» a qualcuno, in senso figurato.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Campidoglio Roma",
     "Roma Foro"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Far la strada a un",
+    "significato": "In senso figurato, appianare le difficoltà; predisporre altri a suo vantaggio; lastricare ad uno la via.",
+    "fonte": "Ferri 1889, s.v. Strada"
+   }
   },
   {
    "tappa": "2-4",
@@ -854,29 +888,38 @@
    "legame": "Vivarium fu il monastero di Cassiodoro, noto per la copia dei libri.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Vivarium Squillace",
     "Cassiodoro"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Far dil zzàmp ad galina",
+     "significato": "In senso figurato, scrivere male: scombiccherare.",
+     "fonte": "Ferri 1889, s.v. Galina"
+    },
+    {
+     "detto": "Scrìvar ad mala vòia e brisa ben",
+     "significato": "Scribacchiare e scrivacchiare.",
+     "fonte": "Ferri 1889, s.v. Scrìvar"
+    }
+   ]
   },
   {
    "tappa": "2-5",
    "voce": "i detti sul papa e Roma",
    "legame": "Per un ferrarese, Roma è la città del papa, signore di Ferrara dopo gli Este: il campo raccoglie i detti non offensivi sul papa.",
    "curiosita": "",
-   "segnalazione": "Campo da raccogliere solo con detti non offensivi verso la religione.",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -891,11 +934,9 @@
    "voce": "i detti sul pensare e il filosofare",
    "legame": "Elea è la patria dei filosofi eleati, Parmenide e Zenone.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -910,11 +951,9 @@
    "voce": "i detti sulla campagna e le ville",
    "legame": "Tuscolo fu luogo di ville romane in collina: il campo copre i detti sulla campagna.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -929,11 +968,9 @@
    "voce": "i detti su Milano e il lavoro",
    "legame": "Milano è la città del lavoro per eccellenza nell'immaginario padano.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -949,18 +986,29 @@
    "legame": "La Curia era il luogo delle sedute del Senato romano, dove si discuteva.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Curia Iulia",
     "Foro Romano"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Dir su e dir su",
+     "significato": "Parlare noiosamente: ciambolare, blaterare.",
+     "fonte": "Ferri 1889, s.v. Dir"
+    },
+    {
+     "detto": "Dir da bòn",
+     "significato": "Dire da senno.",
+     "fonte": "Ferri 1889, s.v. Dir"
+    }
+   ]
   },
   {
    "tappa": "2-10",
@@ -968,18 +1016,22 @@
    "legame": "La villa dei Gracchi evoca Tiberio e Gaio, due fratelli.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Gracchi",
     "Roma antica villa"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Chi da galina nass, in tera ruspa",
+    "significato": "Chi di gallina nasce conviene che razzoli (proverbio).",
+    "fonte": "Ferri 1889, s.v. Galina"
+   }
   },
   {
    "tappa": "2-11",
@@ -987,29 +1039,38 @@
    "legame": "Elea è la città dell'«essere» di Parmenide, filosofo della verità.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Velia",
     "Parmenide"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Cuntàr dil foti",
+     "significato": "Sballare, sfrottolare.",
+     "fonte": "Ferri 1889, s.v. Cuntàr"
+    },
+    {
+     "detto": "Dar da bèvar",
+     "significato": "Per dare ad intendere cose non vere: piantar carote.",
+     "fonte": "Ferri 1889, s.v. Bèvar"
+    }
+   ]
   },
   {
    "tappa": "2-12",
    "voce": "i detti sulle porte e il dazio",
    "legame": "La porta di Ferrara è una soglia della cinta muraria: il campo copre i detti sul varcare le porte della città.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1024,11 +1085,9 @@
    "voce": "i detti sul ponte e il guado",
    "legame": "Roma antica fu città di ponti sul Tevere: il campo raccoglie i detti sul passare i fiumi.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1044,67 +1103,84 @@
    "legame": "Firenze è la città del fiorino e dei banchieri: il campo raccoglie i detti sul denaro.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Fiorino Firenze",
     "Ponte Vecchio"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Aver il man sbusi",
+     "significato": "Di chi spende troppo e senza bisogno: avere le mani bucate o forate.",
+     "fonte": "Ferri 1889, s.v. Man (aggiunte)"
+    },
+    {
+     "detto": "Èssar più la spésa che l'entrada",
+     "significato": "Valer più il giunco che la carne (proverbio).",
+     "fonte": "Ferri 1889, s.v. Entràda"
+    }
+   ]
   },
   {
    "tappa": "2-15",
    "voce": "i detti sul mare e i marinai",
    "legame": "Palermo è porto di mare: il campo raccoglie i detti ferraresi sul mare.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame con il mare dato dal termine marinaresco: nessun detto ha i marinai come tema dichiarato.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Porto di Palermo",
     "Palermo Cala"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Vùltàr bargantin",
+    "significato": "Per girar largo; in senso figurato, girare o virare di bordo.",
+    "fonte": "Ferri 1889, s.v. Bargantìn"
+   }
   },
   {
    "tappa": "2-16",
    "voce": "i detti sulla pesca e il pesce",
    "legame": "Taranto è città di mare di pesca e di mitili; Ferrara ha la tradizione del pesce di Comacchio.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame con il pesce dato dalla traduzione italiana (le lische).",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Taranto pesca",
     "Mar Piccolo"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Cagar i stupin",
+    "significato": "Patire dopo aver goduto: cacar le lische dopo aver mangiato i pesci.",
+    "fonte": "Ferri 1889, s.v. Cagar"
+   }
   },
   {
    "tappa": "2-17",
    "voce": "i detti sull'acqua e le fontane",
    "legame": "Roma è la città degli acquedotti e delle fontane.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1119,30 +1195,32 @@
    "voce": "i detti sul pane e le feste",
    "legame": "Roma antica è la città di «panem et circenses»: il campo raccoglie i detti sul pane.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame con il pane debole: il detto usa il pane come immagine di un uomo finito.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Panem et circenses",
     "Colosseo"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Aver fat al so pan in pinzza",
+    "significato": "Essere frusto; non potere, non essere più buono a nulla (proverbio).",
+    "fonte": "Ferri 1889, s.v. Pan"
+   }
   },
   {
    "tappa": "2-19",
    "voce": "i detti sul re e il suddito",
    "legame": "Chiusi fu la città del re etrusco Porsenna.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1157,49 +1235,55 @@
    "voce": "i detti sui soldati e la guerra",
    "legame": "Roma è la città delle legioni: il campo raccoglie i detti su soldati e guerra.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame con i soldati debole: il proverbio è detto con disprezzo di chi fa il gradasso («bravare gli osti e squartare i santi»).",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Legione romana",
     "Roma antica"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Amazzar set e strupiar quatórdas",
+    "significato": "Bravare gli osti e squartare i santi (proverbio, in senso dispregiativo).",
+    "fonte": "Ferri 1889, s.v. Quatórdas"
+   }
   },
   {
    "tappa": "2-21",
    "voce": "i detti sul pellegrino e la strada",
    "legame": "La porta di Ferrara è la soglia di chi parte e arriva: il campo copre i detti sui pellegrini.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame debole: il modo di dire riguarda il cammino per scorciatoie.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Porta di Ferrara",
     "Via Romea"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Andar par travérss",
+    "significato": "Andare pei sentieri poco frequentati per abbreviare il cammino: darla pei traghetti.",
+    "fonte": "Ferri 1889, s.v. Travérss"
+   }
   },
   {
    "tappa": "2-22",
    "voce": "i detti su Venezia e la laguna",
    "legame": "Venezia è la vicina e rivale storica di Ferrara; il campo raccoglie i detti ferraresi su Venezia.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1215,29 +1299,31 @@
    "legame": "La Curia è la sede del Senato e il luogo del diritto romano.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Curia Iulia",
     "Foro Romano"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Chi romp paga e i scudozz j'è so",
+    "significato": "Chi rompe paga e porta i cocci a collo, oppure: e i cocci sono suoi (proverbio).",
+    "fonte": "Ferri 1889, s.v. Scudòzz"
+   }
   },
   {
    "tappa": "2-24",
    "voce": "i detti sulla bottega e l'apprendista",
    "legame": "Firenze è la città delle botteghe d'arte.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1252,11 +1338,9 @@
    "voce": "i detti sui giardini e gli orti",
    "legame": "L'Addizione Erculea comprendeva giardini e orti dentro le mura.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1272,18 +1356,22 @@
    "legame": "Il duca era il centro della corte estense: il campo raccoglie come il popolo ne parla.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Duca d'Este",
     "Corte estense"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Tgnir cort bandida",
+    "significato": "Far continuamente feste e banchetti: scialare.",
+    "fonte": "Ferri 1889, s.v. Còrt"
+   }
   },
   {
    "tappa": "2-27",
@@ -1291,18 +1379,22 @@
    "legame": "La porta di Ferrara è il luogo dove si aspetta chi torna.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Porta di Ferrara",
     "Mura Ferrara"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Tirar al còl",
+    "significato": "In senso figurato: stentare; consumare; aspettare. Nelle aggiunte: desiderare ardentemente, aspettare con ansia.",
+    "fonte": "Ferri 1889, s.v. Còl"
+   }
   },
   {
    "tappa": "2-28",
@@ -1310,29 +1402,31 @@
    "legame": "La corte estense è il mondo del cortigiano.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Cortigiano",
     "Corte estense"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Dar dia sunza",
+    "significato": "In senso figurato, piaggiare, adulare.",
+    "fonte": "Ferri 1889, s.v. Sunza"
+   }
   },
   {
    "tappa": "2-29",
    "voce": "i detti sul confine e il passaggio",
    "legame": "La porta di Ferrara è un confine fra città e campagna: campo dei detti di confine.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1348,37 +1442,52 @@
    "legame": "La corte estense era nota per i costumi e le vesti.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Moda rinascimentale",
     "Corte estense"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "D'un tabàr far 'na brèta",
+     "significato": "Per ignoranza ridurre quasi al niente una cosa grande, a forza di tagliuzzarla: far d'una lancia un zipolo (proverbio).",
+     "fonte": "Ferri 1889, s.v. Tabàr"
+    },
+    {
+     "detto": "Quél ch'an va in zzést va in mànagh",
+     "significato": "Quel che non va nelle maniche va nei gheroni (proverbio).",
+     "fonte": "Ferri 1889, s.v. Zzèst"
+    }
+   ]
   },
   {
    "tappa": "3-1",
    "voce": "i detti dei mesi e il calendario",
    "legame": "Il calendario giuliano fu riformato con l'astronomo Sosigene di Alessandria: il campo raccoglie i detti dei mesi.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame debole: il modo di dire riguarda i «lunari» (almanacchi); nessun detto sui mesi del calendario.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Alessandria d'Egitto",
     "calendario giuliano"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Far dj lunàri",
+    "significato": "In senso figurato, far disegni in aria: far dei lunari, almanaccare.",
+    "fonte": "Ferri 1889, s.v. Lunàri"
+   }
   },
   {
    "tappa": "3-2",
@@ -1386,29 +1495,31 @@
    "legame": "Frombork è la città di Copernico, che studiò il cielo.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Frombork",
     "Copernico"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "À gh'è un serèn ch'fa voia",
+    "significato": "Detto di notte: egli è un seren che smaglia.",
+    "fonte": "Ferri 1889, s.v. Serèn (aggiunte)"
+   }
   },
   {
    "tappa": "3-3",
    "voce": "i detti sulle rovine di Roma",
    "legame": "Roma evoca le rovine antiche: il campo raccoglie i detti sul vecchio che cade.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1423,11 +1534,9 @@
    "voce": "i detti sulla piazza e la discussione",
    "legame": "Atene è la città dell'agorà, dove si discuteva in pubblico.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1442,19 +1551,23 @@
    "voce": "i detti sulla saggezza e il maestro",
    "legame": "Atene è la città di Socrate e dei maestri.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame debole con la saggezza: il modo di dire è «avere molto giudizio».",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Socrate",
     "Atene antica"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Aver dia gnùca",
+    "significato": "Aver molto giudizio, aver comprendonio.",
+    "fonte": "Ferri 1889, s.v. Gnùca"
+   }
   },
   {
    "tappa": "3-6",
@@ -1462,29 +1575,38 @@
    "legame": "Atene è la città di Maratona e Salamina.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Battaglia di Maratona",
     "Atene Acropoli"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Tarmar com'una fòia",
+     "significato": "Tremar dalla paura: tremare a verga a verga.",
+     "fonte": "Ferri 1889, s.v. Tarmar"
+    },
+    {
+     "detto": "Drizzarss i cavi par la paura",
+     "significato": "Caporicciare, raccapricciare.",
+     "fonte": "Ferri 1889, s.v. Drizzar"
+    }
+   ]
   },
   {
    "tappa": "3-7",
    "voce": "i detti sulla Romagna",
    "legame": "Ravenna è in Romagna, vicina di Ferrara: il campo raccoglie come i ferraresi parlano dei romagnoli.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1500,37 +1622,52 @@
    "legame": "Castel del Monte è legato a Federico II, autore del trattato sulla caccia con gli uccelli.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Castel del Monte",
     "Federico II falconeria"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Il passar ména j'óch a bèvar",
+     "significato": "L'inferiore insegna al superiore: i paperi menan a ber le oche (proverbio).",
+     "fonte": "Ferri 1889, s.v. Pàssara"
+    },
+    {
+     "detto": "Far al bèch al'oca",
+     "significato": "Aggiustare o conchiuder per bene un negozio: fare il becco all'oca.",
+     "fonte": "Ferri 1889, s.v. Bèch"
+    }
+   ]
   },
   {
    "tappa": "3-9",
    "voce": "i detti sull'ambizione e la gloria",
    "legame": "Pella è la città natale di Alessandro Magno.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame debole con ambizione e gloria: il modo di dire significa «essere eccessivamente allegro».",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Pella Macedonia",
     "Alessandro Magno"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Essar in glòria",
+    "significato": "Per essere eccessivamente allegro: essere in galloria.",
+    "fonte": "Ferri 1889, s.v. Gloria"
+   }
   },
   {
    "tappa": "3-10",
@@ -1538,18 +1675,29 @@
    "legame": "La fonderia estense produceva artiglierie: il campo raccoglie i detti sul fabbro.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Fonderia estense",
     "Alfonso I d'Este artiglieria"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Essar tr'al lancùzan e 'l martèl",
+     "significato": "Trovarsi fra due pericoli: essere fra Scilla e Cariddi (proverbio; lancùzan = incudine).",
+     "fonte": "Ferri 1889, s.v. Lancùzan"
+    },
+    {
+     "detto": "Far la punta ai ciòd",
+     "significato": "Essere troppo sofistici; trovare ostacoli e difficoltà dove non sono: cercare il nodo nel giunco.",
+     "fonte": "Ferri 1889, s.v. Ciòd"
+    }
+   ]
   },
   {
    "tappa": "3-11",
@@ -1557,29 +1705,38 @@
    "legame": "La corte estense ospitava ambasciatori e principi.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Corte estense",
     "Ferrara ospiti"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Alvar l'incomud",
+     "significato": "Modo di prendere commiato: levare o togliere il disturbo.",
+     "fonte": "Ferri 1889, s.v. Incomud (aggiunte)"
+    },
+    {
+     "detto": "Far zzièra",
+     "significato": "Blandire, accarezzare; accogliere uno cordialmente: far lieta e bella accoglienza.",
+     "fonte": "Ferri 1889, s.v. Zzièra"
+    }
+   ]
   },
   {
    "tappa": "3-12",
    "voce": "i detti sull'imperatore e la corona",
    "legame": "Aquisgrana fu la capitale di Carlo Magno.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1594,11 +1751,9 @@
    "voce": "i detti sulla fabbrica e il cantiere",
    "legame": "Milano ha la Fabbrica del Duomo: il campo raccoglie i detti sul cantiere.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1613,11 +1768,9 @@
    "voce": "i detti sul costruire e la cupola",
    "legame": "Firenze ha la cupola del Brunelleschi.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1633,29 +1786,31 @@
    "legame": "Il Camerino d'alabastro raccoglieva opere d'arte di Alfonso I.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Camerino d'alabastro",
     "Alfonso I d'Este"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "A lusor 'd candlina al remai par farina",
+    "significato": "Al lume di lucerna ogni rustica par bella; né donna né tela non giudicare al lume di candela (proverbio).",
+    "fonte": "Ferri 1889, s.v. Candéla"
+   }
   },
   {
    "tappa": "3-16",
    "voce": "i detti sulla stampa",
    "legame": "Magonza è la città di Gutenberg e della stampa a caratteri mobili.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1670,11 +1825,9 @@
    "voce": "i detti sul cantare",
    "legame": "La cappella ducale estense aveva cantori di fama.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1690,18 +1843,22 @@
    "legame": "Alcalá de Henares è la città natale di Cervantes: il campo raccoglie i detti sugli spagnoli, senza offese.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Alcalá de Henares",
     "Cervantes"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Butàr tut su d'sòra",
+    "significato": "Sconvolgere; imbrogliare la Spagna.",
+    "fonte": "Ferri 1889, s.v. Butàr"
+   }
   },
   {
    "tappa": "3-19",
@@ -1709,48 +1866,66 @@
    "legame": "Basilea fu la città di Erasmo, autore dell'Elogio della follia.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Erasmo da Rotterdam",
     "Basilea"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Dar d'vòlta al zzarvél",
+     "significato": "Impazzire o impazzare.",
+     "fonte": "Ferri 1889, s.v. Vòlta"
+    },
+    {
+     "detto": "Mancar a un dj venar",
+     "significato": "Modo familiare per dire che uno è scemo di cervello: mancare a uno più di un venerdì.",
+     "fonte": "Ferri 1889, s.v. Vèna"
+    },
+    {
+     "detto": "Essar sempar vie con la tèsta",
+     "significato": "Avere il cervello a ciabatta.",
+     "fonte": "Ferri 1889, s.v. Tèsta (aggiunte)"
+    }
+   ]
   },
   {
    "tappa": "3-20",
    "voce": "le filastrocche e le fiabe",
    "legame": "Il Camerino ha pitture mitologiche: il campo raccoglie le filastrocche da fonti pubblicate.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Non è una filastrocca compiuta: il vocabolario riporta solo l'inizio di una formula che accompagna un gioco fanciullesco.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Camerino d'alabastro",
     "Dosso Dossi"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "A ménn in piazza la mie urbina a cumprar l'inssalatina",
+    "significato": "Specie di giuoco fanciullesco: giocare a beccalaglio.",
+    "fonte": "Ferri 1889, s.v. Inssalatina"
+   }
   },
   {
    "tappa": "3-21",
    "voce": "i detti sulle terme e le acque calde",
    "legame": "Aquisgrana è nota per le sue terme.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1766,29 +1941,31 @@
    "legame": "Certaldo è la città di Boccaccio, autore del Decameron.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Certaldo Boccaccio",
     "Decameron"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Far la franza",
+    "significato": "Per aggiungere in un racconto, esagerare: cerrare.",
+    "fonte": "Ferri 1889, s.v. Franza (aggiunte)"
+   }
   },
   {
    "tappa": "3-23",
    "voce": "i detti sulla Francia",
    "legame": "Per un ferrarese Parigi evoca la Francia: il campo raccoglie i detti sui francesi, senza offese.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1803,11 +1980,9 @@
    "voce": "i detti sull'orologio e le ore",
    "legame": "Norimberga è nota per i primi orologi portatili.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1823,37 +1998,57 @@
    "legame": "Venezia fu potenza commerciale: il campo raccoglie i detti sul commercio.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Venezia Rialto",
     "Mercato di Rialto"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Far un butassù",
+     "significato": "In senso figurato, vendere o comprare in blocco.",
+     "fonte": "Ferri 1889, s.v. Butassù"
+    },
+    {
+     "detto": "Far un stóch e baróch",
+     "significato": "Vendere o comperare con scapito notevole di uno dei contraenti: scrocchiare.",
+     "fonte": "Ferri 1889, s.v. Stòch"
+    },
+    {
+     "detto": "Far un cióch",
+     "significato": "Vendere vari generi complessivamente senza fare a ciascuno un prezzo determinato: fare un cionco.",
+     "fonte": "Ferri 1889, s.v. Cióch"
+    }
+   ]
   },
   {
    "tappa": "3-26",
    "voce": "i detti sulle promesse e la parola data",
    "legame": "Westminster è la sede del Parlamento inglese, dove si giura e si promette.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame debole con le promesse: il modo di dire è «mutar parola».",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Westminster Palace",
     "Westminster Abbey"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Cambiar il càrt in man",
+    "significato": "Mutar parola: scambiare le carte in mano.",
+    "fonte": "Ferri 1889, s.v. Cambiar"
+   }
   },
   {
    "tappa": "3-27",
@@ -1861,29 +2056,38 @@
    "legame": "Parigi fu teatro di rivolte per il pane.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Parigi rivoluzione",
     "Pane Parigi"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Fam da orss",
+     "significato": "Fame grande: fame sagratina.",
+     "fonte": "Ferri 1889, s.v. Fam"
+    },
+    {
+     "detto": "Fam da lóv",
+     "significato": "Specie di malattia: bulimo, bulimia.",
+     "fonte": "Ferri 1889, s.v. Fam"
+    }
+   ]
   },
   {
    "tappa": "3-28",
    "voce": "i detti sull'automobile",
    "legame": "Torino è la città dell'industria automobilistica.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1898,87 +2102,108 @@
    "voce": "i detti sul perdono",
    "legame": "La Curia è il luogo di giudizio e di perdono ecclesiastico: il campo senza derisione.",
    "curiosita": "",
-   "segnalazione": "Campo da raccogliere solo con detti non offensivi verso la religione.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Curia romana",
     "Vaticano"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Far 'na cròs su un dèbit",
+     "significato": "Condonarlo, cassarlo: fare un crocione a un credito.",
+     "fonte": "Ferri 1889, s.v. Cròs"
+    },
+    {
+     "detto": "Chi ha fàt al mal fàzza la penitenza",
+     "significato": "Chi ha mangiato i baccelli spazzi i gusci (proverbio).",
+     "fonte": "Ferri 1889, s.v. Penitènzza"
+    }
+   ]
   },
   {
    "tappa": "3-30",
    "voce": "i detti sui vicini mantovani",
    "legame": "Mantova è vicina e alleata dei Gonzaga: il campo raccoglie come i ferraresi parlano dei mantovani.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Il modo di dire nomina Mantova ma esprime la meraviglia per una buona azione compiuta da chi opera in genere male; non è un giudizio sui mantovani.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Mantova Palazzo Ducale",
     "Mantova laghi"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Al diàvul va sul Mantvàn",
+    "significato": "Modo di dire che indica meraviglia di buona azione compiuta da chi opera generalmente male, o di fortuna toccata a persona per lo più disgraziata: il diavolo suona a predica.",
+    "fonte": "Ferri 1889, s.v. Diàvul"
+   }
   },
   {
    "tappa": "4-1",
    "voce": "i detti sulle prime parole scritte",
    "legame": "Uruk è la città delle prime tavolette di scrittura.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame debole con le prime parole scritte: il proverbio riguarda un errore di scrittura (un punto fuori posto).",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Uruk tavolette",
     "Cuneiforme"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Pr'un punt Martin l'ha perss la cappa",
+    "significato": "Per un punto Martin perse la cappa (proverbio).",
+    "fonte": "Ferri 1889, s.v. Capa"
+   }
   },
   {
    "tappa": "4-2",
    "voce": "i detti sul cammello e il deserto",
    "legame": "Le carovane del Cairo attraversavano il deserto.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame debole con il cammello e il deserto: il modo di dire riguarda la sete.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Carovana Cairo",
     "Cammelli Egitto"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Aver un séch in gola",
+    "significato": "Aver gran sete: avere un'arsione.",
+    "fonte": "Ferri 1889, s.v. Séch"
+   }
   },
   {
    "tappa": "4-3",
    "voce": "i detti sulla Cina e la lontananza",
    "legame": "Xianyang fu capitale del primo imperatore cinese.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -1993,11 +2218,9 @@
    "voce": "i detti sulle piene dei fiumi",
    "legame": "Tebe sta sul Nilo, fiume dalle piene annuali, come il Po.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2013,29 +2236,38 @@
    "legame": "Agra è la città del Taj Mahal, monumento d'amore.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Taj Mahal",
     "Agra"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Cuosarss drè una",
+     "significato": "Innamorarsi assai: imbertonare.",
+     "fonte": "Ferri 1889, s.v. Cuòsar"
+    },
+    {
+     "detto": "Torss temp",
+     "significato": "In linguaggio familiare, dar promessa di sposo: fidanzare.",
+     "fonte": "Ferri 1889, s.v. Tèmp"
+    }
+   ]
   },
   {
    "tappa": "4-6",
    "voce": "i detti sui viaggiatori e la posta",
    "legame": "Karakorum fu capitale dei Mongoli, che avevano un sistema postale.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2051,29 +2283,31 @@
    "legame": "Hannover è la città di Leibniz, matematico.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Leibniz",
     "Hannover"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Ciàr com'è du e du quàtar",
+    "significato": "Evidente (chiaro come due e due quattro).",
+    "fonte": "Ferri 1889, s.v. Ciàr"
+   }
   },
   {
    "tappa": "4-8",
    "voce": "i detti sul nord e il buio",
    "legame": "Uppsala è una città del nord della Svezia.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile. («Perdere la tramontana» compare solo in italiano.)",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2088,19 +2322,23 @@
    "voce": "i detti sul sale e l'oro",
    "legame": "Fra Il Cairo e Timbuctù passavano le carovane del sale e dell'oro.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame con il sale debole: il modo di dire parla di litigi («col sale»); nessun detto sull'oro.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Timbuctù",
     "Sale Sahara"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Magnàrss al cuor",
+    "significato": "Essere sempre in lite: manicarsi l'un l'altro col sale.",
+    "fonte": "Ferri 1889, s.v. Cuor"
+   }
   },
   {
    "tappa": "4-10",
@@ -2108,18 +2346,22 @@
    "legame": "La corte estense vedeva giungere e partire ambasciatori e viaggiatori.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Corte estense",
     "Ferrara viaggio"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Andar a vajùn",
+    "significato": "Andare aione, andare a zonzo, andare a sparabicco.",
+    "fonte": "Ferri 1889, s.v. A vajùn"
+   }
   },
   {
    "tappa": "4-11",
@@ -2127,29 +2369,38 @@
    "legame": "Baghdad è la città di al-Khwarizmi, da cui «algoritmo».",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Baghdad Casa della Saggezza",
     "Al-Khwarizmi"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Far i cònt un tant al brazz",
+     "significato": "Computare in digrosso: stagliare.",
+     "fonte": "Ferri 1889, s.v. Consulazzión"
+    },
+    {
+     "detto": "Far dj cònt in aria",
+     "significato": "Fantasticare; abbacar di zeri.",
+     "fonte": "Ferri 1889, s.v. Consulazzión"
+    }
+   ]
   },
   {
    "tappa": "4-12",
    "voce": "i detti sul rispetto dei genitori",
    "legame": "Qufu è la città di Confucio.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2164,11 +2415,9 @@
    "voce": "i detti sulle biblioteche",
    "legame": "Alessandria ebbe la celebre Biblioteca.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2183,11 +2432,9 @@
    "voce": "i detti sul mais e il granoturco",
    "legame": "Tenochtitlán era la città del mais; il mais è coltura della pianura padana.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2202,11 +2449,9 @@
    "voce": "i detti sui poeti e le storie",
    "legame": "Chio e la Ionia sono legate a Omero.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2222,18 +2467,34 @@
    "legame": "Pataliputra fu capitale di Ashoka, noto per l'editto di pace.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Ashoka",
     "Pataliputra"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Du zzòch fa un fugarin e tri fa un fugaròn",
+     "significato": "Un legno non fa fuoco, due ne fan poco, tre lo fanno tale che ognun si può scaldare (proverbio).",
+     "fonte": "Ferri 1889, s.v. Zzòch"
+    },
+    {
+     "detto": "Can an' magna ad can",
+     "significato": "Lupo non mangia di lupo (proverbio).",
+     "fonte": "Ferri 1889, s.v. Can"
+    },
+    {
+     "detto": "Far la pàs",
+     "significato": "Pacificare; rappacificare e riconciliare.",
+     "fonte": "Ferri 1889, s.v. Pàs"
+    }
+   ]
   },
   {
    "tappa": "4-17",
@@ -2241,29 +2502,31 @@
    "legame": "Bombay e Delhi sono legate al commercio delle spezie.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Spezie India",
     "Bombay"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Essar un granin d'pevar",
+    "significato": "Detto di persona di spirito e di parole prontissime: essere tutto pepe; tutto sale e pepe; essere un pepino.",
+    "fonte": "Ferri 1889, s.v. Pevar"
+   }
   },
   {
    "tappa": "4-18",
    "voce": "i detti sull'Oriente e l'ignoto",
    "legame": "Costantinopoli era la porta d'Oriente: il campo senza stereotipi sui popoli.",
    "curiosita": "",
-   "segnalazione": "Legame debole: il campo è generico, da rivedere con più cura.",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2278,57 +2541,76 @@
    "voce": "i detti sul pozzo e l'acqua da bere",
    "legame": "Il Cairo e il Nilo: il campo raccoglie i detti sull'acqua da bere.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame con il pozzo diretto: il proverbio nomina il pozzo.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Il Cairo Nilo",
     "Pozzo Egitto"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Far vedar la luna in tal pozz",
+    "significato": "Mostrare la luna nel pozzo (proverbio).",
+    "fonte": "Ferri 1889, s.v. Luna"
+   }
   },
   {
    "tappa": "4-20",
    "voce": "i detti sulle tasse e il fisco",
    "legame": "Ferrara e il regno: il campo raccoglie i detti sulle tasse al signore.",
    "curiosita": "",
-   "segnalazione": "Legame debole: il campo è generico, da rivedere con più cura.",
-   "fonti": [],
+   "segnalazione": "Legame con tasse e fisco indiretto: i due modi di dire riguardano la corruzione con regali.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Tasse medievali",
     "Ferrara Estensi"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Dar al bcòn",
+     "significato": "In senso figurato, corrompere con donativi: ungere le mani; dare l'unguento di zecca; dare il boccone o la sbruffo.",
+     "fonte": "Ferri 1889, s.v. Bcòn (aggiunte)"
+    },
+    {
+     "detto": "Unzar al cariól",
+     "significato": "In senso figurato, far regali per sollecitare l'esecuzione di un lavoro: ungere le carrucole; dar l'unguento di zecca.",
+     "fonte": "Ferri 1889, s.v. Unzar"
+    }
+   ]
   },
   {
    "tappa": "4-21",
    "voce": "i detti sulla spada",
    "legame": "Toledo è nota per le spade di acciaio.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame debole con la spada: il modo di dire è di tipo cavalleresco (accettare una sfida).",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Spade di Toledo",
     "Toledo Spagna"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Azzetar 'na sfida",
+    "significato": "Raccogliere il guanto.",
+    "fonte": "Ferri 1889, s.v. Azzetar"
+   }
   },
   {
    "tappa": "4-22",
@@ -2336,48 +2618,66 @@
    "legame": "Babilonia è legata alla torre di Babele e alla confusione delle lingue.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Torre di Babele",
     "Babilonia"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Dirla scciéta e neta",
+     "significato": "Parlare alla chiarozza; dirla tonda tonda.",
+     "fonte": "Ferri 1889, s.v. Scciéti"
+    },
+    {
+     "detto": "Magnar il parol",
+     "significato": "Ingoiare le parole.",
+     "fonte": "Ferri 1889, s.v. Magnar"
+    },
+    {
+     "detto": "Far al sord",
+     "significato": "Fare orecchie da mercante.",
+     "fonte": "Ferri 1889, s.v. Sord"
+    }
+   ]
   },
   {
    "tappa": "4-23",
    "voce": "i detti sul viaggio per mare",
    "legame": "Lisbona e Calicut furono i capi della rotta per le Indie di Vasco da Gama.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame debole con il viaggio per mare: il modo di dire è scherzoso («andare in barcaccia» = ammogliarsi).",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Vasco da Gama",
     "Calicut"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Andar o gnir in tla barcazza",
+    "significato": "Detto scherzosamente in senso figurato, ammogliarsi, maritarsi.",
+    "fonte": "Ferri 1889, s.v. Barca (aggiunte)"
+   }
   },
   {
    "tappa": "4-24",
    "voce": "i detti sul mare e le tempeste",
    "legame": "Nanchang e il mare: la Cina e le navi.",
    "curiosita": "",
-   "segnalazione": "Legame debole: il campo è generico, da rivedere con più cura.",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2392,19 +2692,23 @@
    "voce": "i detti sull'America e il Nuovo Mondo",
    "legame": "Annapolis e Baltimora sono in America.",
    "curiosita": "",
-   "segnalazione": "Il legame fra Ferrara e l'emigrazione verso l'America va confermato su una fonte.",
-   "fonti": [],
+   "segnalazione": "Legame debole con il Nuovo Mondo: il proverbio parla del rischiare per ottenere.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Annapolis",
     "Baltimora"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Chi a 'n risga a 'n rósga",
+    "significato": "Chi non tenta non ha fortuna: chi non risica non rosica (proverbio).",
+    "fonte": "Ferri 1889, s.v. Risgàr"
+   }
   },
   {
    "tappa": "4-26",
@@ -2412,18 +2716,22 @@
    "legame": "La Spagna cercò l'oro dell'impero azteco.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Conquista Tenochtitlán",
     "Oro azteco"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "La farina dal diàvul va tuta in crusca",
+    "significato": "Quel che vien di ruffa in raffa se ne va di buffa in baffa (proverbio).",
+    "fonte": "Ferri 1889, s.v. Farina"
+   }
   },
   {
    "tappa": "4-27",
@@ -2431,18 +2739,29 @@
    "legame": "Scutari è il luogo dell'ospedale di Florence Nightingale.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Florence Nightingale",
     "Scutari ospedale"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Scapàr la pazzienzza",
+     "significato": "Allentar lo straccolo dell'asino.",
+     "fonte": "Ferri 1889, s.v. Pazzienzza"
+    },
+    {
+     "detto": "Tutt'i tróp j'è tróp",
+     "significato": "Ogni soverchio rompe il coperchio (proverbio).",
+     "fonte": "Ferri 1889, s.v. Tróp"
+    }
+   ]
   },
   {
    "tappa": "4-28",
@@ -2450,18 +2769,29 @@
    "legame": "Motihari è la città natale di Orwell, che scrisse della servitù.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "George Orwell",
     "Motihari"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Dia so roba a s'poi far quél che a s'vói",
+     "significato": "Ognuno può fare della sua pasta gnocchi (proverbio).",
+     "fonte": "Ferri 1889, s.v. Ròba"
+    },
+    {
+     "detto": "Sfadigarss par j'aitar",
+     "significato": "Fare come l'asino del pentolaio che porta il vino e beve l'acqua.",
+     "fonte": "Ferri 1889, s.v. Sfadigàrss (aggiunte)"
+    }
+   ]
   },
   {
    "tappa": "4-29",
@@ -2469,48 +2799,61 @@
    "legame": "Parigi e Varsavia sono le città di Marie Curie.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Marie Curie",
     "Varsavia"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Tirar in tal carr",
+     "significato": "In senso figurato, far fatica: arrancare.",
+     "fonte": "Ferri 1889, s.v. Tirar"
+    },
+    {
+     "detto": "Sfadigàr com'un bò",
+     "significato": "Affacchinare, facchineggiare.",
+     "fonte": "Ferri 1889, s.v. Sfadigàr"
+    }
+   ]
   },
   {
    "tappa": "4-30",
    "voce": "i detti sui documenti e le firme",
    "legame": "Un archivio di Ferrara conserva i documenti.",
    "curiosita": "",
-   "segnalazione": "Legame debole: il campo è generico, da rivedere con più cura.",
-   "fonti": [],
+   "segnalazione": "Legame con documenti e firme indiretto: il proverbio riguarda lo scritto (la carta) che vale più della parola.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Archivio di Stato Ferrara",
     "Ferrara documenti"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Carta canta e vilàn dorm",
+    "significato": "Carta canti e villan dorma; oppure: lettere in carta, denari in arca (proverbio).",
+    "fonte": "Ferri 1889, s.v. Carta"
+   }
   },
   {
    "tappa": "5-1",
    "voce": "i detti sul grattacielo e l'altezza",
    "legame": "Chicago è la città dei primi grattacieli.",
    "curiosita": "",
-   "segnalazione": "Legame debole: il campo è generico, da rivedere con più cura.",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2525,76 +2868,111 @@
    "voce": "i detti sul valzer",
    "legame": "Vienna è la città del valzer.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame con il valzer indiretto: i due detti riguardano il ballo in genere.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Valzer Vienna",
     "Vienna Hofburg"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "La vécia la sta ben in bai 'na volta l'ann",
+     "significato": "Un dì dell'anno la vecchia in ballo (proverbio).",
+     "fonte": "Ferri 1889, s.v. Vècia"
+    },
+    {
+     "detto": "Ligar i granadiè",
+     "significato": "Detto di giovine che in una festa di ballo non trovi chi le usi cortesia: far da tappezzeria.",
+     "fonte": "Ferri 1889, s.v. Granadiè (aggiunte)"
+    }
+   ]
   },
   {
    "tappa": "5-3",
    "voce": "i detti sul tempo che fa",
    "legame": "Londra evoca il tempo piovoso e variabile.",
    "curiosita": "",
-   "segnalazione": "Legame debole: il campo è generico, da rivedere con più cura.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Londra pioggia",
     "Isaac Newton"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Al tèmp al s'buta al ciàr",
+     "significato": "Il tempo fa chiarilli.",
+     "fonte": "Ferri 1889, s.v. Tèmp"
+    },
+    {
+     "detto": "Al temp al ss'séra",
+     "significato": "Si fa nuvoloso: chiudersi il tempo o il cielo.",
+     "fonte": "Ferri 1889, s.v. Tèmp"
+    },
+    {
+     "detto": "Piova ch'la fota al vilan",
+     "significato": "Per pioggia minutissima: acqua del mal villano, che par non piova e passa il gabbano.",
+     "fonte": "Ferri 1889, s.v. Piòva"
+    }
+   ]
   },
   {
    "tappa": "5-4",
    "voce": "i detti sulle malattie e la febbre",
    "legame": "Bethesda è sede dei National Institutes of Health.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame con malattie e febbre debole: il modo di dire significa «essere malandato».",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "National Institutes of Health",
     "Bethesda"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Essar zó",
+    "significato": "In senso figurato, essere malandato, infermiccio; nel morale, essere preoccupato.",
+    "fonte": "Ferri 1889, s.v. Zó"
+   }
   },
   {
    "tappa": "5-5",
    "voce": "i detti sul tacere e il segreto",
    "legame": "Los Alamos fu il laboratorio segreto del progetto Manhattan.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
+   "segnalazione": "Legame con il silenzio debole: il modo di dire riguarda il desiderio di rivelare.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Los Alamos",
     "Manhattan Project"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Sgrisulàr la léngua",
+    "significato": "Aver gran desiderio di palesare le cose, di rispondere ecc.: pizzicare.",
+    "fonte": "Ferri 1889, s.v. Sgrisulàr"
+   }
   },
   {
    "tappa": "5-6",
@@ -2602,29 +2980,43 @@
    "legame": "Babilonia ha le prime tavolette di conti e debiti.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Tavolette babilonesi",
     "Babilonia"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Essar sguerzz",
+     "significato": "In senso figurato, essere senza denari: essere al verde.",
+     "fonte": "Ferri 1889, s.v. Sguérzz"
+    },
+    {
+     "detto": "Andar a oss",
+     "significato": "In senso figurato, andare in miseria; impoverire; ridursi al verde.",
+     "fonte": "Ferri 1889, s.v. Oss (aggiunte)"
+    },
+    {
+     "detto": "Far i cont senzza l'óst",
+     "significato": "Fare i conti senza l'oste; una ne pensa il ghiotto e l'altra il tavernaio (proverbio).",
+     "fonte": "Ferri 1889, s.v. Ost"
+    }
+   ]
   },
   {
    "tappa": "5-7",
    "voce": "i detti sulle macchine",
    "legame": "Londra è legata a Turing e alle macchine calcolatrici.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2640,29 +3032,38 @@
    "legame": "Bajkonur è la base dei lanci spaziali.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Bajkonur",
     "Luna"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Gnir la luna",
+     "significato": "Diventar serio da un momento all'altro, e ciò senza motivo: montar la luna; imbronciare.",
+     "fonte": "Ferri 1889, s.v. Luna"
+    },
+    {
+     "detto": "Essar lunàtich",
+     "significato": "Aver le paturne.",
+     "fonte": "Ferri 1889, s.v. Lunàtich"
+    }
+   ]
   },
   {
    "tappa": "5-9",
    "voce": "i detti sul colera e le epidemie",
    "legame": "Broad Street è la strada del colera di John Snow nel 1854.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2678,18 +3079,22 @@
    "legame": "Stoccolma è la città dei Nobel.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Premio Nobel",
     "Stoccolma"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Chi ass'loda ss'imbroda",
+    "significato": "Chi si vanta si spianta; chi si loda s'imbroda (proverbio).",
+    "fonte": "Ferri 1889, s.v. Ludàr"
+   }
   },
   {
    "tappa": "5-11",
@@ -2697,29 +3102,43 @@
    "legame": "Princeton è sede di Einstein e di Von Neumann.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Princeton University",
     "Albert Einstein"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Guzzar l'ingègn",
+     "significato": "Aguzzare l'ingegno; aguzzare tutti i suoi ferruzzi.",
+     "fonte": "Ferri 1889, s.v. Guzzàr"
+    },
+    {
+     "detto": "Métar tut al so inzègn par far 'na cosa",
+     "significato": "Aguzzare o adoperare tutti i suoi ferruzzi.",
+     "fonte": "Ferri 1889, s.v. Inzègn"
+    },
+    {
+     "detto": "Lambicàrss al giudizi o al zzarvèl",
+     "significato": "Lambiccarsi o distillarsi il cervello; aguzzare tutti i suoi ferruzzi.",
+     "fonte": "Ferri 1889, s.v. Lambicàr"
+    }
+   ]
   },
   {
    "tappa": "5-12",
    "voce": "i detti sull'Argentina e gli emigranti",
    "legame": "Buenos Aires è la città dove approdarono molti emigranti italiani.",
    "curiosita": "",
-   "segnalazione": "Il legame fra Ferrara e l'emigrazione in Argentina va confermato su una fonte.",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2735,29 +3154,31 @@
    "legame": "Cambridge è la città di Turing e dei professori.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Cambridge University",
     "King's College"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Tgnir al pulpit",
+    "significato": "Detto di chi in una compagnia, in una conversazione sdottoreggia e chiacchera con vanità e presunzione: fare o essere il ciaba.",
+    "fonte": "Ferri 1889, s.v. Pùlpit"
+   }
   },
   {
    "tappa": "5-14",
    "voce": "i detti sul fermarsi e il ricominciare",
    "legame": "Princeton e il problema della fermata: il campo gioca sul fermarsi.",
    "curiosita": "",
-   "segnalazione": "Legame debole: il campo è generico, da rivedere con più cura.",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2773,29 +3194,31 @@
    "legame": "New York è la città della fretta.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "New York Times Square",
     "Manhattan"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Mètarss il gamb in spala",
+    "significato": "Andare velocemente e subito; mettersi o cacciarsi la via o la strada tra gambe; mettersi le gambe in capo.",
+    "fonte": "Ferri 1889, s.v. Gàmb"
+   }
   },
   {
    "tappa": "5-16",
    "voce": "i detti sul caffè",
    "legame": "Seattle è la città del caffè.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2810,11 +3233,9 @@
    "voce": "i detti sul cinema e gli attori",
    "legame": "Los Angeles è la città di Hollywood.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2829,30 +3250,39 @@
    "voce": "i detti sulle riunioni e i discorsi",
    "legame": "Il luogo proposto è San Francisco e Palo Alto: un'ora di discorsi.",
    "curiosita": "",
-   "segnalazione": "Il luogo è vago (sala di riunione, 1983): il campo è generico, da rivedere.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Palo Alto",
     "San Francisco"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "An' aver vos in capitul",
+     "significato": "Non aver credito in una compagnia, non contar nulla: non aver voce in capitolo.",
+     "fonte": "Ferri 1889, s.v. Capitul"
+    },
+    {
+     "detto": "Taiàr la tèsta al tòr",
+     "significato": "In senso figurato, definire o troncare una questione complicata e controversa.",
+     "fonte": "Ferri 1889, s.v. Taiàr (aggiunte)"
+    }
+   ]
   },
   {
    "tappa": "5-19",
    "voce": "i detti sulla posta e le lettere",
    "legame": "Londra è la città della posta Penny Post.",
    "curiosita": "",
-   "segnalazione": "Legame debole: il campo è generico, da rivedere con più cura.",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2867,11 +3297,9 @@
    "voce": "i detti sulla bicicletta",
    "legame": "Ferrara è nota come la città delle biciclette.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2886,11 +3314,9 @@
    "voce": "i detti sui canali e le chiuse",
    "legame": "Rotterdam è la città dei canali.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2905,11 +3331,9 @@
    "voce": "i detti sul riso e la risaia",
    "legame": "Il Giappone è paese del riso; il Ferrarese ha risaie.",
    "curiosita": "",
-   "segnalazione": "Il luogo (Giappone) è lontano dal ferrarese; il legame passa dalla risaia ferrarese, da confermare.",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -2925,37 +3349,45 @@
    "legame": "Ginevra è la città dei trattati.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Ginevra ONU",
     "Ginevra trattati"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Piutost che lidgar l'è mei giustarss a 'na qualch maniera",
+    "significato": "Val meglio un magro accordo che una grassa sentenza (proverbio).",
+    "fonte": "Ferri 1889, s.v. Litgàr"
+   }
   },
   {
    "tappa": "5-24",
    "voce": "i detti sulla chiave e la serratura",
    "legame": "La crittografia è fatta di chiavi.",
    "curiosita": "",
-   "segnalazione": "Legame debole: il campo è generico, da rivedere con più cura.",
-   "fonti": [],
+   "segnalazione": "Legame con la chiave e la serratura indiretto: il modo di dire nomina il buco della serratura.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Chiave serratura",
     "Crittografia"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Salvarss pr'al bus dia ciavadùra",
+    "significato": "Uscirne per la gretola (altrove in Ferri: uscirne pel rotto della cuffia; salvarsi per miracolo).",
+    "fonte": "Ferri 1889, s.v. Ciavadùra"
+   }
   },
   {
    "tappa": "5-25",
@@ -2963,113 +3395,163 @@
    "legame": "Murray Hill è la sede dei Bell Labs.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Bell Labs",
     "Telefono"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "La prima galina ch'canta l'è quela ch'à fatt l'òv",
+     "significato": "Gallina che schiamazza ha fatto l'uovo (proverbio).",
+     "fonte": "Ferri 1889, s.v. Galina"
+    },
+    {
+     "detto": "Farmarss ogni mument par la strada a ciacarar",
+     "significato": "Far come l'asino del pentolaio.",
+     "fonte": "Ferri 1889, s.v. Far (aggiunte)"
+    }
+   ]
   },
   {
    "tappa": "5-26",
    "voce": "i detti sull'imparare dagli errori",
    "legame": "Boston è la città del MIT.",
    "curiosita": "",
-   "segnalazione": "Legame debole: il campo è generico, da rivedere con più cura.",
-   "fonti": [],
+   "segnalazione": "Legame debole con l'imparare dagli errori: i due modi di dire riguardano lo sbagliare.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "MIT Boston",
     "Boston Harvard"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Tor un campanazz",
+     "significato": "In senso figurato, equivocare; prendere un granchio a secco; dare in ciampanelle.",
+     "fonte": "Ferri 1889, s.v. Tór"
+    },
+    {
+     "detto": "Far dj sbàli",
+     "significato": "Dare in ciampanella.",
+     "fonte": "Ferri 1889, s.v. Sbali"
+    }
+   ]
   },
   {
    "tappa": "5-27",
    "voce": "i detti sulla neve e il gelo",
    "legame": "Toronto è fredda d'inverno.",
    "curiosita": "",
-   "segnalazione": "Legame debole: il campo è generico, da rivedere con più cura.",
-   "fonti": [],
+   "segnalazione": "Legame con neve e gelo debole: il modo di dire indica una nevicata leggera.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Toronto neve",
     "Toronto CN Tower"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Una spulvràda ad nèv",
+    "significato": "Per tanto di neve da coprire appena il terreno: fiorita.",
+    "fonte": "Ferri 1889, s.v. Nèv (aggiunte)"
+   }
   },
   {
    "tappa": "5-28",
    "voce": "i detti sul nuovo e il vecchio",
    "legame": "Seattle ospita Microsoft e Amazon.",
    "curiosita": "",
-   "segnalazione": "Legame debole: il campo è generico, da rivedere con più cura.",
-   "fonti": [],
+   "segnalazione": "Legame debole con nuovo e vecchio: il modo di dire è «nuovo di zecca».",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Seattle skyline",
     "Seattle tecnologia"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Nòv nuvènt",
+    "significato": "Nuovo di zecca.",
+    "fonte": "Ferri 1889, s.v. Nòv"
+   }
   },
   {
    "tappa": "5-29",
    "voce": "i detti sullo scoprire",
    "legame": "Londra è sede della Royal Society.",
    "curiosita": "",
-   "segnalazione": "Legame debole: il campo è generico, da rivedere con più cura.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Royal Society",
     "Londra"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Dsquadàr j'altarin",
+    "significato": "Scoprire un fatto nascosto e simili: scoprire i tegoli.",
+    "fonte": "Ferri 1889, s.v. Altarin"
+   }
   },
   {
    "tappa": "5-30",
    "voce": "i detti sul fare e il disfare",
    "legame": "La sala di progetto di Ferrara.",
    "curiosita": "",
-   "segnalazione": "Legame debole: il campo è generico, da rivedere con più cura.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Ferrara sala progetto",
     "Ferrara"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Dal dir al far passa 'na gran diferenza",
+     "significato": "Dal detto al fatto passa un gran tratto (proverbio).",
+     "fonte": "Ferri 1889, s.v. Dir"
+    },
+    {
+     "detto": "Dit e fat",
+     "significato": "Detto fatto: subitamente.",
+     "fonte": "Ferri 1889, s.v. Dit"
+    },
+    {
+     "detto": "Andar ad pài in frasca",
+     "significato": "Saltar di palo in frasca (proverbio).",
+     "fonte": "Ferri 1889, s.v. Pala"
+    }
+   ]
   }
  ]
 }
