@@ -4,33 +4,43 @@
  "voci": [
   {
    "tappa": "1-1",
-   "voce": "i detti sul Po",
-   "legame": "Il Po è il fiume che delimita il territorio ferrarese; a Voghenza e al Po di Volano passava la via d'acqua dell'antica Ferrara.",
+   "voce": "i detti sull'acqua",
+   "legame": "Il Po e il Po di Volano, la via d'acqua dell'antica Ferrara a Voghenza, fanno dell'acqua il tema del luogo; nei vocabolari non c'è alcun detto sul Po stesso, ma ce ne sono sull'acqua.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Po di Volano",
     "Voghenza cattedrale"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Tuti i tira l'aqua al so mulin",
+     "significato": "Ogni gallo raspa a sé (letteralmente: tutti tirano l'acqua al proprio mulino).",
+     "fonte": "Ferri 1889, s.v. Mulin"
+    },
+    {
+     "detto": "Cunfondarss in t'un bichièr d'aqua",
+     "significato": "Inciampare nelle cialde e nei cialdoni (cioè perdersi in un nonnulla: «affogare in un bicchier d'acqua»).",
+     "fonte": "Ferri 1889, s.v. Cunfòndar"
+    }
+   ],
+   "sostituita": "i detti sul Po"
   },
   {
    "tappa": "1-2",
    "voce": "i detti sulle valli di Comacchio",
    "legame": "L'abbazia di Pomposa sorge nel Delta, fra valli e canali, l'ambiente di cui parla la tradizione orale ferrarese di Comacchio.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo. Nessun campo vicino ha detti sulle valli o sul Delta (i soli detti col pesce, es. «Cagar i stupin», sono per 2-16).",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -45,226 +55,321 @@
    "voce": "i detti sul municipio e il potere",
    "legame": "Piazza e Palazzo comunale sono la sede del governo cittadino: il campo raccoglie come i ferraresi parlano di chi comanda.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Palazzo Municipale Ferrara",
     "Piazza Municipale Ferrara"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Far tut da par lor",
+     "significato": "Fare come il podestà di Sinigaglia (cioè fare tutto da sé, senza consultare altri).",
+     "fonte": "Ferri 1889, s.v. Far"
+    },
+    {
+     "detto": "Tgnir a bachèta",
+     "significato": "Tenere a dovere (senso figurato; letteralmente: tenere a bacchetta).",
+     "fonte": "Ferri 1889, s.v. Bachèta"
+    }
+   ]
   },
   {
    "tappa": "1-4",
    "voce": "i detti sulla verdura e l'orto",
    "legame": "Piazza delle Erbe evoca il mercato di erbe e ortaggi; il campo copre i detti sull'orto e la stagione.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "Il legame con l'orto passa dalle traduzioni italiane (carote, cavoli); nessun detto ferrarese ha la verdura come soggetto dialettale.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Piazza delle Erbe Ferrara",
     "mercato Ferrara"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Mètargla in bissàca",
+     "significato": "Dare ad intendere cose non vere: Vendere carote per raperonzoli.",
+     "fonte": "Ferri 1889, s.v. Carnière e camièro (sotto Bissàca)"
+    },
+    {
+     "detto": "Andar a far téra da bucai",
+     "significato": "Morire: Andare a 'maravalle; andare a rincalzare i cavoli.",
+     "fonte": "Ferri 1889, s.v. Bucai o bucalin"
+    }
+   ]
   },
   {
    "tappa": "1-5",
    "voce": "i detti sul silenzio",
    "legame": "Sant'Antonio in Polesine è un monastero di clausura: il silenzio è il tema che il luogo evoca.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Sant'Antonio in Polesine",
     "monastero Ferrara"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Piantar un a mus dur",
+     "significato": "Senza dire né motto né tosto.",
+     "fonte": "Ferri 1889, s.v. Mus"
+    },
+    {
+     "detto": "Lavuràr a la muta e a la sórda",
+     "significato": "Lavorare alla sordina.",
+     "fonte": "Ferri 1889, s.v. Lavuràr"
+    }
+   ]
   },
   {
    "tappa": "1-6",
    "voce": "i detti sui signori e i potenti",
    "legame": "Il Palazzo della signoria evoca il governo degli Este e il modo popolare di parlare dei potenti.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata). Candidato da controllare, non usabile finché non si apre Ferri: «S. Rumàn fa carità al Dòm» (il povero aiuta il ricco; San Romano fa la carità al Duomo), secondo Wikiquote che cita Ferri 1889, p. 331.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili",
     "Wikiquote, Modi di dire ferraresi (https://it.wikiquote.org/wiki/Modi_di_dire_ferraresi): «S. Rumàn fa carità al Dòm» (il povero aiuta il ricco; San Romano fa la carità al Duomo), che cita Ferri 1889, p. 331; aprire Ferri per confermare"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Palazzo Ducale Ferrara",
     "Este Ferrara"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Tgnir cort bandida",
+    "significato": "Far continuamente feste e banchetti; scialare.",
+    "fonte": "Ferri 1889, s.v. Còrt"
+   }
   },
   {
    "tappa": "1-7",
    "voce": "i detti sulla giustizia e la prigione",
    "legame": "Il Castello Estense ebbe prigioni e fu teatro di condanne; il campo raccoglie i detti sul giudicare.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Castello Estense",
     "prigioni Castello Estense"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "L'ucasion fa 'l om làdar",
+     "significato": "All'infornare il pan si fa goloso (l'occasione fa l'uomo ladro).",
+     "fonte": "Ferri 1889, s.v. Làdar"
+    },
+    {
+     "detto": "Ciapàr s'al fàt",
+     "significato": "Cogliere in flagrante.",
+     "fonte": "Ferri 1889, s.v. Fàt"
+    },
+    {
+     "detto": "Mètar in gabia",
+     "significato": "Ingabbiare; in senso figurato, mettere in prigione, incarcerare.",
+     "fonte": "Ferri 1889, s.v. Gàbia"
+    }
+   ]
   },
   {
    "tappa": "1-8",
    "voce": "i detti sull'imparare",
    "legame": "Lo Studio ferrarese è l'università: il campo raccoglie i detti sull'imparare e sull'ignoranza.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "Il detto trovato è un modo di dire semplice (imparare a memoria), non un proverbio sull'imparare.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Palazzo Paradiso Ferrara",
     "Studium Ferrara"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Imparar a ment",
+    "significato": "Mandare a memoria.",
+    "fonte": "Ferri 1889, s.v. Imparar"
+   }
   },
   {
    "tappa": "1-9",
    "voce": "i detti sui maestri e i dotti",
    "legame": "Corte e Studio riuniscono letterati e maestri; il campo guarda a come il popolo ne parla.",
    "curiosita": "",
-   "segnalazione": "Il detto esiste in una fonte aperta (Biblioteca Ariostea), ma il quiz non dà la risposta e nell'elenco delle tre opzioni il senso «istruito» compare accanto a «stanco morto» e «poco colto»: il significato «dotto» viene solo da Wikiquote (Ferri 1889, p. 225). Per questo resta verificata: false finché non si apre Ferri. Lo stesso detto potrebbe servire a 1-15 (lettura e carta), ma non va usato due volte.",
+   "segnalazione": "La forma citata dalla Biblioteca Ariostea («èsar un libar strazà») è confermata da Ferri nella forma «Libar strazza»; il significato «dotto, eloquente» è quello di Ferri.",
    "fonti": [
     "https://archibiblio.comune.ferrara.it/modules/core/lib/d.php?c=swQSX",
-    "https://archibiblio.comune.fe.it/2290/qual-la"
+    "https://archibiblio.comune.fe.it/2290/qual-la",
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
    ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Ferrara corte estense",
     "Studio ferrarese"
    ],
-   "esempio_noto": "«èsar un libar strazà» (letteralmente «essere un libro strappato»). Attestato come espressione ferrarese nella rubrica «QUAL ÈLA?» della Biblioteca Ariostea (Servizio Biblioteche e Archivi del Comune di Ferrara), calendario di novembre 2020, senza numeri di pagina. Significato «essere dotto, eloquente»: secondo Wikiquote, che cita Ferri 1889, p. 225 (non aperto)."
+   "esempio_noto": [
+    {
+     "detto": "Libar strazza",
+     "significato": "Detto di uomo istruito, molto franco nel dire: eloquente, facondo (letteralmente: libro strappato).",
+     "fonte": "Ferri 1889, s.v. Libar"
+    },
+    {
+     "detto": "Far al dutor",
+     "significato": "Ostentare dottrina: dottoreggiare.",
+     "fonte": "Ferri 1889, s.v. Dutòr"
+    }
+   ]
   },
   {
    "tappa": "1-10",
    "voce": "i detti sulla tavola e il banchetto",
    "legame": "La corte estense è famosa per i banchetti; sulla cucina estense c'è uno studio di Guidetti sul dialetto ferrarese.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata). Candidato da controllare, non usabile finché non si apre Ferri: «Ligar i can con la salzzizza» (grande abbondanza), secondo Wikiquote che cita Ferri 1889, p. 337.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili",
     "Wikiquote, Modi di dire ferraresi (https://it.wikiquote.org/wiki/Modi_di_dire_ferraresi): «Ligar i can con la salzzizza» (grande abbondanza), che cita Ferri 1889, p. 337; aprire Ferri per confermare"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Banchetto rinascimentale",
     "cucina estense"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Tròp fùm e poch arost",
+     "significato": "Per indicare che ci vuole meno apparenza e più sostanza: Manco fumo e più brace.",
+     "fonte": "Ferri 1889, s.v. Fum"
+    },
+    {
+     "detto": "Magnar fin che an s'in pòi più",
+     "significato": "Mangiare a crepapelle, a crepapancia.",
+     "fonte": "Ferri 1889, s.v. Magnar"
+    }
+   ]
   },
   {
    "tappa": "1-11",
    "voce": "i detti sul vicinato",
    "legame": "L'ex ghetto è un quartiere stretto dove la convivenza era quotidiana: il campo raccoglie i detti sul vicino.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Via Mazzini Ferrara",
     "MEIS Ferrara"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Essar cui e camisa",
+    "significato": "Essere carne ed ugna con alcuno (modo di dire).",
+    "fonte": "Ferri 1889, s.v. Camisa"
+   }
   },
   {
    "tappa": "1-12",
    "voce": "i detti sullo svago e la festa",
    "legame": "Il nome di Schifanoia viene da «schivare la noia»: il campo raccoglie i detti su feste e passatempi.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata). Candidato da controllare, non usabile finché non si apre Ferri: «Al mastièr d'al Michilàzz» (mangiare, bere e andare a spasso), secondo Wikiquote che cita Ferri 1889, p. 248.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili",
     "Wikiquote, Modi di dire ferraresi (https://it.wikiquote.org/wiki/Modi_di_dire_ferraresi): «Al mastièr d'al Michilàzz» (mangiare, bere e andare a spasso), che cita Ferri 1889, p. 248; aprire Ferri per confermare"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Palazzo Schifanoia",
     "Salone dei Mesi"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Passa la festa an gh'è più gnent da far",
+     "significato": "Fatta la festa e corso il palio.",
+     "fonte": "Ferri 1889, s.v. Fèsta"
+    },
+    {
+     "detto": "Far baldoria",
+     "significato": "Fare baldoria; darsi bel tempo; far tempone.",
+     "fonte": "Ferri 1889, s.v. Baldoria"
+    }
+   ]
   },
   {
    "tappa": "1-13",
    "voce": "i detti sui colori e la pittura",
    "legame": "La Pinacoteca nazionale ospita la pittura ferrarese: il campo raccoglie i detti sul colore e il dipingere.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "Legame debole con colori e pittura: il detto parla della luce di candela che abbellisce ogni cosa. Nei vocabolari non c'è un detto sui colori.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Pinacoteca Nazionale Ferrara",
     "Palazzo dei Diamanti"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "A lusor 'd candlina al remai par farina",
+    "significato": "Al lume di lucerna ogni rustica par bella.",
+    "fonte": "Ferri 1889, s.v. Candéla"
+   }
   },
   {
    "tappa": "1-14",
    "voce": "i detti sui palazzi e le vie larghe",
    "legame": "L'Addizione Erculea è l'ampliamento rinascimentale con strade larghe e palazzi: per un ferrarese evoca i detti sul luogo dove si vive.",
    "curiosita": "",
-   "segnalazione": "Una pagina divulgativa (non una fonte valida) cita «A Ferrara al sòl tram i palàz»: da cercare in una raccolta pubblicata prima di usarla. Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": false,
@@ -279,33 +384,36 @@
    "voce": "i detti sulla lettura e la carta",
    "legame": "Palazzo Paradiso ospita la Biblioteca Ariostea: il campo raccoglie i detti su libri e lettura.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Biblioteca Ariostea",
     "Palazzo Paradiso"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Carta canta e vilàn dorm",
+    "significato": "Carta canti e villan dorma; oppure: Lettere in carta, denari in arca.",
+    "fonte": "Ferri 1889, s.v. Carta"
+   }
   },
   {
    "tappa": "1-16",
    "voce": "i detti sulla preghiera",
    "legame": "Il monastero del Corpus Domini è luogo di preghiera: il campo raccoglie i detti sul pregare, senza derisione.",
    "curiosita": "",
-   "segnalazione": "Il testo del detto è confermato e non è derisorio; il significato figurato non è dato dalla fonte (il quiz propone tre opzioni senza la risposta): da cercare in Ferri 1889 prima di spiegarlo ai ragazzi.",
+   "segnalazione": "Il vocabolario dà un detto con «processione» e «candela»; il suo significato figurato (sul matrimonio) non riguarda la preghiera. Il detto prima indicato, «la benedizióƞ la pàsa sèt mur», non compare in Ferri/Azzi/Nannini e resta noto solo dalla Biblioteca Ariostea (https://archibiblio.comune.fe.it/2290/qual-la).",
    "fonti": [
     "https://archibiblio.comune.ferrara.it/modules/core/lib/d.php?c=swQSX",
-    "https://archibiblio.comune.fe.it/2290/qual-la"
+    "https://archibiblio.comune.fe.it/2290/qual-la",
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
    ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
    "verificata": true,
@@ -313,154 +421,214 @@
     "Corpus Domini Ferrara",
     "monastero Corpus Domini"
    ],
-   "esempio_noto": "«la benedizióƞ la pàsa sèt mur» (letteralmente «la benedizione passa sette muri»). Attestato come espressione ferrarese nella rubrica «QUAL ÈLA?» della Biblioteca Ariostea (Servizio Biblioteche e Archivi del Comune di Ferrara), calendario di novembre 2020, senza numeri di pagina."
+   "esempio_noto": {
+    "detto": "Pruzzission lunga e candela curta",
+    "significato": "Chi piglia moglie e non sa l'uso, assottiglia le gambe e allunga il muso.",
+    "fonte": "Ferri 1889, s.v. Candéla"
+   }
   },
   {
    "tappa": "1-17",
    "voce": "i detti sulla casa e il giardino",
    "legame": "La casa di Ariosto evoca la casa e l'orto del poeta; il campo copre i detti sulla casa.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Casa di Ludovico Ariosto",
     "Ferrara giardino"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "O magnar sta mnéstra o saltar la fnéstra",
+    "significato": "O mangiare questa minestra o saltar questa finestra.",
+    "fonte": "Ferri 1889, s.v. Mnéstra"
+   }
   },
   {
    "tappa": "1-18",
    "voce": "i detti sulla musica e il ballo",
    "legame": "Alla corte estense la musica e il ballo erano parte della vita di corte.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Musica estense",
     "Castello Estense"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Ciapàrli invèzz ad darli",
+     "significato": "Far come i pifferi di montagna che andarono per suonare e furono sonati.",
+     "fonte": "Ferri 1889, s.v. Ciapàr"
+    },
+    {
+     "detto": "Arstàr buzarà mèntar ass'vleva buzaràr j'aitar",
+     "significato": "Restare colle pive o colle trombe nel sacco; far come i pifferi di montagna che andarono per sonare e furono suonati.",
+     "fonte": "Ferri 1889, s.v. Buzaràr"
+    }
+   ]
   },
   {
    "tappa": "1-19",
    "voce": "i detti sugli studenti e gli esami",
    "legame": "Palazzo Paradiso fu legato allo Studio ferrarese, l'università: il campo copre i detti su studio ed esami.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Palazzo Paradiso",
     "Università di Ferrara"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Chi nn'à testa, ha gamb",
+    "significato": "Chi non ha cervello abbia gambe.",
+    "fonte": "Ferri 1889, s.v. Gàmba"
+   }
   },
   {
    "tappa": "1-20",
    "voce": "i detti sul cavallo",
    "legame": "La corte estense era famosa per le scuderie e i cavalli; il campo raccoglie i detti sul cavallo.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Palio di Ferrara",
     "cavalli estensi"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Essar a cavai d'bon vént",
+     "significato": "Trovarsi a buon punto in un'impresa; filare col vento in poppa.",
+     "fonte": "Ferri 1889, s.v. Cavai"
+    },
+    {
+     "detto": "Mulàr la bria s'al col",
+     "significato": "Lasciare operare uno a suo modo: dare la briglia sul collo ad uno.",
+     "fonte": "Ferri 1889, s.v. Bria"
+    },
+    {
+     "detto": "Cascar da cavai",
+     "significato": "Volar la sella o gli arcioni.",
+     "fonte": "Ferri 1889, s.v. Cascar"
+    }
+   ]
   },
   {
    "tappa": "1-21",
    "voce": "i detti sulla salute e la medicina",
    "legame": "Sant'Anna fu l'ospedale di Ferrara: il campo raccoglie i detti sulla malattia e la cura.",
    "curiosita": "",
-   "segnalazione": "Il detto esiste in una fonte aperta, ma il significato «in cattiva salute» non è dato dalla Biblioteca (il quiz non pubblica la risposta; Wikiquote non cita Ferri per questo detto): resta verificata: false finché non si trova il significato in Ferri 1889 o nella soluzione del quiz (calendario di dicembre 2020, non trovato).",
+   "segnalazione": "Il detto era già noto dalla Biblioteca Ariostea; Ferri 1889 (aggiunte, s.v. Gabana) ne dà il significato.",
    "fonti": [
     "https://archibiblio.comune.ferrara.it/modules/core/lib/d.php?c=swQSX",
-    "https://archibiblio.comune.fe.it/2290/qual-la"
+    "https://archibiblio.comune.fe.it/2290/qual-la",
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
    ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Ospedale Sant'Anna Ferrara",
     "Ferrara storia medicina"
    ],
-   "esempio_noto": "«avér na bruta gabana» (letteralmente «avere un brutto mantello»). Attestato come espressione ferrarese nella rubrica «QUAL ÈLA?» della Biblioteca Ariostea (Servizio Biblioteche e Archivi del Comune di Ferrara), calendario di novembre 2020, senza numeri di pagina. Significato «essere in cattiva salute»: secondo Wikiquote, che rimanda alla stessa pagina della Biblioteca, e fra le tre opzioni del quiz."
+   "esempio_noto": {
+    "detto": "Aver 'na bruta gabana",
+    "significato": "In senso figurato, essere malandato in salute.",
+    "fonte": "Ferri 1889, s.v. Gabana"
+   }
   },
   {
    "tappa": "1-22",
    "voce": "i detti sulle mura e le porte",
    "legame": "Le mura di Ferrara cingono la città per nove chilometri; il campo raccoglie i detti sulle mura.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Mura di Ferrara",
     "Porta degli Angeli"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Star in scultùn drè da 'na porta",
+    "significato": "Origliare, orecchiare; usolare (stare in ascolto dietro una porta).",
+    "fonte": "Ferri 1889, s.v. Scultùn"
+   }
   },
   {
    "tappa": "1-23",
    "voce": "i detti sul vicolo e il pettegolezzo",
    "legame": "Il vicolo del Chiozzino è una viuzza del centro: il campo raccoglie i detti sulle chiacchiere di quartiere.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Vicolo del Chiozzino",
     "vicolo Ferrara"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Taiàr i gabanin",
+     "significato": "In senso figurato, dir male degli altri: tagliare le calze ad uno; lavare il capo coi ciottoli; appiccar sonagli ad uno.",
+     "fonte": "Ferri 1889, s.v. Gabàn"
+    },
+    {
+     "detto": "Ascultàr quel ch'a dis j'aitar, e pò andari a dir a tuti",
+     "significato": "Raccogliere i biòccoli.",
+     "fonte": "Ferri 1889, s.v. Ascultàr"
+    },
+    {
+     "detto": "Sol con dil ciacar a 'n s'fa gnènt",
+     "significato": "Le ciarle non s'infilano; acquerello e parole se ne fa quanto uno vuole.",
+     "fonte": "Ferri 1889, s.v. Ciàcara (aggiunte)"
+    }
+   ]
   },
   {
    "tappa": "1-24",
    "voce": "i detti sulla nebbia",
    "legame": "Il territorio del Po è la terra della nebbia: il campo naturale per i detti sul tempo di pianura.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata). Candidato da controllare, non usabile finché non si apre Ferri: «Nuvla gratusina» (nuvola a grattugia: è una nuvola, non la nebbia, legame debole), secondo Wikiquote che cita Ferri 1889, p. 265.",
+   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo. Ferri registra solo il vocabolo («Nébia») e la sua traduzione.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili",
     "Wikiquote, Modi di dire ferraresi (https://it.wikiquote.org/wiki/Modi_di_dire_ferraresi): «Nuvla gratusina» (nuvola a grattugia: è una nuvola, non la nebbia, legame debole), che cita Ferri 1889, p. 265; aprire Ferri per confermare"
    ],
@@ -476,114 +644,152 @@
    "voce": "i detti sul teatro e la scena",
    "legame": "Il Teatro Comunale è il teatro cittadino: il campo raccoglie i detti sulla scena e sul recitare.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "Detto trovato solo sul buffone (legame teatrale debole); nessun detto sul teatro vero e proprio.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Teatro Comunale Ferrara",
     "Teatro Abbado"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Far al bufón",
+    "significato": "Buffoneggiare; tirar di buffa.",
+    "fonte": "Ferri 1889, s.v. Bufón"
+   }
   },
   {
    "tappa": "1-26",
    "voce": "i detti sulla libertà e la patria",
    "legame": "Il Museo del Risorgimento ricorda la storia patriottica ferrarese: il campo raccoglie i detti sulla patria.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "Legame debole: i due modi di dire riguardano la libertà di parola (parlare liberamente), non la patria. Nessun detto sulla patria nei vocabolari.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Museo del Risorgimento Ferrara",
     "Risorgimento Ferrara"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Cantar l'antifuna",
+     "significato": "In senso figurato, parlare liberamente; dire il fatto suo; parlare alla chiarozza.",
+     "fonte": "Ferri 1889, s.v. Antifuna"
+    },
+    {
+     "detto": "Butàr in muneda",
+     "significato": "In senso figurato, spiegare; parlare liberamente o alla chiarezza.",
+     "fonte": "Ferri 1889, s.v. Muneda"
+    }
+   ]
   },
   {
    "tappa": "1-27",
    "voce": "i detti sulla bonifica e le paludi",
    "legame": "Le terre di bonifica ferraresi sono state strappate alle acque: campo centrale della storia locale.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "Legame debole con la bonifica: il detto riguarda l'aratura (solchi diritti) in senso figurato.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Bonifica ferrarese",
     "Ferrara polo chimico"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Arar drit e far bel solch",
+    "significato": "In senso figurato, diportarsi bene; eseguire con impegno ed esattezza i propri doveri.",
+    "fonte": "Ferri 1889, s.v. Arar"
+   }
   },
   {
    "tappa": "1-28",
    "voce": "i detti sul ricordare e il dimenticare",
    "legame": "Il cimitero di via delle Vigne e il muretto del Castello evocano la memoria: il campo copre i detti su ricordo e oblio.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Cimitero ebraico Ferrara",
     "MEIS"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Aver una cosa sul pizz dia lengua",
+     "significato": "(Essere sul ricordarsene) Avere una cosa sulla punta della lingua.",
+     "fonte": "Ferri 1889, s.v. Pizz"
+    },
+    {
+     "detto": "Ligàrssla al dida",
+     "significato": "In senso figurato, tenersi bene a mente qualche torto ricevuto: legarsela al dito.",
+     "fonte": "Ferri 1889, s.v. Ligàr"
+    }
+   ]
   },
   {
    "tappa": "1-29",
    "voce": "i detti sui mestieri e gli artigiani",
    "legame": "Il quartiere del Chiozzino e di Largo Vancini ha tradizione artigiana; il campo raccoglie i detti sui mestieri.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Mestieri Ferrara",
     "Largo Vancini"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "Chi lavora à 'na camisa e chi an' lavora n'à dò",
+    "significato": "Chi ha una camicia, e chi non fila ne ha due (proverbio).",
+    "fonte": "Ferri 1889, s.v. Camisa"
+   }
   },
   {
    "tappa": "1-30",
    "voce": "i detti sul calcio e il tifo",
    "legame": "Lo stadio di Ferrara è lo stadio della SPAL: il campo raccoglie i detti del tifo.",
    "curiosita": "",
-   "segnalazione": "Nessun detto di questo tema trovato nelle fonti aperte il 27/11/2026 (Guidetti, calendari della Biblioteca Ariostea, Wikiquote «Modi di dire ferraresi», riviste del Gruppo Scrittori Ferraresi, «Na ciacaràda»). Ferri 1889 e Azzi 1857 non si sono potuti aprire (HathiTrust non raggiungibile, nessuna scansione trovata).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
    "fonti_da_controllare": [
-    "Luigi Ferri, Vocabolario ferrarese-italiano (1889), da aprire su HathiTrust (registro 006727819)",
-    "Carlo Azzi, Vocabolario domestico ferrarese-italiano (1857), da aprire su Google Books o archive.org",
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "SPAL stadio Paolo Mazza",
     "Lido di Spina"
    ],
-   "esempio_noto": ""
+   "esempio_noto": {
+    "detto": "An s'dis gat fin che al n'è in t'al sàch",
+    "significato": "Non cantar vittoria fin che non ne sei sicuro; non dir quattro se non l'hai nel sacco (proverbio).",
+    "fonte": "Ferri 1889, s.v. Gàt"
+   }
   },
   {
    "tappa": "2-1",
