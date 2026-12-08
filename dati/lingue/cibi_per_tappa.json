@@ -11,7 +11,7 @@
    "numero": 1,
    "luogo": "Po, Voghenza, Cattedrale",
    "piatto": "l'aglio di Voghiera",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: non trovato in Messisbugo 1549 e 1556, Artusi, Savonarola 1554, Lando 1553: l'aglio compare solo come ingrediente di salse (Messisbugo, «Agliata»), Voghiera non è citata.",
    "curiosita": "È DOP."
   },
   {
@@ -20,7 +20,7 @@
    "numero": 2,
    "luogo": "Pomposa",
    "piatto": "le vongole di Goro",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: non trovato in Messisbugo 1549 e 1556, Artusi, Savonarola 1554, Lando 1553: nessuna vongola (Artusi ha le «telline», non di Goro).",
    "curiosita": "Goro è vicina a Pomposa, sulla stessa costa del Delta."
   },
   {
@@ -29,7 +29,7 @@
    "numero": 3,
    "luogo": "Piazza e Palazzo comunale",
    "piatto": "la coppia ferrarese",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Messisbugo 1549, apparecchio della tavola: «vno pane intorto» per persona (nel 1556 «Pan da tavola intorto»), il pane da cui discende la coppia; il nome «coppia» non compare.",
    "curiosita": "È IGP con il nome di Coppia Ferrarese; discende dal pane intorto della corte (vedi 2-26)."
   },
   {
@@ -38,7 +38,7 @@
    "numero": 4,
    "luogo": "Piazza delle Erbe",
    "piatto": "la zucca violina",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Messisbugo 1549, «A fare capponi, o fagiani, o pollastri, o piccioni in zucche» e, nell'indice, «Torta di zucche fresche»: le zucche in generale; «violina» non compare.",
    "curiosita": "La piazza era il mercato delle erbe."
   },
   {
@@ -47,7 +47,7 @@
    "numero": 5,
    "luogo": "Sant'Antonio in Polesine",
    "piatto": "la torta tenerina",
-   "segnalazione": "Indicata da Pietro (08/10/2026) al posto della torta di riso, che non risulta ferrarese (l'elenco PAT ha solo quella reggiana).",
+   "segnalazione": "Indicata da Pietro (08/10/2026) al posto della torta di riso, che non risulta ferrarese (l'elenco PAT ha solo quella reggiana). Riscontro: non trovato in Messisbugo 1549 e 1556, Artusi, Savonarola 1554, Lando 1553.",
    "curiosita": ""
   },
   {
@@ -56,7 +56,7 @@
    "numero": 6,
    "luogo": "Palazzo della signoria",
    "piatto": "il pasticcio di maccheroni",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Artusi, n. 349 «Pasticcio di maccheroni» («I cuochi di Romagna sono generalmente molto abili per questo piatto»), cioè romagnolo, non ferrarese; Messisbugo 1549 ha solo la ricetta «A fare dieci piatti di maccheroni» e i «Maccheroni alla Napoletana» nei banchetti.",
    "curiosita": ""
   },
   {
@@ -65,7 +65,7 @@
    "numero": 7,
    "luogo": "Castello",
    "piatto": "la salama da sugo",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Artusi, n. 238 «Salami dal sugo di Ferrara» («una specialità di quel paese»); Lando 1553: Ferrara «unica maestra del far salami».",
    "curiosita": ""
   },
   {
@@ -74,7 +74,7 @@
    "numero": 8,
    "luogo": "Studio (memoria a Palazzo Paradiso)",
    "piatto": "i cappelletti",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Artusi, n. 7 «Cappelletti all'uso di Romagna» (romagnoli, non ferraresi); Messisbugo 1549 ha i «Ritortelli alla Melanese» e i tortelli, non i cappelletti.",
    "curiosita": "Messisbugo consiglia di dar loro la forma con il dorso di una grattugia."
   },
   {
@@ -83,7 +83,7 @@
    "numero": 9,
    "luogo": "Corte e Studio",
    "piatto": "la torta di tagliatelle",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Messisbugo 1556, «Le tagliatelle» (sfoglia avvolta sul matterello e tagliata) e «A fare dieci piatti di lasagnuole o vero tagliatelle tirate» (anche nel 1549); la «torta di tagliatelle» come tale non compare.",
    "curiosita": ""
   },
   {
@@ -92,7 +92,7 @@
    "numero": 10,
    "luogo": "Palazzo di corte",
    "piatto": "i maccheroni romaneschi di Messisbugo",
-   "segnalazione": "",
+   "segnalazione": "non trovato in Messisbugo 1549 e 1556 il nome «maccheroni romaneschi» (cercato «romanesc», «romane»); ci sono la ricetta «A fare dieci piatti di maccheroni» e i «Maccheroni alla Napoletana» nei banchetti. Da correggere il nome o da trovare la fonte.",
    "curiosita": "Lo scalco della corte estense li descrive nei Banchetti (1549): sono simili alle fettuccine di oggi."
   },
   {
@@ -101,7 +101,7 @@
    "numero": 11,
    "luogo": "Ex ghetto, MEIS",
    "piatto": "le buricche",
-   "segnalazione": "Verificata il 27/11/2026: la scheda «Benvenuta, Nuta, Ascoli (Ferrara, 1873-1941)» su museoferrara.it (https://www.museoferrara.it/en/view/s/a62ce89230fc4014b5fadbed259c2d3b) dice che Nuta Ascoli aveva un ristorante kosher in via Mazzini ed era famosa per le buricche (pasta ripiena, origine probabilmente dagli ebrei sefarditi) e per il caviale del Po. Il dubbio sul salame d'oca è chiuso: la voce è «buricche», non il salame. Resta solo da decidere il nome, che non ha equivalente italiano. Non compare nell'elenco PAT né in Guidetti.",
+   "segnalazione": "Verificata il 27/11/2026: la scheda «Benvenuta, Nuta, Ascoli (Ferrara, 1873-1941)» su museoferrara.it (https://www.museoferrara.it/en/view/s/a62ce89230fc4014b5fadbed259c2d3b) dice che Nuta Ascoli aveva un ristorante kosher in via Mazzini ed era famosa per le buricche (pasta ripiena, origine probabilmente dagli ebrei sefarditi) e per il caviale del Po. Il dubbio sul salame d'oca è chiuso: la voce è «buricche», non il salame. Resta solo da decidere il nome, che non ha equivalente italiano. Non compare nell'elenco PAT né in Guidetti. Riscontro: non trovato in Messisbugo 1549 e 1556, Artusi, Savonarola 1554, Lando 1553 (buricche); Messisbugo 1556 ha solo gli «Azimi d'Hebrei» nell'elenco dei dolci, che non sono le buricche.",
    "curiosita": "Sfogliatine ripiene della cucina ebraica ferrarese: il museo civico le ricorda come specialità della bottega di Nuta Ascoli, in via Mazzini."
   },
   {
@@ -110,7 +110,7 @@
    "numero": 12,
    "luogo": "Schifanoia",
    "piatto": "le pere",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Messisbugo 1549, «A fare vna vivanda di marene, o pere moscardine, o brogne» (le pere come frutto di corte; l'indice ha anche «Torta di nespole, persiche, o…», lettura dell'OCR da controllare); Schifanoia non compare.",
    "curiosita": "Schifanoia ha il ciclo dei Mesi; la pera dell'Emilia-Romagna è IGP."
   },
   {
@@ -119,7 +119,7 @@
    "numero": 13,
    "luogo": "Pinacoteca, Certosa",
    "piatto": "il topino d'Ognissanti",
-   "segnalazione": "Confermato il 27/11/2026: elenco PAT Emilia-Romagna (26ª revisione, Allegato C), n. 283 «Topino d'Ognissanti», provincia FE (la scheda online dà solo nome e provincia); Ferrara Terra e Acqua (https://www.ferraraterraeacqua.it/en/flavours/typical-products/topino-dognissanti-biscuit) lo descrive: biscotto a forma di topo, fatto solo a Comacchio l'1 e 2 novembre, su ricetta di ciambella, in ricordo di una invasione di topi al nuovo cimitero di Valle Raibosola in epoca napoleonica. Attenzione: è un dolce di Comacchio, non di tutta Ferrara, e il legame con la Certosa è solo tematico (i morti): la curiosità attuale («dolce ferrarese legato alla festa dei Santi e dei Morti») va precisata. Nota: l'elenco PAT consultato è la 26ª revisione, non quella del 2024.",
+   "segnalazione": "Confermato il 27/11/2026: elenco PAT Emilia-Romagna (26ª revisione, Allegato C), n. 283 «Topino d'Ognissanti», provincia FE (la scheda online dà solo nome e provincia); Ferrara Terra e Acqua (https://www.ferraraterraeacqua.it/en/flavours/typical-products/topino-dognissanti-biscuit) lo descrive: biscotto a forma di topo, fatto solo a Comacchio l'1 e 2 novembre, su ricetta di ciambella, in ricordo di una invasione di topi al nuovo cimitero di Valle Raibosola in epoca napoleonica. Attenzione: è un dolce di Comacchio, non di tutta Ferrara, e il legame con la Certosa è solo tematico (i morti): la curiosità attuale («dolce ferrarese legato alla festa dei Santi e dei Morti») va precisata. Nota: l'elenco PAT consultato è la 26ª revisione, non quella del 2024. Riscontro: non trovato in Messisbugo 1549 e 1556, Artusi, Savonarola 1554, Lando 1553 (topino).",
    "curiosita": "Un biscotto a forma di topo che si fa solo a Comacchio, l'1 e il 2 novembre: la festa dei Santi e dei Morti, come la Certosa, il cimitero monumentale di Ferrara."
   },
   {
@@ -128,7 +128,7 @@
    "numero": 14,
    "luogo": "Addizione Erculea",
    "piatto": "i cappellacci di zucca",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: non trovato in Messisbugo 1549 e 1556, Artusi, Savonarola 1554, Lando 1553 (cappellacci): Messisbugo ha le zucche, ma non una pasta ripiena di zucca.",
    "curiosita": "Sono IGP."
   },
   {
@@ -137,7 +137,7 @@
    "numero": 15,
    "luogo": "Palazzo Paradiso",
    "piatto": "la ciambella ferrarese",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: non trovato in Messisbugo 1549 e 1556, Artusi, Savonarola 1554, Lando 1553 (ciambella ferrarese); Artusi ha una ricetta di «ciambella» senza legame con Ferrara.",
    "curiosita": "Alla corte si chiamava bracciatella: le ciambelle si infilavano sul braccio per distribuirle."
   },
   {
@@ -146,7 +146,7 @@
    "numero": 16,
    "luogo": "Castello, Corpus Domini",
    "piatto": "il pampepato",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Messisbugo 1556, elenco dei dolci da credenza: «Pan pepato» (l'OCR legge «?an pepato»; da controllare sulla scansione), senza il nome pampepato e senza Ferrara.",
    "curiosita": "Nasce nel monastero del Corpus Domini nel Seicento, dalle monache che rielaborarono una ricetta di Messisbugo. È IGP, e i due nomi «pampepato» e «pampapato» convivono da secoli."
   },
   {
@@ -155,7 +155,7 @@
    "numero": 17,
    "luogo": "Casa di Ariosto",
    "piatto": "la rapa",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Messisbugo 1549, «A fare composte di scorze di meloni, o zucche, o rape»; 1556, elenco degli ortaggi: «rape» e torta con le rape.",
    "curiosita": "Ariosto, Satira III, vv. 43-47: preferisce una rapa cotta da lui in casa sua a un cinghiale alla tavola di un altro."
   },
   {
@@ -164,7 +164,7 @@
    "numero": 18,
    "luogo": "Castello",
    "piatto": "la zia ferrarese",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: non trovato in Messisbugo 1549 e 1556, Artusi, Savonarola 1554, Lando 1553 (zia).",
    "curiosita": ""
   },
   {
@@ -173,7 +173,7 @@
    "numero": 19,
    "luogo": "Palazzo Paradiso",
    "piatto": "il biscotto anguilla regina",
-   "segnalazione": "Esistenza confermata il 27/11/2026: elenco PAT Emilia-Romagna (26ª revisione), n. 145 «Biscotto anguilla regina», provincia FE. Non ho trovato né la descrizione della scheda né la storia del biscotto (non è su Ferrara Terra e Acqua, né in Guidetti, né nelle altre fonti aperte): il nome e la forma restano da verificare, e il legame con Palazzo Paradiso è generico.",
+   "segnalazione": "Esistenza confermata il 27/11/2026: elenco PAT Emilia-Romagna (26ª revisione), n. 145 «Biscotto anguilla regina», provincia FE. Non ho trovato né la descrizione della scheda né la storia del biscotto (non è su Ferrara Terra e Acqua, né in Guidetti, né nelle altre fonti aperte): il nome e la forma restano da verificare, e il legame con Palazzo Paradiso è generico. Riscontro: non trovato in Messisbugo 1549 e 1556, Artusi, Savonarola 1554, Lando 1553 (biscotto anguilla regina).",
    "curiosita": ""
   },
   {
@@ -182,7 +182,7 @@
    "numero": 20,
    "luogo": "Castello",
    "piatto": "la zuppa inglese",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Artusi, n. 675 «Zuppa inglese» (la dà come dolce toscano, senza legame con Ferrara o con gli Este); non trovata in Messisbugo, Savonarola, Lando.",
    "curiosita": "Una leggenda la fa nascere alla corte estense, da cuochi che rifacevano un dolce visto in Inghilterra; altre la fanno nascere a Napoli. È una leggenda, e va detta come tale."
   },
   {
@@ -191,7 +191,7 @@
    "numero": 21,
    "luogo": "Castello, Sant'Anna",
    "piatto": "i mandorlini del ponte",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: non trovato in Messisbugo 1549 e 1556, Artusi, Savonarola 1554, Lando 1553 (mandorlini); Messisbugo ha le «mandorle» confettate e i «marzapani».",
    "curiosita": ""
   },
   {
@@ -200,7 +200,7 @@
    "numero": 22,
    "luogo": "Palazzo Municipale, mura",
    "piatto": "l'asparago di Mesola",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Messisbugo 1556, banchetto: «Di sparagi» (portata) e «Infalata di sparagi»; Mesola non compare.",
    "curiosita": ""
   },
   {
@@ -209,7 +209,7 @@
    "numero": 23,
    "luogo": "Vicolo del Chiozzino",
    "piatto": "le rane fritte",
-   "segnalazione": "Confermata in parte il 27/11/2026: Ferrara Terra e Acqua (https://www.ferraraterraeacqua.it/en/flavours/typical-products/frog) dice che le rane sono un cibo ferrarese apprezzato, cacciate di notte dai «ranari» e preparate fritte, bollite, marinate o salate; nelle sagre del Ferrarese si servono rane in guazzetto e «rane dorate». Non sono nell'elenco PAT, e una fonte che nomini il piatto «rane fritte» non è stata trovata: se si vuole la formula esatta, «le rane» è documentata, «le rane fritte» è una delle preparazioni. Legame con il Teatro Comunale nullo.",
+   "segnalazione": "Confermata in parte il 27/11/2026: Ferrara Terra e Acqua (https://www.ferraraterraeacqua.it/en/flavours/typical-products/frog) dice che le rane sono un cibo ferrarese apprezzato, cacciate di notte dai «ranari» e preparate fritte, bollite, marinate o salate; nelle sagre del Ferrarese si servono rane in guazzetto e «rane dorate». Non sono nell'elenco PAT, e una fonte che nomini il piatto «rane fritte» non è stata trovata: se si vuole la formula esatta, «le rane» è documentata, «le rane fritte» è una delle preparazioni. Legame con il Teatro Comunale nullo. Riscontro: Artusi, n. 504 «Ranocchi alla fiorentina», con la variante «volendoli fritti»; Messisbugo 1549 e 1556: «Agliata sopra pesci, rane, lumache» (salsa per le rane); le «rane fritte» di Ferrara non compaiono.",
    "curiosita": ""
   },
   {
@@ -218,7 +218,7 @@
    "numero": 24,
    "luogo": "Territorio del Po, Certosa",
    "piatto": "lo storione del Po",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Messisbugo 1549, «Storione» in più ricette (per esempio «Pastelli di polpette di storione»); Lando 1553: a Ferrara si hanno «sturioni»; «del Po» non compare.",
    "curiosita": ""
   },
   {
@@ -227,7 +227,7 @@
    "numero": 25,
    "luogo": "Teatro Comunale",
    "piatto": "il cocomero ferrarese",
-   "segnalazione": "Confermato il 27/11/2026 come prodotto ferrarese: Ferrara Terra e Acqua (https://www.ferraraterraeacqua.it/en/flavours/typical-products/ferrarese-water-melon) lo presenta come prodotto tradizionale (IGP in attesa di approvazione), coltivato a Bondeno, Berra, Jolanda, Ostellato, Argenta (Crimson Sweet) e a Codigoro, Mesola, Lagosanto, Comacchio (Sugar Baby), ed è fra le «17 perle» del Ferrarese. La sua pagina dice che fu servito ai banchetti estensi dal primo Trecento a metà Cinquecento, ma senza citare fonti: non usare l'affermazione senza un riscontro. Nell'elenco PAT il cocomero è solo quello di San Matteo della Decima (BO). Nessun legame con il teatro.",
+   "segnalazione": "Confermato il 27/11/2026 come prodotto ferrarese: Ferrara Terra e Acqua (https://www.ferraraterraeacqua.it/en/flavours/typical-products/ferrarese-water-melon) lo presenta come prodotto tradizionale (IGP in attesa di approvazione), coltivato a Bondeno, Berra, Jolanda, Ostellato, Argenta (Crimson Sweet) e a Codigoro, Mesola, Lagosanto, Comacchio (Sugar Baby), ed è fra le «17 perle» del Ferrarese. La sua pagina dice che fu servito ai banchetti estensi dal primo Trecento a metà Cinquecento, ma senza citare fonti: non usare l'affermazione senza un riscontro. Nell'elenco PAT il cocomero è solo quello di San Matteo della Decima (BO). Nessun legame con il teatro. Riscontro: Messisbugo 1549 e 1556, «Cocomeri» in sciroppo nelle credenze («Zuccato, Lattuca, Cocomeri, Mandorle…»); il «cocomero ferrarese» non compare.",
    "curiosita": ""
   },
   {
@@ -236,7 +236,7 @@
    "numero": 26,
    "luogo": "Museo del Risorgimento, mura",
    "piatto": "le pesche ferraresi",
-   "segnalazione": "Proposta generica ferrarese. Riscontro del 27/11/2026: Ferrara Terra e Acqua (https://www.ferraraterraeacqua.it/en/flavours/the-17-pearls-of-ferrara-and-its-province) elenca fra le «17 perle» le pesche e nettarine di Romagna IGP coltivate in vari comuni attorno a Ferrara; «pesche ferraresi» non è un nome di prodotto ufficiale (non è nell'elenco PAT), la denominazione è «pesca e nettarina di Romagna IGP».",
+   "segnalazione": "Proposta generica ferrarese. Riscontro del 27/11/2026: Ferrara Terra e Acqua (https://www.ferraraterraeacqua.it/en/flavours/the-17-pearls-of-ferrara-and-its-province) elenca fra le «17 perle» le pesche e nettarine di Romagna IGP coltivate in vari comuni attorno a Ferrara; «pesche ferraresi» non è un nome di prodotto ufficiale (non è nell'elenco PAT), la denominazione è «pesca e nettarina di Romagna IGP». Riscontro: Messisbugo 1549, indice, «Torta di nespole, persiche (pesche), o…» (lettura dell'OCR da controllare); «pesche ferraresi» non compare.",
    "curiosita": "La pesca e la nettarina di Romagna sono IGP e si coltivano anche nel Ferrarese."
   },
   {
@@ -245,7 +245,7 @@
    "numero": 27,
    "luogo": "Terre di bonifica, polo chimico",
    "piatto": "il riso del Delta del Po",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Messisbugo 1549, «A fare riso turchesco» e il riso con latte; il Delta non compare.",
    "curiosita": "È IGP: si coltiva sulle terre strappate alla palude dalla bonifica."
   },
   {
@@ -254,7 +254,7 @@
    "numero": 28,
    "luogo": "MEIS, cimitero di via delle Vigne, muretto del Castello",
    "piatto": "il caviale ferrarese",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Messisbugo 1549 e 1556, «Di cauiaro fresco» (portata) e «Frittata di cauiaro»; Artusi, «Crostini di caviale»; «ferrarese» non compare.",
    "curiosita": "Un caviale cotto in forno e conservato sott'olio, da una ricetta attribuita a Messisbugo. Negli anni Trenta lo vendeva Benvenuta Ascoli, detta Nuta, nella sua bottega ebraica di via Mazzini."
   },
   {
@@ -263,7 +263,7 @@
    "numero": 29,
    "luogo": "Vicolo del Chiozzino, Largo Vancini",
    "piatto": "il salame all'aglio ferrarese",
-   "segnalazione": "Sostituisce la carota del Delta (27/11/2026), per cui nessuna fonte parla del Delta. Prodotto tradizionale ferrarese (PAT Emilia-Romagna, n. 46); il legame con il luogo della tappa va scritto.",
+   "segnalazione": "Sostituisce la carota del Delta (27/11/2026), per cui nessuna fonte parla del Delta. Prodotto tradizionale ferrarese (PAT Emilia-Romagna, n. 46); il legame con il luogo della tappa va scritto. Riscontro: Messisbugo 1549 e 1556, «A fare salami» (salamoia, sale per 23 giorni, vino bianco); Lando 1553: Ferrara «unica maestra del far salami»; «all'aglio» non trovato in Messisbugo 1549 e 1556, Artusi, Savonarola 1554, Lando 1553.",
    "curiosita": ""
   },
   {
@@ -272,7 +272,7 @@
    "numero": 30,
    "luogo": "Tutta la mappa, Lido di Spina, stadio",
    "piatto": "l'anguilla di Comacchio",
-   "segnalazione": "",
+   "segnalazione": "Riscontro: Artusi, n. 491 «Anguilla arrosto» («preferite sempre le anguille di Comacchio che sono le migliori d'Italia») e il passo sulle «anguille delle valli di Comacchio»; Messisbugo 1549, «Pastello d'anguilla».",
    "curiosita": ""
   },
   {

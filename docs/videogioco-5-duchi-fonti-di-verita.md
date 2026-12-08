@@ -18,9 +18,9 @@ La rete del progetto raggiunge pochi siti (al 09/12/2026: Wikimedia, archive.org
 | Lingua (oggetto) | Fonte di verità | Dove sta | Stato al 09/12/2026 |
 |---|---|---|---|
 | Ferrarese (detti) | il traduttore `pietrofabbri/traduttore-ferrarese` (glossario e proverbi con fonte) e i vocabolari di Ferri, Azzi, Nannini | repository del traduttore; `fonti/dialetto/` | in uso |
-| Italiano (cibi) | i ricettari storici (Messisbugo 1549, Artusi 1891, Michele Savonarola), l'elenco PAT dell'Emilia-Romagna, i registri DOP/IGP | `fonti/italiano/` | da scaricare |
+| Italiano (cibi) | i ricettari storici (Messisbugo 1549 e 1556, Artusi 1891, Michele Savonarola, Lando 1553), l'elenco PAT dell'Emilia-Romagna, i registri DOP/IGP | `fonti/italiano/` | scaricati il 09/12/2026 (vedi `fonti/italiano/README.md`); il *Libreto* di Savonarola non è in pubblico dominio su archive.org; PAT e DOP/IGP da scaricare |
 | Latino (superstizioni) | i testi latini degli autori citati (The Latin Library, archive.org) e gli autori ferraresi in latino (Calcagnini, Giraldi, Prisciani, Savonarola) | `fonti/latino/` | da scaricare |
-| Greco (bevande) | i trattati ferraresi sulle bevande e i farmaci (Savonarola, Brasavola, la Farmacopea ferrarese) e i testi greci degli autori citati | `fonti/greco/` | da scaricare |
+| Greco (bevande) | i trattati ferraresi sulle bevande e i farmaci (Savonarola, Brasavola, la Farmacopea ferrarese) e i testi greci degli autori citati | `fonti/greco/` | trattati scaricati il 09/12/2026 (vedi `fonti/greco/README.md`); testi greci degli autori da scaricare |
 | Inglese (musiche) | Lockwood, *Music in Renaissance Ferrara* (Fulcrum, ad accesso aperto ma non raggiungibile da qui), fonti primarie musicali in pubblico dominio | `fonti/inglese/` | da cercare |
 | LIS (artigianato) | i dizionari LIS online (non raggiungibili da qui) e le fonti sui mestieri (musei, Treccani) | `fonti/lis/` | da cercare |
 | Informatica (oggetto da definire) | da definire con l'oggetto | — | proposta in `dati/informatica/oggetti_bozza.json` |
