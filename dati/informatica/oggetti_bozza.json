@@ -1,0 +1,679 @@
+{
+ "materia": "informatica",
+ "oggetto": "gli strumenti per contare, misurare, registrare e comunicare",
+ "valutazione_candidati": {
+  "data": "2026-12-09",
+  "stato": "bozza da validare con Pietro",
+  "decisione": "Decisione di Pietro del 09/12/2026: anche l'informatica ha un oggetto di interazione legato al luogo per ognuna delle 150 tappe, come le sei lingue (docs/videogioco-5-duchi-fonti-di-verita.md).",
+  "criteri": [
+   "regge 150 voci diverse, legate al luogo e alla sua epoca (Ferrara antica e moderna, penisola, Europa, mondo antico e mondo del Novecento)",
+   "si collega agli argomenti di informatica di tutti e cinque gli anni (codifica, architettura, algoritmi, formati, dati, simulazione, reti)",
+   "è documentabile su fonti vere (musei, archivi, enciclopedie, testi in pubblico dominio)",
+   "non si sovrappone agli oggetti delle lingue (cibi, detti, superstizioni, musiche, artigianato, bevande)"
+  ],
+  "candidati": [
+   {
+    "nome": "gli strumenti per contare, misurare, registrare e comunicare",
+    "giudizio": "consigliato",
+    "regge_150": "Sì. Ogni luogo e ogni epoca hanno strumenti documentati: tavolette e sigilli (Uruk, Babilonia), abaco e quipu, meridiane e orologi, monete e misure campione, registri, cataloghi e archivi, cifrari, tipografie, lunari, telegrafo, telefono, calcolatori (ENIAC, transistor di Murray Hill, satelliti di Bajkonur). A Ferrara, che compare in 48 tappe, la corte che registra tutto, lo Studio, le tipografie, la zecca, gli archivi e le istituzioni moderne danno abbastanza varietà senza ripetere.",
+    "collegamento": "È la stessa cosa che l'informatica studia, vista nella storia: anno 1 (registrare e codificare) monete, misure, tipografia, cifrari, cataloghi; anno 2 (algoritmi) abaco, tavole di calcolo, procedure; anno 3 (formati e web) caratteri, carte, stampa, notazioni; anno 4 (dati) archivi, registri, catasti, censimenti; anno 5 (simulazione e reti) strumenti di misura scientifica, posta, telegrafo, reti. Il legame con l'argomento del livello è quasi sempre diretto, non decorativo.",
+    "rischi": "Alcune voci possono toccare un oggetto già usato da una lingua (per esempio la Bibbia di Borso, che l'artigianato usa come miniatura): la regola è guardare la stessa cosa da un altro lato e segnalarlo. Per le tappe con un luogo poco documentato si preferisce uno strumento generico ma vero dell'epoca, dichiarato."
+   },
+   {
+    "nome": "i segni e i sistemi di scrittura",
+    "giudizio": "scartato",
+    "regge_150": "In parte. Nel mondo (anni 3-5) ogni luogo ha la sua scrittura, ma a Ferrara e nella penisola le scritture sono poche (latina in varie forme, ebraica, notazione musicale, cifre) e trenta voci ferraresi diverse si ottengono solo forzando.",
+    "collegamento": "Fortissimo per la codifica (anno 1) e per i formati (anno 3), debole per architettura, sistema operativo, algoritmi, basi di dati, simulazione e reti. Si sovrappone alla scrittura del rotolo della Torah e al pentagramma già usati da LIS e inglese.",
+    "rischi": "Ripetizioni e legami forzati in metà dei livelli."
+   },
+   {
+    "nome": "le macchine e i congegni",
+    "giudizio": "scartato",
+    "regge_150": "No per l'anno 1 e per l'antichità: a Ferrara le macchine documentate prima dell'Ottocento sono poche (orologi, artiglierie della fonderia, idrovore più tardi) e si rischierebbe di inventare.",
+    "collegamento": "Forte per l'hardware (anno 1, seconda metà) e per l'anno 5, debole per codifica, dati e formati.",
+    "rischi": "Viola la regola «mai inventare» nelle tappe con poche fonti; si sovrappone all'artigianato (fusione dei cannoni)."
+   }
+  ],
+  "consigliato": "gli strumenti per contare, misurare, registrare e comunicare",
+  "perche": "È l'unico dei tre che regge 150 voci vere in tutti i luoghi e in tutte le epoche e che si aggancia a ogni argomento del curricolo: l'informatica è proprio la scienza degli strumenti che trattano l'informazione, e la metafora dell'anno 1 («il duca che registra tutto») ne è un caso. Aggiunge «registrare» agli esempi di Pietro perché registri, cataloghi e archivi sono il ponte con dati e basi di dati (anno 4).",
+  "metodo_verifica": "Rete del 09/12/2026: Wikipedia non raggiungibile dalla shell (proxy), archive.org, Wikimedia Commons e Wikidata sì; ricerche web limitate a 20. «verificata» vale true solo se una fonte aperta conferma voce e legame; i link non aperti stanno in «fonti_da_controllare». Stato al 09/12/2026: 30 voci dell'anno 1, 24 verificate, 6 da verificare (1-4, 1-21, 1-22, 1-23, 1-24, 1-27); 20 ricerche web usate su 20. Le voci con segnalazione di sovrapposizione con altre lingue (1-2, 1-5, 1-13, 1-16) restano da decidere con Pietro. Il download dei file di archive.org (server *.archive.org) è bloccato dal proxy: si legge solo il catalogo."
+ },
+ "voci": [
+  {
+   "tappa": "1-1",
+   "luogo": "Po, Voghenza, Cattedrale",
+   "argomento_informatica": "Informazione, dato, messaggio: un'epigrafe è un messaggio fissato su un supporto; i nomi e i mestieri dei defunti sono dati che, letti oggi, diventano informazione sulla comunità romana del delta.",
+   "oggetto_candidato": "strumento per registrare: l'iscrizione su pietra",
+   "voce": "le epigrafi della necropoli di Voghenza",
+   "legame": "La necropoli romana di Voghenza (I-III sec. d.C.) ha 67 sepolture; le epigrafi fanno conoscere nomi e attività dei defunti, in prevalenza amministratori delle proprietà (saltus) della famiglia imperiale nel delta. I materiali sono al Museo Civico di Belriguardo a Voghiera.",
+   "curiosita": "Le epigrafi di Voghenza sono un piccolo archivio di pietra: senza di loro non sapremmo chi amministrava le terre dell'imperatore nel delta del Po.",
+   "segnalazione": "",
+   "fonti": [
+    "https://cultura.gov.it/luogo/necropoli-romana-di-voghenza"
+   ],
+   "fonti_da_controllare": [
+    "https://www.ferraraterraeacqua.it/en/voghiera/discover-the-area/art-and-culture/archaeological-sites/roman-necropolis-of-voghenza",
+    "https://edh.ub.uni-heidelberg.de/edh/inschrift/HD002791 (banca dati epigrafica di Heidelberg: pagina bloccata dal controllo anti-robot)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Voghenza necropoli romana",
+    "Museo civico Belriguardo epigrafe",
+    "Voghenza inscription"
+   ]
+  },
+  {
+   "tappa": "1-2",
+   "luogo": "Pomposa",
+   "argomento_informatica": "Analogico e digitale: la voce che canta varia in modo continuo (analogico); Guido la scrive con segni distinti su righe a distanza fissa (digitale): ogni nota è un valore scelto fra pochi possibili.",
+   "oggetto_candidato": "strumento per registrare: la notazione musicale",
+   "voce": "le note su righe di Guido",
+   "legame": "Guido d'Arezzo si formò nell'abbazia benedettina di Pomposa, dove sviluppò i principi della notazione su righe; lasciò Pomposa verso il 1025 per la resistenza dei confratelli alle sue novità.",
+   "curiosita": "Guido se ne andò da Pomposa perché i confratelli non volevano le sue innovazioni: anche le idee che cambiano il mondo all'inizio trovano resistenza.",
+   "segnalazione": "Sovrapposizione con l'inglese (EN 1-2: «il pentagramma di Guido d'Arezzo»): non è una ripetizione dentro l'informatica, ma lo stesso fatto. Alternativa verificata se Pietro vuole evitarla: il catalogo della biblioteca di Pomposa (lettera del 1093 che elenca i codici classici dell'abbazia; Wikipedia inglese «Pomposa Abbey»).",
+   "fonti": [
+    "https://www.britannica.com/biography/Guido-dArezzo-Italian-musician",
+    "https://en.wikipedia.org/wiki/Pomposa_Abbey"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Guido of Arezzo",
+    "Guidonian hand",
+    "Pomposa Abbey"
+   ]
+  },
+  {
+   "tappa": "1-3",
+   "luogo": "Piazza e Palazzo comunale",
+   "argomento_informatica": "Il bit: lo stemma della città ha due soli campi, nero e argento (bianco): due valori, come 0 e 1. Una sola domanda (nero o bianco?) basta a dire di quale metà si parla.",
+   "oggetto_candidato": "segno per comunicare: lo stemma civico",
+   "voce": "lo stemma bianco e nero di Ferrara",
+   "legame": "Lo stemma del Comune di Ferrara è troncato di nero e d'argento ('Party per fess sable and argent'); compare sul Palazzo Municipale, sulla piazza del Comune.",
+   "curiosita": "",
+   "segnalazione": "Fonte aperta: Wikimedia Commons (categoria e file dello stemma), non ancora una fonte del Comune o un trattato di araldica; da confermare. Da controllare anche che uno stemma sia visibile proprio in piazza (Commons ha una categoria 'Palazzo Municipale (Ferrara) - Coats of arms', non aperta foto per foto).",
+   "fonti": [
+    "https://commons.wikimedia.org/wiki/Category:Coats_of_arms_of_Ferrara",
+    "https://commons.wikimedia.org/wiki/File:Ferrara-Stemma.png"
+   ],
+   "fonti_da_controllare": [
+    "statuto del Comune di Ferrara, articolo sullo stemma"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Ferrara coat of arms",
+    "Stemma di Ferrara",
+    "CoA Città di Ferrara"
+   ]
+  },
+  {
+   "tappa": "1-4",
+   "luogo": "Piazza delle Erbe",
+   "argomento_informatica": "Sistemi di numerazione posizionali: i mercanti del Quattrocento passano dai numeri romani alle cifre indo-arabiche perché con la notazione posizionale si fanno i conti in colonna.",
+   "oggetto_candidato": "strumento per contare: l'abaco dei mercanti",
+   "voce": "i conti dei mercanti in piazza",
+   "legame": "Candidato non verificato: la piazza del mercato accanto alla Cattedrale (Loggia dei Merciai) era il luogo dei commerci; manca una fonte aperta che documenti a Ferrara l'uso delle cifre arabe o una scuola d'abaco.",
+   "curiosita": "",
+   "segnalazione": "Non verificata: nessuna fonte aperta nel budget di ricerca. Alternativa forte ma su un altro luogo: Giovanni Bianchini, mercante e amministratore degli Este, che usava le frazioni decimali posizionali (messo alla 1-8, Studio). Se Pietro preferisce, Bianchini va qui e la 1-8 si riapre.",
+   "fonti": [],
+   "fonti_da_controllare": [
+    "Commons: Category:Loggia dei Mercanti (Ferrara)",
+    "Treccani, voce «abaco» e scuole d'abaco a Ferrara"
+   ],
+   "verificata": false,
+   "termini_immagine": [
+    "Loggia dei Merciai Ferrara",
+    "abacus merchant Renaissance"
+   ]
+  },
+  {
+   "tappa": "1-5",
+   "luogo": "Sant'Antonio in Polesine",
+   "argomento_informatica": "Conversioni binario ↔ decimale: l'«ora nona» delle monache contava le ore dall'alba; oggi si canta alle 15. Passare da un modo di contare all'altro è una conversione fra due sistemi, come da binario a decimale.",
+   "oggetto_candidato": "strumento per misurare il tempo: le ore canoniche",
+   "voce": "le ore canoniche delle monache",
+   "legame": "Il monastero benedettino di Sant'Antonio in Polesine, fondato dalla beata Beatrice d'Este su un'isola del Po, è ancora abitato dalle monache, che cantano l'ora nona alle 15 e i vespri alle 17 in canto gregoriano.",
+   "curiosita": "Il monastero sorgeva su un'isola in mezzo al Po: il nome «Polesine» indica proprio una terra circondata dall'acqua.",
+   "segnalazione": "Vicino all'inglese (EN 1-5: «il canto gregoriano delle monache»): stessa comunità, oggetto diverso (il modo di contare le ore, non la musica). La spiegazione del nome «Polesine» nella curiosità è da confermare su un dizionario.",
+   "fonti": [
+    "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/abbeys-monasteries-sanctuaries/monastery-of-santantonio-in-polesine",
+    "https://en.wikipedia.org/wiki/Sant%27Antonio_in_Polesine"
+   ],
+   "fonti_da_controllare": [
+    "Treccani, voce «ore canoniche»"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Sant'Antonio in Polesine Ferrara",
+    "Liturgy of the Hours nuns"
+   ]
+  },
+  {
+   "tappa": "1-6",
+   "luogo": "Palazzo della signoria",
+   "argomento_informatica": "Ottale ed esadecimale: le monete della zecca hanno tagli diversi (ducato, testone, grossone, bagattino), e contare il denaro vuol dire raggruppare per tagli, come si raggruppano i bit a tre (ottale) o a quattro (esadecimale).",
+   "oggetto_candidato": "strumento per contare il valore: la moneta",
+   "voce": "il ducato d'oro di Borso",
+   "legame": "Dopo che Borso diventò duca di Ferrara (1471) la zecca di Ferrara batté un ducato d'oro a suo nome; l'Archivio di Stato di Modena conserva documenti della zecca di Ferrara dei secoli XV-XVI.",
+   "curiosita": "",
+   "segnalazione": "Il sistema lira-soldi-denari (1 lira = 20 soldi = 240 denari), che sarebbe l'aggancio più bello con le basi, non è confermato per Ferrara dalle fonti aperte: verificare prima di usarlo. Fonte numismatica aperta: catalogo di una collezione privata (coingallery.de), da affiancare a un museo.",
+   "fonti": [
+    "https://coingallery.de/KarlV/Este1_E.htm",
+    "https://asmo.cultura.gov.it/fileadmin/risorse/strumenti_di_corredo/Camera_zecca.pdf"
+   ],
+   "fonti_da_controllare": [
+    "Corpus Nummorum Italicorum, vol. X (Emilia)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Borso d'Este ducato",
+    "Ferrara mint ducat",
+    "Zecca di Ferrara"
+   ]
+  },
+  {
+   "tappa": "1-7",
+   "luogo": "Castello",
+   "argomento_informatica": "Unità di misura: prima del sistema metrico ogni città aveva le sue unità (il piede ferrarese era 0,403854 m); oggi bit e byte hanno bisogno di prefissi comuni (SI e IEC) proprio per non ripetere quella confusione.",
+   "oggetto_candidato": "strumento per misurare: le misure campione",
+   "voce": "la lapide delle misure del Castello",
+   "legame": "Nel cortile del Castello Estense si vede una lapide con le misure usate dai mercanti, fra cui il piede ferrarese (0,403854 m), in uso fino al 1877, quando il Regno d'Italia adottò il sistema metrico.",
+   "curiosita": "Il piede ferrarese misurava circa 40 cm: un piede «da gigante», perché le misure antiche non erano prese da un piede vero.",
+   "segnalazione": "La fonte non descrive la lapide nei dettagli (quali misure e quando fu posta): da controllare sul posto o su una scheda del Castello.",
+   "fonti": [
+    "https://dmi.unife.it/it/terza-missione/mathesis/liceo-matematico-1/2020/gambi-mistroni_ferrara-tra-matematica-e-storia.pdf"
+   ],
+   "fonti_da_controllare": [
+    "Commons: Category:Castello Estense (Ferrara) - Courtyard"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Castello Estense courtyard plaque measures",
+    "piede ferrarese"
+   ]
+  },
+  {
+   "tappa": "1-8",
+   "luogo": "Studio (memoria a Palazzo Paradiso)",
+   "argomento_informatica": "Aritmetica binaria e overflow: Bianchini faceva i conti nelle sue tavole con frazioni decimali e un punto separatore (per esempio 10.4 × 8); le regole dell'aritmetica in colonna sono le stesse in binario, e il numero di cifre fissato di una tavola pone già il problema dell'overflow.",
+   "oggetto_candidato": "strumento per calcolare: le tavole numeriche",
+   "voce": "le tavole di Giovanni Bianchini",
+   "legame": "Giovanni Bianchini (1410-1469 circa) fu professore di matematica e astronomia all'Università di Ferrara e amministratore dei beni degli Este; nelle sue Tabulae primi mobilis (anni 1440) usò frazioni decimali posizionali e un punto decimale, circa 150 anni prima di Clavio (1593).",
+   "curiosita": "Il punto decimale che usiamo ogni giorno compare già nelle tavole di un professore di Ferrara del Quattrocento: lo ha notato lo storico Glen Van Brummelen (Historia Mathematica, 2024).",
+   "segnalazione": "La tappa ha come luogo lo Studio: Bianchini vi insegnò (Wikipedia inglese); la sua cattedra allo Studio va confermata su una fonte d'archivio o sul Dizionario Biografico degli Italiani.",
+   "fonti": [
+    "https://www.agi.it/scienza/news/2024-02-22/punto-decimale-inventato-matematico-italiano-25392443/",
+    "https://en.wikipedia.org/wiki/Giovanni_Bianchini"
+   ],
+   "fonti_da_controllare": [
+    "https://www.scientificamerican.com/article/the-decimal-point-is-150-years-older-than-historians-thought/",
+    "Treccani, Dizionario Biografico degli Italiani, voce «Bianchini, Giovanni»"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Giovanni Bianchini tabulae",
+    "Bianchini Tabulae astronomicae manuscript"
+   ]
+  },
+  {
+   "tappa": "1-9",
+   "luogo": "Corte e Studio",
+   "argomento_informatica": "Codifica del testo: ASCII: il tipografo ha una cassa con un numero finito di caratteri, ognuno al suo posto; ASCII fa lo stesso con 128 caratteri, ognuno con il suo numero.",
+   "oggetto_candidato": "strumento per scrivere e comunicare: la stampa a caratteri mobili",
+   "voce": "la prima tipografia di Ferrara",
+   "legame": "A Ferrara una tipografia è in attività dal 1471, l'anno in cui Borso diventa duca.",
+   "curiosita": "",
+   "segnalazione": "Il nome del primo tipografo (André Belfort, francese) è da confermare su una fonte aperta; la fonte usata dà solo l'anno.",
+   "fonti": [
+    "https://www.wikiwand.com/en/articles/Timeline_of_Ferrara"
+   ],
+   "fonti_da_controllare": [
+    "ISTC (Incunabula Short Title Catalogue), tipografi di Ferrara 1471"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "incunabulum Ferrara 1471",
+    "Belfort Ferrara printer",
+    "movable type case"
+   ]
+  },
+  {
+   "tappa": "1-10",
+   "luogo": "Palazzo di corte",
+   "argomento_informatica": "Prova di corte: codifiche e cifrario di Cesare: i cifrari estensi sostituiscono le lettere con simboli, aggiungono «nulle» per depistare e hanno un repertorio di parole frequenti: il cifrario di Cesare è il caso più semplice della stessa idea.",
+   "oggetto_candidato": "strumento per comunicare in segreto: il cifrario",
+   "voce": "i cifrari della corte estense",
+   "legame": "Le cancellerie estensi, fra XV e XVIII secolo, cifravano le lettere riservate di ambasciatori e diplomatici; l'Archivio di Stato di Modena ne conserva circa 750, in 8 buste. Ogni cifrario era di solito per un solo corrispondente.",
+   "curiosita": "Una lettera cifrata di Lucrezia Borgia ad Alfonso I d'Este dell'8 ottobre 1510 è rimasta illeggibile fino al 2013, perché il cifrario era perduto.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.asmo.beniculturali.it/fileadmin/risorse/didattica/Quante_storie_nella_storia/2020_cifrari/laboratorio_finale.pdf"
+   ],
+   "fonti_da_controllare": [
+    "https://www.filodiritto.com/la-parola-incognita-cifre-e-cifrari-alla-corte-estense"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "cifrario estense",
+    "Archivio di Stato di Modena cifrari",
+    "Este cipher"
+   ]
+  },
+  {
+   "tappa": "1-11",
+   "luogo": "Ex ghetto, MEIS",
+   "argomento_informatica": "Unicode e UTF-8: la Bibbia di Ferrara è in giudeo-spagnolo (ladino) scritto in alfabeto latino con segni diacritici, mentre le Bibbie di Costantinopoli usavano l'alfabeto ebraico: la stessa lingua in due scritture, il problema che Unicode risolve dando un numero a ogni carattere di ogni scrittura.",
+   "oggetto_candidato": "strumento per scrivere e comunicare: il libro stampato in più scritture",
+   "voce": "la Bibbia di Ferrara del 1553",
+   "legame": "Stampata a Ferrara nel 1553: tipografo Yom-Tob Athias, traduttore Abraham Usque, finanziata in gran parte da Doña Gracia Mendes Nasi. Ne uscirono insieme due edizioni: una dedicata al duca di Ferrara, una per il pubblico ebraico dedicata a Gracia Nasi.",
+   "curiosita": "Lo stesso libro fu stampato con due dediche diverse, una al duca e una a Doña Gracia: due «versioni» dello stesso testo per due lettori diversi.",
+   "segnalazione": "",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Ferrara_Bible"
+   ],
+   "fonti_da_controllare": [
+    "https://blog.nli.org.il/en/bible_conversos/",
+    "https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/hispanica/religion.html"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Ferrara Bible 1553",
+    "Biblia de Ferrara"
+   ]
+  },
+  {
+   "tappa": "1-12",
+   "luogo": "Schifanoia",
+   "argomento_informatica": "Colori: RGB e notazione esadecimale: il calendario di Borso si legge per colori (dei, zodiaco, corte); per conservarlo e studiarlo oggi lo si fotografa e ogni colore diventa una terna RGB. Si possono anche confrontare i colori dei sette mesi leggibili.",
+   "oggetto_candidato": "strumento per misurare il tempo: il calendario",
+   "voce": "il calendario dipinto del Salone dei Mesi",
+   "legame": "Borso d'Este fece decorare il Salone dei Mesi di Palazzo Schifanoia nel 1469-1470; il programma è attribuito a Pellegrino Prisciani. Ogni mese ha tre fasce: gli dei dell'Olimpo sui carri, i segni zodiacali con i decani, la vita di corte di Borso. Sono leggibili sette mesi su dodici.",
+   "curiosita": "Dei dodici mesi dipinti se ne leggono oggi solo sette: un calendario con cinque mesi «persi».",
+   "segnalazione": "Il curricolo usa il Salone dei Mesi anche come tabella 12×3 nel livello 1-27 (foglio elettronico): qui l'oggetto è il calendario, là l'esempio di tabella; non è una ripetizione di voce, ma conviene che Pietro decida dove metterlo per primo.",
+   "fonti": [
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26619"
+   ],
+   "fonti_da_controllare": [
+    "https://artsandculture.google.com/exhibit/il-salone-dei-mesi-di-palazzo-schifanoia/3gLCfZgiGsJhIA"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Salone dei Mesi Schifanoia",
+    "Hall of the Months Ferrara"
+   ]
+  },
+  {
+   "tappa": "1-13",
+   "luogo": "Pinacoteca, Certosa",
+   "argomento_informatica": "Immagini raster: pixel e risoluzione: una miniatura è fatta di piccolissimi tocchi di colore su una pagina di circa 26,5 × 37,5 cm; fotografarla vuol dire scegliere quanti pixel dedicare a ogni centimetro, cioè la risoluzione.",
+   "oggetto_candidato": "strumento per registrare: il libro miniato",
+   "voce": "le miniature della Bibbia di Borso",
+   "legame": "La Bibbia di Borso d'Este è un manoscritto miniato su pergamena (1455-1461) di Taddeo Crivelli, Franco dei Russi e altri; oggi è alla Biblioteca Estense Universitaria di Modena (V.G.12, Lat. 422-423).",
+   "curiosita": "",
+   "segnalazione": "Il libro oggi è a Modena, non nella Pinacoteca o alla Certosa (luogo della tappa): il legame è con Borso e con la bottega ferrarese, come vuole il curricolo (1-13: «le miniature della Bibbia di Borso»). Vicino al LIS (SI 1-9: «la miniatura della Bibbia di Borso»): stesso oggetto, guardato da un altro lato. Fonte: dati strutturati di Wikimedia Commons (Wikidata), da confermare sulla scheda della Biblioteca Estense.",
+   "fonti": [
+    "https://commons.wikimedia.org/wiki/Category:Borso_d'Este_Bible"
+   ],
+   "fonti_da_controllare": [
+    "scheda della Biblioteca Estense Universitaria, Lat. 422-423"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Bible of Borso d'Este",
+    "Bibbia di Borso miniatura"
+   ]
+  },
+  {
+   "tappa": "1-14",
+   "luogo": "Addizione Erculea",
+   "argomento_informatica": "Hardware e software: il piano di Biagio Rossetti (le regole, le strade, gli spazi) è il «software»; strade, mura e palazzi costruiti sono l'«hardware». Lo stesso piano lasciava posto per edifici aggiunti dopo, come un programma che gira su macchine diverse.",
+   "oggetto_candidato": "strumento per progettare e misurare: la pianta della città",
+   "voce": "il piano dell'Addizione di Rossetti",
+   "legame": "Biagio Rossetti disegnò il piano dell'Addizione seguendo le idee e le richieste di Ercole I; i lavori cominciarono nel 1492. La rete delle strade lasciava spazio a edifici minori accanto ai palazzi nobili; il Palazzo dei Diamanti è il centro ideale dell'Addizione.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://rivista.fondazioneestense.it/en/2000/12/item/271-laddizione-erculea.html"
+   ],
+   "fonti_da_controllare": [
+    "https://en.wikipedia.org/wiki/Addizione_Erculea",
+    "https://www.museoferrara.it/en/view/s/95542deed59743e8a1cc4bd8f7312075"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Addizione Erculea map",
+    "Ferrara Erculean Addition plan"
+   ]
+  },
+  {
+   "tappa": "1-15",
+   "luogo": "Palazzo Paradiso",
+   "argomento_informatica": "La macchina di von Neumann: CPU, memoria, bus: una biblioteca è una memoria con indirizzi (collocazioni); il lettore che chiede un libro, lo legge e lo rimette al suo posto fa ciò che fa la CPU con la memoria, passando per un canale (il banco del prestito) come per il bus.",
+   "oggetto_candidato": "strumento per registrare e conservare: la biblioteca",
+   "voce": "la Biblioteca Ariostea",
+   "legame": "Palazzo Paradiso, costruito dal 1391, ospitò dal 1567 gli insegnamenti dell'università; la biblioteca nacque nel 1747 annessa all'Università e fu inaugurata ufficialmente nel 1753. Conserva 1540 incunaboli e circa diecimila cinquecentine.",
+   "curiosita": "Nel 1801, per ordine di Napoleone, le ceneri e il monumento di Ariosto furono portati qui dalla chiesa di San Benedetto.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.comune.ferrara.it/file/7034/8985b6de/Flyer+Biblioteca+Ariostea+ITALIANO+2023.pdf",
+    "https://www.wikiwand.com/en/articles/Timeline_of_Ferrara"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Biblioteca Ariostea Ferrara",
+    "Palazzo Paradiso Ferrara"
+   ]
+  },
+  {
+   "tappa": "1-16",
+   "luogo": "Castello, Corpus Domini",
+   "argomento_informatica": "Il ciclo fetch-decode-execute: il trattato di Caterina Vigri è un elenco di istruzioni per la vita del monastero, da leggere, capire ed eseguire una dopo l'altra, ogni giorno: prendere l'istruzione, interpretarla, eseguirla.",
+   "oggetto_candidato": "strumento per registrare istruzioni: il trattato in elenco",
+   "voce": "Le sette armi spirituali",
+   "legame": "Caterina Vigri visse al Corpus Domini di Ferrara dal 1431 al 1456; scrisse il trattato una prima volta nel 1438 e lo riscrisse e ampliò fra il 1450 e il 1456. Il testo è autografo ed è nato in monastero per guidare le consorelle.",
+   "curiosita": "Il libro è scritto tutto di pugno da Caterina: è raro avere l'autografo di un'autrice del Quattrocento.",
+   "segnalazione": "Vicino al LIS (SI 1-16: «il breviario miniato di Caterina Vigri»): stessa persona, oggetto diverso. Dove sia oggi l'autografo (Bologna, Corpus Domini?) non è detto dalle fonti aperte.",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Catherine_of_Bologna",
+    "https://www.avvenire.it/agora/cultura/le-sette-armi-di-caterina-da-bologna-lumilta-vince-il-male_100027"
+   ],
+   "fonti_da_controllare": [
+    "https://www.rsi.ch/cultura/filosofia-e-religione/Sette-armi-contro-il-male-e-un-corpo-che-non-muore--3882605.html"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Caterina Vigri Sette armi spirituali",
+    "Catherine of Bologna manuscript"
+   ]
+  },
+  {
+   "tappa": "1-17",
+   "luogo": "Casa di Ariosto",
+   "argomento_informatica": "Memorie: RAM, dischi, SSD, gerarchia di memoria: il poeta lavorava su fogli che correggeva di continuo (memoria di lavoro), mentre la stampa fissava il testo (memoria permanente); i fogli autografi sono ciò che resta della memoria di lavoro.",
+   "oggetto_candidato": "strumento per registrare: il manoscritto d'autore",
+   "voce": "i frammenti autografi del Furioso",
+   "legame": "La Biblioteca Ariostea conserva i frammenti autografi dell'Orlando furioso, donati dall'abate Giuseppe Carli.",
+   "curiosita": "",
+   "segnalazione": "Il luogo della tappa è la casa di Ariosto, ma i frammenti sono all'Ariostea: il legame con la casa (dove Ariosto avrebbe lavorato all'edizione del 1532) non è verificato da una fonte aperta.",
+   "fonti": [
+    "https://www.comune.ferrara.it/file/7034/8985b6de/Flyer+Biblioteca+Ariostea+ITALIANO+2023.pdf"
+   ],
+   "fonti_da_controllare": [
+    "scheda della Casa di Ariosto (Comune di Ferrara) sugli anni 1528-1533"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Orlando furioso autograph Ariostea",
+    "Ariosto manuscript fragments"
+   ]
+  },
+  {
+   "tappa": "1-18",
+   "luogo": "Castello",
+   "argomento_informatica": "Periferiche e bus: il Castello comunica con la città solo attraverso i ponti levatoi sui rivellini, come il processore comunica con il mondo solo attraverso le periferiche e i bus: ingresso, uscita, e la possibilità di chiudere il passaggio.",
+   "oggetto_candidato": "strumento per comunicare fra dentro e fuori: il passaggio controllato",
+   "voce": "i ponti levatoi del Castello",
+   "legame": "Il Castello Estense (1385, progetto di Bartolino da Novara) è circondato da un ampio fossato e difeso da avancorpi e rivellini collegati alla riva opposta da un sistema di ponti levatoi.",
+   "curiosita": "Il Castello fu costruito nel 1385 non per difendere la città dai nemici, ma per difendere i signori dalla città: uno «strumento di controllo politico e militare».",
+   "segnalazione": "",
+   "fonti": [
+    "https://cultura.gov.it/luogo/castello-estense",
+    "https://castelloestense.it/en/the-castle/discovering-the-castle/ground-floor/the-castle-of-saint-michael"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Castello Estense drawbridge",
+    "Castello Estense moat"
+   ]
+  },
+  {
+   "tappa": "1-19",
+   "luogo": "Palazzo Paradiso",
+   "argomento_informatica": "Porte logiche e algebra di Boole: i manoscritti dell'Ariostea sono divisi in Classe I (ferraresi) e Classe II (non ferraresi): una condizione vera o falsa. Cercare «ferrarese E autografo» o «NON ferrarese» è algebra di Boole applicata a un catalogo.",
+   "oggetto_candidato": "strumento per registrare e cercare: il catalogo",
+   "voce": "le due classi dei manoscritti",
+   "legame": "Il Fondo Manoscritti della Biblioteca Ariostea, in Palazzo Paradiso, si divide in Classe I (ferraresi) e Classe II (non ferraresi); ne esiste un catalogo dattiloscritto con l'elenco sommario di 485 codici.",
+   "curiosita": "",
+   "segnalazione": "Stesso luogo e stessa istituzione delle tappe 1-15 e 1-17 (Palazzo Paradiso): voci diverse, ma Pietro può preferire spostarne una.",
+   "fonti": [
+    "https://www.comune.ferrara.it/file/7034/8985b6de/Flyer+Biblioteca+Ariostea+ITALIANO+2023.pdf"
+   ],
+   "fonti_da_controllare": [
+    "https://projetos.dhlab.fcsh.unl.pt/s/wsdroadmap/item/53313"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Biblioteca Ariostea manoscritti",
+    "Ariostea manuscript catalogue"
+   ]
+  },
+  {
+   "tappa": "1-20",
+   "luogo": "Castello",
+   "argomento_informatica": "Prova di corte: assemblare un calcolatore: Bartolino da Novara non partì da zero: riusò la torre di guardia già esistente (Torre dei Leoni) e vi aggiunse altre tre torri, il fossato e i rivellini. Assemblare un calcolatore è lo stesso: scegliere componenti, riusare quelli buoni, valutare prestazioni e costi.",
+   "oggetto_candidato": "strumento per osservare e segnalare: la torre di guardia",
+   "voce": "la torre di guardia dei Leoni",
+   "legame": "La Torre dei Leoni era la torre di guardia già esistente presso la Porta dei Leoni; Bartolino da Novara la fece diventare un angolo della fortezza a quattro torri, e il grande fossato inglobò quello più antico che la circondava.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://castelloestense.it/en/the-castle/discovering-the-castle/ground-floor/the-castle-of-saint-michael",
+    "https://cultura.gov.it/luogo/castello-estense"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Torre dei Leoni Ferrara",
+    "Castello Estense Lion's tower"
+   ]
+  },
+  {
+   "tappa": "1-21",
+   "luogo": "Castello, Sant'Anna",
+   "argomento_informatica": "Il sistema operativo: un ospedale assegna letti, medici e turni ai malati che arrivano, come il sistema operativo assegna memoria, processore e periferiche ai programmi; il registro dei ricoveri è la sua tabella delle risorse.",
+   "oggetto_candidato": "strumento per registrare e gestire: il registro dell'ospedale",
+   "voce": "i registri dell'ospedale di Sant'Anna",
+   "legame": "Candidato non verificato: l'ospedale di Sant'Anna (dove fu rinchiuso Torquato Tasso) è documentato, ma nessuna fonte aperta consultata parla dei suoi registri.",
+   "curiosita": "",
+   "segnalazione": "Non verificata: budget di ricerca esaurito. Da cercare l'archivio storico dell'ospedale (Archivio di Stato di Ferrara o Azienda ospedaliera).",
+   "fonti": [],
+   "fonti_da_controllare": [
+    "Archivio di Stato di Ferrara, fondo dell'Arcispedale Sant'Anna"
+   ],
+   "verificata": false,
+   "termini_immagine": [
+    "Ospedale Sant'Anna Ferrara",
+    "Tasso prison Sant'Anna"
+   ]
+  },
+  {
+   "tappa": "1-22",
+   "luogo": "Palazzo Municipale, mura",
+   "argomento_informatica": "Processi e scheduling: l'orologio pubblico scandisce le ore della città (mercato, consiglio, udienze del duca), come lo scheduler assegna a ogni processo il suo turno di tempo.",
+   "oggetto_candidato": "strumento per misurare il tempo: l'orologio pubblico",
+   "voce": "l'orologio pubblico della piazza",
+   "legame": "Candidato non verificato: non è stata trovata una fonte aperta su un orologio pubblico del Palazzo Municipale o della piazza.",
+   "curiosita": "",
+   "segnalazione": "Non verificata: da cercare se esiste un orologio pubblico sul Palazzo Municipale o sulla torre della piazza. Alternativa dal curricolo: le udienze del duca (manca uno strumento documentato, per esempio un registro delle udienze).",
+   "fonti": [],
+   "fonti_da_controllare": [
+    "Commons: Category:Palazzo Municipale (Ferrara)"
+   ],
+   "verificata": false,
+   "termini_immagine": [
+    "Palazzo Municipale Ferrara clock",
+    "Ferrara public clock"
+   ]
+  },
+  {
+   "tappa": "1-23",
+   "luogo": "Vicolo del Chiozzino",
+   "argomento_informatica": "Gestione della memoria: ogni anno il lunario si ristampa e la copia dell'anno prima non serve più: lo spazio si libera e si riusa, come la memoria che il sistema operativo libera quando un programma finisce.",
+   "oggetto_candidato": "strumento per misurare il tempo: il lunario",
+   "voce": "il lunario del Chiozzino",
+   "legame": "Candidato non verificato: Bartolomeo Chiozzi (1671-1741), ingegnere idraulico che a Ferrara ebbe fama di mago, dà il nome al vicolo; l'esistenza di un lunario ferrarese che porta il suo nome non è stata confermata da una fonte aperta.",
+   "curiosita": "",
+   "segnalazione": "Non verificata: due ricerche senza esito (le fonti trovate parlano di lunari emiliani ma non del Chiozzino). Da controllare nei cataloghi dell'Ariostea (SBN) prima di usarla.",
+   "fonti": [],
+   "fonti_da_controllare": [
+    "Catalogo SBN, ricerca «Chiozzino» lunario",
+    "Treccani, voce «Chiozzi, Bartolomeo»"
+   ],
+   "verificata": false,
+   "termini_immagine": [
+    "Chiozzino lunario Ferrara",
+    "almanacco Ferrara"
+   ]
+  },
+  {
+   "tappa": "1-24",
+   "luogo": "Territorio del Po, Certosa",
+   "argomento_informatica": "File system: un archivio ordina le carte in fondi, serie e fascicoli: la collocazione di un documento è un percorso, come cartella/sottocartella/file; e un archivio è anche il «backup» della memoria di una città.",
+   "oggetto_candidato": "strumento per conservare e ordinare: l'archivio",
+   "voce": "l'Archivio di Stato di Ferrara",
+   "legame": "L'Archivio di Stato di Ferrara è stato istituito nel 1955. Il legame con il luogo della tappa (territorio del Po, Certosa) non è dimostrato da una fonte.",
+   "curiosita": "",
+   "segnalazione": "Voce vera ma legame con il luogo non verificato: cercare un fondo dell'Archivio sul territorio del Po (bonifiche, argini) o un registro della Certosa, per rendere il legame specifico.",
+   "fonti": [
+    "https://www.wikiwand.com/en/articles/Timeline_of_Ferrara"
+   ],
+   "fonti_da_controllare": [
+    "Guida generale degli Archivi di Stato italiani, voce Ferrara"
+   ],
+   "verificata": false,
+   "termini_immagine": [
+    "Archivio di Stato di Ferrara",
+    "archive folders"
+   ]
+  },
+  {
+   "tappa": "1-25",
+   "luogo": "Teatro Comunale",
+   "argomento_informatica": "Il documento elettronico: struttura e stili: un libretto ha una struttura fissa (titolo, personaggi, atti, scene, recitativi e arie), indipendente dal carattere con cui è stampato: la stessa separazione fra struttura e stile del documento elettronico.",
+   "oggetto_candidato": "strumento per registrare: il libretto d'opera",
+   "voce": "il libretto del Ciro in Babilonia",
+   "legame": "Il «Ciro in Babilonia» di Rossini, dramma con cori in due atti su libretto di Francesco Aventi, debuttò al Teatro Comunale di Ferrara nella Quaresima del 1812 (probabilmente il 14 marzo).",
+   "curiosita": "La partitura autografa di Rossini è andata perduta: dell'opera restano altre copie, ma non il manoscritto originale.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.rossinioperafestival.it/en/stories/ciro-in-babilonia/",
+    "https://en.wikipedia.org/wiki/Ciro_in_Babilonia"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Ciro in Babilonia libretto 1812",
+    "Teatro Comunale Ferrara"
+   ]
+  },
+  {
+   "tappa": "1-26",
+   "luogo": "Museo del Risorgimento, mura",
+   "argomento_informatica": "Foglio elettronico: celle, formule, riferimenti: l'elenco degli oggetti raccolti per una mostra è una tabella (oggetto, anno, donatore, sala); con un foglio elettronico si contano, si ordinano e si sommano per riga e per colonna.",
+   "oggetto_candidato": "strumento per registrare: l'inventario di una raccolta",
+   "voce": "gli oggetti per la mostra del 1884",
+   "legame": "Il nucleo del Museo del Risorgimento e della Resistenza di Ferrara sono i materiali raccolti per l'Esposizione di Torino del 1884 e per la Mostra di Bologna del 1888; il museo fu inaugurato nel 1903 a Palazzo dei Diamanti, rinnovato nel 1958, con la sezione sulla Resistenza dal 1959.",
+   "curiosita": "Il museo nasce da una mostra: gli oggetti raccolti per farsi conoscere a Torino nel 1884 sono rimasti e sono diventati una collezione.",
+   "segnalazione": "Il catalogo a stampa «Ferrara alla mostra del risorgimento italiano» (1884) è su archive.org (identificativo ferraraallamost00cavagoog) ma non è stato aperto: il download dei file di archive.org è bloccato dalla rete del progetto.",
+   "fonti": [
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26609",
+    "https://cultura.gov.it/luogo/museo-del-risorgimento-e-della-resistenza"
+   ],
+   "fonti_da_controllare": [
+    "https://archive.org/details/ferraraallamost00cavagoog"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Museo del Risorgimento Ferrara",
+    "Esposizione Torino 1884 Ferrara"
+   ]
+  },
+  {
+   "tappa": "1-27",
+   "luogo": "Terre di bonifica, polo chimico",
+   "argomento_informatica": "Foglio elettronico: funzioni, grafici, statistica descrittiva: gli abitanti di Ferrara nei censimenti (89.310 nel 1897, 95.212 nel 1911, 152.654 nel 1961) si mettono in tabella, si fa il grafico e si calcola la crescita.",
+   "oggetto_candidato": "strumento per contare: il censimento",
+   "voce": "i censimenti della popolazione ferrarese",
+   "legame": "Le cifre della popolazione sono documentate; il legame con le terre di bonifica e il polo chimico (crescita della città nel Novecento) è un'interpretazione non verificata.",
+   "curiosita": "",
+   "segnalazione": "Voce vera, legame con il luogo generico. La cifra del 1861 (64.204) nella fonte è segnata «citation needed» e non va usata. Le cifre vanno confermate su ISTAT (serie storiche dei censimenti).",
+   "fonti": [
+    "https://www.wikiwand.com/en/articles/Timeline_of_Ferrara"
+   ],
+   "fonti_da_controllare": [
+    "ISTAT, popolazione residente ai censimenti, comune di Ferrara"
+   ],
+   "verificata": false,
+   "termini_immagine": [
+    "censimento popolazione Italia 1911",
+    "Ferrara population census"
+   ]
+  },
+  {
+   "tappa": "1-28",
+   "luogo": "MEIS, cimitero di via delle Vigne, muretto del Castello",
+   "argomento_informatica": "Internet: struttura e servizi: nel 2020 il MEIS ha messo in rete la mostra «Ferrara ebraica» su un suo sito, con un video, interviste a ebrei ferraresi e musiche registrate: un servizio web che porta il museo a chi non può entrarci.",
+   "oggetto_candidato": "strumento per comunicare: la mostra in rete",
+   "voce": "la mostra online Ferrara ebraica",
+   "legame": "Il MEIS (Museo Nazionale dell'Ebraismo Italiano e della Shoah, via Piangipane, Ferrara) ha pubblicato la mostra «Ferrara ebraica» sul sito ferraraebraica.meis.museum, durante l'emergenza sanitaria (articolo del 31 marzo 2020); la mostra fisica comprende oggetti cerimoniali e la ricostruzione di una sinagoga.",
+   "curiosita": "Quando i musei erano chiusi, la mostra è uscita dal museo passando per Internet, con le voci registrate degli ebrei ferraresi.",
+   "segnalazione": "Il legame è con il MEIS; il cimitero di via delle Vigne e il muretto del Castello (gli altri luoghi della tappa) non sono citati dalla fonte.",
+   "fonti": [
+    "https://www.finestresullarte.info/en/museums/meis-tells-the-story-of-jewish-ferrara-on-the-web"
+   ],
+   "fonti_da_controllare": [
+    "https://meis.museum/ferrara_ebraica_e_online-2/",
+    "https://culturaestero.regione.emilia-romagna.it/en/news/2020/laculturanonsiferma-the-exhibition-jewish-ferrara-is-online"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "MEIS Ferrara",
+    "Ferrara ebraica mostra"
+   ]
+  },
+  {
+   "tappa": "1-29",
+   "luogo": "Vicolo del Chiozzino, Largo Vancini",
+   "argomento_informatica": "Cercare e valutare le fonti: il film di Vancini è tratto da un racconto di Bassani e ricostruisce un fatto vero: è una fonte sul fatto o un racconto del fatto? La stessa domanda va fatta a una pagina web o a una risposta di un'IA.",
+   "oggetto_candidato": "strumento per raccontare e documentare: il film",
+   "voce": "il film La lunga notte del '43",
+   "legame": "Florestano Vancini, a cui è intitolato il largo, diresse nel 1960 «La lunga notte del '43», dal racconto «Una notte del '43» di Giorgio Bassani, sui fatti di Ferrara del novembre 1943; il film vinse il premio per l'opera prima alla Mostra di Venezia del 1960 ed è stato restaurato dalla Cineteca di Bologna.",
+   "curiosita": "Era il primo lungometraggio di Vancini e vinse subito un premio a Venezia.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.labiennale.org/it/cinema/2026/venezia-classici/la-lunga-notte-del-43"
+   ],
+   "fonti_da_controllare": [
+    "https://en.wikipedia.org/wiki/Long_Night_in_1943"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "La lunga notte del '43 Vancini",
+    "Long Night in 1943 film"
+   ]
+  },
+  {
+   "tappa": "1-30",
+   "luogo": "Tutta la mappa, Lido di Spina, stadio",
+   "argomento_informatica": "Prova finale: l'inventario: gli abitanti di Spina incidevano il proprio nome sui vasi (Herine, Perkna, Venu Platunalu, Tata Kephlei): ogni oggetto ha la sua etichetta, la prima idea di un inventario.",
+   "oggetto_candidato": "strumento per registrare: il contrassegno di proprietà",
+   "voce": "i nomi graffiti sui vasi di Spina",
+   "legame": "Nelle tombe di Valle Trebba a Spina (IV sec. a.C. - circa 300 a.C.) e in un contesto domestico sono stati trovati vasi con nomi incisi in etrusco; un sigma a quattro tratti mostra che chi scriveva conosceva anche il greco.",
+   "curiosita": "Su un piattello c'è scritto «mi», «io»: è l'oggetto che parla e dice di chi è.",
+   "segnalazione": "La fonte (museo virtuale ZICH dell'Università di Bologna) non dice dove sono conservati i pezzi; molto probabilmente al Museo Archeologico Nazionale di Ferrara, che la fonte ringrazia: da confermare. Il luogo della tappa è il Lido di Spina, l'antica Spina è nelle valli vicine.",
+   "fonti": [
+    "https://site.unibo.it/zich/it/zich-museovirtuale/scrittura-societa-etruria-padana/spina_libretto.pdf/@@download/file/Spina_Libretto.pdf"
+   ],
+   "fonti_da_controllare": [
+    "https://www.research.unipd.it/retrieve/e14fb26f-d9cf-3de1-e053-1705fe0ac030/Spina_iscrizioni_etrusche_def.pdf"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Spina Etruscan inscription",
+    "Museo archeologico nazionale Ferrara Spina"
+   ]
+  }
+ ]
+}
