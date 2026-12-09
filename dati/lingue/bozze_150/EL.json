@@ -229,22 +229,31 @@
   },
   {
    "tappa": "1-11",
-   "voce": "il succo d'uva del kiddush",
-   "legame": "Nel kiddush, la benedizione del sabato, si può usare anche succo d'uva; il MEIS racconta la storia degli ebrei in Italia, e Ferrara ebbe una grande comunità.",
-   "curiosita": "«Glucosio» viene da gleûkos, il mosto dolce.",
-   "segnalazione": "Nessuna fonte su una bevanda specifica degli ebrei ferraresi: legame con il tema del museo, non con una fonte locale. Verifica 27/11: né il podcast della Comunità ebraica né altre fonti aperte documentano una bevanda ebraica ferrarese specifica; manca una fonte (cucina ebraica ferrarese). Verifica 09/12/2026: nessun riscontro nei testi di fonti/greco/ (Brasavola, Savonarola, Campana 1808 e 1825) e di fonti/italiano/ (Messisbugo, Savonarola 1554, Lando). Altra verifica 09/12/2026: nei testi di fonti/ la sola traccia ebraica è «Azimi d'Hebrei» (pane azzimo) fra i dolci di Messisbugo 1556, un cibo e non una bevanda; Cittadella 1868 (fonti/inglese/) documenta la comunità e la stampa ebraica di Ferrara (Bibbia di Ferrara 1553, usata per SI 1-11) ma nessuna bevanda. Manca una fonte sulle bevande ebraiche di Ferrara (per esempio il vino per il kiddush a Ferrara). Verifica finale 09/12/2026: cercato anche sul web (PDF del MEIS/SAB-ER sugli ebrei di Ferrara, Statuti 1567, Cittadella) senza trovare alcuna bevanda legata al luogo; voce lasciata aperta, impossibile con le fonti accessibili.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "MEIS, sito ufficiale",
-    "Enciclopedia Treccani, voce «kiddush»"
+   "voce": "il vino del kiddush",
+   "legame": "Il kiddush è la benedizione che il capofamiglia dice sul vino all'inizio del sabato; Leon Modena, nella «Historia de' riti hebraici» (Venezia, 1638 e 1673), la descrive per gli ebrei italiani e ricorda il vino anche a Pasqua, con la lettura dell'Haggadà. A Ferrara gli ebrei abitavano via dei Sabbioni già dalla metà del Quattrocento, e la tappa è l'ex ghetto con il MEIS.",
+   "curiosita": "Nella traduzione greca della Bibbia, la Settanta, il Salmo 115 dice «ποτήριον σωτηρίου», «la coppa della salvezza»: Modena riporta il versetto in latino («Calicem…») fra quelli che si dicevano con la coppa di vino in mano.",
+   "segnalazione": "Nessuna fonte aperta documenta una bevanda o un uso del vino specifici degli ebrei di Ferrara: il legame è con la comunità ferrarese (Cittadella 1868; Statuti 1567, rubriche sugli ebrei) e con il rito degli ebrei italiani descritto da Modena. Le «quattro coppe» di Pesach non sono in Modena (scrive «tazze di vino» senza numero), per questo non sono nel nome. Andrea Pesaro, «Memorie storiche sulla comunità israelitica ferrarese» (1878): non trovato su archive.org, non letto. Il nome «il succo d'uva del kiddush» è stato corretto perché Modena parla di vino.",
+   "fonti": [
+    "https://archive.org/stream/bub_gb_KEvCrapXovcC/bub_gb_KEvCrapXovcC_djvu.txt",
+    "https://archive.org/stream/bub_gb_-s65HFuTBNYC/bub_gb_-s65HFuTBNYC_djvu.txt",
+    "https://archive.org/stream/oldtestamentingr02swetuoft/oldtestamentingr02swetuoft_djvu.txt",
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
+    "https://archive.org/stream/notizieamminist01cittgoog/notizieamminist01cittgoog_djvu.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [
+    "Andrea Pesaro, Memorie storiche sulla comunità israelitica ferrarese (1878; Appendice 1880): non trovato su archive.org",
+    "MEIS, sito ufficiale",
+    "Haggadà e le coppe di vino di Pesach in una fonte sul rito"
+   ],
+   "verificata": true,
    "termini_immagine": [
     "Kiddush cup",
     "MEIS Ferrara"
    ],
-   "parola_greca": "γλεῦκος (gleûkos)",
-   "legame_greco": "diretto: «mosto», dolce succo d'uva"
+   "parola_greca": "ποτήριον (potḗrion)",
+   "legame_greco": "diretto: «coppa», la parola della Settanta nel Salmo 115,4 «ποτήριον σωτηρίου», la coppa della salvezza",
+   "passo": "Swete, The Old Testament in Greek, vol. II (1896), Salmi 115 (ΡΙΕ΄), v. 4 (ebraico 116,13): «ποτήριον σωτηρίου» (nell'OCR: «“ποτήριον σωτηρίου. λήμψομαι,») e, subito dopo, «ὄνομα Κυρίου ἐπικαλέσομαι». Modena, Historia de' riti hebraici (1673), parte terza, capitolo del sabato: «Siedono à menfa» e il padrone di casa «piglia vna tazza di vino in mano» e «benedice il vino»; capitolo «Della Fefta della Pafqua»: «con ta*ze divino» (OCR; tazze di vino per l'Haggadà). Fra i versi detti con la coppa in mano Modena cita quello che comincia «Calicem» (Vulgata; OCR rumoroso). Cittadella 1868: gli ebrei «abitarono quasi sempre in via de' Sabbioni». Statuti di Ferrara 1567, rubrica «Defigno portando per» (OCR di «De signo portando per hebraeos et hebraeas»: segno distintivo per gli ebrei di Ferrara).",
+   "sostituita": "il succo d'uva del kiddush: nessuna fonte parla di succo d'uva, Modena descrive il vino (e il greco γλεῦκος, «mosto», non è il kiddush); rifatta con il vino del kiddush e il greco ποτήριον dalla Settanta"
   },
   {
    "tappa": "1-12",
@@ -532,12 +541,14 @@
   {
    "tappa": "1-25",
    "voce": "il caffè della Ferrara napoleonica",
-   "legame": "Il Teatro Comunale, aperto nel settembre 1798 in piena età napoleonica, aveva nel seminterrato sotto la platea una trattoria e botteghe. La Farmacopea ferrarese del 1808 descrive «la bevanda del Caffè», che «dopo il cibo ajuta la digestione» ed è «un buon eccitante».",
+   "legame": "Il Teatro Comunale, su progetto del Foschini, fu aperto il 2 settembre 1798, in piena età napoleonica, con l'opera «Orazi e Curiazi» (Gennari 1883), e aveva nel seminterrato sotto la platea una trattoria e botteghe. Il caffè è documentato nella Ferrara di quegli anni: la Farmacopea ferrarese del 1808 descrive «La bevanda del Caffè» come aiuto alla digestione e buon eccitante, e Cittadella 1868 cita i caffè fra i locali pubblici di Ferrara nel 1814, sotto il Regno Italico.",
    "curiosita": "Il caffè in greco moderno è καφές.",
-   "segnalazione": "Il legame con il teatro passa solo per la trattoria del seminterrato; il caffè è documentato per la Ferrara dell'epoca (Campana 1808), non come bevanda servita nel teatro. La voce precedente (limonata del ridotto) non aveva fonti.",
+   "segnalazione": "Il legame con il teatro passa solo per la trattoria del seminterrato: nessuna fonte letta (Frizzi V, Cittadella 1868, Gennari 1883, scheda della Regione Emilia-Romagna sul teatro) dice che cosa si bevesse in teatro o nel Ridotto. Il caffè è documentato per la Ferrara dell'epoca (Campana 1808; Cittadella 1868), non come bevanda servita nel teatro. Verifica 09/12/2026: nessuna alternativa meglio documentata; la voce precedente (limonata del ridotto) restava senza fonti.",
    "fonti": [
     "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26956",
-    "https://archive.org/stream/bub_gb_iq8p4j3qxUAC/bub_gb_iq8p4j3qxUAC_djvu.txt"
+    "https://archive.org/stream/bub_gb_iq8p4j3qxUAC/bub_gb_iq8p4j3qxUAC_djvu.txt",
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
+    "https://archive.org/stream/ilteatrodiferra00genngoog/ilteatrodiferra00genngoog_djvu.txt"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -547,7 +558,8 @@
    ],
    "parola_greca": "καφές (kafés)",
    "legame_greco": "indiretto: parola turca arrivata in greco moderno, poi in italiano «caffè»",
-   "sostituita": "la limonata del ridotto: nessuna fonte su bevande nel ridotto; sostituita con il caffè, documentato per la Ferrara del 1808 (Campana)"
+   "sostituita": "la limonata del ridotto: nessuna fonte su bevande nel ridotto; sostituita con il caffè, documentato per la Ferrara del 1808 (Campana)",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), voce «Caffè»: «La bevanda del Caffè ha molti in favore e molti contrarj» e «ajuta la digestione» (OCR). Cittadella 1868, sul 1814 sotto il Regno Italico: «osterie e trattorie, caffè, ecc.». Gennari, Il teatro di Ferrara (1883), nota: «Questo Teatro fu aperto per la prima volta il 2 Settembre 1798»."
   },
   {
    "tappa": "1-26",

@@ -19,6 +19,7 @@ tipo: catalogo
 | `bub_gb_mTIIuxgOJ4EC.txt` | lo stesso, volume III (Belriguardo «nella villa di Voghiera, 10 miglia circa lungi da Ferrara») | https://archive.org/details/bub_gb_mTIIuxgOJ4EC |
 | `bub_gb_SQ2_UNEH_DcC.txt` | lo stesso, volume IV (le nozze di Lucrezia Borgia nel 1502; la vita di corte di Alfonso II con la musica a Belriguardo; le monache musiciste di Sant'Antonio, San Silvestro e San Vito; l'elenco dei musicisti ferraresi) | https://archive.org/details/bub_gb_SQ2_UNEH_DcC |
 | `bub_gb_1lXHfCKgUw8C.txt` | lo stesso, volume V | https://archive.org/details/bub_gb_1lXHfCKgUw8C |
+| `ilteatrodiferra00genngoog.txt` | Aldo Gennari, *Il teatro di Ferrara; cenni storici*, Ferrara 1883 (scansione Google Books): la nota dice che il Teatro Comunale, costruito sul progetto Foschini, «fu aperto per la prima volta il 2 Settembre 1798» con *Orazi e Curiazi*; non dice nulla su bevande, caffè o ridotto | https://archive.org/details/ilteatrodiferra00genngoog |
 | `compendiohistori00guar.txt` | Marc'Antonio Guarini, *Compendio historico dell'origine, accrescimento e prerogative delle chiese e luoghi pii della città e diocesi di Ferrara*, Ferrara 1621 (chiese e monasteri, con le monache di San Vito; OCR con «s» lunga letta «f») | https://archive.org/details/compendiohistori00guar |
 | `delleantichitest00mura.txt` | Lodovico Antonio Muratori, *Delle antichità estensi ed italiane*, parte prima, Modena 1717 (storia della casa d'Este; **non ancora spogliato**) | https://archive.org/details/delleantichitest00mura |
 
