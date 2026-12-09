@@ -1,6 +1,6 @@
 ---
 titolo: Le fonti di verità delle lingue e dell'informatica
-versione: 0.2
+versione: 0.3
 data: 2026-12-09
 tipo: catalogo
 ---
@@ -23,15 +23,16 @@ La rete del progetto raggiunge pochi siti (al 09/12/2026: Wikimedia, archive.org
 | Italiano (cibi) | i ricettari storici (Messisbugo 1549 e 1556, Artusi 1891, Michele Savonarola, Lando 1553), l'elenco PAT dell'Emilia-Romagna, i registri DOP/IGP | `fonti/italiano/` | scaricati il 09/12/2026 (vedi `fonti/italiano/README.md`); il *Libreto* di Savonarola non è in pubblico dominio su archive.org; PAT e DOP/IGP da scaricare |
 | Latino (superstizioni) | i testi latini degli autori citati (The Latin Library, archive.org) e gli autori ferraresi in latino (Calcagnini, Giraldi, Prisciani, Savonarola) | `fonti/latino/` | scaricati il 09/12/2026 (vedi `fonti/latino/README.md`; mancano Savonarola, Prisciani, Gregorio Magno) |
 | Greco (bevande) | i trattati ferraresi sulle bevande e i farmaci (Savonarola, Brasavola, la Farmacopea ferrarese) e i testi greci degli autori citati | `fonti/greco/` | trattati scaricati il 09/12/2026 (vedi `fonti/greco/README.md`); testi greci degli autori da scaricare |
-| Inglese (musiche) | Lockwood, *Music in Renaissance Ferrara* (Fulcrum, ad accesso aperto ma non raggiungibile da qui), fonti primarie musicali in pubblico dominio | `fonti/inglese/` | da cercare |
+| Inglese (musiche) | Lockwood, *Music in Renaissance Ferrara* (Fulcrum: **ad accesso ristretto**, controllato il 09/12/2026, non usabile); in suo luogo Cittadella 1868, Frizzi, il catalogo musicale dell'Ariostea 1917, il trattato di Guglielmo Ebreo 1873, Vicentino 1555 e le schede IMSLP | `fonti/inglese/` | scaricati il 09/12/2026 (vedi `fonti/inglese/README.md` e `fonti/inglese/imslp_schede.md`); mancano Lockwood, Artusi 1600, Bottrigari, le cronache di Zambotti e Caleffini |
 | LIS (artigianato) | i dizionari LIS online (non raggiungibili da qui) e le fonti sui mestieri (musei, Treccani) | `fonti/lis/` | da cercare |
 
 ## 3. Siti che servirebbero e non si raggiungono
 
-`www.treccani.it`, `www.perseus.tufts.edu`, `www.fulcrum.org`, `it.wikisource.org`, `www.gutenberg.org`, `www.liberliber.it`, `imslp.org`, `www.spreadthesign.com`, `www.lacusurtius.org`. Si aprono aggiungendoli al filtro di rete dell'account (Impostazioni dell'organizzazione → Funzionalità → Consenti uscita di rete).
+`www.treccani.it`, `www.perseus.tufts.edu`, `it.wikisource.org`, `www.gutenberg.org`, `www.liberliber.it`, `www.spreadthesign.com`, `www.lacusurtius.org`. Dal 09/12/2026 si raggiungono `imslp.org` (partiture e schede delle opere, anche con l'API `https://imslp.org/api.php`) e `www.fulcrum.org`, ma il libro di Lockwood vi è ad accesso ristretto (non si aggira); `it.wikipedia.org` e `www.wikipedia.com` risultano rifiutati dal filtro, mentre archive.org, le schede della Regione Emilia-Romagna (`bbcc.regione.emilia-romagna.it`) e Google Arts & Culture si aprono. Si aprono aggiungendoli al filtro di rete dell'account (Impostazioni dell'organizzazione → Funzionalità → Consenti uscita di rete).
 
 ## 4. Registro delle modifiche
 
 | Data | Versione | Che cosa è cambiato |
 |---|---|---|
+| 09/12/2026 | 0.3 | Inglese: scaricate le fonti sulla musica a Ferrara in fonti/inglese/ (Cittadella, Frizzi, catalogo musicale dell'Ariostea, Guglielmo Ebreo, Vicentino, Guarini) con le schede IMSLP; Lockwood su Fulcrum controllato: ad accesso ristretto, non usabile; IMSLP e Fulcrum ora raggiungibili. |
 | 09/12/2026 | 0.2 | L'informatica non ha un oggetto: la sua interazione è il personaggio del livello e i facoltativi (decisione di Pietro del 09/12/2026); tabelle delle fonti scaricate. |
