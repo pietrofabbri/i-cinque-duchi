@@ -58,21 +58,24 @@
   },
   {
    "tappa": "1-4",
-   "voce": "gli speziali e il mortaio",
-   "gesto": "pestare le erbe nel mortaio con il pestello",
-   "legame": "Piazza delle Erbe era il mercato delle erbe: gli speziali le trasformavano in rimedi.",
-   "curiosita": "",
-   "segnalazione": "Verifica 09/12/2026: la pagina di Ferrara Terra e Acqua su Piazza Trento Trieste nomina la Loggia dei Merciai (lato sud del Duomo) senza spiegare il mestiere e senza usare il nome «Piazza delle Erbe»; Cittadella 1868 (archive.org) non ha un mestiere legato a quella piazza. Nessuna fonte lega gli speziali a Piazza delle Erbe (speziali ferraresi sono documentati per l'ospedale Sant'Anna, usato in 1-21): serve un altro mestiere legato al mercato o alla piazza, con una fonte che lo dica.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Archivio storico comunale Ferrara: arte degli speziali",
-    "Ferrara Terra e Acqua: Piazza delle Erbe/Trento Trieste (la pagina letta parla solo della Loggia dei Merciai)"
+   "voce": "il barbiere della piazza del Duomo",
+   "gesto": "tagliare i capelli con le forbici e il pettine",
+   "legame": "Nel 1412 maestro Bonaventura, barbiere, compra una bottega nella parrocchia di San Romano che da un lato dà sulla piazza davanti alla Cattedrale (oggi Piazza Trento Trieste, la «Piazza delle Erbe» del gioco), accanto alla bottega dove si esercitava l'«uffizio delle biade» con lo staio del Comune (Frizzi, II, atto del 22 gennaio 1412 del notaio Paolo Sardi).",
+   "curiosita": "Sulla stessa piazza, alla Porta dei Mesi del Duomo, c'era uno staio di marmo che serviva da misura pubblica di riferimento: in piazza i mercanti trovavano il «campione» per pesare e misurare.",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/stream/bub_gb_6IoKAAAAIAAJ/bub_gb_6IoKAAAAIAAJ_djvu.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [
+    "Archivio storico comunale Ferrara: arti dei barbieri",
+    "Ferrara Terra e Acqua: Piazza Trento Trieste e Loggia dei Merciai (la pagina letta non spiega i mestieri)"
+   ],
+   "verificata": true,
    "termini_immagine": [
-    "apothecary mortar pestle",
-    "spezieria antica"
-   ]
+    "barber shop medieval",
+    "Piazza Trento Trieste Ferrara"
+   ],
+   "sostituita": "gli speziali e il mortaio: nessuna fonte lega gli speziali a Piazza delle Erbe (la pagina di Ferrara Terra e Acqua nomina solo la Loggia dei Merciai e Cittadella 1868 non ha un mestiere legato a quella piazza); gli speziali ferraresi sono documentati per l'ospedale Sant'Anna (usato in 1-21) e per via Ripagrande (ora in 1-23)."
   },
   {
    "tappa": "1-5",
@@ -317,22 +320,23 @@
   },
   {
    "tappa": "1-18",
-   "voce": "la liuteria estense",
-   "gesto": "incurvare e incollare le fasce di un liuto",
-   "legame": "La corte estense aveva musicisti e strumenti: liutai lavoravano per i duchi.",
-   "curiosita": "",
-   "segnalazione": "Verifica 09/12/2026: Cittadella 1868 (Musici, organisti, cantori e comici, p. 711) registra nel 1475 «Maestro Antonio dai liuti» senza dire che costruisse liuti, e fabbricatori di organi a Ferrara (Guglielmo da Reggio nel 1459 per i frati di San Paolo; l'organo della Cattedrale), non per il Castello. Nei documenti di Ippolito I d'Este (PDF della Columbia Italian Academy) compaiono costruttori di organi, clavicembali e viole (Lorenzo Gusnasco da Pavia, Alessandro Pasi, Bastiano da Verona, Zoanpiero da Brescia), ma la fonte non dice che lavorassero a Ferrara né nomina liutai. Lockwood non è accessibile (Fulcrum, ad accesso ristretto). Manca una fonte che nomini liutai o altri artigiani di strumenti al Castello.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Lockwood, Music in Renaissance Ferrara (accesso aperto)",
-    "Grove: Ferrara",
-    "https://italianacademy.columbia.edu/sites/default/files/content/Ippolito I d'Este's Music Room, Reconstructing a Magnificent Lost Collection.pdf"
+   "voce": "la polvere da artiglieria del Castello",
+   "gesto": "dosare e macinare salnitro, zolfo e carbone",
+   "legame": "Cittadella ricorda da una cronaca che il 7 aprile 1482, in una delle torri del Castello, si lavorava la polvere da artiglieria («pestavano la polvere» con un mortaio di bronzo), e che Alfonso I aveva «inventata una fabbrica idraulica per meglio fabbricarla e granirla».",
+   "curiosita": "Il cronista modenese Lancillotti racconta che nel 1494 il Duca gli ordinò di preparare quattrocento libbre di polvere da bombarda: fece macinare salnitro, zolfo e carbone nei mulini (Cittadella).",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [
+    "Archivio di Stato di Modena e di Ferrara: spese per la polveriera del Castello"
+   ],
+   "verificata": true,
    "termini_immagine": [
-    "lute making",
-    "liuto rinascimentale"
-   ]
+    "Castello Estense Ferrara",
+    "gunpowder mill medieval"
+   ],
+   "sostituita": "la liuteria estense: nessuna fonte aperta documenta liutai al Castello (Cittadella 1868 registra nel 1475 «Maestro Antonio dai liuti» e fabbricatori di organi non legati al Castello; Lockwood è ad accesso ristretto); sostituita con il mestiere documentato nel Castello stesso."
   },
   {
    "tappa": "1-19",
@@ -409,23 +413,24 @@
   },
   {
    "tappa": "1-23",
-   "voce": "la ceramica graffita ferrarese",
-   "gesto": "incidere il disegno con la punta nello strato di ingobbio",
-   "legame": "Ferrara ebbe un'importante produzione di ceramica graffita tra Quattro e Cinquecento.",
-   "curiosita": "",
-   "segnalazione": "Verifica 09/12/2026: nessuna fonte lega la ceramica graffita al vicolo del Chiozzino (la fonte letta lo ricorda per la casa dell'ingegnere Bartolomeo Chiozzi, il «mago Chiozzino», vicino a San Domenico); una ricerca su vicolo del Chiozzino e Largo Vancini non ha dato pagine utili. L'indice di Cittadella 1868 registra a Ferrara boccalari e figulini (fra cui Giulio e Camillo da Urbino, pp. 674-675), non letti qui e senza legame con il vicolo. La ceramica graffita è documentata a Ferrara (Museo di Schifanoia), ma resta aperto il mestiere legato al luogo.",
+   "voce": "gli speziali di via Ripagrande",
+   "gesto": "pesare le droghe sulla bilancia a due piatti",
+   "legame": "Il vicolo del Chiozzino si apre su via Ripagrande, che Cittadella chiama «la Via di Ripa Grande, e comunemente anche Via Grande» e Frizzi «antico argine del Po»: su questa via l'università, cioè l'arte, degli speziali costruì nel Settecento la sua piccola chiesa dei Santi Cosma e Damiano (Frizzi, V).",
+   "curiosita": "Il vicolo ricorda Bartolomeo Chiozzi, il «mago» Chiozzino: il confine fra scienza, mestiere e leggenda è il tema del livello.",
+   "segnalazione": "Il legame è con la via su cui si apre il vicolo (via Ripagrande, documentata), non con il vicolo in sé: nelle fonti scaricate non c'è alcun mestiere nel vicolo del Chiozzino.",
    "fonti": [
-    "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/museums-and-galleries/museum-of-ancient-art",
-    "https://emiliaromagnaturismo.it/en/itineraries/unusual-and-mysterious-ferrara"
+    "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
    ],
    "fonti_da_controllare": [
-    "Museo della Ceramica graffita ferrarese, Schifanoia"
+    "Archivio storico comunale Ferrara: arte degli speziali"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
-    "sgraffito pottery Ferrara",
-    "ceramica graffita ferrarese"
-   ]
+    "Chiesa dei Santi Cosma e Damiano Ferrara",
+    "apothecary scales"
+   ],
+   "sostituita": "la ceramica graffita ferrarese: nessuna fonte la lega al vicolo del Chiozzino né a via Ripagrande (documentata a Ferrara, ma senza legame con il luogo)."
   },
   {
    "tappa": "1-24",
@@ -517,23 +522,23 @@
   },
   {
    "tappa": "1-29",
-   "voce": "la lavorazione del cuoio",
-   "gesto": "tagliare e cucire il cuoio con la lesina",
-   "legame": "Mestiere diffuso nelle città estensi.",
+   "voce": "i calchi del Museo di Storia Naturale",
+   "gesto": "colare il materiale liquido nello stampo del fossile e lasciarlo indurire",
+   "legame": "Il Museo civico di Storia Naturale ha sede in Largo Florestano Vancini, 2, in un'ala dell'ex ospedale di Sant'Anna: fra i pezzi più rilevanti dell'itinerario di visita il Catalogo del patrimonio culturale dell'Emilia-Romagna elenca «i calchi di plesiosauro e di tirannosauro», e fra le tipologie di oggetti «Calchi» e «Diorami».",
    "curiosita": "",
-   "segnalazione": "Verifica 09/12/2026: nessuna fonte lega il cuoio al vicolo del Chiozzino o a Largo Vancini (nessuna pagina trovata su Largo Vancini). Cittadella 1868 (archive.org) documenta a Ferrara i «coramari d'oro» (cuoio dorato per tappezzeria; art. «Coramari d'oro», pp. 652-655: nel 1554 Pietro Ruinetti lavora i corami e due cuscini alla ducale per il camerino dei Savi nel Municipio) e la conceria (pp. 515-516), ma non nel vicolo. Candidato per una sostituzione: «i corami d'oro» legati al Palazzo Municipale (tappa 1-22, già assegnata), non a questa tappa; per 1-29 serve un mestiere documentato nel vicolo o in Largo Vancini.",
+   "segnalazione": "",
    "fonti": [
-    "https://emiliaromagnaturismo.it/en/itineraries/unusual-and-mysterious-ferrara"
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26607"
    ],
    "fonti_da_controllare": [
-    "Archivio storico comunale Ferrara: arti",
-    "Ferrara Terra e Acqua: Largo Vancini"
+    "Museo civico di Storia Naturale di Ferrara: scheda sul laboratorio di preparazione dei calchi"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
-    "leather working",
-    "cuoio lavorazione"
-   ]
+    "Museo di Storia Naturale Ferrara",
+    "fossil cast plaster"
+   ],
+   "sostituita": "la lavorazione del cuoio: mestiere generico senza fonte né legame con il vicolo del Chiozzino o con Largo Vancini (Cittadella documenta a Ferrara i «coramari d'oro», ma non in questo luogo)."
   },
   {
    "tappa": "1-30",

@@ -437,20 +437,36 @@
   },
   {
    "tappa": "1-15",
-   "voce": "i detti sulla lettura e la carta",
-   "legame": "Palazzo Paradiso ospita la Biblioteca Ariostea: il campo raccoglie i detti su libri e lettura.",
-   "curiosita": "",
-   "segnalazione": "Cercato di nuovo il 09/12/2026 in Ferri (1889), Azzi (1857) e Nannini (1805), s.v. Libar, Carta, Fòi, Lèzar, Scrìvar, Studiar, Calamàr, Scritùra: l'unico detto sulla carta scritta è «Carta canta e vilàn dorm» (Ferri 1889, s.v. Carta), già usato per 4-30 (documenti e firme); gli altri sono solo derivati («Librin», «Scrìver mkl»). Manca un detto ferrarese su libri, lettura o biblioteca non già usato: o si sposta «Carta canta e vilàn dorm» qui e per 4-30 si cerca altro, o si sostituisce la voce con un campo legato a Palazzo Paradiso (Biblioteca Ariostea, tomba di Ariosto) che abbia un detto vero.",
-   "fonti": [],
+   "voce": "i detti sul sapere e l'ignoranza",
+   "legame": "Palazzo Paradiso, costruito da Alberto d'Este nel Trecento, dal 1567 è la sede dell'Università di Ferrara: il luogo dove si va per sapere (Frizzi, V; Cittadella 1868, voce «Università»). Il vocabolario di Ferri registra i modi di dire ferraresi sul sapere e sul non sapere.",
+   "curiosita": "Il nome «Paradiso» è molto più antico dell'Università: Frizzi osserva che il palazzo aveva questo nome «molto prima, né si sa il perché».",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog",
+    "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
+   ],
    "fonti_da_controllare": [
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
-    "Biblioteca Ariostea",
-    "Palazzo Paradiso"
+    "Palazzo Paradiso Ferrara",
+    "Università di Ferrara Palazzo Paradiso"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "An saver un'aca",
+     "significato": "Essere ignorante, non saper nemmeno un'acca (la lettera H, che non si pronuncia).",
+     "fonte": "Ferri 1889, s.v. Aca"
+    },
+    {
+     "detto": "A 'n saver una cosa",
+     "significato": "Ignorare una cosa, esserne all'oscuro.",
+     "fonte": "Ferri 1889, s.v. Savèr"
+    }
+   ],
+   "sostituita": "i detti sulla lettura e la carta: l'unico detto su carta e lettura, «Carta canta e vilàn dorm» (Ferri 1889, s.v. Carta), è già usato per 4-30; nei vocabolari non c'è nessun detto su libri, lettura o biblioteca."
   },
   {
    "tappa": "1-16",

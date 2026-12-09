@@ -232,7 +232,7 @@
    "voce": "il succo d'uva del kiddush",
    "legame": "Nel kiddush, la benedizione del sabato, si può usare anche succo d'uva; il MEIS racconta la storia degli ebrei in Italia, e Ferrara ebbe una grande comunità.",
    "curiosita": "«Glucosio» viene da gleûkos, il mosto dolce.",
-   "segnalazione": "Nessuna fonte su una bevanda specifica degli ebrei ferraresi: legame con il tema del museo, non con una fonte locale. Verifica 27/11: né il podcast della Comunità ebraica né altre fonti aperte documentano una bevanda ebraica ferrarese specifica; manca una fonte (cucina ebraica ferrarese). Verifica 09/12/2026: nessun riscontro nei testi di fonti/greco/ (Brasavola, Savonarola, Campana 1808 e 1825) e di fonti/italiano/ (Messisbugo, Savonarola 1554, Lando). Altra verifica 09/12/2026: nei testi di fonti/ la sola traccia ebraica è «Azimi d'Hebrei» (pane azzimo) fra i dolci di Messisbugo 1556, un cibo e non una bevanda; Cittadella 1868 (fonti/inglese/) documenta la comunità e la stampa ebraica di Ferrara (Bibbia di Ferrara 1553, usata per SI 1-11) ma nessuna bevanda. Manca una fonte sulle bevande ebraiche di Ferrara (per esempio il vino per il kiddush a Ferrara).",
+   "segnalazione": "Nessuna fonte su una bevanda specifica degli ebrei ferraresi: legame con il tema del museo, non con una fonte locale. Verifica 27/11: né il podcast della Comunità ebraica né altre fonti aperte documentano una bevanda ebraica ferrarese specifica; manca una fonte (cucina ebraica ferrarese). Verifica 09/12/2026: nessun riscontro nei testi di fonti/greco/ (Brasavola, Savonarola, Campana 1808 e 1825) e di fonti/italiano/ (Messisbugo, Savonarola 1554, Lando). Altra verifica 09/12/2026: nei testi di fonti/ la sola traccia ebraica è «Azimi d'Hebrei» (pane azzimo) fra i dolci di Messisbugo 1556, un cibo e non una bevanda; Cittadella 1868 (fonti/inglese/) documenta la comunità e la stampa ebraica di Ferrara (Bibbia di Ferrara 1553, usata per SI 1-11) ma nessuna bevanda. Manca una fonte sulle bevande ebraiche di Ferrara (per esempio il vino per il kiddush a Ferrara). Verifica finale 09/12/2026: cercato anche sul web (PDF del MEIS/SAB-ER sugli ebrei di Ferrara, Statuti 1567, Cittadella) senza trovare alcuna bevanda legata al luogo; voce lasciata aperta, impossibile con le fonti accessibili.",
    "fonti": [],
    "fonti_da_controllare": [
     "MEIS, sito ufficiale",
@@ -487,21 +487,26 @@
   },
   {
    "tappa": "1-23",
-   "voce": "l'acqua e aceto",
-   "legame": "Acqua e aceto era la bevanda dei lavoratori nei campi e nei cantieri, dissetante e conservabile.",
-   "curiosita": "«Ossimoro» è fatto di ὀξύς, acuto, e μωρός, stupido: «acutamente stupido».",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera. Verifica 27/11: nessuna fonte aperta; cercate invano cioccolata, caffè storici, gazzosa e latte a Ferrara. Verifica 09/12/2026: nessun riscontro nei testi di fonti/greco/ (Brasavola, Savonarola, Campana 1808 e 1825) e di fonti/italiano/ (Messisbugo, Savonarola 1554, Lando). Altra verifica 09/12/2026: cercati senza esito «posca», «oxycrat» e «acqua e aceto» in tutti i testi di fonti/greco/ e fonti/italiano/; il legame con il vicolo resta senza fonte (la fonte letta lo ricorda solo per la casa dell'ingegnere Bartolomeo Chiozzi, il «mago Chiozzino»).",
-   "fonti": [],
+   "voce": "il vino sbarcato sulla riva del Po",
+   "legame": "Il Vicolo del Chiozzino si apre su via Ripagrande, la «Via Grande», l'antico argine del Po. Gli Statuti di Ferrara del 1567 (Libro VII) fissano le tariffe di carrettieri e facchini che portano vino e uva «a ripa Padi» fino alle case della città vecchia, e regolano i brentatori e i facchini del vino.",
+   "curiosita": "Gli Statuti prescrivono che sul carro del vino ci sia un tino di scorta, nel caso il vino «bulliret», cioè bolla. «Enologia» viene da οἶνος.",
+   "segnalazione": "Il legame è con la via su cui si apre il vicolo (via Ripagrande, antico argine del Po), non con il vicolo in sé. Letti gli Statuti nell'OCR di fonti/latino/: rubriche XXXII, XXXVIII e LXXXVIII del Libro VII, interpretate in modo sommario (testo latino, OCR rumoroso).",
+   "fonti": [
+    "https://archive.org/details/bub_gb_8CUrDkzSc9UC",
+    "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
+   ],
    "fonti_da_controllare": [
-    "Treccani, voce «posca»"
+    "Statuti di Ferrara 1567, Libro VII, rubr. XXXII, XXXVIII, LXXXVIII (controllo su edizione migliore)"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
-    "vinegar water",
-    "Vicolo del Chiozzino"
+    "via Ripagrande Ferrara",
+    "vino carro botte"
    ],
-   "parola_greca": "ὀξύς (oxýs)",
-   "legame_greco": "diretto: «acuto, acido»; ossigeno e ossimoro"
+   "parola_greca": "οἶνος (oînos)",
+   "legame_greco": "diretto: «vino», da cui «enologia»",
+   "sostituita": "l'acqua e aceto: non documentata a Ferrara né legata al vicolo; sostituita con il vino sbarcato a ripa Padi, documentato negli Statuti del 1567 per la via Ripagrande"
   },
   {
    "tappa": "1-24",
@@ -526,21 +531,23 @@
   },
   {
    "tappa": "1-25",
-   "voce": "la limonata del ridotto",
-   "legame": "Nei teatri dell'Ottocento si servivano bevande rinfrescanti nel ridotto durante gli intervalli.",
-   "curiosita": "",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera. Da cercare bibliografia sul Teatro Comunale (1798). Verifica 27/11: nessuna fonte aperta; cercate invano cioccolata, caffè storici, gazzosa e latte a Ferrara. Verifica 09/12/2026: nessun riscontro nei testi di fonti/greco/ (Brasavola, Savonarola, Campana 1808 e 1825) e di fonti/italiano/ (Messisbugo, Savonarola 1554, Lando). Altra verifica 09/12/2026: Cittadella 1868 (fonti/inglese/) non cita bevande del Teatro Comunale (nessuna occorrenza di limonata, caffè del teatro, cioccolata o sorbetti legati al teatro); manca una fonte sul ridotto o sul caffè del Teatro Comunale (1798).",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Teatro Comunale di Ferrara, storia"
+   "voce": "il caffè della Ferrara napoleonica",
+   "legame": "Il Teatro Comunale, aperto nel settembre 1798 in piena età napoleonica, aveva nel seminterrato sotto la platea una trattoria e botteghe. La Farmacopea ferrarese del 1808 descrive «la bevanda del Caffè», che «dopo il cibo ajuta la digestione» ed è «un buon eccitante».",
+   "curiosita": "Il caffè in greco moderno è καφές.",
+   "segnalazione": "Il legame con il teatro passa solo per la trattoria del seminterrato; il caffè è documentato per la Ferrara dell'epoca (Campana 1808), non come bevanda servita nel teatro. La voce precedente (limonata del ridotto) non aveva fonti.",
+   "fonti": [
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26956",
+    "https://archive.org/stream/bub_gb_iq8p4j3qxUAC/bub_gb_iq8p4j3qxUAC_djvu.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "lemonade",
+    "coffee cup",
     "Teatro Comunale Ferrara"
    ],
-   "parola_greca": "κίτρον (kítron)",
-   "legame_greco": "indiretto: «limone» viene dal persiano; il Greco antico dice κίτρον per gli agrumi"
+   "parola_greca": "καφές (kafés)",
+   "legame_greco": "indiretto: parola turca arrivata in greco moderno, poi in italiano «caffè»",
+   "sostituita": "la limonata del ridotto: nessuna fonte su bevande nel ridotto; sostituita con il caffè, documentato per la Ferrara del 1808 (Campana)"
   },
   {
    "tappa": "1-26",
@@ -565,22 +572,25 @@
   },
   {
    "tappa": "1-27",
-   "voce": "l'acqua in bottiglia di plastica",
-   "legame": "A Ferrara, nel polo chimico, Giulio Natta realizzò i primi impianti industriali di polipropilene, la plastica del Moplen.",
-   "curiosita": "Natta ricevette il Nobel per la chimica nel 1963.",
-   "segnalazione": "Il legame con l'acqua è per la plastica delle bottiglie, non per un'acqua ferrarese; da verificare l'impianto di Ferrara. Verifica 27/11: nessuna fonte su un'acqua specifica; da sostituire con bevanda documentata della bonifica (es. acqua dei pozzi o dei canali) quando c'è fonte. Verifica 09/12/2026: nessun riscontro nei testi di fonti/greco/ (Brasavola, Savonarola, Campana 1808 e 1825) e di fonti/italiano/ (Messisbugo, Savonarola 1554, Lando). Altra verifica 09/12/2026: cercati «bonifica», «polo chimico», «Natta» e «plastica» nei testi di fonti/greco/, fonti/italiano/ e in Cittadella 1868: nessuna bevanda legata alla bonifica o al polo chimico (le poche occorrenze sono fuori tema). Voce da sostituire solo con una bevanda documentata in una fonte su Ferrara; non trovata.",
-   "fonti": [],
+   "voce": "il vino rosso di Codigoro",
+   "legame": "Codigoro, nel Delta, è terra di bonifica: i canali della Bonificazione scaricano nel Po di Volana presso Codigoro. Fra le specialità di Ferrara il viaggiatore Valéry ricordava «le vin rouge du Codigoro», il vino rosso di Codigoro.",
+   "curiosita": "«Ampelografia», lo studio delle varietà di vite, viene da ἄμπελος.",
+   "segnalazione": "Fonte indiretta: Cittadella 1868 (sezione «Gastronomia») riporta la citazione di Valéry; non è un disciplinare né una fonte sul vitigno. Il legame con le terre di bonifica è il toponimo Codigoro (Frizzi I).",
+   "fonti": [
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
+    "https://archive.org/stream/bub_gb_pNAjUtlUY9kC/bub_gb_pNAjUtlUY9kC_djvu.txt"
+   ],
    "fonti_da_controllare": [
-    "Nobelprize.org, Giulio Natta",
-    "Treccani, voce «Natta»"
+    "Valéry, Voyages historiques et littéraires en Italie (Guida Italica), p. 75"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
-    "PET bottle",
-    "polo chimico Ferrara"
+    "Codigoro",
+    "vino rosso Delta del Po"
    ],
-   "parola_greca": "πλαστικός (plastikós)",
-   "legame_greco": "diretto: «che si può modellare», da cui «plastica»"
+   "parola_greca": "ἄμπελος (ámpelos)",
+   "legame_greco": "diretto: «vite», da cui «ampelografia»",
+   "sostituita": "l'acqua in bottiglia di plastica: nessuna acqua ferrarese documentata, legame solo con la plastica; sostituita con il vino di Codigoro, documentato in Cittadella 1868"
   },
   {
    "tappa": "1-28",
@@ -606,21 +616,23 @@
   },
   {
    "tappa": "1-29",
-   "voce": "il succo di carota",
-   "legame": "Le carote sono tra gli ortaggi delle terre del Delta; il succo è una bevanda semplice di orto.",
-   "curiosita": "",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera. Verifica 27/11: nessuna fonte aperta; cercate invano cioccolata, caffè storici, gazzosa e latte a Ferrara. Verifica 09/12/2026: nessun riscontro nei testi di fonti/greco/ (Brasavola, Savonarola, Campana 1808 e 1825) e di fonti/italiano/ (Messisbugo, Savonarola 1554, Lando). Altra verifica 09/12/2026: la Farmacopea ferrarese di Campana (1808) ha la voce «Dauco, o Carota» (radici diuretiche, «più di uso cibario che medico») ma nessun succo o bevanda di carota; Brasavola e Savonarola 1554 non la citano. Manca una fonte sul succo di carota a Ferrara.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «carota»"
+   "voce": "il vino venduto al minuto",
+   "legame": "Il Museo di Storia Naturale, in Largo Vancini, occupa un'ala dell'ex ospedale di S. Anna. Alla fine del Settecento il Legato card. Carafa ottenne una tassa permanente su terreni e «vino vendibile al minuto» a favore della Congregazione delle strade e dell'ospedale di S. Anna.",
+   "curiosita": "In greco antico κάπηλος è chi vende al minuto, il bottegaio o l'oste.",
+   "segnalazione": "Il legame è con l'ospedale di S. Anna (oggi parte del museo) e con la tassa sul vino al minuto, non con una bevanda tipica. Data della tassa: anni '80 del Settecento, dal contesto di Frizzi V (legazione Carafa).",
+   "fonti": [
+    "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26607"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "carrot juice",
-    "Ferrara orto"
+    "ospedale Sant'Anna Ferrara",
+    "osteria vino"
    ],
-   "parola_greca": "καρωτόν (karōtón)",
-   "legame_greco": "diretto: «carota»"
+   "parola_greca": "κάπηλος (kápēlos)",
+   "legame_greco": "diretto: «venditore al minuto, oste»",
+   "sostituita": "il succo di carota: nessuna fonte su un succo di carota a Ferrara; sostituita con il vino al minuto, documentato in Frizzi V per l'ospedale di S. Anna"
   },
   {
    "tappa": "1-30",
