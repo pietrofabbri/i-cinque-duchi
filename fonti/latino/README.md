@@ -87,6 +87,15 @@ Come si scaricano: la pagina `https://archive.org/stream/<id>/<id>_djvu.txt` e i
 | `plinio-il-vecchio-naturalis-historia-mayhoff-vol5b-libri-33-37.txt` | Plinio il Vecchio, Naturalis historia, ed. Mayhoff, vol. V (libri 33-37), altra scansione | https://archive.org/details/cplinisecundina05plingoog |
 | `statuta-urbis-ferrariae-1567.txt` | Statuta urbis Ferrariae nuper reformata (Ferrara, 1567) | https://archive.org/details/bub_gb_8CUrDkzSc9UC |
 
+## Testi italiani di supporto (archive.org, OCR, scaricati il 09/12/2026)
+
+Non sono latini: servono solo a confermare il legame fra una voce e il luogo (verifica dell'anno 1). Stesse avvertenze di OCR dei file precedenti.
+
+| File | Opera | archive.org |
+|---|---|---|
+| `ariosto-commedie-e-satire-1900.txt` | Ludovico Ariosto, Commedie e satire (ed. 1900): vi è riportata la lettera di Ariosto a Guidobaldo Feltrio della Rovere, «Di Ferrara, agli XVII di decembre» 1532, in cui dice che «la Lena ed il Negromante sono state recitate in questa terra solamente» | https://archive.org/details/commedieesatire00ariouoft |
+| `tasso-il-messaggiero-1582.txt` | Torquato Tasso, Il Messaggiero, dialogo (Venezia, Giunti, 1582): il dialogo si apre con la visita di un «gentil spirto» che parla all'autore | https://archive.org/details/bub_gb_Tc3z4-FMVvUC |
+
 ## Come si cita
 
 - Classici: opera, libro, capitolo o paragrafo (prosa: il numero fra quadre; poesia: libro e verso, per esempio «Ovidio, *Fasti* 2.667-670»). Cicerone, *De divinatione*: il sito numera i paragrafi solo in parte; si cita il numero di paragrafo soltanto quando è leggibile nel testo.

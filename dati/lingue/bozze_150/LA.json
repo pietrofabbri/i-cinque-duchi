@@ -29,23 +29,22 @@
    "tappa": "1-2",
    "voce": "L'aria cattiva delle paludi",
    "latino": "animalia minuta",
-   "legame": "Pomposa sorgeva fra le paludi del delta: Varrone spiega le febbri delle zone palustri con minuscoli animali invisibili che entrano nel corpo con l'aria.",
+   "legame": "Pomposa, nel delta del Po, si spopolò anche per i focolai di malaria (Musei dell'Emilia-Romagna); Varrone (Rerum rusticarum 1.12.2) spiegava già le febbri delle zone palustri con minuscoli animali invisibili che entrano nel corpo con l'aria.",
    "curiosita": "Il nome «malaria» viene da «mala aria», l'aria cattiva; l'idea di Varrone anticipa di duemila anni i microbi.",
-   "segnalazione": "Rivista 08/12/2026: Varrone, Rerum rusticarum 1.12.2 confermato nel testo latino («crescunt animalia quaedam minuta, quae non possunt oculi consequi, et per aera intus in corpus per os ac nares perveniunt atque efficiunt difficilis morbos»). Manca ancora una fonte aperta sul legame di Pomposa con le paludi del delta: la voce resta non verificata.",
+   "segnalazione": "",
    "fonti": [
-    "https://www.gutenberg.org/cache/epub/12140/pg12140.html",
-    "https://thelatinlibrary.com/varro.rr1.html"
+    "https://www.musei.emiliaromagna.beniculturali.it/images/The_Pomposa_building_complex_1.pdf",
+    "https://thelatinlibrary.com/varro.rr1.html",
+    "https://thelatinlibrary.com/pliny.nh3.html"
    ],
-   "fonti_da_controllare": [
-    "Collocazione di Pomposa fra le paludi del delta (Ferrara Terra e Acqua, scheda dell'abbazia)"
-   ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Abbazia di Pomposa",
     "Pomposa abbey Codigoro"
    ],
-   "latino_testo": "Varrone, Rerum rusticarum 1.12.2: «crescunt animalia quaedam minuta, quae non possunt oculi consequi, et per aera intus in corpus per os ac nares perveniunt atque efficiunt difficilis morbos».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library, libro 1, cap. 12). Resta non verificato il legame con Pomposa: nessun testo locale sulle paludi del delta."
+   "latino_testo": "Varrone, Rerum rusticarum 1.12.2: «crescunt animalia quaedam minuta, quae non possunt oculi consequi, et per aera intus in corpus per os ac nares perveniunt atque efficiunt difficilis morbos»; Plinio il Vecchio, NH 3.120 (le paludi del delta): «in Atrianorum paludes quae Septem Maria appellantur».",
+   "verifica_testi_locali": "Passi riscontrati nei testi locali (Latin Library: varrone-res-rusticae.txt, libro 1 cap. 12; plinio-il-vecchio-naturalis-historia-praef-1-5.txt, libro 3 par. 120). Legame confermato il 09/12/2026 dal documento «The Pomposa building complex» dei Musei dell'Emilia-Romagna (aperto): colloca Pomposa nel «Po river Delta» e scrive «Outbreaks of malaria further contributed to the depopulation». Varrone non nomina Pomposa: il nesso è fra paludi e febbri."
   },
   {
    "tappa": "1-3",
@@ -74,36 +73,40 @@
    "latino": "fuga daemonum",
    "legame": "L'iperico, venduto fra le erbe di mercato, si coglieva nella notte di San Giovanni contro streghe e demoni; il suo nome medievale latino è «fuga daemonum».",
    "curiosita": "",
-   "segnalazione": "Rivista 08/12/2026: nessun testo latino ferrarese trovato per l'iperico; Treccani non raggiungibile. Resta non verificata.",
+   "segnalazione": "Rivista 09/12/2026: manca ancora un testo latino con «fuga daemonum» per l'iperico e una fonte sull'uso nella notte di San Giovanni. Per il luogo è confermata solo la vendita di erbe nelle piazze di Ferrara (Statuti 1567).",
    "fonti": [],
    "fonti_da_controllare": [
-    "Treccani, voce «iperico»; erbari medievali"
+    "Testo latino con «fuga daemonum» (erbari medievali: Pseudo-Apuleio, Macer Floridus) non trovato in fonti/latino né nei testi aperti su archive.org consultati",
+    "Brasavola (Ferrara), Examen omnium simplicium medicamentorum, 1536 (archive.org hin-wel-all-00000023-001): non nomina i demoni né San Giovanni"
    ],
    "verificata": false,
    "termini_immagine": [
     "Piazza delle Erbe Ferrara",
     "Hypericum perforatum"
    ],
-   "verifica_testi_locali": "Passo non trovato. Nei testi locali (Plinio NH 26, Isidoro, Etymologiae) «hypericon» compare solo come pianta medicinale (NH 26.53-54, contro i disturbi della vescica), senza il nome «fuga daemonum» né l'uso di San Giovanni: la locuzione è medievale e non è in fonti/latino."
+   "verifica_testi_locali": "Passo non trovato: «fuga daemonum» non compare in fonti/latino. Plinio NH 26.53-54: hypericon solo come pianta medicinale. Brasavola, medico ferrarese (Examen omnium simplicium medicamentorum, 1536), descrive l'olio di hypericon (perforata) per le officine, senza demoni né San Giovanni. Statuti di Ferrara 1567, Liber VII, rubrica «Quod hortulani non dimittant immunditias in plateis» (OCR): i venditori di erbe stavano nelle piazze della città, ma ciò non prova la voce."
   },
   {
    "tappa": "1-5",
    "voce": "Il fuoco di Sant'Antonio",
    "latino": "ignis sacer",
-   "legame": "Il monastero è dedicato a sant'Antonio abate, invocato contro l'ergotismo, la malattia che i Latini chiamavano ignis sacer, «fuoco sacro».",
+   "legame": "Il monastero di Sant'Antonio in Polesine, a Ferrara, è intitolato a sant'Antonio abate, il santo del «fuoco di Sant'Antonio», nome dell'ergotismo (intossicazione da segale cornuta, detta anche «fuoco sacro»), che i monaci votati al santo curavano. In latino «sacer ignis» è un male che brucia le membra, che Virgilio descrive nel bestiame; l'identificazione con l'ergotismo è medievale.",
    "curiosita": "L'ergotismo nasceva dalla segale cornuta, un fungo del grano, ed era scambiato per castigo divino.",
-   "segnalazione": "Rivista 08/12/2026: nessun testo latino ferrarese trovato; la dedica del monastero a sant'Antonio abate e il legame con l'ergotismo restano non confermati.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, «ergotismo»; scheda del monastero di Sant'Antonio in Polesine"
+   "segnalazione": "",
+   "fonti": [
+    "https://www.museionline.info/tipologie-museo/monastero-di-santantonio-in-polesine-ferrara",
+    "https://www.worldhistory.org/trans/it/1-19015/il-fuoco-di-santantonio/",
+    "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/abbeys-monasteries-sanctuaries/monastery-of-santantonio-in-polesine",
+    "https://thelatinlibrary.com/vergil/geo3.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Sant'Antonio in Polesine Ferrara",
     "ergotism St Anthony's fire"
    ],
    "latino_testo": "Virgilio, Georgiche 3.566: «tempore contactos artus sacer ignis edebat».",
-   "verifica_testi_locali": "Il nome latino «sacer ignis» è attestato (Georg. 3.566, a proposito di un morbo del bestiame); l'identificazione con l'ergotismo e il legame con sant'Antonio abate sono medievali e non compaiono nei testi locali. Per Celso, De medicina 5.28.4 non c'è testo scaricato."
+   "verifica_testi_locali": "Passo riscontrato (Latin Library, Georgiche 3.566: «sacer ignis» in una moria del bestiame). Legame aperto il 09/12/2026: museionline.info scrive che il monastero «è intitolato a Sant'Antonio Abate»; World History Encyclopedia (it) identifica il fuoco di Sant'Antonio con l'ergotismo e ricorda i monaci «votati a Sant'Antonio Abate» che curavano i malati. Nessuna di queste pagine dice che nel monastero ferrarese si curasse l'ergotismo: il legame è l'intitolazione al santo. Il nome latino «ignis sacer» riferito all'ergotismo non è attestato nelle pagine aperte."
   },
   {
    "tappa": "1-6",
@@ -134,7 +137,7 @@
    "latino": "lemures",
    "legame": "Nel Castello Ugo e Parisina furono decapitati nel 1425 e la tradizione vi colloca il loro spirito; i Romani chiamavano lemures le anime inquiete dei morti.",
    "curiosita": "Ovidio racconta che a maggio, nei Lemuria, il padre di famiglia scacciava le anime dei morti gettando fave nere dietro di sé (Fasti 5.429-444); poco dopo Ovidio spiega il nome «lemures» (5.483).",
-   "segnalazione": "Rivista 08/12/2026: Ovidio, Fasti 5.429-444 e 5.483 riscontrati nel testo latino. Resta aperta la fonte per la leggenda del fantasma di Parisina al Castello (assente nella scheda di Ferrara Terra e Acqua): voce non verificata.",
+   "segnalazione": "Rivista 09/12/2026: Ovidio riscontrato. La leggenda dello spettro di Parisina non è confermata: la scheda di Ferrara Terra e Acqua conferma le prigioni e l'esecuzione di Ugo e Parisina, non il fantasma; un articolo del Resto del Carlino (19/08/2016) parla fra i fantasmi del Castello solo di Lucrezia Borgia, in tono scherzoso. Manca una fonte seria sullo spettro di Parisina.",
    "fonti": [
     "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/castles-towers-bell-towers/estense-castle/prisons-of-ugo-and-parisina",
     "https://thelatinlibrary.com/ovid/ovid.fasti5.shtml"
@@ -146,7 +149,7 @@
     "Parisina Ugo Este"
    ],
    "latino_testo": "Ovidio, Fasti 5.483: «mox etiam lemures animas dixere silentum»; Fasti 5.421: «ritus erit veteris, nocturna Lemuria, sacri».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con il fantasma di Parisina nel Castello è tradizione locale, non in fonti/latino: voce non verificata."
+   "verifica_testi_locali": "Passi riscontrati (Latin Library, Fasti 5.421 e 5.483). Il legame con il fantasma di Parisina nel Castello non è provato: nessun testo locale né fonte aperta lo confermano (ricerca web del 09/12/2026)."
   },
   {
    "tappa": "1-8",
@@ -196,7 +199,7 @@
    "latino": "praegustator",
    "legame": "A corte il cibo del principe si faceva provare prima; i Romani avevano il praegustator, e Tacito nomina quello di Claudio, Aloto, complice dell'avvelenamento (Ann. 12.66).",
    "curiosita": "",
-   "segnalazione": "Rivista 08/12/2026: Tacito, Annales 12.66 riscontrato nel testo latino (Aloto, «inferre epulas et explorare gustu solitus»). Resta non confermato l'uso del praegustator alla corte estense (Messisbugo, in italiano, non aperto).",
+   "segnalazione": "Rivista 09/12/2026: Tacito (Ann. 12.66) e Svetonio (Claud. 44.2) riscontrati. Manca una fonte sull'assaggio delle vivande alla corte estense: Messisbugo («Banchetti», edizione 1626 su archive.org, hin-wel-all-00002402-001) ha un OCR illeggibile e non ha dato risultati per «assaggio» e «credenza»; nei testi latini locali (Statuti, Calcagnini) non c'è il praegustator.",
    "fonti": [
     "https://thelatinlibrary.com/tacitus/tac.ann12.shtml"
    ],
@@ -209,27 +212,27 @@
     "Roman praegustator poison"
    ],
    "latino_testo": "Tacito, Annales 12.66: «cuius minister e spadonibus fuit Halotus, inferre epulas et explorare gustu solitus»; Svetonio, Claudio 44.2: «per Halotum spadonem praegustatorem».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con la corte di Ferrara è generico (usanza dei principi) e non è sostenuto da un testo locale."
+   "verifica_testi_locali": "Passi riscontrati (Latin Library: Tacito, Annales 12.66; Svetonio, Claudio 44.2). Il legame con la corte di Ferrara resta generico e senza testo locale."
   },
   {
    "tappa": "1-11",
    "voce": "La «barbara superstitio» di Cicerone",
    "latino": "superstitio",
-   "legame": "Nel Museo dell'ebraismo si vede come i Romani guardavano gli Ebrei: Cicerone (Pro Flacco 28.67) chiama la loro religione «barbara superstitio», un pregiudizio antico.",
+   "legame": "Il museo e l'ex ghetto raccontano la storia degli Ebrei di Ferrara. Cicerone (Pro Flacco 28.67) chiama la loro religione «barbara superstitio», un pregiudizio antico che a Ferrara diventa norma: gli Statuti del 1567 obbligano gli ebrei della città e del distretto a portare un segno di stoffa gialla (le donne anelli alle orecchie).",
    "curiosita": "Per Cicerone i «superstitiosi» erano quelli che pregavano tutto il giorno perché i figli restassero in vita (superstites): De natura deorum 2.72.",
-   "segnalazione": "Rivista 08/12/2026: Cicerone, Pro Flacco 28.67 («barbarae superstitioni») e De natura deorum 2.72 (superstitiosi da «superstites») riscontrati nel testo latino. Il legame con il MEIS resta di analogia: non trovato un testo latino ferrarese sugli ebrei di Ferrara legato alla superstizione.",
+   "segnalazione": "",
    "fonti": [
     "https://thelatinlibrary.com/cicero/flacco.shtml",
-    "https://thelatinlibrary.com/cicero/nd2.shtml"
+    "https://archive.org/details/bub_gb_8CUrDkzSc9UC"
    ],
    "fonti_da_controllare": [],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "MEIS Ferrara",
     "Museo nazionale dell'ebraismo italiano"
    ],
-   "latino_testo": "Cicerone, Pro Flacco 28.67: «Huic autem barbarae superstitioni resistere severitatis, multitudinem Iudaeorum flagrantem non numquam in contionibus pro re publica contemnere gravitatis summae fuit».",
-   "verifica_testi_locali": "Passo riscontrato (il testo scaricato numera il paragrafo 67). Il legame col Museo dell'ebraismo è tematico, non provato da un testo locale."
+   "latino_testo": "Cicerone, Pro Flacco 28.67: «Huic autem barbarae superstitioni resistere severitatis, multitudinem Iudaeorum flagrantem non numquam in contionibus pro re publica contemnere gravitatis summae fuit». Statuta urbis Ferrariae (1567), Liber VII, rubrica «De signo portando per hebraeos et hebraeas» (OCR «Defigno portando per hebrs.os£$ hcbr&as. LXIIIT.»): «omnes et singuli hebraei ab annis duodecim supra ... in civitate et districtu Ferrariae teneantur et debeant portare unum lignum panni, vel telae zallae, sive croceei coloris» (trascrizione normalizzata dall'OCR, che dà, alla lettera: «omnes &c finguli hebrxi ab annis duodecim liipra » liantes & habitantes in ciuitare&rdiilridu Ferrarix teneantur, & debeant portare vntim lignum panni, vel telx zall?,fiue crocei colo- ris»).",
+   "verifica_testi_locali": "Passi riscontrati: Cicerone (Latin Library; il testo scaricato numera il paragrafo 67) e Statuti di Ferrara 1567 (archive.org, OCR con errori: la forma va riscontrata sulla scansione prima di mostrarla a video). Il legame col luogo è nel testo ferrarese: gli Statuti regolano gli ebrei «civitatis Ferrariae» (obbligo del segno, rubrica in Liber VII; divieto di restituire pegni senza bollettino, Liber IV). Il passo degli Statuti non parla di «superstitio»: mostra il pregiudizio antico diventato norma nella città del MEIS."
   },
   {
    "tappa": "1-12",
@@ -257,7 +260,7 @@
    "latino": "sit tibi terra levis",
    "legame": "Nelle lapidi romane si leggeva S.T.T.L., «sit tibi terra levis», augurio rivolto al morto: lo stesso desiderio che si porta alla Certosa.",
    "curiosita": "Marziale lo gira in poesia per la piccola Erotion: «nec illi terra gravis fueris» (5.34).",
-   "segnalazione": "Rivista 08/12/2026: Marziale 5.34.9-10 riscontrato nel testo latino («Mollia non rigidus caespes tegat ossa nec illi, terra, gravis fueris»: è la formula in forma negativa, non la sigla S.T.T.L.). Legame con la Certosa di Ferrara ancora di analogia; epigrafi ferraresi non raggiungibili (database di epigrafia bloccato).",
+   "segnalazione": "Rivista 09/12/2026: passi di Marziale riscontrati (5.34.9-10; 9.29.11 ha la formula esatta «Sit tibi terra levis»). Manca un'epigrafe ferrarese con la formula o una fonte sulle epigrafi della Certosa: ricerca di «terra levis» negli Statuti, in Calcagnini e in Giraldi senza esito.",
    "fonti": [
     "https://thelatinlibrary.com/martial/mart5.shtml"
    ],
@@ -270,7 +273,7 @@
     "Roman tombstone STTL"
    ],
    "latino_testo": "Marziale 5.34.9-10: «Mollia non rigidus caespes tegat ossa nec illi, / terra, grauis fueris: non fuit illa tibi»; Marziale 9.29.11: «Sit tibi terra levis mollique tegaris harena».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). La sigla epigrafica S.T.T.L. non è in fonti/latino; Marziale ne dà la formula letteraria. Il rimando «mart5» della bozza corrisponde a 5.34."
+   "verifica_testi_locali": "Passi riscontrati (Latin Library, Marziale 5.34.9-10 e 9.29.11). Il legame con la Certosa di Ferrara resta di analogia: nessun testo locale né fonte aperta attesta la formula a Ferrara."
   },
   {
    "tappa": "1-14",
@@ -278,7 +281,7 @@
    "latino": "pomerium",
    "legame": "L'Addizione Erculea è l'ampliamento della città: i Romani, per fondare o ampliare le mura, tracciavano un solco sacro con l'aratro, il pomerium.",
    "curiosita": "Il solco si faceva con un toro e una giovenca bianchi; dove si sollevava l'aratro nascevano le porte (Varrone, De lingua Latina 5.143).",
-   "segnalazione": "Rivista 08/12/2026: Varrone, De lingua Latina 5.143 riscontrato nel testo latino (aratro circumagebant sulcum, hoc faciebant religionis causa; cippi pomeri). Nessun rito simile documentato a Ferrara: legame ancora di analogia.",
+   "segnalazione": "Rivista 09/12/2026: Varrone riscontrato. Manca una fonte su un rito di fondazione o sul solco sacro per l'Addizione Erculea: negli Statuti di Ferrara (1567) non compaiono pomerium o pomoerium; Calcagnini e Giraldi nominano il pomoerium solo di passaggio.",
    "fonti": [
     "https://thelatinlibrary.com/varro.ll5.html"
    ],
@@ -291,7 +294,7 @@
     "pomerium plough furrow Rome"
    ],
    "latino_testo": "Varrone, De lingua latina 5.143: «Oppida condebant in Latio Etrusco ritu multi, id est iunctis bobus, tauro et vacca interiore, aratro circumagebant sulcum (hoc faciebant religionis causa die auspicato), ut fossa et muro essent muniti ... qui quod erat post murum, postmoerium dictum, eo usque auspicia urbana finiuntur».",
-   "verifica_testi_locali": "Passo riscontrato (nel testo scaricato è il capitolo XXXII del libro 5). Il legame con l'Addizione Erculea è un'analogia, non una fonte."
+   "verifica_testi_locali": "Passo riscontrato (Latin Library, De lingua Latina 5.143, nel testo scaricato cap. XXXII). Nessun testo locale lega il pomerium all'Addizione Erculea: il legame resta di analogia."
   },
   {
    "tappa": "1-15",
@@ -299,7 +302,7 @@
    "latino": "anathema sit",
    "legame": "Negli antichi manoscritti si scriveva una maledizione contro chi rubava il libro; per i libri antichi della Biblioteca Ariostea vale lo stesso uso.",
    "curiosita": "Le formule erano come «qui hunc librum furaverit, anathema sit».",
-   "segnalazione": "Rivista 08/12/2026: nessun testo latino ferrarese sulle maledizioni contro i ladri di libri trovato per la Biblioteca Ariostea: legame ancora di analogia.",
+   "segnalazione": "Rivista 09/12/2026: manca il passo latino. «Anathema sit» è una formula medievale presente in molti codici; non è stata trovata una fonte aperta sulle maledizioni contro i ladri di libri nei manoscritti della Biblioteca Ariostea.",
    "fonti": [],
    "fonti_da_controllare": [
     "Repertori delle formule imprecatorie nei codici (Biblioteca Ariostea)"
@@ -309,7 +312,7 @@
     "Biblioteca Ariostea",
     "medieval book curse manuscript"
    ],
-   "verifica_testi_locali": "Passo non trovato: la formula «anathema sit» è medievale e non figura nei testi locali."
+   "verifica_testi_locali": "Passo non trovato in fonti/latino: né Calcagnini né gli Statuti hanno formule contro i ladri di libri; Giraldi (De deis gentium) discute il termine «anathema» (offerta votiva e maledizione, con il rimando a Paolo, Romani) ma non come formula dei codici. Legame con Palazzo Paradiso e la Biblioteca Ariostea non provato."
   },
   {
    "tappa": "1-16",
@@ -338,20 +341,21 @@
    "tappa": "1-17",
    "voce": "Il negromante di Ariosto",
    "latino": "necromantia",
-   "legame": "Ariosto scrisse la commedia «Il negromante», sull'imbroglione che si finge mago; Isidoro spiega la necromantia come evocazione dei morti.",
+   "legame": "Ludovico Ariosto, a cui è dedicata la casa, scrisse «Il Negromante», commedia su un astrologo-mago imbroglione; in una lettera da Ferrara del 17 dicembre 1532 egli stesso scrive che il Negromante e la Lena «sono state recitate in questa terra solamente». Isidoro (Etymologiae 8.9.11) spiega i necromantici come coloro che pretendono di far rispondere i morti resuscitati.",
    "curiosita": "",
-   "segnalazione": "Rivista 08/12/2026: Isidoro non presente su The Latin Library e non riaperto; la commedia di Ariosto resta confermata solo nel testo del 1535. Non verificata.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Isidoro di Siviglia, Etymologiae 8.9; Treccani, «Ariosto, Ludovico»"
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/commedieesatire00ariouoft",
+    "https://thelatinlibrary.com/isidore/8.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Casa di Ariosto Ferrara",
     "Ariosto Il negromante"
    ],
-   "latino_testo": "Isidoro, Etymologiae 8.9.11: «Necromantii sunt, quorum praecantationibus videntur resuscitati mortui divinare, et ad interrogata respondere».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library). La commedia di Ariosto è in italiano: nessun testo locale la riguarda."
+   "latino_testo": "Isidoro, Etymologiae 8.9.11: «Necromantii sunt, quorum praecantationibus videntur resuscitati mortui divinare, et ad interrogata respondere». Ariosto, lettera a Guidobaldo Feltrio della Rovere, «Di Ferrara, agli XVII di decembre» 1532 (in Commedie e satire, ed. 1900, testo italiano): «L'altre due, cioè la Lena ed il Negromante, sono state recitate in questa terra solamente, per quanto io sappia».",
+   "verifica_testi_locali": "Passo di Isidoro riscontrato nel file locale isidoro-etymologiae.txt (libro 8 cap. 9). La lettera è in fonti/latino/ariosto-commedie-e-satire-1900.txt (OCR; nel testo le righe sono precedute da virgolette di citazione, qui tolte). Il legame è con la persona a cui la casa è intitolata, non con la casa: non c'è una fonte aperta che dica che il Negromante fu scritto lì."
   },
   {
    "tappa": "1-18",
@@ -359,13 +363,12 @@
    "latino": "sacramentum",
    "legame": "Nel Castello si prestava giuramento al signore; per i Romani il giuramento (sacramentum) impegnava gli dèi, e lo spergiuro era punito.",
    "curiosita": "",
-   "segnalazione": "Rivista 08/12/2026: Cicerone, De officiis 3.104 riscontrato («ius iurandum affirmatio religiosa»); Livio 21.1 non riaperto. Nessun giuramento di vassalli estensi trovato in fonti aperte: legame ancora di analogia.",
+   "segnalazione": "Rivista 09/12/2026: Livio 2.32.2 e Cicerone, De officiis 3.104 riscontrati. Il legame con il Castello resta generico: gli Statuti di Ferrara (1567) contengono la rubrica «De fidelitate servanda per vassallum» e la formula «sacramento fidelitatis», ma non dicono che il giuramento si prestasse nel Castello. Manca una fonte sul giuramento di fedeltà ai duchi estensi.",
    "fonti": [
     "https://thelatinlibrary.com/cicero/off3.shtml"
    ],
    "fonti_da_controllare": [
-    "Livio 21.1",
-    "Giuramento di fedeltà ai duchi estensi (investitura)"
+    "Giuramento di fedeltà ai duchi estensi (investitura): fonte non trovata"
    ],
    "verificata": false,
    "termini_immagine": [
@@ -373,7 +376,7 @@
     "Este investiture oath"
    ],
    "latino_testo": "Livio 2.32.2: «in consulum verba iurassent sacramento teneri militem rati»; Cicerone, De officiis 3.104: «Est enim ius iurandum affirmatio religiosa; quod autem affirmate, quasi deo teste promiseris, id tenendum est».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con il giuramento al signore nel Castello è generico, non provato da testi locali."
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). Negli Statuti di Ferrara 1567 (OCR), Liber II, c'è la rubrica «De fidelitate servanda per vassallum» (OCR «Dc fidelitate feruanda per Vafiallurru. CXV1.») e una formula di investitura con «iurauit fidelitatem ... prout in lacramento fidelitatis plenius continetur» (OCR di «sacramento»): è diritto feudale generale, non legato al Castello."
   },
   {
    "tappa": "1-19",
@@ -381,7 +384,7 @@
    "latino": "bubo",
    "legame": "Il gufo che canta sul tetto annuncia sventura: Virgilio lo dice «feralis», di morte; Plinio il Vecchio lo ritiene il peggior presagio.",
    "curiosita": "",
-   "segnalazione": "Rivista 08/12/2026: Virgilio, Eneide 4.462 («ferali carmine bubo») e Plinio, NH 10.34-35 (bubo «funebris et maxime abominatus», «diri ostentum») riscontrati nel testo latino. Legame con Palazzo Paradiso ancora debole: nessun testo ferrarese.",
+   "segnalazione": "Rivista 09/12/2026: Virgilio, Eneide 4.462 e Plinio NH 10.34-35 riscontrati. Il legame con Palazzo Paradiso resta debole: il solo testo ferrarese trovato è di Calcagnini, un detto di Democrito sul bubo (vedi verifica_testi_locali), e il legame sarebbe d'autore, non di luogo.",
    "fonti": [
     "https://thelatinlibrary.com/vergil/aen4.shtml",
     "https://archive.org/stream/cplinisecundina02mayhgoog/cplinisecundina02mayhgoog_djvu.txt"
@@ -393,7 +396,7 @@
     "owl omen Rome"
    ],
    "latino_testo": "Virgilio, Eneide 4.462: «solaque culminibus ferali carmine bubo / saepe queri et longas in fletum ducere voces»; Plinio il Vecchio, NH 10.34: «bubo funebris et maxime abominatus publicis ... auspiciis» (OCR).",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library; Mayhoff vol. II, OCR, paragrafi 34-35)."
+   "verifica_testi_locali": "Passi riscontrati (Latin Library per Virgilio; Mayhoff vol. II, OCR, par. 34-35 per Plinio). Nei testi locali c'è anche un passo di Calcagnini (Opera aliquot 1544, sezione di brevi detti il cui titolo non si legge nell'OCR): «Percunctabatur quidam cur cornicum et bubonum ceterarumque obscoenarum avium garritus superstitiosos tantum terrerent, et non exteros. Nil mirum, inquit Democritus. Soli enim superstitiosi aurium fores garritibus protinus aperiunt» (trascrizione normalizzata dall'OCR; riga 40338 del file). Legame col luogo: solo d'autore."
   },
   {
    "tappa": "1-20",
@@ -401,7 +404,7 @@
    "latino": "fulgura frango",
    "legame": "Le campane delle torri si suonavano per allontanare i temporali; l'iscrizione tradizionale dice «fulgura frango», spezzo i fulmini.",
    "curiosita": "L'iscrizione intera è «vivos voco, mortuos plango, fulgura frango».",
-   "segnalazione": "Rivista 08/12/2026: nessuna fonte aperta trovata su campane del Castello con l'iscrizione «fulgura frango»: legame ancora di analogia.",
+   "segnalazione": "Rivista 09/12/2026: manca il passo latino e il legame. «Fulgura frango» è un'iscrizione medievale presente su molte campane; non è stata trovata una fonte aperta su campane del Castello con questa iscrizione.",
    "fonti": [],
    "fonti_da_controllare": [
     "Repertori di iscrizioni campanarie"
@@ -411,7 +414,7 @@
     "campana Castello Estense",
     "bell inscription fulgura frango"
    ],
-   "verifica_testi_locali": "Passo non trovato: «fulgura frango» è un'iscrizione medievale, non in fonti/latino."
+   "verifica_testi_locali": "Passo non trovato: «fulgura frango» non compare in fonti/latino (Statuti, Calcagnini, Giraldi: nessun risultato). Gli Statuti di Ferrara 1567 parlano della campana solo per le udienze («De campana sonanda pro iure reddendo») e per gli incendi, non contro i temporali."
   },
   {
    "tappa": "1-21",
@@ -419,17 +422,22 @@
    "latino": "genius",
    "legame": "Nell'ospedale di Sant'Anna Tasso fu rinchiuso dal 1579: credeva di conversare con uno spirito e ne scrisse nel dialogo «Il Messaggiero».",
    "curiosita": "I Romani credevano che ogni uomo avesse un genius protettore dalla nascita (Censorino 3).",
-   "segnalazione": "Rivista 08/12/2026: nessuna fonte aperta su Tasso e lo spirito familiare (Treccani non raggiungibile); Censorino non riaperto.",
-   "fonti": [],
+   "segnalazione": "Rivista 09/12/2026: manca la fonte che unisca Tasso, lo spirito e Sant'Anna. È confermato che Tasso fu «prigioniero di Sant'Anna» (Luparia, Levia Gravia 2009, p. 47) e che Il Messaggiero, dialogo platonico, si apre con la visita di un «gentil spirto» (edizione Giunti 1582), ma non risulta aperta una fonte che dati il dialogo al periodo di Sant'Anna né che parli di «genius».",
+   "fonti": [
+    "https://core.ac.uk/download/301874882.pdf",
+    "https://archive.org/details/bub_gb_Tc3z4-FMVvUC"
+   ],
    "fonti_da_controllare": [
-    "Treccani, «Tasso, Torquato»; Censorino, De die natali 3"
+    "Data e luogo di composizione de Il Messaggiero (1580, Sant'Anna?): fonte aperta non trovata",
+    "Il termine latino per lo spirito di Tasso: nel dialogo è «spirto»; «genius» è un'assimilazione"
    ],
    "verificata": false,
    "termini_immagine": [
     "Ospedale Sant'Anna Ferrara",
     "Tasso Sant'Anna"
    ],
-   "verifica_testi_locali": "Passo non trovato: lo spirito di Tasso è in un dialogo italiano; nessun testo latino locale cita il «genius» in rapporto a lui."
+   "verifica_testi_locali": "Passo di Orazio riscontrato (Latin Library, orazio-epistulae.txt) ma non legato a Tasso. Il testo del Messaggiero (1582) è ora in fonti/latino/tasso-il-messaggiero-1582.txt (OCR): inizia con il «gentil spirto» che parla all'autore e dice «Dormi tu?». Che il Messaggiero sia stato scritto a Sant'Anna non risulta dai testi aperti.",
+   "latino_testo": "Orazio, Epistulae 2.2.187-189: «scit Genius, natale comes qui temperat astrum, naturae deus humanae, mortalis in unum quodque caput, uoltu mutabilis, albus et ater»."
   },
   {
    "tappa": "1-22",
@@ -437,7 +445,7 @@
    "latino": "porta scelerata",
    "legame": "Una porta può portare male: i Romani ricordavano la porta Carmentale, dove nel 477 a.C. uscirono i Fabi poi sterminati.",
    "curiosita": "Ne uscirono 306 Fabi, tutti uccisi al Cremera (Livio 2.49).",
-   "segnalazione": "Rivista 08/12/2026: Livio 2.49.8 riscontrato nel testo latino («Infelici via, dextro iano portae Carmentalis»). Legame con le mura di Ferrara ancora di analogia.",
+   "segnalazione": "Rivista 09/12/2026: Livio 2.49.8 riscontrato («infelici via, dextro iano portae Carmentalis»). Il legame con le mura di Ferrara resta di analogia; la locuzione «porta scelerata» non è nei testi locali.",
    "fonti": [
     "https://thelatinlibrary.com/livy/liv.2.shtml"
    ],
@@ -448,7 +456,7 @@
     "Porta Carmentalis Rome"
    ],
    "latino_testo": "Livio 2.49.8: «Infelici via, dextro iano portae Carmentalis, profecti ad Cremeram flumen perveniunt».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library). Livio dice «infelici via», non «porta scelerata»: l'espressione «porta scelerata» è di Festo e Servio, non scaricati; Livio e Varrone (LL 5.159) usano «Sceleratus vicus» per altro luogo."
+   "verifica_testi_locali": "Passo riscontrato (Latin Library, Livio 2.49.8). Livio dice «infelici via», non «porta scelerata»: l'espressione è di Festo e Servio, non scaricati. Nei testi locali nessuna superstizione ferrarese legata alle porte o alle mura."
   },
   {
    "tappa": "1-23",
@@ -456,7 +464,7 @@
    "latino": "compitum",
    "legame": "Nei vicoli ai crocicchi i Romani avevano piccoli altari (compita) ai Lari: i vicoli avevano un loro nume.",
    "curiosita": "Si festeggiavano i Compitalia con sacrifici (Ovidio, Fasti 1.669-672).",
-   "segnalazione": "Rivista 08/12/2026: Ovidio, Fasti 1.669-672 non trovato nel file latino consultato (il riferimento ai Compitalia va rivisto). Candidato sostituto davvero ferrarese: Lilio Gregorio Giraldi (Ferrara), «De deis gentium», sezione sui Lari, che descrive i Compitalia e i Lari dei crocicchi (testo latino letto su archive.org, scansione OCR); ma il legame con il vicolo sarebbe solo d'autore, non di luogo: decisione a Pietro. Decisione di Pietro (08/12/2026): si decide nella revisione del livello; il candidato (Giraldi per 1-23, Calcagnini per 1-29) ha un legame d'autore, non di luogo.",
+   "segnalazione": "Rivista 09/12/2026: lasciata come da decisione di Pietro (08/12/2026: si decide nella revisione del livello). Il passo originale (Ovidio, Fasti 2.615-616 e 5.140; Varrone, LL 6.25; Svetonio, Aug. 31.4) è nei testi locali e riscontrato. Il candidato Giraldi è nei testi locali (De deis gentium, sezione «Lares»: Compitalia e Lari dei crocicchi, con Festo e Macrobio), ma il legame col vicolo sarebbe solo d'autore.",
    "fonti": [],
    "fonti_da_controllare": [
     "Ovidio, Fasti: passo sui Compitalia",
@@ -468,7 +476,7 @@
     "Lares compitales"
    ],
    "latino_testo": "Ovidio, Fasti 2.615-616: «geminosque parit, qui compita servant / et vigilant nostra semper in urbe Lares»; Fasti 5.140: «compita grata deo, compita grata cani»; Varrone, LL 6.25: «Compitalia dies attributus Laribus vialibus: ideo ubi viae competunt tum in competis sacrificatur»; Svetonio, Augusto 31.4: «Compitales Lares ornari bis anno instituit vernis floribus et aestivis».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con i vicoli di Ferrara è un'analogia."
+   "verifica_testi_locali": "Passi riscontrati (Latin Library: Ovidio, Fasti 2.615-616 e 5.140; Varrone, De lingua Latina 6.25; Svetonio, Augusto 31.4). Il «Fasti 1.669-672» della bozza non c'è: il passo giusto è Fasti 2.615-616. Candidato Giraldi, presente in giraldi-de-deis-gentium-1548.txt (OCR, sezione sui Lari, circa righe 31545-31575 del file): «Pilae, ait Festus, effigies viriles et muliebres ex lana, Compitalibus suspendebantur in compitis»; e da Macrobio: «ludosque ex aris compitorum, in quibus agitabantur, Compitalia appellaverunt» (trascrizione normalizzata dall'OCR; riscontrare sulla scansione). Il legame col vicolo resta di analogia."
   },
   {
    "tappa": "1-24",
@@ -496,7 +504,7 @@
    "latino": "favete linguis",
    "legame": "I Romani imponevano il silenzio prima del rito per evitare parole di cattivo augurio; a teatro si dice «in bocca al lupo», non «buona fortuna».",
    "curiosita": "",
-   "segnalazione": "Rivista 08/12/2026: Orazio, Odi 3.1.2 («Favete linguis») e Cicerone, De divinatione 1.102 («faverent linguis») riscontrati nel testo latino. Legame con il Teatro Comunale ancora di costume, non storico.",
+   "segnalazione": "Rivista 09/12/2026: Orazio, Carmina 3.1.2 e Cicerone, De divinatione 1.102 riscontrati. Il legame con il Teatro Comunale resta di costume: «in bocca al lupo» è un uso teatrale moderno, non in fonti/latino.",
    "fonti": [
     "https://thelatinlibrary.com/horace/carm3.shtml",
     "https://thelatinlibrary.com/cicero/divinatione1.shtml"
@@ -508,7 +516,7 @@
     "Roman ritual silence"
    ],
    "latino_testo": "Orazio, Carmina 3.1.2: «Favete linguis: carmina non prius / audita Musarum sacerdos»; Cicerone, De divinatione 1.102: «rebusque divinis, quae publice fierent, ut 'faverent linguis' imperabatur»; De div. 2.83: «Iam illa: 'Favete linguis' et 'praerogativam, omen comitiorum'».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). «In bocca al lupo» è un uso teatrale moderno, non in fonti/latino."
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). Nei testi locali c'è anche il prologo del Phormio di Terenzio, v. 30: «date operam, adeste aequo animo per silentium» (richiesta di silenzio prima della recita). Per Ferrara l'introduzione all'edizione 1900 di Ariosto (fonti/latino/ariosto-commedie-e-satire-1900.txt) ricorda che dal 1486 si recitarono a Ferrara le commedie di Plauto: è tradizione teatrale cittadina, non il Teatro Comunale, che non ha una fonte locale."
   },
   {
    "tappa": "1-26",
@@ -516,7 +524,7 @@
    "latino": "fascinum",
    "legame": "Nell'Ottocento si diceva che Pio IX portasse il malocchio; i Latini lo chiamavano fascinum.",
    "curiosita": "Virgilio, Ecl. 3.103: «nescio quis teneros oculus mihi fascinat agnos».",
-   "segnalazione": "Rivista 08/12/2026: Virgilio, Ecloga 3.103 riscontrato («nescio quis teneros oculus mihi fascinat agnos»). Fonte per la fama di iettatore di Pio IX non trovata: legame non verificato.",
+   "segnalazione": "Rivista 09/12/2026: Virgilio, Ecloga 3.103 riscontrato. Manca una fonte aperta sulla fama di iettatore di Pio IX e sul suo legame con il Museo del Risorgimento di Ferrara.",
    "fonti": [
     "https://thelatinlibrary.com/vergil/ec3.shtml"
    ],
@@ -529,7 +537,7 @@
     "Pius IX"
    ],
    "latino_testo": "Virgilio, Ecloghe 3.103: «nescio quis teneros oculus mihi fascinat agnos».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): attesta il verbo «fascinare» (malocchio). La fama di Pio IX come iettatore è ottocentesca e non è in fonti/latino."
+   "verifica_testi_locali": "Passo riscontrato (Latin Library, Ecloghe 3.103: «fascinat»). Nessun testo locale sulla fama di iettatore di Pio IX né su Ferrara in rapporto a lui."
   },
   {
    "tappa": "1-27",
@@ -537,7 +545,7 @@
    "latino": "lapis philosophorum",
    "legame": "L'alchimia è l'antenata della chimica: il polo chimico ne è l'erede; i trattati sull'oro erano in latino.",
    "curiosita": "",
-   "segnalazione": "Rivista 08/12/2026: nessun testo latino ferrarese sull'alchimia trovato: legame di sola evoluzione storica.",
+   "segnalazione": "Rivista 09/12/2026: manca il legame col luogo. Il passo latino c'è, ma d'autore: Calcagnini (Ferrara) parla della pietra filosofale e dei «chymistae» (vedi sotto). Manca una fonte sul polo chimico di Ferrara come erede dell'alchimia.",
    "fonti": [],
    "fonti_da_controllare": [
     "Treccani, «alchimia»"
@@ -547,7 +555,8 @@
     "polo chimico Ferrara",
     "alchemy lapis philosophorum"
    ],
-   "verifica_testi_locali": "Passo non trovato: «lapis philosophorum» è medievale; nessun testo locale."
+   "verifica_testi_locali": "Passo trovato nel testo locale di Calcagnini (ferrarese). L'espressione «lapis philosophorum» non compare: Calcagnini scrive «philosophici lapidis». Legame col polo chimico non provato: legame d'autore, non di luogo.",
+   "latino_testo": "Calcagnini, Opera aliquot (Basilea 1544; OCR, righe 20336-20343 del file): i «Democritios chymistas» che cercano la pietra filosofale: «quidam in disquisitione philosophici lapidis ... nitri, sulphuris, et attriti carbonis atque id genus aliorum» sono, secondo lui, all'origine della polvere da sparo (trascrizione normalizzata dall'OCR, che confonde s/f; riscontrare sulla scansione)."
   },
   {
    "tappa": "1-28",
@@ -555,7 +564,7 @@
    "latino": "Dis Manibus",
    "legame": "Sulle tombe romane D.M. significa «agli dèi Mani», gli spiriti dei morti: un modo di proteggere il sepolcro.",
    "curiosita": "",
-   "segnalazione": "Rivista 08/12/2026: nessuna fonte aperta; legame con il cimitero ebraico solo di confronto.",
+   "segnalazione": "Rivista 09/12/2026: manca il passo latino (una formula epigrafica) e un'epigrafe ferrarese. La formula «D.M.» non è nei testi locali come passo letterario; nessuna fonte aperta la lega al cimitero ebraico di via delle Vigne o al muretto del Castello.",
    "fonti": [],
    "fonti_da_controllare": [
     "Corpus Inscriptionum Latinarum"
@@ -565,7 +574,7 @@
     "cimitero ebraico Ferrara",
     "Roman tombstone D.M."
    ],
-   "verifica_testi_locali": "Passo non trovato: «Dis Manibus» è formula epigrafica; non è in fonti/latino un passo letterario che la spieghi."
+   "verifica_testi_locali": "Passo non trovato in fonti/latino come testo letterario: «Dis Manibus» è formula epigrafica (CIL, EDR, non raggiungibili). Il legame col cimitero ebraico è solo di confronto."
   },
   {
    "tappa": "1-29",
@@ -573,7 +582,7 @@
    "latino": "sternumentum",
    "legame": "I Romani si auguravano salute dopo uno starnuto; Plinio si chiede perché (NH 28.22-23).",
    "curiosita": "",
-   "segnalazione": "Rivista 08/12/2026: Plinio, NH 28.22-23 non riaperto. Candidato sostituto ferrarese: l'«Amatoriae magiae compendium» di Calcagnini elenca gli starnuti (sternutamenta) fra i presagi (testo latino su archive.org, OCR); il legame con i vicoli sarebbe però solo d'autore: decisione a Pietro. Decisione di Pietro (08/12/2026): si decide nella revisione del livello; il candidato (Giraldi per 1-23, Calcagnini per 1-29) ha un legame d'autore, non di luogo.",
+   "segnalazione": "Rivista 09/12/2026: lasciata come da decisione di Pietro (08/12/2026: si decide nella revisione del livello). Plinio NH 28.23 è nei testi locali e riscontrato. Il candidato Calcagnini è nei testi locali (Opera aliquot, p. 585 secondo l'indice dell'OCR: «Sternutantes cur salutemus»), ma il legame con i vicoli sarebbe solo d'autore.",
    "fonti": [],
    "fonti_da_controllare": [
     "Plinio, NH 28.22-23; Petronio 98"
@@ -584,26 +593,28 @@
     "sneeze Roman"
    ],
    "latino_testo": "Plinio il Vecchio, NH 28.23: «cur sternuentes salutamus? quod etiam Tiberium Caesarem, tristissimum ut constat hominum, in vehiculo exegisse tradunt»; Petronio, Satyricon 98: «Giton ... ter continuo ita sternutavit ... Ad quem motum Eumolpus conversus salvere Gitona iubet».",
-   "verifica_testi_locali": "Passi riscontrati (Mayhoff vol. IV, OCR con «sternuentes» letto «stemuentes»; Latin Library per Petronio). Plinio dà il paragrafo 23, non 22-23. Legame col luogo non provato da testi locali."
+   "verifica_testi_locali": "Passi riscontrati (Mayhoff vol. IV, OCR: «cur stemuentes salutamus? quod etiam Tiberium Caesarem, tristissimum ut constat hominum, in vehiculo exegisse tradunt», NH 28.23; Latin Library per Petronio 98). Plinio dà il paragrafo 23, non 22-23. Candidato Calcagnini in calcagnini-opera-aliquot-1544.txt (OCR, riga 37659): «hinc sternutamentis salutamus: quod motus et impulsus ille naturae a rationis arce proveniat» (trascrizione normalizzata); il brano riprende Plinio NH 28.22-24 (defunti, primizie dei frutti, starnuti, scorpione). Legame col luogo: solo d'autore."
   },
   {
    "tappa": "1-30",
    "voce": "La disciplina etrusca di Spina",
    "latino": "Etrusca disciplina",
-   "legame": "Spina fu città etrusca presso Comacchio; gli Etruschi avevano la disciplina per leggere fulmini e interiora.",
+   "legame": "Spina sorgeva presso la foce del Po (Plinio, NH 3.120), in un delta dove Plinio e Livio mettono gli Etruschi: i Tusci scavarono la fossa Flavia e Atria era «oppidum Tuscorum». Gli Etruschi avevano la disciplina per leggere fulmini e interiora, di cui parla Cicerone.",
    "curiosita": "",
-   "segnalazione": "Rivista 08/12/2026: Cicerone, De divinatione 1.72 (disciplina Etruscorum, libri haruspicini, fulgurales, rituales) e 1.92-93 (Etruschi e le viscere) riscontrati nel testo latino. Confermata Spina etrusca; non confermata la pratica a Spina.",
+   "segnalazione": "",
    "fonti": [
+    "https://thelatinlibrary.com/pliny.nh3.html",
+    "https://thelatinlibrary.com/livy/liv.5.shtml",
     "https://thelatinlibrary.com/cicero/divinatione1.shtml"
    ],
    "fonti_da_controllare": [],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Spina Etruscan city",
     "Lido di Spina"
    ],
-   "latino_testo": "Cicerone, De haruspicum responso 18: «portentorum expiationes Etruscorum disciplina contineri putaverunt»; Plinio il Vecchio, NH 3.120: «ab aliis Spineticum ab urbe Spina, quae fuit iuxta, praevalens, ut Delphicis creditum est thesauris, condita a Diomede».",
-   "verifica_testi_locali": "Passi riscontrati. Plinio colloca Spina presso la foce del Po e la dice fondata da Diomede: il carattere etrusco della città viene da fonti non latine; voce non verificata."
+   "latino_testo": "Plinio il Vecchio, NH 3.120: «ab aliis Spineticum ab urbe Spina, quae fuit iuxta, praevalens, ut Delphicis creditum est thesauris, condita a Diomede»; «fossa Flavia, quam primi a Sagi fecere Tusci ... nobili portu oppidi Tuscorum Atriae». Livio 5.33 (il file locale non numera i paragrafi): «Tuscorum ante Romanum imperium late terra marique opes patuere»; «quae trans Padum omnia loca ... usque ad Alpes tenuere». Cicerone, De divinatione 1.93: «Etrusci autem, quod religione imbuti studiosius et crebrius hostias immolabant, extorum cognitioni se maxume dediderunt»; 1.72: «quod Etruscorum declarant, et haruspicini et fulgurales et rituales libri».",
+   "verifica_testi_locali": "Passi riscontrati nei testi locali (Latin Library). Nessun testo latino locale dice in una frase «Spina era etrusca»: il carattere etrusco dell'area viene da Plinio (Tusci nel delta, Atria «oppidum Tuscorum») e da Livio (Etruschi oltre il Po fino alle Alpi); la pratica della disciplina a Spina non è attestata dai testi. Livio: il passo è nella pagina liv.5 del file locale, cap. 33 (confermato dal contesto sui Galli di Clusium)."
   },
   {
    "tappa": "2-1",
