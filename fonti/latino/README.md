@@ -66,7 +66,18 @@ Sito: https://thelatinlibrary.com/ (raggiungibile con `curl`, senza `www`). Ogni
 | `virgilio-eclogae.txt` | Virgilio, Eclogae | The Latin Library (https://thelatinlibrary.com/) |
 | `virgilio-georgica.txt` | Virgilio, Georgica | The Latin Library (https://thelatinlibrary.com/) |
 
-## Testi da archive.org (14 file, OCR)
+### Latino cristiano e medievale da The Latin Library (aggiunti il 09/12/2026)
+
+Dopo la decisione di Pietro del 09/12/2026 («usa anche il latino ecclesiastico, Ferrara ha almeno 500 anni meno di Roma») valgono anche il latino cristiano, liturgico, medievale e umanistico. Stesso formato dei file precedenti; lo script li rifà con `python3 scarica_the_latin_library.py vulgata iacopo`.
+
+| File | Opera | Fonte |
+|---|---|---|
+| `vulgata-exodus.txt` | Biblia Sacra Vulgata, Esodo (Mosè «cornuto», 34,29-35) | https://thelatinlibrary.com/bible/exodus.shtml |
+| `vulgata-ad-philippenses.txt` | Vulgata, Lettera ai Filippesi («in nomine Iesu», 2,10) | https://thelatinlibrary.com/bible/philip.shtml |
+| `vulgata-apocalypsis.txt` | Vulgata, Apocalisse (Michele e il drago, 12,7-9) | https://thelatinlibrary.com/bible/revelation.shtml |
+| `iacopo-da-varazze-legenda-aurea-christophorus.txt` | Iacopo da Varazze, Legenda aurea, De Sancto Christophoro (il sito ha solo la prima parte; «numen» è errore del sito per «flumen») | https://thelatinlibrary.com/voragine/chris.shtml |
+
+## Testi da archive.org (16 file, OCR)
 
 Come si scaricano: la pagina `https://archive.org/stream/<id>/<id>_djvu.txt` e il testo dentro `<pre>` (i file diretti su `*.us.archive.org` non sono raggiungibili dalla rete del progetto; la ricerca è `https://archive.org/advancedsearch.php?q=...&fl[]=identifier&fl[]=title&fl[]=year&rows=50&output=json`).
 
@@ -86,6 +97,8 @@ Come si scaricano: la pagina `https://archive.org/stream/<id>/<id>_djvu.txt` e i
 | `plinio-il-vecchio-naturalis-historia-mayhoff-vol5-libri-31-37.txt` | Plinio il Vecchio, Naturalis historia, ed. Mayhoff, vol. V (libri 31-37) | https://archive.org/details/cplinisecundina03mayhgoog |
 | `plinio-il-vecchio-naturalis-historia-mayhoff-vol5b-libri-33-37.txt` | Plinio il Vecchio, Naturalis historia, ed. Mayhoff, vol. V (libri 33-37), altra scansione | https://archive.org/details/cplinisecundina05plingoog |
 | `statuta-urbis-ferrariae-1567.txt` | Statuta urbis Ferrariae nuper reformata (Ferrara, 1567) | https://archive.org/details/bub_gb_8CUrDkzSc9UC |
+| `borsetti-historia-almi-ferrariae-gymnasii-1735.txt` | Ferrante Borsetti, Historia almi Ferrariae gymnasii (Ferrara, 1735): storia dello Studio di Ferrara, con gli statuti latini dell'Università degli artisti e dei medici (libro IV) e il trasferimento delle scuole a Palazzo Paradiso nel 1567. Scaricato il 09/12/2026; il file è il solo OCR, senza righe di intestazione (i numeri di riga citati in `LA.json` si riferiscono a questo file) | https://archive.org/details/historiaalmifer00barugoog |
+| `scalabrini-memorie-istoriche-chiese-ferrara-1773.txt` | Giuseppe Antenore Scalabrini, Memorie istoriche delle chiese di Ferrara e de' suoi borghi (Ferrara, 1773), in italiano con documenti e iscrizioni latine. Scaricato il 09/12/2026; solo OCR, senza intestazione | https://archive.org/details/memorieistoriche00scal |
 
 ## Testi italiani di supporto (archive.org, OCR, scaricati il 09/12/2026)
 
@@ -94,6 +107,7 @@ Non sono latini: servono solo a confermare il legame fra una voce e il luogo (ve
 | File | Opera | archive.org |
 |---|---|---|
 | `ariosto-commedie-e-satire-1900.txt` | Ludovico Ariosto, Commedie e satire (ed. 1900): vi è riportata la lettera di Ariosto a Guidobaldo Feltrio della Rovere, «Di Ferrara, agli XVII di decembre» 1532, in cui dice che «la Lena ed il Negromante sono state recitate in questa terra solamente» | https://archive.org/details/commedieesatire00ariouoft |
+| `elworthy-the-evil-eye-1895.txt` | Frederick Thomas Elworthy, The Evil Eye (Londra, 1895), in inglese: cap. I, la fama di «jettatore» di Pio IX (tappa 1-26). Scaricato il 09/12/2026; solo OCR, senza intestazione | https://archive.org/details/evileyeaccountof00elwo |
 | `tasso-il-messaggiero-1582.txt` | Torquato Tasso, Il Messaggiero, dialogo (Venezia, Giunti, 1582): il dialogo si apre con la visita di un «gentil spirto» che parla all'autore | https://archive.org/details/bub_gb_Tc3z4-FMVvUC |
 
 ## Come si cita
@@ -101,6 +115,10 @@ Non sono latini: servono solo a confermare il legame fra una voce e il luogo (ve
 - Classici: opera, libro, capitolo o paragrafo (prosa: il numero fra quadre; poesia: libro e verso, per esempio «Ovidio, *Fasti* 2.667-670»). Cicerone, *De divinatione*: il sito numera i paragrafi solo in parte; si cita il numero di paragrafo soltanto quando è leggibile nel testo.
 - Plinio, *Naturalis historia*: il sito ha solo praefatio e libri 1-5; i libri 6-37 vengono dalle scansioni Mayhoff (Teubner), con OCR scadente. Si cita libro e paragrafo (numeri arabi del testo di Mayhoff); le citazioni dall'OCR sono segnate «(OCR)» in `latino_testo`.
 - Testi umanistici (Calcagnini, Giraldi, Statuti, Ficino, Olao Magno, Leone Africano, Albumasar, Adamo di Brema): l'OCR non ha numeri di pagina affidabili; si cita opera e libro/capitolo/voce, e si riscontra la forma sulla scansione di archive.org prima di mostrarla a video.
+
+## Altri testi usati per l'anno 1 (fuori da questa cartella)
+
+Per le epigrafi e i fatti dei luoghi ferraresi si usano anche i file di `fonti/inglese/` (vedi il suo README): Marc'Antonio Guarini, *Compendio historico ... delle chiese ... di Ferrara* (1621, con versi e iscrizioni latine: Certosa, Castello, Sant'Anna, San Romano), Frizzi, *Memorie per la storia di Ferrara* (voll. III-V) e Cittadella, *Notizie* (1868).
 
 ## Avvertenze
 

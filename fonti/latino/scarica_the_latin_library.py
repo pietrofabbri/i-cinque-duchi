@@ -71,6 +71,11 @@ W=[
  ('virgilio-aeneis.txt','Virgilio, Aeneis',lambda:[f'vergil/aen{i}.shtml' for i in range(1,13)]),
  ('virgilio-eclogae.txt','Virgilio, Eclogae',lambda:[f'vergil/ec{i}.shtml' for i in range(1,11)]),
  ('virgilio-georgica.txt','Virgilio, Georgica',lambda:[f'vergil/geo{i}.shtml' for i in range(1,5)]),
+ # aggiunti il 09/12/2026 (latino cristiano e medievale, decisione di Pietro del 09/12/2026)
+ ('vulgata-exodus.txt','Biblia Sacra Vulgata, Exodus',lambda:['bible/exodus.shtml']),
+ ('vulgata-ad-philippenses.txt','Biblia Sacra Vulgata, Epistula ad Philippenses',lambda:['bible/philip.shtml']),
+ ('vulgata-apocalypsis.txt','Biblia Sacra Vulgata, Apocalypsis Ioannis',lambda:['bible/revelation.shtml']),
+ ('iacopo-da-varazze-legenda-aurea-christophorus.txt','Iacopo da Varazze, Legenda aurea, De Sancto Christophoro',lambda:['voragine/chris.shtml']),
  ('ovidio-fasti.txt','Ovidio, Fasti',lambda:[f'ovid/ovid.fasti{i}.shtml' for i in range(1,7)]),
  ('ovidio-metamorphoses.txt','Ovidio, Metamorphoses',lambda:[f'ovid/ovid.met{i}.shtml' for i in range(1,16)]),
  ('ovidio-ars-amatoria.txt','Ovidio, Ars amatoria',lambda:[f'ovid/ovid.artis{i}.shtml' for i in range(1,4)]),
