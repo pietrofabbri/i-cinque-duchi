@@ -214,10 +214,10 @@ Fino al 5 ottobre 2026 nessuno guardava questi numeri. `python3 sorgenti/verific
 | Controlli dichiarati in tutto | **145** |
 | Controlli con la prova del difetto | **91** |
 | Controlli senza prova | **54** |
-| Prove eseguite da questo controllo | **11** |
+| Prove eseguite da questo controllo | **12** |
 | Numeri in prosa confrontati con il codice | **93** |
 | Documenti confrontati almeno una volta | **15** |
-| Documenti senza nessun confronto | **20** |
+| Documenti senza nessun confronto | **21** |
 
 **I tredici verificatori che non dichiarano i loro controlli** sono in `TACITI`, dentro `verifica_prove.py`, ciascuno con il motivo. Sono un buco dichiarato, non un buco nascosto: senza quella tabella sarebbero tredici script che il conto non guarda, ed e' la forma piu' comune di una sparizione silenziosa. **I 67 controlli senza prova** sono il debito vero: passano, ma nessuno li ha mai visti fallire. Il numero e' scritto qui perche' sia fermo: quando qualcuno aggiunge una prova, questa riga va aggiornata nello stesso commit, e X6 e' rosso se non e' successo. **I primi due debiti chiusi** sono `verifica_tavolozza.py` (sei controlli, sei difetti) e `verifica_parlato.py` (quattro, quattro). Il metodo e' sempre lo stesso: i controlli prendono i loro input dalla chiamata — `controlla(doc)`, `controlla(doc, dati, lingue)` — invece di leggerli da soli, e la prova fa girare gli stessi controlli su una copia rotta. **Un controllo che legge il file dentro `main()` non ha una prova: non c'e' modo di dargliela.** Con `verifica_parlato.py` e' comparso anche un difetto vero: la frase in testa al file prometteva gia' «quattro controlli, tutti morroni (provati con difetti iniettati)», e nessun difetto era mai stato iniettato. Un numero giusto e una frase sbagliata, la stessa malattia dei numeri invecchiati dei documenti — e a dirlo non era stato nessun controllo.
 
@@ -232,8 +232,8 @@ I7 confronta i numeri che **una** sezione dichiara con il suo file. La regola ch
 | | |
 |---|---|
 | Documenti con un controllo dichiarato | **15** |
-| Documenti senza controllo | **20** |
-| Numeri in prosa contati | **2980** |
+| Documenti senza controllo | **21** |
+| Numeri in prosa contati | **2985** |
 | Documenti interamente guardati | **0** |
 | Dichiarazioni senza riscontro nel codice | **0** |
 
@@ -249,9 +249,9 @@ I buchi conosciuti — le cose che un controllo dichiara di non poter guardare �
 
 | | |
 |---|---|
-| Buchi dichiarati | **33** |
+| Buchi dichiarati | **34** |
 | Verificatori che non dichiarano i controlli | **13** |
-| Documenti senza un controllo dei numeri | **20** |
+| Documenti senza un controllo dei numeri | **21** |
 | Dichiarazioni senza riscontro nel codice | **0** |
 
 **Un nome con il prefisso giusto non è una faccenda di gusto.** `verifica_livelli.py` genera i centocinquanta livelli: scrive `lv.json`, `corpo.md` e il catalogo, non ha guardia `if __name__`, importa con `exec` un altro file e scrive su un percorso assoluto di un'altra macchina. Ma `albero()` prende per verificatori i file che cominciano per `verifica`, quindi il generatore era **nel conto dei controlli**, e il conto — che serve a dire «so dove non guardo» — prometteva di guardare qualcosa che non è un controllo. Si chiama ora `genera_livelli.py`. Il nome è stato corretto invece che dichiarato: una voce nel registro che descrive un buco già chiuso è peggio di una voce assente, perché fa dire che si guarda qualcosa che non c'è.
