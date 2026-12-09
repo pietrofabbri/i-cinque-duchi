@@ -35,20 +35,35 @@
   },
   {
    "tappa": "1-2",
-   "voce": "i detti sulle valli di Comacchio",
-   "legame": "L'abbazia di Pomposa sorge nel Delta, fra valli e canali, l'ambiente di cui parla la tradizione orale ferrarese di Comacchio.",
+   "voce": "i detti sulla campana e il campanile",
+   "legame": "Il campanile dell'abbazia di Pomposa, alto 48 metri e costruito nel 1063 dall'architetto Deusdedit, è il segno più riconoscibile del luogo; il vocabolario ferrarese ha modi di dire con la campana.",
    "curiosita": "",
-   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo. Nessun campo vicino ha detti sulle valli o sul Delta (i soli detti col pesce, es. «Cagar i stupin», sono per 2-16).",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog",
+    "https://www.ferraraterraeacqua.it/en/codigoro/discover-the-area/art-and-culture/abbeys-monasteries-sanctuaries/abbey-of-pomposa/campanile-dellabbazia-di-pomposa"
+   ],
    "fonti_da_controllare": [
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
-    "Pomposa abbey",
-    "Valli di Comacchio"
+    "Pomposa campanile",
+    "Abbazia di Pomposa bell tower"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Sunàr campana e martél",
+     "significato": "Suonare le campane a stormo (letteralmente: suonare campana e martello).",
+     "fonte": "Ferri 1889, s.v. Campana e s.v. Martél"
+    },
+    {
+     "detto": "Star in campana",
+     "significato": "Ha più significati: misurare le spese, stare a dovere, far attenzione (letteralmente: stare in campana).",
+     "fonte": "Ferri 1889, s.v. Campana"
+    }
+   ],
+   "sostituita": "i detti sulle valli di Comacchio: nessun detto o modo di dire sulle valli o sul Delta nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805), cercati l'08/12/2026 e di nuovo il 09/12/2026"
   },
   {
    "tappa": "1-3",
@@ -385,27 +400,47 @@
   },
   {
    "tappa": "1-14",
-   "voce": "i detti sui palazzi e le vie larghe",
-   "legame": "L'Addizione Erculea è l'ampliamento rinascimentale con strade larghe e palazzi: per un ferrarese evoca i detti sul luogo dove si vive.",
+   "voce": "i detti sul largo e la larghezza",
+   "legame": "L'Addizione Erculea, il piano urbano di Biagio Rossetti per Ercole I d'Este (1492), è una città ideale «con strade rettilinee e larghe, piazze, giardini»; il vocabolario ferrarese ha modi di dire con «larga» e «largh».",
    "curiosita": "",
-   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog",
+    "https://www.ferraraterraeacqua.it/en/renaissance/ferrara-ideal-city"
+   ],
    "fonti_da_controllare": [
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Addizione Erculea",
     "Corso Ercole I d'Este"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Farss dal largh",
+     "significato": "In senso figurato: acquistare credito, grande rinomanza.",
+     "fonte": "Ferri 1889, s.v. Làrgh"
+    },
+    {
+     "detto": "Ciapàr al làrgh",
+     "significato": "Fuggire, darla a gambe (letteralmente: prendere il largo).",
+     "fonte": "Ferri 1889, s.v. Làrgh"
+    },
+    {
+     "detto": "Essar ad larga",
+     "significato": "In senso figurato: essere rovinato, non poter più nulla.",
+     "fonte": "Ferri 1889, s.v. Larga"
+    }
+   ],
+   "sostituita": "i detti sui palazzi e le vie larghe: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto sui palazzi o sulle vie; resta soltanto l'aggettivo «largo», che dà i detti qui sopra"
   },
   {
    "tappa": "1-15",
    "voce": "i detti sulla lettura e la carta",
    "legame": "Palazzo Paradiso ospita la Biblioteca Ariostea: il campo raccoglie i detti su libri e lettura.",
    "curiosita": "",
-   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo.",
+   "segnalazione": "Cercato di nuovo il 09/12/2026 in Ferri (1889), Azzi (1857) e Nannini (1805), s.v. Libar, Carta, Fòi, Lèzar, Scrìvar, Studiar, Calamàr, Scritùra: l'unico detto sulla carta scritta è «Carta canta e vilàn dorm» (Ferri 1889, s.v. Carta), già usato per 4-30 (documenti e firme); gli altri sono solo derivati («Librin», «Scrìver mkl»). Manca un detto ferrarese su libri, lettura o biblioteca non già usato: o si sposta «Carta canta e vilàn dorm» qui e per 4-30 si cerca altro, o si sostituisce la voce con un campo legato a Palazzo Paradiso (Biblioteca Ariostea, tomba di Ariosto) che abbia un detto vero.",
    "fonti": [],
    "fonti_da_controllare": [
     "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
@@ -638,21 +673,40 @@
   },
   {
    "tappa": "1-24",
-   "voce": "i detti sulla nebbia",
-   "legame": "Il territorio del Po è la terra della nebbia: il campo naturale per i detti sul tempo di pianura.",
+   "voce": "i detti sulla morte",
+   "legame": "La Certosa di Ferrara, costruita da Borso d'Este nel 1461, fu trasformata all'inizio dell'Ottocento nel cimitero monumentale della città.",
    "curiosita": "",
-   "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo. Ferri registra solo il vocabolo («Nébia») e la sua traduzione.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog",
+    "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/memorials/charterhouse"
+   ],
    "fonti_da_controllare": [
-    "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili",
-    "Wikiquote, Modi di dire ferraresi (https://it.wikiquote.org/wiki/Modi_di_dire_ferraresi): «Nuvla gratusina» (nuvola a grattugia: è una nuvola, non la nebbia, legame debole), che cita Ferri 1889, p. 265; aprire Ferri per confermare"
+    "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
-    "Nebbia Po",
-    "Ferrara nebbia"
+    "Certosa di Ferrara",
+    "Cimitero monumentale Ferrara"
    ],
-   "esempio_noto": ""
+   "esempio_noto": [
+    {
+     "detto": "Aver al mòrt in bissàca",
+     "significato": "In senso figurato: avere il gruzzolo (letteralmente: avere il morto in tasca).",
+     "fonte": "Ferri 1889, s.v. Mòrt"
+    },
+    {
+     "detto": "Cascar com'un mòrt",
+     "significato": "Stramazzare, cadere di schianto (letteralmente: cadere come un morto).",
+     "fonte": "Ferri 1889, s.v. Cascar"
+    },
+    {
+     "detto": "Essar com'è la mort",
+     "significato": "Essere pallidissimo, sparuto (letteralmente: essere come la morte).",
+     "fonte": "Ferri 1889, s.v. Mòrt"
+    }
+   ],
+   "sostituita": "i detti sulla nebbia: nei vocabolari di Ferri, Azzi e Nannini c'è solo il vocabolo (Ferri: «Nébia», con «Nébia ch'la piòv zò», «Strina dala nebia»; Azzi e Nannini: «Fumana») e nessun detto; il «Nuvla gratusina» di Wikiquote è una nuvola, non la nebbia"
   },
   {
    "tappa": "1-25",
