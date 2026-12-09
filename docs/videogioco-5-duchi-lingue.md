@@ -1,8 +1,8 @@
 ---
 titolo: Videogioco "I cinque duchi" — il sistema linguistico: sei lingue, novecento livelli
 tipo: normativo
-versione: 0.10
-data: 2026-12-08
+versione: 0.11
+data: 2026-12-09
 autore: Pietro Fabbri (con Claude)
 fonte: indicazioni di Pietro del 02/10/2026
 documenti collegati: videogioco-5-duchi-schema-livelli.md (v1.2), videogioco-5-duchi-esercizi.md (v0.3), videogioco-5-duchi-quadro-trasversale.md (v0.2), videogioco-5-duchi-anno1-ferrara.md (v0.3), AGENTS.md
@@ -205,7 +205,7 @@ Il vincolo «compare in tutti i novecento livelli» è controllabile. Va verific
 |---|---|---|
 | **Italiano** | **Cibi** | La cucina italiana è un enorme patrimonio linguistico oltre che gastronomico. Permette di lavorare su nomi, dialetti, etimologie, ricette, regionalismi e storia delle parole: un piatto è un insieme di parole che viaggiano, si prestano, si storciano. |
 | **Ferrarese** | **Detti popolari** | È l'abbinamento più naturale. I modi di dire conservano lessico, mentalità, ironia e memoria orale locale, e sono brevi: una frase sola che tiene insieme una visione del mondo e la grammatica di una lingua. |
-| **Latino** | **Superstizioni** | Permette di esplorare il mondo romano attraverso auguri, presagi, divinazione, rituali e credenze, collegandoli alla permanenza di espressioni e credenze nella cultura europea. Il latino è la lingua in cui la superstizione ha formule tecniche. |
+| **Latino** | **Superstizioni** | Permette di esplorare il mondo romano attraverso auguri, presagi, divinazione, rituali e credenze, collegandoli alla permanenza di espressioni e credenze nella cultura europea. Il latino è la lingua in cui la superstizione ha formule tecniche. **Non solo il latino classico:** Ferrara nasce almeno cinque secoli dopo Roma, quindi valgono anche il latino ecclesiastico, medievale e umanistico (Vulgata, inni, epigrafi delle chiese, Statuti, umanisti di corte), che sono il latino che i luoghi ferraresi hanno davvero prodotto (decisione di Pietro del 09/12/2026). |
 | **Inglese** | **Musiche** | Offre un territorio sterminato — folk, blues, jazz, rock, pop, punk, rap, musica contemporanea — lavorando insieme su lingua, pronuncia, slang e cultura. Una canzone è un testo che si può ascoltare, trascrivere e discutere. |
 | **Lingua dei segni** | **Artigianato tipico** | È l'associazione meno ovvia e forse la più interessante: **il fare con le mani diventa un ponte concettuale**. Si studiano il gesto, la manualità, la trasmissione delle tecniche e il rapporto fra gesto, oggetto e significato. |
 | **Greco** | **Bevande** | Soprattutto attraverso vino, simposio, olivo e cultura conviviale: si entra nella cultura greca dal lessico, dalla ritualità, dalla mitologia e dalla vita quotidiana. Bere è un atto linguistico prima che un atto fisico. |
@@ -702,6 +702,7 @@ python3 sorgenti/lingue/compila_titoli.py --verifica  # conta i titoli per fonte
 
 | Data | Versione | Che cosa è cambiato |
 |---|---|---|
+| 09/12/2026 | 0.11 | Latino: anche ecclesiastico, medievale e umanistico (decisione del 09/12/2026) |
 | 08/12/2026 | 0.10 | Il ferrarese ha come fonte di verità il traduttore pietrofabbri/traduttore-ferrarese (decisione di Pietro dell'08/12/2026); i detti dei campi, trovati in Ferri, si propongono al suo elenco di proverbi. |
 | 20/11/2026 | 0.9 | Tutte le lingue hanno una voce per tappa, legata al luogo (decisione di Pietro del 10/10/2026); il greco con bevande del luogo e dell'epoca; ogni voce si valida su testi di riferimento del suo campo. |
 | 08/10/2026 | 0.8 | B2 chiusa (revisione di Pietro dell'08/10/2026): confermato ciò che Pietro non ha commentato; 38 voci segnalate dal progetto risolte nelle cinque lingue non italiane (associazioni.json v2, con le curiosità verificate); liste del §5.4 aggiornate. |

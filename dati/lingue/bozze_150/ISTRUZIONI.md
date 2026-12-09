@@ -33,3 +33,7 @@ tipo: piano
 ```
 
 Più i campi propri di ogni lingua (`parola_greca`, `latino`, `aggancio_inglese`, `gesto`, `esempio_noto`). 150 elementi nell'ordine delle tappe; un controllo con Python prima di finire (150, tutte le tappe, nessuna voce ripetuta).
+
+## Latino: anche ecclesiastico, medievale e umanistico (09/12/2026)
+
+Decisione di Pietro: «usa anche il latino ecclesiastico, Ferrara ha almeno 500 anni meno di Roma». Per il latino valgono Vulgata, liturgia e inni, epigrafi delle chiese ferraresi (per esempio Guarini 1621 in `fonti/inglese/`), Statuti di Ferrara, cronache latine e umanisti di corte. Fra due voci si sceglie quella il cui latino il luogo ha davvero prodotto o conservato, non la formula romana generica.
