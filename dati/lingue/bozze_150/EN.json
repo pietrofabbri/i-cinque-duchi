@@ -5,19 +5,18 @@
   {
    "tappa": "1-1",
    "voce": "la musica estiva di Belriguardo",
-   "legame": "Belriguardo, la delizia estense «nella villa di Voghiera», a pochi passi da Voghenza (Frizzi, III e I), era il luogo dove sotto Alfonso II la corte passava l'estate «con tutta la famiglia» e dove «i giuochi, la musica, le cavalcate, le cacce» erano le occupazioni (Frizzi, IV).",
-   "curiosita": "Nel trattato di ballo di Guglielmo Ebreo c'è un ballo «chiamato Bel Riguardo, in due, composto per messere Domenico»: ha lo stesso nome della delizia, ma il testo non dice che ne derivi.",
+   "legame": "Belriguardo, la delizia estense «nella villa di Voghiera», a pochi passi da Voghenza (Frizzi, III e I), era il luogo dove sotto Alfonso II la corte passava l'estate «con tutta la famiglia» e dove «i giuochi, la musica, le cavalcate, le cacce» erano le occupazioni (Frizzi, IV). Lockwood conferma che la famiglia ducale passava l'estate in una villa di campagna, «specialmente Belriguardo» (p. 188).",
+   "curiosita": "Lockwood (p. 88) elenca fra i balli coreografati da Domenico da Piacenza «Belfiore», «Belriguardo» e «Leoncello», che prendono il nome da ville estensi; Cavicchi, citato in nota (p. 112, n. 133), nota le connotazioni ferraresi dei titoli: il titolo del ballo richiama dunque la villa.",
    "segnalazione": "",
    "fonti": [
     "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
     "https://archive.org/stream/bub_gb_mTIIuxgOJ4EC/bub_gb_mTIIuxgOJ4EC_djvu.txt",
     "https://archive.org/stream/bub_gb_pNAjUtlUY9kC/bub_gb_pNAjUtlUY9kC_djvu.txt",
     "https://archive.org/stream/trattatodellarte00gugluoft/trattatodellarte00gugluoft_djvu.txt",
-    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/224854"
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/224854",
+    "Lockwood 1987, pp. 88, 112 (n. 133), 188"
    ],
-   "fonti_da_controllare": [
-    "Lockwood, «Music in Renaissance Ferrara» (accesso ristretto): musici a Belriguardo sotto Borso ed Ercole I"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Delizia di Belriguardo",
@@ -48,13 +47,14 @@
   },
   {
    "tappa": "1-3",
-   "voce": "i trombetti del Comune di Ferrara",
-   "legame": "Il Magistrato (il Comune) di Ferrara aveva alle sue dipendenze quattro trombetti: «i quattro Trombetti» sono nell'elenco dei dipendenti comunali a cui si distribuiva il pesce di Comacchio a Natale (partito del 1684, riformato nel 1787; Cittadella 1868); e il 22 luglio 1484 la tregua di Bagnolo fu letta «nel mezzo della nostra piazza» e «da un trombetta ad alta voce pubblicata» (Frizzi, IV, che cita il manoscritto di Zambotti).",
-   "curiosita": "Nel 1484 la tregua di Bagnolo, che fermava la guerra contro i Veneziani, fu annunciata in piazza ad alta voce da un trombettiere.",
-   "segnalazione": "",
+   "voce": "i trombetti dei bandi in piazza",
+   "legame": "A Ferrara i bandi si leggevano in piazza e il 22 luglio 1484 la tregua di Bagnolo fu letta «nel mezzo della nostra piazza» e «da un trombetta ad alta voce pubblicata» (Frizzi, IV, che cita Zambotti). Lockwood (p. 84) precisa che nel Quattrocento la città, per quanto si sa, non aveva trombetti propri: erano i trombetti di corte a fare anche il servizio civico, chiamando il popolo ad ascoltare i bandi e precedendo il signore.",
+   "curiosita": "Alla corte estense i trombetti erano 6 nel 1471, 10 nel 1478 e 12 nel 1484; nel 1503 il trombetto Raganello fu pagato più di qualsiasi cantore tranne Josquin (Lockwood, pp. 178-180).",
+   "segnalazione": "Lockwood (p. 166) data la pace di Bagnolo al settembre 1484, mentre Frizzi parla di una tregua il 22 luglio: le date non sono state riconciliate. I «quattro Trombetti» del Comune (Cittadella, 1684/1787) sono più tardi del periodo di Lockwood.",
    "fonti": [
     "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
-    "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt"
+    "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
+    "Lockwood 1987, pp. 84, 166, 178-180"
    ],
    "fonti_da_controllare": [
     "Archivio storico comunale di Ferrara: ordinamenti dei trombetti del Comune"
@@ -66,7 +66,7 @@
     "Renaissance trumpeters herald"
    ],
    "aggancio_inglese": "",
-   "sostituita": "«i piffari della corte estense»: piffari e trombetti di corte sono documentati (Cittadella: un piffero della corte estense riceve la cittadinanza nel 1447, un «piffero ducale» nel 1504), ma il legame con la piazza e il palazzo comunale era generico."
+   "sostituita": "«i piffari della corte estense»: piffari e trombetti di corte sono documentati (Cittadella: un piffero della corte estense riceve la cittadinanza nel 1447, un «piffero ducale» nel 1504), ma il legame con la piazza e il palazzo comunale era generico. Poi corretta con Lockwood: la voce «i trombetti del Comune di Ferrara» attribuiva al Comune trombetti che nel Quattrocento erano della corte (Lockwood, p. 84); i quattro trombetti comunali di Cittadella sono del 1684/1787."
   },
   {
    "tappa": "1-4",
@@ -147,34 +147,32 @@
   },
   {
    "tappa": "1-8",
-   "voce": "l'arcicembalo di Vicentino",
-   "legame": "Il teorico Nicola Vicentino fu musico del cardinale Ippolito II d'Este, a cui dedicò «L'antica musica ridotta alla moderna prattica» (Roma 1555): il libro tratta dei tre generi della musica antica «con le loro spetie», il frontespizio annuncia «l'inventione di vno nuovo stromento» e il testo lo chiama «Archicembalo».",
-   "curiosita": "",
-   "segnalazione": "Confermati dal libro stesso (OCR, `fonti/inglese/`): la dedica «All'Illustriss. et Reverendiss. Cardinal di Ferrara», il patrono Ippolito II d'Este e l'«Archicembalo»; Cittadella 1868 nomina Vicentino fra i teorici della corte estense. Resta aperto il legame con lo Studio (Palazzo Paradiso): nessuna fonte aperta lo documenta. Verifica finale 09/12/2026: letti Cittadella (che rimanda a Borsetti, Historia almi Ferrariae gymnasii, per i musici ferraresi) e Borsetti 1735 su archive.org: dice che sotto Alfonso II tutta la città risuonava di musica, ma nessun passo lega Vicentino o la musica a Palazzo Paradiso o allo Studio; voce lasciata aperta.",
+   "voce": "lo studente-organista Rudolph Agricola",
+   "legame": "Rudolph Agricola di Groninga studiò allo Studio di Ferrara e fu organista nella cappella di Ercole I; nel 1476 tenne all'Università la «famosa allocuzione inaugurale» in cui lodava le doti musicali del duca (Lockwood, p. 193). Nella tabella dei salari del 1476 compare come «Rodolfo de Frisia» (pp. 192, 224). Lo Studio fu riaperto da Leonello nel 1442 (p. 58); il legame con Palazzo Paradiso è quello della tappa (sede storica dell'università).",
+   "curiosita": "Non va confuso con il compositore Alexander Agricola, che visitò Ferrara nel 1474 (Lockwood, p. 199).",
+   "segnalazione": "Lockwood non tratta l'edificio di Palazzo Paradiso: la sede dello Studio nel Quattrocento è incerta (p. 114, n. 151, colloca diritto a S. Francesco e lettere alle Crocette di S. Domenico al tempo dei Tavelli); il legame con il luogo è quello con lo Studio, non con il palazzo.",
    "fonti": [
-    "https://archive.org/stream/c-42-vicentino-antica-musica-images/L%27antica%20musica_djvu.txt",
-    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
+    "Lockwood 1987, pp. 58, 114 (n. 151), 193, 199, 224"
    ],
-   "fonti_da_controllare": [
-    "Grove: «Nicola Vicentino»",
-    "Lockwood: pagina Fulcrum ad accesso ristretto, non letta"
-   ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Nicola Vicentino",
-    "Archicembalo"
+    "Rudolph Agricola",
+    "Università di Ferrara Studio"
    ],
-   "aggancio_inglese": ""
+   "aggancio_inglese": "",
+   "sostituita": "«l'arcicembalo di Vicentino»: nessuna fonte, nemmeno Lockwood (che lo nomina solo a p. 322), lo lega allo Studio o a Palazzo Paradiso."
   },
   {
    "tappa": "1-9",
    "voce": "il liuto di Pietrobono",
-   "legame": "Pietrobono dal Chitarrino (Pietrobono de' Burzelli o Bruzelli) è documentato a Ferrara dal 1452 come citarista «familiare» del duca; i rogiti citati da Cittadella lo dicono «supremo chitarista» e dicono che «la sua fama è diffusa per tutto il mondo». Morì nel 1497 e fu sepolto a San Domenico.",
-   "curiosita": "Era anche il barbiere di Borso: la «Cronaca Caleffini» dice che, arricchito, «non ha briga de sbarbirare»; Borso gli aveva dato il dazio sui facchini.",
-   "segnalazione": "",
+   "legame": "Pietrobono dal Chitarrino (Pietrobono de' Burzelli o Bruzelli), nato a Ferrara, è pagato dalla corte dal 1441 (Lockwood, p. 131) e riceve una medaglia nel 1447 (p. 133); un rogito del 1452 citato da Cittadella lo dice «supremo chitarista» e la sua fama «diffusa per tutto il mondo». Nel 1484 Caleffini lo chiama «meiore maestro de sonare leuto de Christiani» (Lockwood, p. 133). Morì nel 1497 (registrato il 20 settembre nel Libro della Compagnia della Morte, p. 135).",
+   "curiosita": "Era anche il barbiere di Borso e già ricco negli anni Quaranta; Borso gli aveva dato il dazio sui facchini (Lockwood, p. 133); la «Cronaca Caleffini» dice che «non ha briga de sbarbirare».",
+   "segnalazione": "Lockwood (p. 131, n. 46) giudica incerto l'anno di nascita tradizionale (1417). La sepoltura a San Domenico è solo in Cittadella; Lockwood non la dice. Correzione: «documentato dal 1452» era sbagliato, il 1452 è solo l'atto notarile di Cittadella.",
    "fonti": [
     "https://archive.org/stream/notizieamminist01cittgoog/notizieamminist01cittgoog_djvu.txt",
-    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
+    "Lockwood 1987, pp. 129-135, 153 (n. 49)"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -187,12 +185,13 @@
   {
    "tappa": "1-10",
    "voce": "la Missa Hercules Dux Ferrariae",
-   "legame": "Josquin Desprez compose nel 1503-04 la «Missa Hercules dux Ferrariae», il cui titolo, «Hercules Dux Ferrariae», significa «Ercole duca di Ferrara», cioè Ercole I d'Este (duca dal 1471 al 1505); fu stampata nel 1505 nel secondo libro di messe di Josquin.",
-   "curiosita": "Il tema della messa è ricavato dalle vocali del nome del duca (soggetto cavato, da confermare).",
-   "segnalazione": "",
+   "legame": "Josquin Desprez scrisse la «Missa Hercules dux Ferrariae», il cui titolo significa «Ercole duca di Ferrara», cioè Ercole I d'Este (duca dal 1471 al 1505); fu stampata da Petrucci nel giugno 1505 nel secondo libro di messe di Josquin (Lockwood, p. 297).",
+   "curiosita": "Il tema è un «soggetto cavato» dalle vocali del titolo (Zarlino, p. 159); Lockwood (p. 299) la crede probabilmente la prima messa di questo tipo, con dodici esposizioni triple, forse un'eco delle dodici fatiche di Ercole.",
+   "segnalazione": "Correzione: la data «1503-04» non è sostenuta. Lockwood (p. 297) dice che la data di composizione non si può stabilire (proposte dal 1487 al 1503; estremi 1471-1505) e a p. 253 la crede composta molto prima, intorno al 1480-81. Certa è solo la stampa del 1505. Alcune copie furono ribattezzate per Filippo il Bello e Federico di Sassonia (p. 306). La cappella di Ercole è nel palazzo presso la piazza, non nel Castel Vecchio (p. 105, n. 53).",
    "fonti": [
     "https://imslp.org/wiki/Missa_Hercules_dux_Ferrariae,_NJE_11.1_(Josquin_Desprez)",
-    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
+    "Lockwood 1987, pp. 105 (n. 53), 159, 253, 297, 299, 306"
    ],
    "fonti_da_controllare": [
     "Grove: «Josquin des Prez»"
@@ -200,27 +199,29 @@
    "verificata": true,
    "termini_immagine": [
     "Josquin des Prez",
-    "Missa Hercules Dux Ferrariae"
+    "Missa Hercules Dux Ferrariae",
+    "Ercole I d'Este"
    ],
    "aggancio_inglese": ""
   },
   {
    "tappa": "1-11",
-   "voce": "il canto sinagogale ferrarese",
-   "legame": "La comunità ebraica ferrarese ha una lunga storia, ricordata dal MEIS; le sue sinagoghe avevano canti liturgici propri.",
-   "curiosita": "",
-   "segnalazione": "Non trovata nessuna fonte sul canto delle sinagoghe di Ferrara: MEIS (aperto) dà solo le tre sinagoghe di via Mazzini; Cittadella 1868 nomina soltanto un «Angelo dal Chitarrino, ebreo» (1477), senza dire che cantasse in sinagoga. Da cercare in una fonte specifica (MEIS, Comunità ebraica di Ferrara) o sostituire. Verifica finale 09/12/2026: nessun riscontro nei testi locali di fonti/inglese/ (Frizzi, Cittadella: nessun passo su canti o sinagoghe) e una ricerca web non ha dato alcuna fonte aperta sul canto sinagogale ferrarese; voce lasciata aperta.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Comunità ebraica di Ferrara: storia e riti delle sinagoghe",
-    "MEIS, schede sul rito italiano e sul canto liturgico"
+   "voce": "i balli di Guglielmo Ebreo da Pesaro",
+   "legame": "Guglielmo Ebreo da Pesaro, nel suo trattato di danza, dice di aver coreografato le nozze di Leonello d'Este con Maria d'Aragona nel 1444; se è la stessa persona di Giovanni Ambrosia da Pesaro, nel 1481 era ancora a Ferrara a insegnare danza alla piccola Isabella d'Este (Lockwood, p. 87).",
+   "curiosita": "Dice di aver passato trent'anni a girare per le corti (Lockwood, p. 87).",
+   "segnalazione": "Il legame con il MEIS e l'ex ghetto è tematico (storia ebraica), non topografico: Lockwood non lega Guglielmo a quel luogo. L'identità con Giovanni Ambrosia è un'ipotesi.",
+   "fonti": [
+    "Lockwood 1987, p. 87"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Sinagoga di Ferrara",
-    "MEIS Ferrara"
+    "Guglielmo Ebreo da Pesaro",
+    "MEIS Ferrara",
+    "danza rinascimentale"
    ],
-   "aggancio_inglese": ""
+   "aggancio_inglese": "",
+   "sostituita": "«il canto sinagogale ferrarese»: nessuna fonte, nemmeno Lockwood, sul canto delle sinagoghe di Ferrara."
   },
   {
    "tappa": "1-12",
@@ -246,13 +247,12 @@
    "voce": "le trombe partite dalla Certosa per andare a prendere Lucrezia",
    "legame": "Il 9 dicembre la cavalcata mandata a Roma a prendere la sposa Lucrezia Borgia si radunò «al palazzo del Card. Ippolito alla Certosa» e partì «a suon di trombe», attraversando la città.",
    "curiosita": "Erano circa 670 persone, con 580 fra cavalli e muli e 50 carrette di bagagli; ne facevano parte il cardinale Ippolito d'Este e i suoi fratelli.",
-   "segnalazione": "Fonte: Frizzi IV (la data della cavalcata, dicembre 1501, è dedotta dal contesto: le nozze furono nel 1502). Il passo dice «trombe», non nomina musicisti. Si avvicina a 1-3 (trombetti) e a 1-16 (nozze di Lucrezia): resta una musica di cerimonia, legata però al luogo Certosa. Voce precedente (Miserere di Josquin) senza alcun legame con la Certosa o con la Pinacoteca.",
+   "segnalazione": "Fonte del fatto: Frizzi IV; l'anno 1501 è ancora dedotto (le nozze con i Borgia furono nel febbraio 1502, Lockwood p. 166, coerente con una partenza in dicembre 1501). Lockwood non descrive la cavalcata. Sul contesto: i trombetti di corte (pp. 84, 179-180); la Certosa di Borso e i suoi corali (pp. 120, 127); il possesso dei certosini nel giugno 1461 (p. 125).",
    "fonti": [
-    "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt"
+    "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
+    "Lockwood 1987, pp. 84, 120, 125, 127, 166, 179-180"
    ],
-   "fonti_da_controllare": [
-    "Lockwood, «Music in Renaissance Ferrara» (accesso ristretto, non usato)"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Certosa di Ferrara",
@@ -267,15 +267,16 @@
    "voce": "i madrigali di Gesualdo nel palagio sulla strada degli Angeli",
    "legame": "Nel dicembre 1594, dopo le nozze con Eleonora d'Este, Carlo Gesualdo, «intendentissimo di musica», trovando Ferrara «convertita in un teatro musicale», prese in affitto «il palagio di Marco Pio su la strada degli Angeli» (Frizzi IV); la via degli Angeli è quella dei palazzi iniziati nel 1496 con le nuove mura (Cittadella). I suoi due primi libri di madrigali furono stampati a Ferrara da Vittorio Baldini nel 1594 (IMSLP).",
    "curiosita": "Voleva portare con sé anche il Tasso, ma il duca non acconsentì. Nel 1473 il Comune pagò quattro tamburini per festeggiare sui carri l'ingresso di Eleonora d'Aragona, moglie di Ercole I (Cittadella).",
-   "segnalazione": "Il legame è con la via degli Angeli, asse dell'espansione di Ercole I; Frizzi e Cittadella dicono «strada/via degli Angeli», non «Addizione Erculea» (identificazione dedotta dai palazzi iniziati dopo le nuove mura del 1496). Cittadella aggiunge che un palazzo di via degli Angeli (Nappi, 1493) ospitò Gesualdo: i due passi non coincidono sul proprietario (Marco Pio / Nappi).",
+   "segnalazione": "Il legame è con la via degli Angeli, asse dell'espansione di Ercole I; Frizzi e Cittadella dicono «strada/via degli Angeli», non «Addizione Erculea» (identificazione dedotta dai palazzi iniziati dopo le nuove mura del 1496). Cittadella aggiunge che un palazzo di via degli Angeli (Nappi, 1493) ospitò Gesualdo: i due passi non coincidono sul proprietario (Marco Pio / Nappi). Lockwood (che si ferma al 1505) non tratta Gesualdo, ma conferma il contesto: l'Addizione Erculea iniziò nel 1492 con Biagio Rossetti e i palazzi maggiori furono finiti negli anni Novanta (pp. 168, 241, 243, 355); le mura del 1496 di Cittadella non sono in contraddizione.",
    "fonti": [
     "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
     "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
     "https://imslp.org/wiki/Madrigals,_Libro_1_(Gesualdo,_Carlo)",
-    "https://imslp.org/wiki/Madrigals,_Libro_2_(Gesualdo,_Carlo)"
+    "https://imslp.org/wiki/Madrigals,_Libro_2_(Gesualdo,_Carlo)",
+    "Lockwood 1987, pp. 168, 241, 243, 355"
    ],
    "fonti_da_controllare": [
-    "Lockwood, «Music in Renaissance Ferrara» (accesso ristretto, non usato)"
+    "Newcomb, «The Madrigal at Ferrara 1579-1597» (indicato da Lockwood, p. 7)"
    ],
    "verificata": true,
    "termini_immagine": [
@@ -312,15 +313,14 @@
   {
    "tappa": "1-16",
    "voce": "i canti delle nozze di Lucrezia",
-   "legame": "Alle nozze di Lucrezia Borgia con Alfonso d'Este (febbraio 1502) la sua compagnia comprendeva «trombetti, musici e giocolieri», si tennero «per 8 giorni banchetti, danze» nel palazzo di corte e nella sala del Palazzo della Ragione si recitarono commedie di Plauto «con inframmessi canti e balli alla moresca»; Lucrezia fu sepolta «nella Chiesa interna del Corpus Domini» (Frizzi, IV).",
-   "curiosita": "La sposa arrivò da Roma con una compagnia che, contando tutti, toccava le 600 persone, fra cui trombetti e musici; Ferrara sembrava «quasi un esercito» (Frizzi, IV).",
+   "legame": "Alle nozze di Lucrezia Borgia con Alfonso d'Este (febbraio 1502) la sua compagnia comprendeva «trombetti, musici e giocolieri», si tennero «per 8 giorni banchetti, danze» nel palazzo di corte e nella sala del Palazzo della Ragione si recitarono commedie di Plauto «con inframmessi canti e balli alla moresca»; Lucrezia fu sepolta «nella Chiesa interna del Corpus Domini» (Frizzi, IV). Lockwood (pp. 341-342) aggiunge: cinque commedie di Plauto in nove giorni, un intermedio con musica mantovana diretta da Bartolomeo Tromboncino, una moresca con quattro cantori e un liutista su un carro, e la canzone a quattro voci «O triumphale diamante» in lode di Ercole.",
+   "curiosita": "La sposa arrivò da Roma con una compagnia che, contando tutti, toccava le 600 persone, fra cui trombetti e musici; Ferrara sembrava «quasi un esercito» (Frizzi, IV). Un cavallo fu travestito da unicorno (Lockwood, p. 340); il Coglia ideò il ballo delle maschere «dele torze» (p. 247).",
    "segnalazione": "",
    "fonti": [
-    "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt"
+    "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
+    "Lockwood 1987, pp. 247, 340-342"
    ],
-   "fonti_da_controllare": [
-    "Lockwood, capitolo sulle feste: ma si ferma al 1505 e l'accesso è ristretto"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Lucrezia Borgia",
@@ -332,20 +332,24 @@
   },
   {
    "tappa": "1-17",
-   "voce": "la musica delle commedie ariostesche",
-   "legame": "Ariosto fece rappresentare a corte le sue commedie, a partire dalla Cassaria (1508); gli spettacoli di corte prevedevano musica.",
-   "curiosita": "",
-   "segnalazione": "Frizzi (IV) dice che l'Ariosto, bambino, recitava commedie con i fratelli nella casa paterna e che la «Cassaria» era in parte scritta prima del 1498, ma nessuna fonte letta parla della musica di quelle commedie. Da confermare (per esempio sugli intermezzi) o sostituire. Verifica finale 09/12/2026: in Frizzi IV e Cittadella le commedie giovanili di Ariosto sono nominate senza musica; Borsetti 1735 dice che sotto Alfonso II si davano drammi «musicis recitatis», ma non per Ariosto né per la sua casa; voce lasciata aperta.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: «Ariosto, Ludovico»"
+   "voce": "gli intermedi per la «Cassaria»",
+   "legame": "Girolamo da Sestola, detto il Coglia, ideò e mise in scena gli intermedi fra gli atti delle commedie ferraresi, in particolare nel 1508 per la prima della «Cassaria», «primo capolavoro dell'amico Ariosto» (Lockwood, p. 247). Ariosto era al servizio di Ercole I già alla fine degli anni Novanta (pp. 167, 243).",
+   "curiosita": "Il Coglia fu «cortegiano, cavaliere, ballerino, musicista, spia, gazzettino, emissario» (Lockwood, p. 247).",
+   "segnalazione": "Lockwood non dice nulla sulla casa di Ariosto: il legame con il luogo è quello con la famiglia e con le commedie.",
+   "fonti": [
+    "Lockwood 1987, pp. 167, 243, 247"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [
+    "Treccani: «Ariosto, Ludovico»",
+    "Lockwood, «Musicisti a Ferrara all'epoca di Ariosto», Quaderni della RIM V (1981), pp. 7-29 (citato a p. 257, n. 17)"
+   ],
+   "verificata": true,
    "termini_immagine": [
     "La Cassaria Ariosto",
     "Casa di Ariosto Ferrara"
    ],
-   "aggancio_inglese": "George Gascoigne tradusse «I Suppositi» come «Supposes» (1566): fonte di una parte della «Bisbetica domata» di Shakespeare."
+   "aggancio_inglese": "George Gascoigne tradusse «I Suppositi» come «Supposes» (1566): fonte di una parte della «Bisbetica domata» di Shakespeare.",
+   "sostituita": "«la musica delle commedie ariostesche»: nessuna fonte letta parlava della musica; ora precisata sugli intermedi della Cassaria (Lockwood, p. 247)."
   },
   {
    "tappa": "1-18",
@@ -369,14 +373,15 @@
    "voce": "gli enigmi musicali di Agostini",
    "legame": "Lodovico Agostini (1534 circa–1590), ferrarese, pubblicò «L'echo, et enigmi musicali a sei voci» (Venezia, Gardano 1581, libro secondo): il catalogo della Biblioteca comunale ferrarese (Ariostea, a Palazzo Paradiso) lo registra fra i «maestri ferraresi» e Frizzi lo elenca fra i musicisti ferraresi di gran rinomanza dell'età di Alfonso II.",
    "curiosita": "Un «enigma musicale» è di solito un brano scritto in modo che il cantore debba indovinare come leggerlo, per esempio al contrario.",
-   "segnalazione": "Il catalogo registra del libro «il solo Quinto» (una parte su sei). Che cosa sia un «enigma musicale» è detto dal genere, non letto nel libro; il legame con Alfonso II come datore di lavoro non è nelle fonti aperte lette (il catalogo lo dice «ferrarese» e protonotario apostolico).",
+   "segnalazione": "Il catalogo registra del libro «il solo Quinto» (una parte su sei). Che cosa sia un «enigma musicale» è detto dal genere, non letto nel libro; il legame con Alfonso II come datore di lavoro non è nelle fonti aperte lette (il catalogo lo dice «ferrarese» e protonotario apostolico). Lockwood (che si ferma al 1505) non nomina Lodovico Agostini; per la metà del Cinquecento rimanda a Newcomb e a J. A. Owens (p. 7): il dubbio su Alfonso II resta aperto.",
    "fonti": [
     "https://archive.org/stream/cittdiferrarabib00bibl/cittdiferrarabib00bibl_djvu.txt",
     "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
     "https://imslp.org/wiki/Category:Agostini,_Lodovico"
    ],
    "fonti_da_controllare": [
-    "Grove / Dizionario Biografico degli Italiani: «Agostini, Lodovico»"
+    "Grove / Dizionario Biografico degli Italiani: «Agostini, Lodovico»",
+    "Newcomb, «The Madrigal at Ferrara 1579-1597» (indicato da Lockwood, p. 7)"
    ],
    "verificata": true,
    "termini_immagine": [
@@ -444,42 +449,43 @@
   },
   {
    "tappa": "1-23",
-   "voce": "il Ferrara Buskers Festival",
-   "legame": "Ogni anno gli artisti di strada di tutto il mondo suonano nel centro storico di Ferrara.",
-   "curiosita": "Nel 2026 è alla 39ª edizione (da confermare).",
-   "segnalazione": "Ricontrollato: la pagina del festival (aperta) cita come sedi Castello e Quadrivio degli Angeli, non il Vicolo del Chiozzino; nei testi scaricati («Chiozzino» non compare) non c'è nessuna musica legata al vicolo. Legame con il vicolo non documentato. Verifica finale 09/12/2026: nessun passo su musica nel vicolo o in via Ripagrande in Frizzi, Cittadella, Statuti 1567 o Davia-Lombardi; voce lasciata aperta.",
+   "voce": "l'organo del Duomo dipinto da Tura",
+   "legame": "Il nuovo organo della cattedrale fu costruito nel 1465-68 e nel 1469 Cosmè Tura ne dipinse le ante con scene di San Giorgio, oggi al «Museo del Duomo» (Lockwood, pp. 39, 97, 115 n. 167, 152 n. 40). La cattedrale dista circa 350 m dal vicolo (coordinate del repository).",
+   "curiosita": "Dopo la partenza di Robertus de Anglia nel 1467 la cattedrale era in «uno stato di letargo» (Lockwood, p. 97).",
+   "segnalazione": "Da confermare che il «Museo del Duomo» di Lockwood sia il Museo della Cattedrale; il legame con il vicolo è di vicinanza (circa 350 m), non di luogo.",
    "fonti": [
-    "https://www.ferrarabuskers.com/en/about"
+    "Lockwood 1987, pp. 39, 97, 115 (n. 167), 152 (n. 40)"
    ],
    "fonti_da_controllare": [],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
-    "Ferrara Buskers Festival",
-    "busker Ferrara"
+    "Cosmè Tura organo Duomo",
+    "Museo della Cattedrale Ferrara",
+    "San Giorgio Tura"
    ],
-   "aggancio_inglese": "«Busker» è un termine inglese; «to busk» significa suonare per strada."
+   "aggancio_inglese": "",
+   "sostituita": "«il Ferrara Buskers Festival»: la pagina del festival cita Castello e Quadrivio degli Angeli, non il vicolo."
   },
   {
    "tappa": "1-24",
-   "voce": "le toccate di Frescobaldi",
-   "legame": "Girolamo Frescobaldi nacque a Ferrara nel 1583 e fu uno dei grandi organisti del Seicento.",
-   "curiosita": "",
-   "segnalazione": "Frescobaldi è confermato come ferrarese (Frizzi, IV, lo elenca fra i musicisti ferraresi dell'età di Alfonso II; il catalogo Davia-Lombardi ricorda il terzo centenario della sua prima stampa nel congresso del 1908; girolamofrescobaldi.com: battesimo in cattedrale nel 1583). Nessuna fonte lo lega al Territorio del Po né alla Certosa: il legame resta con la città. Verifica finale 09/12/2026: letti Frizzi, Cittadella e Davia-Lombardi: nessuna musica legata al Po o alla Certosa a parte le trombe del 1501 (usate per 1-13); Frescobaldi non è collegato al luogo; voce lasciata aperta.",
+   "voce": "i corali di Borso per la Certosa",
+   "legame": "Borso fece fare «grandi corali» per la Certosa appena fondata (Lockwood, p. 120): i certosini presero possesso nel giugno 1461 (p. 125) e ricevettero manoscritti di canto «sfarzosi, ma puramente tradizionali» (p. 127), cioè canto piano e non polifonia.",
+   "curiosita": "Pochi anni dopo Ercole I commissionò una serie di corali per la cattedrale, «quasi a eguagliare quelli, rinomati, di Borso per la Certosa» (Lockwood, p. 267).",
+   "segnalazione": "Lockwood non indica dove i corali siano oggi.",
    "fonti": [
-    "https://girolamofrescobaldi.com/chapter-1-ferrara/",
-    "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
-    "https://archive.org/stream/cittdiferrarabib00bibl/cittdiferrarabib00bibl_djvu.txt"
+    "Lockwood 1987, pp. 120, 125, 127, 151 (n. 33), 267"
    ],
    "fonti_da_controllare": [
-    "Grove: «Girolamo Frescobaldi»",
-    "Treccani: «Frescobaldi, Girolamo»"
+    "Hermann (citato da Lockwood, p. 151, nn. 32-33)"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
-    "Girolamo Frescobaldi",
-    "Fiori musicali"
+    "Certosa di Ferrara",
+    "Borso d'Este",
+    "corali miniati"
    ],
-   "aggancio_inglese": "«Toccata» è un termine italiano usato nei programmi inglesi di concerto."
+   "aggancio_inglese": "",
+   "sostituita": "«le toccate di Frescobaldi»: nessuna fonte, nemmeno Lockwood, lo lega al Po o alla Certosa."
   },
   {
    "tappa": "1-25",
@@ -504,11 +510,12 @@
    "voce": "il Canto degli Italiani",
    "legame": "L'inno di Mameli e Novaro (1847) è il canto simbolo del Risorgimento, raccontato nei musei del Risorgimento.",
    "curiosita": "",
-   "segnalazione": "La pagina di Ferrara Terra e Acqua sul Museo del Risorgimento e della Resistenza (aperta) elenca documenti, uniformi, bandiere della Repubblica Cispadana, i «Bersaglieri del Po» del 1848 e reperti della Fortezza pontificia: nessun inno o canto. Resta un legame generico con il museo; da cercare un canto o un inno documentato a Ferrara nel Risorgimento. Verifica finale 09/12/2026: nessun inno o canto del Risorgimento in Cittadella (1868) o nelle altre fonti locali; voce lasciata aperta.",
+   "segnalazione": "La pagina di Ferrara Terra e Acqua sul Museo del Risorgimento e della Resistenza (aperta) elenca documenti, uniformi, bandiere della Repubblica Cispadana, i «Bersaglieri del Po» del 1848 e reperti della Fortezza pontificia: nessun inno o canto. Resta un legame generico con il museo; da cercare un canto o un inno documentato a Ferrara nel Risorgimento. Verifica finale 09/12/2026: nessun inno o canto del Risorgimento in Cittadella (1868) o nelle altre fonti locali; voce lasciata aperta. Lockwood (che si ferma al 1505) non tratta il Risorgimento. Il museo e le mura stanno sull'asse dell'Addizione Erculea (pp. 168, 241, 243, 355) ma non vi lega musica; Gesualdo (via degli Angeli) è già in 1-14. Il Palazzo dei Diamanti, vicino al museo, è accostato alla Missa «Hercules» (p. 355), già usata in 1-10: possibile spostarla in 1-13 o 1-26.",
    "fonti": [],
    "fonti_da_controllare": [
     "Museo del Risorgimento e della Resistenza di Ferrara: catalogo",
-    "Un canto del 1848 dei Bersaglieri del Po"
+    "Un canto del 1848 dei Bersaglieri del Po",
+    "Lockwood 1987, pp. 168, 241, 243, 355 (solo contesto urbano)"
    ],
    "verificata": false,
    "termini_immagine": [
@@ -522,7 +529,7 @@
    "voce": "i canti delle mondine",
    "legame": "Nelle terre di bonifica del Ferrarese e del Delta del Po si coltivava il riso; le mondine cantavano durante il lavoro.",
    "curiosita": "",
-   "segnalazione": "Cercato ancora il 09/12/2026: nessuna fonte aperta sui canti delle mondine nel Ferrarese (il Quaderno ferrarese 7/2025 di Unife cita il riso a Denore e Parasacco, non i canti). Il riso del Delta e la monda a mano sono confermati; i canti no. Da trovare una fonte sui canti nel Ferrarese o sostituire. Verifica finale 09/12/2026: nei testi locali (Frizzi, Cittadella) non compaiono mondine né canti; voce lasciata aperta.",
+   "segnalazione": "Cercato ancora il 09/12/2026: nessuna fonte aperta sui canti delle mondine nel Ferrarese (il Quaderno ferrarese 7/2025 di Unife cita il riso a Denore e Parasacco, non i canti). Il riso del Delta e la monda a mano sono confermati; i canti no. Da trovare una fonte sui canti nel Ferrarese o sostituire. Verifica finale 09/12/2026: nei testi locali (Frizzi, Cittadella) non compaiono mondine né canti; voce lasciata aperta. Lockwood non ha nulla su bonifica, riso o mondine. L'unico musicista delle terre del Delta è Robertus de Anglia, cantore di Rinaldo Maria d'Este, commendatario di Pomposa e amministratore di Codigoro nel 1454 (pp. 143-144); Pomposa è però il luogo di 1-2 e il legame con la bonifica non è in Lockwood.",
    "fonti": [
     "https://artsandculture.google.com/exhibit/gQclGGwV"
    ],
@@ -541,7 +548,7 @@
    "voce": "la musica dei Finzi-Contini",
    "legame": "Il film «Il giardino dei Finzi-Contini» (1970) è tratto dal romanzo di Bassani, ambientato a Ferrara: la colonna sonora è di Manuel De Sica.",
    "curiosita": "Il film vinse l'Oscar per il film straniero.",
-   "segnalazione": "Britannica conferma il film (1970, ambientato a Ferrara); la colonna sonora di Manuel De Sica è nota solo da Wikipedia (orientamento) e nessun brano preciso è confermato. Per i luoghi della tappa (MEIS, cimitero di via delle Vigne, muretto del Castello) manca un legame con una musica. Verifica finale 09/12/2026: la pagina Britannica del film (https://www.britannica.com/topic/The-Garden-of-the-Finzi-Continis-film) non nomina compositore né musiche, né una scheda IMSLP li riguarda; voce lasciata aperta.",
+   "segnalazione": "Britannica conferma il film (1970, ambientato a Ferrara); la colonna sonora di Manuel De Sica è nota solo da Wikipedia (orientamento) e nessun brano preciso è confermato. Per i luoghi della tappa (MEIS, cimitero di via delle Vigne, muretto del Castello) manca un legame con una musica. Verifica finale 09/12/2026: la pagina Britannica del film (https://www.britannica.com/topic/The-Garden-of-the-Finzi-Continis-film) non nomina compositore né musiche, né una scheda IMSLP li riguarda; voce lasciata aperta. Lockwood non lega musica al MEIS, al cimitero di via delle Vigne o al Castello; l'unico musicista con epiteto ebraico, Guglielmo Ebreo, è usato in 1-11.",
    "fonti": [
     "https://www.britannica.com/topic/The-Garden-of-the-Finzi-Continis-film"
    ],
@@ -558,46 +565,47 @@
   },
   {
    "tappa": "1-29",
-   "voce": "la musica stampata a Ferrara da Vittorio Baldini",
-   "legame": "Vittorio Baldini, stampatore ducale, stampò a Ferrara musica a stampa: il «Lauro verde» (1583) e, nel 1594, i primi due libri di Gesualdo (IMSLP) e i Salmi penitenziali di Innocenzo Alberti (Davia-Lombardi 1917).",
-   "curiosita": "Cittadella nota che la bottega di Baldini ebbe l'insegna della Campana e stampò opere musicali come il «Lauro Verde».",
-   "segnalazione": "Aperta: i fatti sulla stampa musicale di Baldini sono documentati, ma nessuna fonte lega la musica al Vicolo del Chiozzino o a Largo Vancini (ex ospedale S. Anna). Cercato in Frizzi, Cittadella e Borsetti: nessuna musica legata a S. Anna (nemmeno al Tasso, che Frizzi nomina solo a proposito di Gesualdo).",
+   "voce": "il trattato musicale di Ugolino da Orvieto",
+   "legame": "Ugolino da Orvieto fu arciprete del capitolo della cattedrale dal 1431 alla morte (1457); la sua «Declaratio musicae disciplinae», in cinque libri, è l'unica e più grande opera di teoria musicale prodotta a Ferrara (Lockwood, pp. 94-98): ne restano dieci copie, almeno due fatte a Ferrara, e un inventario della cattedrale del 1466 ne elenca una rilegata. La cattedrale dista circa 350 m dal vicolo.",
+   "curiosita": "Nel 1431 Traversari lo chiamava «il mio amico di antica data e musicalmente il più erudito» (Lockwood, p. 94); nel 1443 si progettò una schola cantorum (p. 97).",
+   "segnalazione": "Largo Vancini non ha alcun legame musicale: il legame è con la cattedrale, a circa 350 m (coordinate del repository).",
    "fonti": [
-    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
-    "https://archive.org/stream/cittdiferrarabib00bibl/cittdiferrarabib00bibl_djvu.txt",
-    "https://imslp.org/wiki/Madrigals,_Libro_1_(Gesualdo,_Carlo)",
-    "https://imslp.org/wiki/Madrigals,_Libro_2_(Gesualdo,_Carlo)"
+    "Lockwood 1987, pp. 94-98, 115 (n. 169)"
    ],
    "fonti_da_controllare": [
-    "Lockwood, «Music in Renaissance Ferrara» (accesso ristretto, non usato)"
+    "Seay (a cura di), «Ugolini Urbevetanis Declaratio Musicae Disciplinae», Roma 1959"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
-    "Vittorio Baldini stampatore",
-    "Largo Vancini Ferrara"
+    "Ugolino da Orvieto",
+    "Declaratio musicae disciplinae",
+    "Cattedrale di Ferrara"
    ],
    "aggancio_inglese": "",
-   "sostituita": "i madrigali di Gesualdo: spostati su 1-14, dove Frizzi e Cittadella li legano alla via degli Angeli; qui non c'era alcun legame con il luogo"
+   "sostituita": "i madrigali di Gesualdo: spostati su 1-14, dove Frizzi e Cittadella li legano alla via degli Angeli; qui non c'era alcun legame con il luogo Poi «la musica stampata a Ferrara da Vittorio Baldini»: nessuna fonte la lega al Vicolo del Chiozzino o a Largo Vancini."
   },
   {
    "tappa": "1-30",
-   "voce": "le laude di Savonarola",
-   "legame": "Girolamo Savonarola, nato a Ferrara nel 1452, ispirò canti di lauda cantati dai suoi seguaci.",
-   "curiosita": "",
-   "segnalazione": "Britannica: Savonarola nato a Ferrara nel 1452, ma non parla di laude. Cambridge (Early Music History, abstract aperto) lega il «Miserere» di Josquin al movimento savonaroliano e alla corte estense, ma è la voce di 1-13. Una fonte sulle laude (Macey, «Bonfire Songs», 1998) non si è aperta; il legame con «tutta la mappa» resta debole. Verifica finale 09/12/2026: nessun passo su laude di Savonarola in Frizzi, Cittadella o Davia-Lombardi; voce lasciata aperta.",
+   "voce": "il Miserere di Josquin per Ercole",
+   "legame": "Josquin scrisse il «Miserere» (salmo 50) a cinque voci per Ercole I «su esplicita richiesta» (Lockwood, pp. 168, 253, 318; Folengo); una sesta voce fu aggiunta da Bidon (p. 253). Macey lo lega alla meditazione di Savonarola sul salmo 50, stampata per prima a Ferrara (p. 322); Savonarola nacque a Ferrara nel 1452 (Britannica).",
+   "curiosita": "Un sermone di Savonarola paragona un cantore a «uno vitello» per la voce grossa (Lockwood, p. 314); Ercole simpatizzava per Savonarola (p. 242).",
+   "segnalazione": "Il legame con Savonarola è un'ipotesi di Macey; il legame con «tutta la mappa» è generico.",
    "fonti": [
-    "https://www.britannica.com:443/biography/Girolamo-Savonarola"
+    "https://www.britannica.com:443/biography/Girolamo-Savonarola",
+    "Lockwood 1987, pp. 168, 242, 253, 314, 316, 318, 322"
    ],
    "fonti_da_controllare": [
     "Treccani: «Savonarola, Girolamo»",
     "Grove: «Lauda»"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
-    "Savonarola",
-    "laude spirituali"
+    "Josquin des Prez",
+    "Miserere Josquin",
+    "Savonarola"
    ],
-   "aggancio_inglese": ""
+   "aggancio_inglese": "",
+   "sostituita": "«le laude di Savonarola»: nessun passo su laude in Lockwood né in Britannica."
   },
   {
    "tappa": "2-1",
