@@ -22,6 +22,7 @@ tipo: catalogo
 | `ilteatrodiferra00genngoog.txt` | Aldo Gennari, *Il teatro di Ferrara; cenni storici*, Ferrara 1883 (scansione Google Books): la nota dice che il Teatro Comunale, costruito sul progetto Foschini, «fu aperto per la prima volta il 2 Settembre 1798» con *Orazi e Curiazi*; non dice nulla su bevande, caffè o ridotto | https://archive.org/details/ilteatrodiferra00genngoog |
 | `compendiohistori00guar.txt` | Marc'Antonio Guarini, *Compendio historico dell'origine, accrescimento e prerogative delle chiese e luoghi pii della città e diocesi di Ferrara*, Ferrara 1621 (chiese e monasteri, con le monache di San Vito; OCR con «s» lunga letta «f») | https://archive.org/details/compendiohistori00guar |
 | `delleantichitest00mura.txt` | Lodovico Antonio Muratori, *Delle antichità estensi ed italiane*, parte prima, Modena 1717 (storia della casa d'Este; **non ancora spogliato**) | https://archive.org/details/delleantichitest00mura |
+| `lockwood_1987_schede.md` | Indice ragionato per tema (musicisti, strumenti, luoghi, cerimonie, balli, manoscritti, altre città) di Lockwood 1987, con pagine a stampa e solo parafrasi (il libro non è nel repository) | scheda interna, vedi la sezione «Lockwood 1987» |
 
 Gli altri volumi di Frizzi che archive.org elenca (`bub_gb_-5r46WgXjg8C`, duplicato del volume II) non sono stati scaricati.
 

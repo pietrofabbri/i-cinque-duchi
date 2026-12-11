@@ -916,7 +916,7 @@
    "gesto": "tendere la stoffa pregiata e cucirla",
    "legame": "Il Palio di Ferrara si corre dal Medioevo e assegna un drappo come premio.",
    "curiosita": "",
-   "segnalazione": "Porta PT-AQU senza legame specifico; da confermare drappo e tessitori.",
+   "segnalazione": "Porta PT-AQU senza legame specifico; da confermare drappo e tessitori. Lockwood 1987 non parla del drappo né dei tessitori: conferma però il palio di San Giorgio (24 aprile), con la musica dei piffari già nel 1446 (pp. 85, 166), e un secondo palio per San Giovanni (24 giugno) (pp. 187-188).",
    "fonti": [],
    "fonti_da_controllare": [
     "Ente Palio di Ferrara: storia"
@@ -1003,7 +1003,7 @@
    "gesto": "cucire l'abito con ago e ditale",
    "legame": "La corte aveva sarti per abiti, livree e costumi di festa.",
    "curiosita": "",
-   "segnalazione": "Voce generica ma vera: nessun nome citato.",
+   "segnalazione": "Voce generica ma vera: nessun nome citato. Lockwood 1987 non nomina sarti: documenta però quasi duecento costumi confezionati per le moresche del carnevale 1499 (p. 340, da una lettera dell'agente Prosperi) e costumi regionali per i balli di un banchetto (p. 112).",
    "fonti": [],
    "fonti_da_controllare": [
     "Archivio di Stato di Modena: Camera ducale"
@@ -1035,14 +1035,16 @@
    "tappa": "2-28",
    "voce": "la rilegatura dei libri di corte",
    "gesto": "cucire i fascicoli e incollare la copertina di cuoio",
-   "legame": "Gli Este avevano una biblioteca ducale con libri rilegati.",
-   "curiosita": "",
-   "segnalazione": "Biblioteca estense a Ferrara documentata, legatori da confermare.",
-   "fonti": [],
+   "legame": "Alla corte estense i libri di canto si facevano rilegare a Ferrara: nel marzo 1447 fu pagata la rilegatura «in Ferrara» di tre antifonari scritti a Firenze (Lockwood 1987, p. 67) e il 17 dicembre 1448 la rilegatura in cartapecora di un grande libro di canto per Leonello costò 10 soldi (p. 108, nota 79). Al tempo di Ercole I la produzione dei manoscritti era diretta da Andrea dalle Vieze: il cartolaio preparava carta o pergamena e la legava in fascicoli, il copista scriveva, il miniatore decorava, poi il cartolaio faceva rilegare il volume, di solito con coperte di cuoio o di tela, e per i più pregiati una bottega di metalli applicava angoli, pietre preziose e fibbie (p. 268).",
+   "curiosita": "Il manoscritto finito era consegnato al destinatario, talvolta durante una cerimonia (Lockwood 1987, p. 268).",
+   "segnalazione": "",
+   "fonti": [
+    "Lockwood 1987, pp. 67, 108, 268"
+   ],
    "fonti_da_controllare": [
     "Biblioteca Estense Universitaria: storia"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "bookbinding Renaissance",
     "legatoria estense"
@@ -1481,7 +1483,7 @@
    "gesto": "regolare gli ingranaggi con pinzette",
    "legame": "A Norimberga Peter Henlein, fabbro, costruì orologi portatili all'inizio del Cinquecento.",
    "curiosita": "",
-   "segnalazione": "Data da confermare.",
+   "segnalazione": "Data da confermare. Alternativa documentata: Lockwood 1987 (p. 112) dice che Norimberga era il centro più importante per la fabbricazione di trombe e tromboni, esportati in tutta l'Europa occidentale. Henlein non è in Lockwood.",
    "fonti": [
     "https://britannica.com/biography/Peter-Henlein"
    ],
@@ -1566,7 +1568,7 @@
    "gesto": "premere le due matrici sul disco di piombo",
    "legame": "La Curia papale sigilla gli atti con bolle di piombo.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Lockwood 1987 (p. 103, nota al cap. II) ricorda che la bolla papale che scelse Ferrara per il concilio (1437) la definisce «locum quidem gratum Graecis»; non dice nulla del sigillo di piombo.",
    "fonti": [],
    "fonti_da_controllare": [
     "Treccani: bolla"
@@ -1751,14 +1753,16 @@
    "tappa": "4-10",
    "voce": "l'organaro di corte",
    "gesto": "intonare le canne dell'organo",
-   "legame": "Gli Este avevano organi nelle cappelle.",
+   "legame": "Per gli strumenti a tastiera la corte estense si serviva di Costantino Tantino di Modena: nel 1449 Leonello mandò in dono al re Alfonso di Napoli un organo di legno fabbricato da lui (Lockwood 1987, pp. 61, 161); nel 1464-66 portò strumenti da Modena a Ferrara e ne comprò per Borso (p. 152, nota 40); nell'elenco dei salari del 1476 figura come «maestro de fare organi in Modena» (p. 224). Nel 1460 un «Sesto» Tantino, «costruttore di strumenti di corte», fu pagato per un clavicembalo (p. 185).",
    "curiosita": "",
-   "segnalazione": "Voce debole.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "Lockwood 1987, pp. 61, 152, 161, 185, 224"
+   ],
    "fonti_da_controllare": [
     "Archivio di Stato di Modena"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "organ builder",
     "organaro rinascimentale"
