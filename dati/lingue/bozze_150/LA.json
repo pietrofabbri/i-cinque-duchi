@@ -665,7 +665,7 @@
    "latino": "post hoc ergo propter hoc",
    "legame": "Dopo il ritrovamento della mummia di Ötzi (1991) si parlò di una maledizione per alcune morti di chi l'aveva studiata: l'errore logico si chiama «post hoc ergo propter hoc».",
    "curiosita": "Ötzi visse circa 5300 anni fa e fu trovato sul Similaun.",
-   "segnalazione": "Le morti attribuite alla «maledizione» da verificare su fonte scientifica.",
+   "segnalazione": "Manca un testo latino su una superstizione legata a Bolzano/Alto Adige o all'epoca di Ötzi (non esiste per il Calcolitico). Da cercare: fonti tirolesi latine (non scaricate).",
    "fonti": [],
    "fonti_da_controllare": [
     "Museo archeologico dell'Alto Adige; Britannica, «Iceman»"
@@ -675,26 +675,30 @@
     "Ötzi Museo archeologico Bolzano",
     "Iceman Similaun"
    ],
-   "verifica_testi_locali": "Passo non trovato: l'errore logico «post hoc ergo propter hoc» è medievale, non in fonti/latino; nessun testo latino locale su Ötzi."
+   "verifica_testi_locali": "Cercato 11/12/2026 nei testi latini locali (Raeti in Plinio, Giustino, Orazio, Cassiodoro): nessuna superstizione legata a Bolzano o ai Reti; «post hoc ergo propter hoc» è formula scolastica medievale, non attestata nei file."
   },
   {
    "tappa": "2-2",
    "voce": "La fava proibita da Pitagora",
    "latino": "faba",
-   "legame": "A Crotone visse Pitagora; si diceva che vietasse le fave ai discepoli, divieto che Plinio e Orazio ricordano.",
+   "legame": "A Crotone Pitagora fondò la sua scuola (Cicerone: «Sybarim et Crotonem ... Pythagoras venisse»); la tradizione, riferita da Gellio, dice che vietava ai discepoli di mangiare fave, e Orazio ne fa uno scherzo («faba Pythagorae cognata»).",
    "curiosita": "Orazio ironizza: «o quando faba Pythagorae cognata» (Sat. 2.6.63).",
-   "segnalazione": "Motivo del divieto incerto già in antico.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/gellius/gellius4.shtml",
+    "https://thelatinlibrary.com/cicero/repub2.shtml",
+    "https://thelatinlibrary.com/horace/serm2.shtml"
+   ],
    "fonti_da_controllare": [
     "Orazio, Sat. 2.6.63; Plinio, NH 18.118"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Crotone Pythagoras",
     "fava beans"
    ],
-   "latino_testo": "Orazio, Sermones 2.6.63-64: «o quando faba Pythagorae cognata simulque / uncta satis pingui ponentur holuscula lardo?»",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): Orazio allude al divieto pitagorico delle fave («faba Pythagorae cognata»). Il passo di Plinio sul divieto non è stato ritrovato nell'OCR (NH 18.118-119 da riscontrare). Il legame con Crotone (dove visse Pitagora) non è in un testo locale: voce non verificata."
+   "latino_testo": "Gellio, Noctes Atticae 4.11.3, che cita Cicerone (De div. 1.62): «Ex quo etiam Pythagoreis interdictum putatur, ne faba vescerentur, quae res habet inflationem magnam tranquillitatem mentis quaerentibus contrariam»; Cicerone, De re publica 2.28: «quartum iam annum regnante Lucio Tarquinio Superbo Sybarim et Crotonem et in eas Italiae partis Pythagoras venisse reperitur»; Orazio, Sermones 2.6.63: «o quando faba Pythagorae cognata simulque».",
+   "verifica_testi_locali": "Passi riscontrati in fonti/latino/gellio-noctes-atticae.txt, cicerone-de-re-publica.txt e orazio-sermones.txt. Gellio aggiunge che la fama del divieto è «opinio vetus falsa» (Aristosseno dice che Pitagora mangiava fave): il motivo resta incerto."
   },
   {
    "tappa": "2-3",
@@ -719,20 +723,22 @@
    "tappa": "2-4",
    "voce": "Il sole oscurato del 536",
    "latino": "Variae",
-   "legame": "Cassiodoro, ritiratosi a Squillace, raccolse le sue lettere (Variae): nel 12.25 descrive il sole spento e le stagioni sconvolte del 536.",
+   "legame": "Cassiodoro nacque a Squillace (Scyllaceum, «patriotica affectione», Variae 12.15) e vi fondò poi Vivarium; nel 536-537 spiegò che il sole offuscato e il freddo non erano un prodigio: il popolo («vulgus») era sgomento, ma a lui «prodigia quaerere prohibemur».",
    "curiosita": "",
-   "segnalazione": "Da verificare se Cassiodoro lo presenti come presagio; tappa debole.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/cassiodorus/varia12.shtml"
+   ],
    "fonti_da_controllare": [
     "Cassiodoro, Variae 12.25"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Vivarium Squillace",
     "Cassiodorus"
    ],
-   "latino_testo": "Cassiodoro, Variae 12.25.6: «hinc est quod diutius radii siderum insolito colore fuscati sunt, quod novum frigus messor expavit, quod accessu temporis poma duruerunt, quod uvarum senectus acerba est».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library; lettera 25 del libro 12, con la spiegazione del sole offuscato e dell'inverno freddo e secco nei §5-6). Il testo non nomina Squillace in questa lettera: l'idea che Cassiodoro avesse raccolto le Variae dopo il ritiro a Squillace non è confermata dal testo locale (le Variae sono una raccolta di lettere di governo): voce non verificata."
+   "latino_testo": "Cassiodoro, Variae 12.25.5-7: «ad considerationem revertere naturalium rerum et fit ratione certum, quod stupenti vulgo videtur ambiguum»; «hinc est quod diutius radii siderum insolito colore fuscati sunt»; «Sed si hoc divinae providentiae tradatur, satagere non debemus, quando ipsius imperio prodigia quaerere prohibemur». Squillace: Variae 12.15.1: «Scyllaceum prima urbium Bruttiorum, quam Troiae destructor Ulixes legitur condidisse ... dum patriotica nos probatur affectione contingere».",
+   "verifica_testi_locali": "Passi riscontrati in fonti/latino/cassiodoro-variae.txt (libro 12). Il legame con Vivarium passa dalla città natale dell'autore: le Institutiones, che descrivono Vivarium, non sono nei testi locali."
   },
   {
    "tappa": "2-5",
@@ -807,83 +813,90 @@
     "Ludovico Sforza",
     "Milan astrologer"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale su Ludovico il Moro e Ambrogio da Rosate; «horoscopus» non compare in fonti/latino con quel senso."
+   "verifica_testi_locali": "Cercato 11/12/2026: nessun testo latino locale su Ludovico il Moro e i suoi astrologi; Ambrogio di Milano è già usato alla 3-13."
   },
   {
    "tappa": "2-9",
-   "voce": "L'obnuntiatio che ferma il Senato",
-   "latino": "obnuntiatio",
-   "legame": "Un augure poteva annunciare presagi sfavorevoli e sospendere le assemblee.",
-   "curiosita": "",
-   "segnalazione": "Voce poco legata alla Curia.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cicerone, Philippicae 2.81-83"
+   "voce": "Il sogno portato in Senato",
+   "latino": "ludi instaurativi",
+   "legame": "Cicerone racconta (De divinatione 1.55) che un contadino romano, avvisato tre volte in sogno, si fece portare in lettiga nella Curia e raccontò il sogno ai senatori: il Senato lo credette e fece ripetere i giochi.",
+   "curiosita": "Il contadino aveva esitato due volte: alla terza volta gli morì il figlio e lui stesso rimase paralizzato.",
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/cicero/divinatione1.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Curia Julia",
-    "Roman augur"
+    "Curia Julia Roman Forum",
+    "Roman Senate dream"
    ],
-   "latino_testo": "Cicerone, De divinatione 1.29-30: «M. Crasso quid acciderit videmus, dirarum obnuntiatione neglecta ... Veram enim fuisse obnuntiationem, ut ait idem augur et censor, exitus adprobavit».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): attesta la «obnuntiatio» (denuncia di presagi sfavorevoli). Il testo non dice che sospendesse le assemblee del Senato né che avvenisse nella Curia: legame col luogo non provato."
+   "latino_testo": "Cicerone, De divinatione 1.55: «quorum de sententia lecticula in curiam esse delatum, cumque senatui somnium enarravisset, pedibus suis salvum domum revertisse. Itaque somnio comprobato a senatu ludos illos iterum instauratos memoriae proditum est».",
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/cicerone-de-divinatione.txt (riga 248).",
+   "sostituita": "Vecchia voce: «L'obnuntiatio che ferma il Senato» (obnuntiatio). Sostituita perché Cicerone, De div. 1.29-30, non dice che l'obnuntiatio sospendesse il Senato né che fosse nella Curia; il nuovo passo colloca la scena nella Curia."
   },
   {
    "tappa": "2-10",
    "voce": "I due serpenti di Tiberio Gracco",
    "latino": "angues",
-   "legame": "Il padre dei Gracchi trovò due serpenti in casa: gli aruspici dissero che uno dei due coniugi sarebbe morto.",
+   "legame": "Ti. Gracco (padre dei Gracchi) trovò due serpenti nella sua casa: gli aruspici dissero che chi liberava il maschio avrebbe condannato la moglie, chi liberava la femmina sé stesso; scelse di morire lui per salvare Cornelia. Valerio Massimo nomina Cornelia, Cicerone ne parla in De div. 2.62.",
    "curiosita": "Uccise il maschio e morì poco dopo (Cic. Div. 1.36).",
-   "segnalazione": "Legame con la villa dei Gracchi generico.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/valmax4.html",
+    "https://thelatinlibrary.com/cicero/divinatione1.shtml",
+    "https://thelatinlibrary.com/cicero/divinatione2.shtml"
+   ],
    "fonti_da_controllare": [
     "Cicerone, De divinatione 1.36"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Gracchi",
     "Roman snakes"
    ],
-   "latino_testo": "Cicerone, De divinatione 1.36: «Ti. Gracchus Publi filius ... duobus anguibus domi comprehensis haruspices convocavit. Qui cum respondissent, si marem emisisset, uxori brevi tempore esse moriendum, si feminam, ipsi ... feminam emisit, ipse paucis post diebus est mortuus»; Valerio Massimo 4.6.1: «Ti. Gracchus anguibus domi suae mare <ac> femina deprehensis, certior factus ab aruspice ...».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). Correzione: il testo dice che a rischiare era il marito se avesse lasciato libera la femmina (Gracco fece uccidere il maschio, per salvare la moglie) e che morì egli stesso: «uno dei due coniugi» è corretto. Valerio Massimo 1.6.8 ricorda un altro presagio di Ti. Gracco (serpenti che mangiano il fegato della vittima). La «villa dei Gracchi» non è nei testi: Cicerone e Valerio dicono soltanto «domi»."
+   "latino_testo": "Valerio Massimo 4.6.1: «Ti. Gracchus anguibus domi suae mare <ac> femina deprehensis, certior factus ab aruspice mare dimisso uxori eius, femina ipsi celerem obitum instare ... itaque Corneliam nescio utrum feliciorem dixerim, quod talem uirum habuerit, an miseriorem, quod amiserit»; Cicerone, De div. 1.36: «duobus anguibus domi comprehensis haruspices convocavit»; 2.62: «emissio autem maris anguis erat mortifera Corneliae».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). I testi dicono «domi», cioè nella casa: la «villa dei Gracchi» come edificio non è attestata; il legame è con la famiglia di Cornelia."
   },
   {
    "tappa": "2-11",
-   "voce": "L'incubazione nei santuari",
-   "latino": "incubare",
-   "legame": "Nei santuari di guarigione si dormiva per ricevere un sogno: Virgilio descrive Latino che dorme sulle pelli (Aen. 7.86-91).",
-   "curiosita": "",
-   "segnalazione": "Pratica a Velia da confermare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Virgilio, Eneide 7.86-91"
+   "voce": "La sacerdotessa di Velia per Cerere",
+   "latino": "Calliphana",
+   "legame": "Valerio Massimo racconta che i Romani, per il culto di Cerere «alla greca», chiesero a Velia (Elea) una sacerdotessa, Calliphana, perché la dea non restasse senza una sacerdotessa esperta dei riti.",
+   "curiosita": "Velia non era ancora una città con cittadinanza romana: la sacerdotessa fu chiesta a una città greca perché i riti di Cerere erano greci.",
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/valmax1.html"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Velia",
-    "incubation temple"
+    "Velia Elea archaeological site",
+    "Ceres goddess statue"
    ],
-   "latino_testo": "Virgilio, Eneide 7.86-91: «huc dona sacerdos / cum tulit et caesarum ovium sub nocte silenti / pellibus incubuit stratis somnosque petivit, / multa modis simulacra videt volitantia miris / et varias audit voces fruiturque deorum / conloquio».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): descrive l'incubazione, ma nel bosco dell'oracolo di Fauno ad Albunea (Lazio), non a Elea. Legame con Velia non provato da testi locali."
+   "latino_testo": "Valerio Massimo 1.1.1: «Cererique, quam more Graeco uenerari instituerant, sacerdotem a Velia, cum id oppidum nondum ciuitatem accepisset, nomine Calliphanam peterent [uel, ut alii dicunt, Calliphoenam], ne deae uetustis ritibus perita deesset antistes».",
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/valerio-massimo-facta-et-dicta.txt (riga 11).",
+   "sostituita": "Vecchia voce: «L'incubazione nei santuari» (incubare). Sostituita perché Virgilio, Eneide 7.86-91, descrive l'incubazione nel bosco di Albunea (Lazio), non a Elea."
   },
   {
    "tappa": "2-12",
-   "voce": "Il piede destro sulla soglia",
-   "latino": "dextro pede",
-   "legame": "Petronio racconta che alla porta di Trimalchione un servo ammonì di entrare col piede destro.",
-   "curiosita": "",
-   "segnalazione": "Legame con la porta di Ferrara generico.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Petronio, Satyricon 30"
+   "voce": "Il sogno di Annibale",
+   "latino": "in quiete visum",
+   "legame": "La porta PT-CAR apre sul mondo di Annibale: Livio racconta che a Cartagena, prima di partire per l'Italia, Annibale sognò un giovane inviato da Giove che gli faceva da guida e gli vietava di voltarsi; voltatosi, vide un serpente enorme e una tempesta: la devastazione dell'Italia.",
+   "curiosita": "Livio premette «fama est»: riferisce una tradizione, non un fatto.",
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/livy/liv.21.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Porta Ferrara",
-    "Roman threshold"
+    "Hannibal dream Livy",
+    "Hannibal Barca bust"
    ],
-   "latino_testo": "Petronio, Satyricon 30: «exclamavit unus ex pueris, qui super hoc officium erat positus: 'Dextro pede!'»",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library). Il legame con la porta ferrarese è un'analogia, non una fonte."
+   "latino_testo": "Livio 21.22.6-9: «Ibi fama est in quiete visum ab eo iuvenem divina specie qui se ab Iove diceret ducem in Italiam Hannibali missum»; «tum vidisse post sese serpentem mira magnitudine cum ingenti arborum ac virgultorum strage ferri ac post insequi cum fragore caeli nimbum»; «vastitatem Italiae esse».",
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/livio-ab-urbe-condita.txt (riga 1983). Interpretazione: la porta PT-CAR è l'uscita verso il mondo di Annibale (luogo della voce = mondo del personaggio), non un luogo ferrarese: da confermare con Pietro.",
+   "sostituita": "Vecchia voce: «Il piede destro sulla soglia» (dextro pede). Sostituita perché Petronio, Satyricon 30, descrive la casa di Trimalchione a Roma: nessun legame con la porta né con Annibale."
   },
   {
    "tappa": "2-13",
@@ -920,61 +933,68 @@
     "Duomo Firenze",
     "Lorenzo de' Medici"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo latino locale sul fulmine del 1492 a Firenze (la fonte è un'epistola di Poliziano, non scaricata)."
+   "verifica_testi_locali": "Cercato 11/12/2026: la lettera di Poliziano sul fulmine del 1492 non è fra i testi scaricati."
   },
   {
    "tappa": "2-15",
-   "voce": "Il Genio di Palermo",
-   "latino": "Panormus conca aurea",
-   "legame": "Il Genio di Palermo, statua protettrice, porta il motto latino sulla città.",
-   "curiosita": "",
-   "segnalazione": "Dettagli da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Scheda del Genio"
+   "voce": "Gli astrologi del re di Palermo",
+   "latino": "termino quem astrologi prefixerant",
+   "legame": "Ugo Falcando, cronista della corte normanna di Palermo (la dinastia da cui discende Federico II), racconta che il re fissò la partenza dell'esercito «certo ab astrologis termino» e che un consigliere consigliò di ignorare il termine fissato dagli astrologi.",
+   "curiosita": "Falcando scrive la sua cronaca verso il 1190, pochi anni prima della nascita di Federico II.",
+   "segnalazione": "Il fatto è del regno di Guglielmo I (1168), non di Federico II.",
+   "fonti": [
+    "https://thelatinlibrary.com/falcandus.html"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Genio di Palermo",
-    "Palermo"
+    "Palermo Palazzo dei Normanni",
+    "Cappella Palatina Palermo"
    ],
-   "verifica_testi_locali": "Passo non trovato: il motto «Panormus conca aurea suos devorat alienos nutrit» non è in fonti/latino."
+   "verifica_testi_locali": "Passi riscontrati in fonti/latino/falcando-liber-de-regno-sicilie.txt (righe 281 e 283), scaricato l'11/12/2026 da The Latin Library.",
+   "latino_testo": "Falcando, Liber de regno Sicilie: «visumque est persuadere regi, ut exercitu congregato Messanam obsessum pergeret, quod ille facile pronaque voluntate concessit, ad educendum exercitum certo ab astrologis termino constituto»; poco dopo: «ut, neglecto termino quem astrologi prefixerant, cum militibus suis in aliquam munitionum Sicilie se reciperet ... Nam eum, si Panormi diutius moraretur, vix tantas hostium insidias evasurum».",
+   "sostituita": "Vecchia voce: «Il Genio di Palermo» (Panormus conca aurea). Sostituita perché il motto «Panormus conca aurea suos devorat alienos nutrit» non compare in nessun testo disponibile."
   },
   {
    "tappa": "2-16",
-   "voce": "Il tarantismo",
-   "latino": "tarantula",
-   "legame": "Il morso del ragno avrebbe causato un male curato con la musica: il nome viene da Taranto.",
-   "curiosita": "Baglivi ne scrisse in latino (1695).",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Baglivi, De anatome, morsu et effectibus tarantulae"
+   "voce": "Gli dèi irati lasciati ai Tarantini",
+   "latino": "deos iratos Tarentinis relinqui",
+   "legame": "Quando Fabio Massimo prese Taranto (209 a.C.), il segretario gli chiese che fare delle statue colossali degli dèi in atteggiamento di combattenti: Livio dice che ordinò di lasciare ai Tarantini i loro dèi irati.",
+   "curiosita": "Marcello a Siracusa aveva invece portato a Roma le opere d'arte: Livio loda Fabio per essersi astenuto.",
+   "segnalazione": "Epoca: 209 a.C., non quella di Archita (IV sec. a.C.).",
+   "fonti": [
+    "https://thelatinlibrary.com/livy/liv.27.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Taranto",
-    "tarantism"
+    "Taranto MArTA museum",
+    "Fabius Maximus Cunctator"
    ],
-   "verifica_testi_locali": "Passo non trovato: «tarantula» e il tarantismo non compaiono nei testi locali (cercati Gellio, Isidoro, Plinio libri 7-15)."
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/livio-ab-urbe-condita.txt (libro 27, ortografia con «u» per «v»).",
+   "latino_testo": "Livio 27.16.7-8: «sed maiore animo generis eius praeda abstinuit Fabius quam Marcellus; qui interroganti scribae quid fieri signis uellet ingentis magnitudinis—di sunt, suo quisque habitu in modum pugnantium formati—deos iratos Tarentinis relinqui iussit».",
+   "sostituita": "Vecchia voce: «Il tarantismo» (tarantula). Sostituita perché tarantismo e «tarantula» non compaiono in nessun testo latino disponibile."
   },
   {
    "tappa": "2-17",
-   "voce": "Il mundus aperto",
-   "latino": "mundus patet",
-   "legame": "Tre giorni l'anno si apriva il mundus: i giorni erano nefasti.",
-   "curiosita": "",
+   "voce": "Il sogno di Gaio Gracco",
+   "latino": "quam vellet cunctaretur",
+   "legame": "Cicerone e Valerio Massimo riferiscono che Gaio Gracco, prima di fare il tribuno, sognò il fratello Tiberio che gli diceva di non indugiare, perché la sua morte sarebbe stata uguale alla sua: il sogno ricorda la fine di Tiberio Gracco, il riformatore.",
+   "curiosita": "Cicerone cita lo storico Celio, che dice di averlo sentito raccontare da Gaio quando era ancora vivo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Macrobio, Saturnalia 1.16.18"
+   "fonti": [
+    "https://thelatinlibrary.com/cicero/divinatione1.shtml",
+    "https://thelatinlibrary.com/valmax1.html"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Mundus Rome",
-    "Roman ritual"
+    "Gracchi brothers statue",
+    "Tiberius Gracchus"
    ],
-   "verifica_testi_locali": "Passo non trovato: la formula «mundus cum patet» è in Macrobio (Saturnalia 1.16.18, che cita Varrone) e in Festo, non scaricati; non compare nei testi locali (cercati Gellio, Varrone LL, Isidoro)."
+   "verifica_testi_locali": "Passi riscontrati in fonti/latino/cicerone-de-divinatione.txt (riga 248) e valerio-massimo-facta-et-dicta.txt (riga 131). Il legame con Roma è tematico (i Gracchi), non con un edificio.",
+   "latino_testo": "Cicerone, De divinatione 1.56: «Gaius vero Gracchus multi dixit ... sibi in somnis quaesturam petenti Tiberium fratrem visum esse dicere, quam vellet cunctaretur, tamen eodem sibi leto, quo ipse interesse esse pereundum»; Valerio Massimo 1.7.6: «somno enim pressus Tiberii [Gracchi] fratris effigiem uidit dicentis sibi nulla ratione eum uitare posse ne eo fato [non] periret, quo ipse occidisset».",
+   "sostituita": "Vecchia voce: «Il mundus aperto» (mundus patet). Sostituita perché la formula «mundus cum patet» è in Macrobio e Festo, non disponibili, e non compare nei testi locali."
   },
   {
    "tappa": "2-18",
@@ -999,39 +1019,46 @@
    "tappa": "2-19",
    "voce": "I fulmini evocati dagli Etruschi",
    "latino": "fulmen",
-   "legame": "Plinio ricorda che il re etrusco Porsina evocò un fulmine.",
+   "legame": "Porsenna, re di Chiusi (Livio 2.9.1), è sepolto «sub urbe Clusio» in un labirinto che Plinio giudica leggendario; nella tradizione etrusca raccolta da Plinio (NH 2.140) un mostro che devastava Volsinii sarebbe stato fatto scendere (evocato) dal fulmine «a Porsina suo rege».",
    "curiosita": "",
-   "segnalazione": "Plinio lo attribuisce al re di Volsinii: legame con Chiusi indiretto.",
-   "fonti": [],
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/cplinisecundina00mayhgoog",
+    "https://archive.org/details/cplinisecundina03mayhgoog",
+    "https://thelatinlibrary.com/livy/liv.2.shtml"
+   ],
    "fonti_da_controllare": [
     "Plinio, NH 2.140"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Chiusi",
     "Porsenna"
    ],
-   "latino_testo": "Plinio il Vecchio, NH 2.140: «... impetratum Volsinios urbem depopulatis agris subeunte monstro, quod vocavere Oltam, evocatum a Porsina suo rege» (OCR di Mayhoff vol. I); Livio 2.9.1: «Iam Tarquinii ad Lartem Porsennam, Clusinum regem, perfugerant».",
-   "verifica_testi_locali": "Passi riscontrati. Correzione: in Plinio l'evento riguarda Volsinii (Bolsena), la cui città è devastata da un mostro evocato con rito e poi colpito dal fulmine «a Porsina suo rege»; Porsenna è «rex Clusinorum» (Chiusi) solo in Livio 2.9.1. Plinio non dice dunque che il re sia di Chiusi."
+   "latino_testo": "Plinio, NH 2.140 (Mayhoff, OCR): «vetus fama Etruriae est, impetratum Volsinios urbem depopulatis agris subeunte monstro, quod vocavere Oltam, evocatum a Porsina suo rege»; NH 36.91 (OCR): «Sepultus sub urbe Clusio, in quo loco monimentum reliquit» e «sed cum excedat omnia fabulositas»; Livio 2.9.1: «Iam Tarquinii ad Lartem Porsennam, Clusinum regem, perfugerant».",
+   "verifica_testi_locali": "Passi riscontrati: NH 2.140 in plinio-...-vol1-libri-1-6.txt (riga 12883), NH 36.91 in plinio-...-vol5-libri-31-37.txt (riga 19110), Livio 2.9.1 nel file locale. Plinio dice «Porsina suo rege» per Volsinii, e solo il passo 36.91 lo lega a Chiusi (con Livio)."
   },
   {
    "tappa": "2-20",
    "voce": "Il fuoco perenne di Vesta",
    "latino": "ignis Vestae",
-   "legame": "Se il fuoco di Vesta si spegneva era presagio funesto.",
+   "legame": "Per i Romani il fuoco eterno di Vesta era un pegno dell'impero (Livio 5.52.7); Augusto, divenuto pontefice massimo, collocò Vesta nella propria casa sul Palatino: «Phoebus habet partem: Vestae pars altera cessit».",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://thelatinlibrary.com/livy/liv.5.shtml",
+    "https://thelatinlibrary.com/ovid/ovid.fasti4.shtml"
+   ],
    "fonti_da_controllare": [
     "Livio 28.11.6"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "Vestal temple",
     "Vesta"
    ],
-   "latino_testo": "Livio 5.52.7: «Quid de aeternis Vestae ignibus signoque quod imperii pignus custodia eius templi tenetur loquar?»; Valerio Massimo 1.1.6-7: «virgo Vestalis, quia quadam nocte parum diligens ignis aeterni custos fuisset, digna visa est quae flagro admoneretur ... extincto igne ... Vestae numen praestitit».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library): il fuoco eterno e la pena per la Vestale che lo lascia spegnere (Valerio Massimo). Il testo non dice che lo spegnimento fosse un presagio funesto (la fonte è altrove, ad es. Livio 28.11.6, non ritrovato): voce non verificata."
+   "latino_testo": "Livio 5.52.7: «Quid de aeternis Vestae ignibus signoque quod imperii pignus custodia eius templi tenetur loquar?»; Ovidio, Fasti 4.949-954: «aufer, Vesta, diem: cognati Vesta recepta est limine; sic iusti constituere patres. Phoebus habet partem: Vestae pars altera cessit: quod superest illis, tertius ipse tenet. state Palatinae laurus, praetextaque quercu stet domus: aeternos tres habet una deos».",
+   "verifica_testi_locali": "Passi riscontrati in fonti/latino/livio-ab-urbe-condita.txt e ovidio-fasti.txt (riga 6991). Ovidio non nomina Augusto: «cognati limine» e «Palatinae laurus» alludono alla casa del principe (identificazione dei commentatori)."
   },
   {
    "tappa": "2-21",
@@ -1039,7 +1066,7 @@
    "latino": "Ianus geminus",
    "legame": "Le porte del tempio di Giano si aprivano in guerra.",
    "curiosita": "",
-   "segnalazione": "Legame con la porta di Ferrara debole.",
+   "segnalazione": "Voce romana (Giano) fuori epoca per Carlo Magno e legata alla porta solo per analogia. Candidata: Capitulatio de partibus Saxoniae, c. 6 (pena per chi crede alle «strigae»), non scaricata; Einhard, già locale, è usato alla 3-12.",
    "fonti": [],
    "fonti_da_controllare": [
     "Virgilio, Eneide 7.607-615"
@@ -1068,7 +1095,7 @@
     "Lion of St Mark",
     "Venice"
    ],
-   "verifica_testi_locali": "Passo non trovato: il motto del leone di San Marco non è in fonti/latino."
+   "verifica_testi_locali": "Cercato 11/12/2026: il motto «Pax tibi Marce» non è nei testi locali (la Legenda aurea del sito ha solo San Cristoforo)."
   },
   {
    "tappa": "2-23",
@@ -1105,7 +1132,7 @@
     "Pico della Mirandola",
     "Florence"
    ],
-   "verifica_testi_locali": "Passo non trovato: le Disputationes adversus astrologiam di Pico non sono in fonti/latino."
+   "verifica_testi_locali": "Cercato 11/12/2026: le Disputationes di Pico non hanno OCR scaricabile; Ficino è già usato alla 3-14."
   },
   {
    "tappa": "2-25",
@@ -1113,7 +1140,7 @@
    "latino": "morbus Gallicus",
    "legame": "Leoniceno scrisse a Ferrara sul morbo gallico (1497).",
    "curiosita": "",
-   "segnalazione": "Il ruolo delle congiunzioni astrali non confermato nella fonte aperta; da verificare.",
+   "segnalazione": "Nessun testo latino locale su una superstizione legata all'Addizione Erculea; Prisciani e Leoniceno non sono scaricati.",
    "fonti": [],
    "fonti_da_controllare": [
     "Leoniceno, De epidemia quam vulgo morbum Gallicum vocant (1497)"
@@ -1127,23 +1154,25 @@
   },
   {
    "tappa": "2-26",
-   "voce": "I trionfi dei tarocchi",
-   "latino": "triumphi",
-   "legame": "Nel 1442 la corte estense pagò Iacobo Sagramoro per quattro mazzi di carte da trionfi: i tarocchi.",
-   "curiosita": "",
-   "segnalazione": "Forma latina «triumphi» non verificata sul documento.",
+   "voce": "Il colpo di Venere",
+   "latino": "Venerium iacere",
+   "legame": "Alla corte di Ferrara l'umanista Celio Calcagnini scrisse un trattato sui giochi degli astragali e dei dadi, in cui spiega il «colpo di Venere» (i quattro astragali tutti diversi) e cita Cicerone: per gli antichi un tiro fortunato poteva sembrare un favore della dea, per Cicerone era solo caso.",
+   "curiosita": "Cicerone osserva che chi tira molte volte i dadi prima o poi fa un «Venerio»: è un'idea di probabilità.",
+   "segnalazione": "Il trattato di Calcagnini è in OCR guasto: la forma latina va riscontrata sulla scansione.",
    "fonti": [
-    "https://rivista.fondazioneestense.it/en/1996/4/item/407-la-carta-del-principe.html"
+    "https://thelatinlibrary.com/cicero/divinatione1.shtml",
+    "https://thelatinlibrary.com/cicero/divinatione2.shtml",
+    "https://archive.org/details/bub_gb_HErTCJrgVJ0C"
    ],
-   "fonti_da_controllare": [
-    "https://rivista.fondazioneestense.it/en/1996/4/item/407-la-carta-del-principe.html"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Tarocchi Este",
-    "trionfi"
+    "Roman knucklebones astragali",
+    "Venus throw dice"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo latino locale sui tarocchi della corte estense (fonte d'archivio, non scaricata)."
+   "verifica_testi_locali": "Cicerone riscontrato nel file locale (righe 146 e 660); Calcagnini nel file calcagnini-opera-aliquot-1544.txt. Il legame con la corte è l'autore ferrarese; il trattato non nomina Lucrezia Borgia.",
+   "latino_testo": "Cicerone, De divinatione 1.23: «Quattuor tali iacti casu Venerium efficiunt; num etiam centum Venerios, si quadringentos talos ieceris, casu futuros putas?»; 2.121: «Quid est tam incertum quam talorum iactus? Tamen nemo est quin saepe iactans Venerium iaciat aliquando ... Num igitur, ut inepti, Veneris id impulsu fieri malumus quam casu dicere?». Calcagnini, De talorum ... ludis (Opera aliquot 1544, righe 18799-18800 del file): «tum felix ille casus, qui Veneris nomine censebatur, affulgebat» (OCR: «tum felix ille cafus, qui Veneris nomine ccfebatur, affulgebat»).",
+   "sostituita": "Vecchia voce: «I trionfi dei tarocchi» (triumphi). Era segnata verificata senza alcun passo (nessun testo latino locale sui tarocchi estensi): sostituita con una voce latina riscontrata e legata a Ferrara tramite Calcagnini."
   },
   {
    "tappa": "2-27",
@@ -1151,7 +1180,7 @@
    "latino": "cave canem",
    "legame": "Alla porta dei Romani si metteva un cane dipinto con la scritta.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Cave canem è di Pompei/Petronio, legato alla porta solo per analogia. Candidato: Codex Iustinianus 9.18 (mathematici), non scaricato.",
    "fonti": [],
    "fonti_da_controllare": [
     "Petronio 29.1"

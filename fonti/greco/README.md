@@ -21,3 +21,13 @@ tipo: catalogo
 **Come si cita.** L'OCR non ha numeri di pagina affidabili: si cita l'opera e la voce o il capitolo. Per Campana 1808 l'indice dà il numero di pagina dell'originale («*Acqua di cedro* 123»); per Brasavola, che scrive in dialogo con un «Senex», lo sciroppo trattato («Brasavola, *Examen syruporum* 1540, sciroppo di viole»). Per il Savonarola dietetico (cibi e bevande, in volgare) vedi `fonti/italiano/hin-wel-all-00002965-001.txt` (*Trattato utilissimo*, 1554).
 
 **Che cosa non c'è.** *Libreto de tutte le cosse che se magnano*: vedi `fonti/italiano/README.md`. I testi greci degli autori citati (Dioscoride, Ippocrate, Esiodo…) non sono scaricati: Perseus non è raggiungibile dalla rete del progetto. Della Bibbia greca c'è soltanto Swete vol. II (Salmi, Proverbi, Giobbe…): gli altri volumi (Pentateuco, profeti) non sono scaricati. Andrea Pesaro, *Memorie storiche sulla comunità israelitica ferrarese* (1878): cercato su archive.org (09/12/2026) senza trovarlo.
+
+## Aggiunte dell'11/12/2026 (verifica dell'anno 2)
+
+| File | Opera | archive.org |
+|---|---|---|
+| `strabone-geographica-meineke-vol3.txt` | Strabone, *Geografia*, ed. Meineke (Teubner 1877), vol. III (libri IV-VII circa, tra cui IV 6,8 sul vino retico e VI 1,1 su Elea/Hyele), OCR greco discreto | https://archive.org/details/strabonisgeogra03meingoog |
+| `ateneo-deipnosophistae-meineke-1858.txt` | Ateneo, *Deipnosofisti*, ed. Meineke (1858), con indici latini; OCR a colonne mescolate: il frammento di Senofane (XI 462c) vi compare | https://archive.org/details/athenaeideipnoso00athe |
+
+Altri volumi scaricati e **non usati** (OCR scadente o non pertinenti): Diogene Laerzio (Cobet, `diogenislaertii00cobegoog`), Diodoro (Vogel, `diodoribiblioth00vogegoog`), Plutarco (Sintenis, `plutarchivitaepa07plutuoft`, `plutarchivitaepa09plutuoft`): non salvati.
+Ricerca nel testo greco: confrontare senza accenti e con `ϑ`=`θ`.

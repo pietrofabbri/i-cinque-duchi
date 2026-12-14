@@ -136,3 +136,9 @@ Per le epigrafi e i fatti dei luoghi ferraresi si usano anche i file di `fonti/i
 - Pico della Mirandola, *Disputationes adversus astrologiam*: nessun OCR.
 - Statuta universitatis medicinae (McGill): non salvato.
 - Per queste fonti le voci corrispondenti di `LA.json` restano `verificata: false` con la nota «da controllare» in `verifica_testi_locali`.
+
+## Aggiunta dell'11/12/2026 (verifica dell'anno 2)
+
+| File | Opera | Fonte |
+|---|---|---|
+| `falcando-liber-de-regno-sicilie.txt` | Ugo Falcando, *Liber de Regno Sicilie* (corte normanna di Palermo; astrologi del re alle righe 281 e 283) | https://thelatinlibrary.com/falcandus.html |

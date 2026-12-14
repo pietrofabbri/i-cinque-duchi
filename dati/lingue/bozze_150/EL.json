@@ -669,21 +669,25 @@
   },
   {
    "tappa": "2-1",
-   "voce": "l'acqua di fusione del ghiacciaio",
-   "legame": "Ötzi, l'uomo di Similaun, fu conservato per 5300 anni dal ghiaccio; il Museo archeologico di Bolzano lo espone.",
-   "curiosita": "La radice indoeuropea *wódr̥ ha dato hýdōr in greco, water in inglese e unda in latino.",
-   "segnalazione": "Nessuna fonte su cosa bevesse Ötzi: l'acqua di fusione è un'ipotesi ragionevole, non un dato.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Museo archeologico dell'Alto Adige, scheda Ötzi"
+   "voce": "il vino retico",
+   "legame": "Strabone (Geografia IV 6,8) dice che i Reti, i popoli alpini che scendono fino all'Italia sopra Verona e Como, producono ai piedi dei monti un vino retico che non è inferiore ai più lodati vini italiani; Bolzano è nella valle dell'Adige, in antico terra dei Reti.",
+   "curiosita": "Ötzi visse 5300 anni prima di Strabone e non beveva vino: il vino retico è la bevanda che le fonti greche attribuiscono a queste valli molto dopo.",
+   "segnalazione": "Epoca diversa da Ötzi (Strabone, età di Augusto). Strabone non nomina Bolzano: che sia terra dei Reti è nota storica non letta in un testo aperto. Presentare il vino come curiosità storica, non come bevanda attraente.",
+   "fonti": [
+    "https://archive.org/stream/strabonisgeogra03meingoog/strabonisgeogra03meingoog_djvu.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [
+    "Museo archeologico dell'Alto Adige: Bolzano in terra retica"
+   ],
+   "verificata": true,
    "termini_immagine": [
     "Ötzi iceman",
     "South Tyrol Museum of Archaeology"
    ],
-   "parola_greca": "ὕδωρ (hýdōr)",
-   "legame_greco": "diretto: «acqua»; stessa radice indoeuropea dell'inglese water"
+   "parola_greca": "οἶνος (oînos)",
+   "legame_greco": "diretto: «vino», parola del passo di Strabone su «ὁ Ῥαιτικὸς οἶνος»",
+   "passo": "Strabone, Geografia IV 6,8 (ed. Meineke): «οἱ μὲν οὖν Ῥαιτοὶ μέχρι τῆς Ἰταλίας καθήκουσι τῆς ὑπὲρ Οὐήρωνος καὶ Κώμου. καὶ ὃ γε Ῥαιτικὸς οἶνος τῶν ἐν τοῖς Ἰταλικοῖς ἐπαινουμένων οὐκ ἀπολείπεσθαι δοκῶν ἐν ταῖς τούτων ὑπωρείαις γίνεται» (nell'OCR «ϑ» per «θ», segni di punteggiatura alterati).",
+   "sostituita": "Vecchia voce: «l'acqua di fusione del ghiacciaio» (ὕδωρ): nessuna fonte su cosa bevesse Ötzi, era un'ipotesi."
   },
   {
    "tappa": "2-2",
@@ -763,20 +767,21 @@
   {
    "tappa": "2-6",
    "voce": "la sorgente Hyele di Elea",
-   "legame": "Secondo Strabone, la città fondata dai Focei si chiamava in origine Hyele.",
+   "legame": "Strabone (Geografia VI 1,1) dice che i Focei fondatori chiamarono la città Hyele (o Ele) da una sorgente, e che da lì vennero Parmenide e Zenone.",
    "curiosita": "Parmenide e Zenone, i filosofi eleati, vissero qui.",
-   "segnalazione": "Non sono certo che Ὑέλη derivi da una sorgente: Strabone VI,1,1 da controllare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Strabone, Geografia VI,1,1"
+   "segnalazione": "Strabone dà l'origine del nome dalla sorgente, ma non dice che se ne bevesse l'acqua.",
+   "fonti": [
+    "https://archive.org/stream/strabonisgeogra03meingoog/strabonisgeogra03meingoog_djvu.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Velia Elea ruins",
     "Parmenides Elea"
    ],
    "parola_greca": "κρήνη (krḗnē)",
-   "legame_greco": "indiretto: «fonte»; Ὑέλη è il nome antico di Elea"
+   "legame_greco": "diretto: «sorgente», parola con cui Strabone spiega il nome della città",
+   "passo": "Strabone, Geografia VI 1,1 (ed. Meineke): «ἐν ᾧ πόλις ἣν οἱ μὲν κτίσαντες Φωκαιεῖς Ὑέλην οἱ δὲ Ἔλην ἀπὸ κρήνης τινὸς οἱ δὲ νῦν Ἐλέαν ὀνομάζουσιν, ἐξ ἧς Παρμενίδης καὶ Ζήνων ἐγένοντο ἄνδρες Πυθαγόρειοι» (OCR con accenti alterati)."
   },
   {
    "tappa": "2-7",
@@ -857,10 +862,10 @@
    "voce": "il vino del cratere di Senofane",
    "legame": "Il filosofo Senofane di Colofone insegnò a Elea; un suo frammento descrive il simposio con il cratere e le coppe.",
    "curiosita": "I Greci diluivano il vino con acqua, in genere tre parti d'acqua e una di vino.",
-   "segnalazione": "Alcol: solo come usanza greca; da verificare il frammento 1 di Senofane.",
+   "segnalazione": "Passo di Senofane riscontrato in Ateneo, ma nei testi letti non c'è un passo che lo ponga a Elea. Alcol: solo come usanza del simposio.",
    "fonti": [],
    "fonti_da_controllare": [
-    "Senofane, DK 21 B1"
+    "Passo in Ateneo riscontrato in fonti/greco/ateneo-deipnosophistae-meineke-1858.txt; manca un passo letto che dica Senofane a Elea (Diogene Laerzio I 15 lo mette fra Pitagora e Parmenide nella successione «italica»)"
    ],
    "verificata": false,
    "termini_immagine": [
@@ -868,7 +873,8 @@
     "Xenophanes"
    ],
    "parola_greca": "κρατήρ (kratḗr)",
-   "legame_greco": "diretto: il grande vaso per mescolare vino e acqua"
+   "legame_greco": "diretto: il grande vaso per mescolare vino e acqua",
+   "passo": "Ateneo, Deipnosofisti XI 462c (ed. Meineke 1858, OCR a colonne mescolate): «Ξενοφάνης ὁ Κολοφώνιος ... νῦν γὰρ δὴ ζάπεδον καθαρὸν καὶ χεῖρες ἁπάντων καὶ κύλικες ... κρητῆρ' ... οἶνον» (OCR: «νῦν γὰρ δὴ ξάπεδον καϑαρὸν καὶ χεῖρες ἁπάντων ... xal κύλικες»)."
   },
   {
    "tappa": "2-12",
