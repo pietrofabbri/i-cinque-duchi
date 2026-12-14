@@ -1,2627 +1,2634 @@
 {
- "lingua": "SI",
- "oggetto": "artigianato tipico",
- "voci": [
-  {
-   "tappa": "1-1",
-   "voce": "le fornaci romane di Voghenza",
-   "gesto": "impastare l'argilla del Po e modellarla a mano",
-   "legame": "Il «saltus» romano di Voghenza aveva numerose fornaci, alimentate dal legname e dall'argilla degli argini del Po.",
-   "curiosita": "Voghenza fu la prima diocesi del territorio ferrarese, poco dopo il 313 d.C.: ebbe quindici vescovi prima che Ferrara esistesse.",
-   "segnalazione": "",
-   "fonti": [
-    "https://rivista.fondazioneestense.it/en/2003/18/item/145-lantica-voghenza.html"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Voghenza Roman kiln",
-    "Voghenza archeologia fornace"
-   ],
-   "sostituita": "le reti da pesca annodate: nessuna fonte lega la fabbricazione di reti a Voghenza (la fonte aperta cita piscicoltura e fornaci, non reti)."
-  },
-  {
-   "tappa": "1-2",
-   "voce": "il pavimento della basilica di Pomposa",
-   "gesto": "incastrare tessere di marmo e pietra colorata come in un puzzle",
-   "legame": "Nella basilica dell'abbazia di Pomposa il pavimento è lavorato a mosaico e intarsio di pietre e marmi.",
-   "curiosita": "",
-   "segnalazione": "Datazione discordante fra le fonti (Wikipedia: intarsio di tipo cosmatesco XI-XII sec.; scheda regionale IBC: mosaico attribuito a maestranze ravennati del tardo VI sec., forse reimpiego): nel gioco non indicare una data finché non è chiarita.",
-   "fonti": [
-    "https://en.wikipedia.org/wiki/Pomposa_Abbey",
-    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/162043"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Pomposa Abbey floor",
-    "Abbazia di Pomposa pavimento"
-   ]
-  },
-  {
-   "tappa": "1-3",
-   "voce": "la scultura romanica del Duomo",
-   "gesto": "battere lo scalpello con il mazzuolo per far uscire le figure dalla pietra",
-   "legame": "La facciata del Duomo (cattedrale di San Giorgio) ha il protiro e il portale con sculture di Nicholaus, allievo forse di Wiligelmo (XII secolo): il San Giorgio e le Scene del Nuovo Testamento.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [
-    "https://www.museionline.info/emilia-romagna-musei-monumenti/cattedrale-di-san-giorgio-ferrara",
-    "https://en.wikipedia.org/wiki/Ferrara_Cathedral"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Ferrara Cathedral portal Nicholaus",
-    "Cattedrale di Ferrara facciata"
-   ]
-  },
-  {
-   "tappa": "1-4",
-   "voce": "il barbiere della piazza del Duomo",
-   "gesto": "tagliare i capelli con le forbici e il pettine",
-   "legame": "Nel 1412 maestro Bonaventura, barbiere, compra una bottega nella parrocchia di San Romano che da un lato dà sulla piazza davanti alla Cattedrale (oggi Piazza Trento Trieste, la «Piazza delle Erbe» del gioco), accanto alla bottega dove si esercitava l'«uffizio delle biade» con lo staio del Comune (Frizzi, II, atto del 22 gennaio 1412 del notaio Paolo Sardi).",
-   "curiosita": "Sulla stessa piazza, alla Porta dei Mesi del Duomo, c'era uno staio di marmo che serviva da misura pubblica di riferimento: in piazza i mercanti trovavano il «campione» per pesare e misurare.",
-   "segnalazione": "",
-   "fonti": [
-    "https://archive.org/stream/bub_gb_6IoKAAAAIAAJ/bub_gb_6IoKAAAAIAAJ_djvu.txt"
-   ],
-   "fonti_da_controllare": [
-    "Archivio storico comunale Ferrara: arti dei barbieri",
-    "Ferrara Terra e Acqua: Piazza Trento Trieste e Loggia dei Merciai (la pagina letta non spiega i mestieri)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "barber shop medieval",
-    "Piazza Trento Trieste Ferrara"
-   ],
-   "sostituita": "gli speziali e il mortaio: nessuna fonte lega gli speziali a Piazza delle Erbe (la pagina di Ferrara Terra e Acqua nomina solo la Loggia dei Merciai e Cittadella 1868 non ha un mestiere legato a quella piazza); gli speziali ferraresi sono documentati per l'ospedale Sant'Anna (usato in 1-21) e per via Ripagrande (ora in 1-23)."
-  },
-  {
-   "tappa": "1-5",
-   "voce": "l'affresco duecentesco del monastero",
-   "gesto": "stendere un velo di intonaco fresco e dipingervi subito",
-   "legame": "Nell'abside della chiesa di Sant'Antonio in Polesine resta un ciclo di affreschi sulla vita di Cristo della fine del Duecento; il monastero fu fondato nel 1249 da Beatrice II d'Este.",
-   "curiosita": "Il drappo dipinto nell'affresco sembra una tenda islamica: lo ha interpretato così la studiosa Federica Gigante (Burlington Magazine, febbraio 2025).",
-   "segnalazione": "",
-   "fonti": [
-    "https://www.finestresullarte.info/arte-antica/tende-islamiche-affresco-ferrarese-duecento-scoperta"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Sant'Antonio in Polesine frescoes",
-    "Ferrara monastero affreschi"
-   ],
-   "correzione": "era «l'affresco trecentesco delle monache»: la datazione è fine Duecento, non Trecento."
-  },
-  {
-   "tappa": "1-6",
-   "voce": "la medaglia di Pisanello",
-   "gesto": "versare il bronzo fuso nello stampo ricavato dal modello in cera",
-   "legame": "Pisanello ritrasse Leonello d'Este, marchese di Ferrara, in una medaglia fusa (circa 1441-44).",
-   "curiosita": "",
-   "segnalazione": "Il legame con il luogo è il soggetto (il signore di Ferrara): le fonti lette non dicono dove Pisanello fece la medaglia né confermano la gara con Jacopo Bellini.",
-   "fonti": [
-    "https://www.metmuseum.org/art/collection/search/460846",
-    "https://www.nga.gov/collection/art-object-page.44334.html"
-   ],
-   "fonti_da_controllare": [
-    "Treccani: Pisanello",
-    "Britannica: Pisanello"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "Pisanello medal Leonello d'Este",
-    "Leonello d'Este medal"
-   ]
-  },
-  {
-   "tappa": "1-7",
-   "voce": "la fusione dei cannoni del Castello",
-   "gesto": "far colare il bronzo fuso dal crogiolo nel grande stampo di terra",
-   "legame": "Alfonso I d'Este fece costruire nel Castello un'armeria ed era esperto nel progettare e fondere i cannoni.",
-   "curiosita": "Nel 1529 Michelangelo visitò Ferrara per studiarne i bastioni: il duca gli mostrò di persona bastioni e artiglierie.",
-   "segnalazione": "L'epoca è quella di Alfonso I (1505-34), posteriore a Borso.",
-   "fonti": [
-    "https://www.castelloestense.it/en/the-castle/the-monument/the-palace/the-castle-under-alfonso-i",
-    "https://www.museoferrara.it/en/view/s/069d83c0d496447daf0cff727f99d80a"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Castello Estense armory",
-    "Renaissance cannon casting"
-   ],
-   "sostituita": "l'armaiolo estense: l'armeria del Castello è documentata, ma nessuna fonte letta nomina armaioli o fabbri."
-  },
-  {
-   "tappa": "1-8",
-   "voce": "il Teatro Anatomico dello Studio",
-   "gesto": "montare le gradinate ad anello, un gradino sopra l'altro, attorno al tavolo anatomico",
-   "legame": "Palazzo Paradiso fu sede dello Studio dal 1567; il Teatro Anatomico ottagonale vi fu costruito nel 1731-32 da Giacinto Agnelli e Francesco Muzzarelli e servì alle lezioni pubbliche di anatomia fino al 1831.",
-   "curiosita": "",
-   "segnalazione": "Il materiale del Teatro non è indicato nella fonte letta: non scrivere «in legno» finché non è confermato.",
-   "fonti": [
-    "https://www.museoferrara.it/en/view/s/a05460e04e6840acbd5f3e916c21cf4f"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Teatro Anatomico Ferrara",
-    "Palazzo Paradiso anatomical theatre"
-   ],
-   "sostituita": "il pergamenaio dello Studio: nessuna fonte su pergamenai legati allo Studio ferrarese."
-  },
-  {
-   "tappa": "1-9",
-   "voce": "la miniatura della Bibbia di Borso",
-   "gesto": "stendere la foglia d'oro e dipingere con pennelli finissimi",
-   "legame": "La Bibbia di Borso d'Este fu miniata nel 1455-61 alla corte di Ferrara da Taddeo Crivelli e Franco dei Russi con la loro équipe: due volumi di pergamena, 604 fogli miniati con molto oro.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [
-    "https://www.finestresullarte.info/en/works-and-artists/the-bible-of-borso-d-este-the-illuminated-codex-symbolizing-the-splendor-of-ferrara-in-the-15th-century"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Bible of Borso d'Este",
-    "Bibbia di Borso miniatura"
-   ]
-  },
-  {
-   "tappa": "1-10",
-   "voce": "gli arazzi estensi dei Karcher",
-   "gesto": "passare i fili di trama tra quelli d'ordito sul telaio",
-   "legame": "Nel 1536 il duca Ercole II fece venire da Bruxelles i fratelli Nicola e Giovanni Karcher e Giovanni Rost: nacque l'arazzeria ducale ferrarese; poi Giovanni Karcher la diresse per circa venticinque anni.",
-   "curiosita": "Il 15 ottobre 1550 fu firmato il contratto per otto arazzi del Duomo (storie di San Giorgio e di San Maurelio), tessuti da Giovanni Karcher tra il 1550 e il 1553 sui cartoni di Garofalo e Camillo Filippi.",
-   "segnalazione": "L'arazzeria ducale è del 1536 (Ercole II), posteriore a Borso: nel livello non attribuirla a Borso.",
-   "fonti": [
-    "https://rivista.fondazioneestense.it/en/1997/6/item/360-antiche-trame-da-salvare.html"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Karcher tapestry Ferrara",
-    "arazzo estense Karcher"
-   ]
-  },
-  {
-   "tappa": "1-11",
-   "voce": "la Bibbia stampata da Usque",
-   "gesto": "comporre le righe con i caratteri mobili nel compositoio",
-   "legame": "A Ferrara nel 1553 l'ebreo portoghese Abraham Usque, rifugiato in città, e Yom Tov Atias stamparono la «Bibbia di Ferrara», la Bibbia in spagnolo celebre nella storia della tipografia; la comunità ebraica ferrarese, di cui il MEIS racconta la storia, aveva già stamperie proprie.",
-   "curiosita": "La Bibbia di Ferrara uscì in due versioni: una dedicata al duca Ercole II d'Este, l'altra a Grazia Nasi, ebrea.",
-   "segnalazione": "",
-   "fonti": [
-    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
-    "https://archive.org/stream/notizieamminist01cittgoog/notizieamminist01cittgoog_djvu.txt",
-    "https://blog.nli.org.il/en/bible_conversos/"
-   ],
-   "fonti_da_controllare": [
-    "MEIS Ferrara: collezione (nessuna scheda letta sulla Bibbia di Ferrara)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "Ferrara Bible 1553",
-    "Abraham Usque"
-   ],
-   "sostituita": "la scrittura del rotolo della Torah: nessuna fonte su uno scriba (sofer) a Ferrara; il Sefer Torah del MEIS è francese del 1250 circa, della comunità di Vercelli. Fonti della nuova voce: Cittadella 1868, Notizie amministrative, storiche, artistiche relative a Ferrara, parte seconda, art. sugli stampatori (p. 481: «Abramo Usque ebreo… Stampò una Bibbia spagnuola… si conosce colla denominazione speciale di Bibbia di Ferrara») e art. «Andrea Belforte stampatore, ed altri» (pp. 302-303: le due edizioni, ad usum christianorum e ad usum Judaeorum, la prima dedicata al duca, l'altra a Grazia Nassi); Biblioteca nazionale di Israele, «The Bible of the Conversos» (Ferrara 1553, Usque e Atias; già prima del 1492 a Ferrara c'erano una comunità ebraica e una stamperia ebraica)."
-  },
-  {
-   "tappa": "1-12",
-   "voce": "il fregio in stucco di Schifanoia",
-   "gesto": "modellare lo stucco ancora molle con spatole e stecche",
-   "legame": "Nella Sala degli Stucchi di Palazzo Schifanoia il fregio in legno e stucco (circa 1467) è opera dello scultore Domenico di Paris, poi dipinto da Buongiovanni da Geminiano.",
-   "curiosita": "Il soffitto della sala è a cassettoni: lo stucco è nel fregio.",
-   "segnalazione": "",
-   "fonti": [
-    "https://www.museionline.info/emilia-romagna-musei-monumenti/museo-civico-di-arte-antica-schifanoia"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Palazzo Schifanoia stucchi",
-    "Sala degli Stucchi Ferrara"
-   ]
-  },
-  {
-   "tappa": "1-13",
-   "voce": "il coro ligneo della Certosa",
-   "gesto": "intagliare il legno con sgorbie e scalpelli",
-   "legame": "La chiesa di San Cristoforo alla Certosa, fatta costruire dagli Este (la Certosa è del 1461, voluta da Borso), conserva un coro ligneo intagliato.",
-   "curiosita": "",
-   "segnalazione": "Autore e data del coro non indicati nella fonte letta: non attribuirlo a nessuno finché non è confermato.",
-   "fonti": [
-    "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/churches-baptisteries/church-of-san-cristoforo-alla-certosa",
-    "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/memorials/charterhouse"
-   ],
-   "fonti_da_controllare": [
-    "Chiesa di S. Cristoforo e Certosa, catalogo.beniculturali.it",
-    "Treccani: Canozzi (Enciclopedia Italiana)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "Certosa di Ferrara coro ligneo",
-    "San Cristoforo alla Certosa choir stalls"
-   ],
-   "sostituita": "la tarsia lignea dei Canozzi: Treccani (Enciclopedia Italiana, «Canozi») colloca Cristoforo a Modena, Pisa e Lucca (tarsie di Lucca, 1488; cori del Duomo di Modena negli anni 1460, ora alla Galleria Estense); di Lorenzo non dice dove lavorò. A Ferrara è documentato solo Bernardino, figlio di Cristoforo, che fece un grande coro per la Cattedrale. Nessuna opera di Lorenzo o Cristoforo a Ferrara. Il legame era sbagliato."
-  },
-  {
-   "tappa": "1-14",
-   "voce": "il bugnato a punta di diamante",
-   "gesto": "scalpellare le facce del marmo fino a farne piramidi",
-   "legame": "La facciata del Palazzo dei Diamanti, nell'Addizione Erculea, è rivestita di oltre 8000 conci di marmo rosa e bianco tagliati a forma di piramide, da cui il nome.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [
-    "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/villas-historical-residences-and-theatres/palazzo-dei-diamanti"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Palazzo dei Diamanti facade",
-    "bugnato a punta di diamante"
-   ]
-  },
-  {
-   "tappa": "1-15",
-   "voce": "il monumento funebre di Ariosto",
-   "gesto": "sgrossare il blocco di marmo e poi levigarlo fino a farlo lucido",
-   "legame": "Nella sala principale della Biblioteca Ariostea (Palazzo Paradiso) sta la tomba di Ludovico Ariosto, trasferita qui nel 1801: disegnata da Giovan Battista Aleotti, fu eseguita in marmo di Verona da Alessandro Nani.",
-   "curiosita": "Le spoglie del poeta furono portate qui il 6 giugno 1801 dalla chiesa di San Benedetto.",
-   "segnalazione": "",
-   "fonti": [
-    "https://www.museoferrara.it/en/view/s/a05460e04e6840acbd5f3e916c21cf4f"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Tomba di Ariosto Ferrara",
-    "Biblioteca Ariostea Ariosto tomb"
-   ],
-   "sostituita": "l'inchiostro di galla: nessuna fonte su una produzione locale; legame solo generico con la biblioteca."
-  },
-  {
-   "tappa": "1-16",
-   "voce": "il breviario miniato di Caterina Vigri",
-   "gesto": "disegnare e colorare le piccole figure con il pennello fine",
-   "legame": "Caterina Vigri, clarissa del Corpus Domini di Ferrara, miniò il proprio breviario.",
-   "curiosita": "Visse nel convento dal 1431 al 1456 (data da Wikipedia).",
-   "segnalazione": "",
-   "fonti": [
-    "https://en.wikipedia.org/wiki/Corpus_Domini,_Ferrara"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Caterina Vigri breviary",
-    "Corpus Domini Ferrara"
-   ]
-  },
-  {
-   "tappa": "1-17",
-   "voce": "la stampa del Furioso",
-   "gesto": "inchiostrare i caratteri e abbassare il torchio sul foglio",
-   "legame": "L'Orlando furioso fu stampato a Ferrara il 22 aprile 1516 da Giovanni Mazzocchi (Mazocco dal Bondeno), come dice il colophon: la Biblioteca Ariostea ne conserva l'editio princeps.",
-   "curiosita": "Il libro fu finito di stampare a Ferrara il 22 aprile 1516.",
-   "segnalazione": "",
-   "fonti": [
-    "https://rivista.fondazioneestense.it/en/2006/item/21-orlando-a-ferrara",
-    "https://www.museoferrara.it/en/view/s/bc8c1079988541cfbed1bddaf0ad6930"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Orlando Furioso 1516 first edition",
-    "Furioso 1516 Ferrara"
-   ]
-  },
-  {
-   "tappa": "1-18",
-   "voce": "la polvere da artiglieria del Castello",
-   "gesto": "dosare e macinare salnitro, zolfo e carbone",
-   "legame": "Cittadella ricorda da una cronaca che il 7 aprile 1482, in una delle torri del Castello, si lavorava la polvere da artiglieria («pestavano la polvere» con un mortaio di bronzo), e che Alfonso I aveva «inventata una fabbrica idraulica per meglio fabbricarla e granirla».",
-   "curiosita": "Il cronista modenese Lancillotti racconta che nel 1494 il Duca gli ordinò di preparare quattrocento libbre di polvere da bombarda: fece macinare salnitro, zolfo e carbone nei mulini (Cittadella).",
-   "segnalazione": "",
-   "fonti": [
-    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
-   ],
-   "fonti_da_controllare": [
-    "Archivio di Stato di Modena e di Ferrara: spese per la polveriera del Castello"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "Castello Estense Ferrara",
-    "gunpowder mill medieval"
-   ],
-   "sostituita": "la liuteria estense: nessuna fonte aperta documenta liutai al Castello (Cittadella 1868 registra nel 1475 «Maestro Antonio dai liuti» e fabbricatori di organi non legati al Castello; Lockwood è ad accesso ristretto); sostituita con il mestiere documentato nel Castello stesso."
-  },
-  {
-   "tappa": "1-19",
-   "voce": "la poltrona di noce di Ariosto",
-   "gesto": "piallare e incastrare le assi di noce",
-   "legame": "La Biblioteca Ariostea, a Palazzo Paradiso, conserva la poltrona di noce del poeta, semplice, accanto al calamaio di bronzo.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [
-    "https://www.museoferrara.it/en/view/s/bc8c1079988541cfbed1bddaf0ad6930"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Ariosto armchair Biblioteca Ariostea",
-    "poltrona Ariosto Ferrara"
-   ],
-   "sostituita": "la scrittura dell'autografo ariostesco: la fonte aperta sulla Biblioteca Ariostea non cita autografi dell'Orlando furioso (i manoscritti autografi nominati sono di Bassani)."
-  },
-  {
-   "tappa": "1-20",
-   "voce": "la bottega dell'orafo del Castello",
-   "gesto": "cesellare il metallo con martelletti e punzoni",
-   "legame": "Sotto Alfonso I nel Castello Estense c'era una bottega d'orafo, accanto alla dispensa.",
-   "curiosita": "",
-   "segnalazione": "L'epoca è quella di Alfonso I (1505-34), posteriore a Borso.",
-   "fonti": [
-    "https://www.castelloestense.it/en/the-castle/the-monument/the-palace/the-castle-under-alfonso-i"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Renaissance goldsmith chasing",
-    "oreficeria rinascimentale"
-   ]
-  },
-  {
-   "tappa": "1-21",
-   "voce": "la spezieria dell'ospedale Sant'Anna",
-   "gesto": "pestare le erbe nel mortaio con il pestello",
-   "legame": "L'ospedale di Sant'Anna (permesso di costruirlo nel 1440) ebbe fin dall'inizio una spezieria, con arredi di pregio e opere di Dosso Dossi e Girolamo da Carpi.",
-   "curiosita": "",
-   "segnalazione": "Il riassunto letto non nomina speziali né mortai: il gesto è generico.",
-   "fonti": [
-    "https://museo.unifarco.it/it/riviste/202204-aprile-2022/la-spezieria-del-magno-spedale-s-anna-di-ferrara-di-chiara-beatrice-vicentini-lorenzo-altieri-stefano-manfredini-240"
-   ],
-   "fonti_da_controllare": [
-    "Vicentini, La spezieria del Magno Spedale S. Anna di Ferrara (PDF completo su iris.unife.it)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "Ospedale Sant'Anna Ferrara spezieria",
-    "antica spezieria mortaio"
-   ],
-   "sostituita": "la stamperia ducale di Baldini: Vittorio Baldini è stampatore ducale (di musica) dal 1582 sotto Alfonso II, ma nessuna fonte letta lo lega a Sant'Anna o al Castello e il collegamento con Tasso non risulta."
-  },
-  {
-   "tappa": "1-22",
-   "voce": "i terrapieni dei bastioni",
-   "gesto": "ammucchiare la terra a strati e compattarla con il pestello",
-   "legame": "Alfonso I ampliò le mura con fossati e terrapieni: nel 1518 circa 1.200 uomini con i carri lavoravano ai terrapieni, mentre il Barbazza seguiva i bastioni.",
-   "curiosita": "Nel 1529 Michelangelo venne a Ferrara a studiare i bastioni orientali, su richiesta della Signoria fiorentina.",
-   "segnalazione": "L'epoca è quella di Alfonso I, posteriore a Borso.",
-   "fonti": [
-    "https://www.museoferrara.it/en/view/s/069d83c0d496447daf0cff727f99d80a"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Ferrara walls bastion",
-    "mura di Ferrara baluardo"
-   ],
-   "sostituita": "la muratura in cotto delle mura: la fonte letta descrive terrapieni, fossati e cammini di ronda, non mattoni cotti."
-  },
-  {
-   "tappa": "1-23",
-   "voce": "gli speziali di via Ripagrande",
-   "gesto": "pesare le droghe sulla bilancia a due piatti",
-   "legame": "Il vicolo del Chiozzino si apre su via Ripagrande, che Cittadella chiama «la Via di Ripa Grande, e comunemente anche Via Grande» e Frizzi «antico argine del Po»: su questa via l'università, cioè l'arte, degli speziali costruì nel Settecento la sua piccola chiesa dei Santi Cosma e Damiano (Frizzi, V).",
-   "curiosita": "Il vicolo ricorda Bartolomeo Chiozzi, il «mago» Chiozzino: il confine fra scienza, mestiere e leggenda è il tema del livello.",
-   "segnalazione": "Il legame è con la via su cui si apre il vicolo (via Ripagrande, documentata), non con il vicolo in sé: nelle fonti scaricate non c'è alcun mestiere nel vicolo del Chiozzino.",
-   "fonti": [
-    "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
-    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
-   ],
-   "fonti_da_controllare": [
-    "Archivio storico comunale Ferrara: arte degli speziali"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "Chiesa dei Santi Cosma e Damiano Ferrara",
-    "apothecary scales"
-   ],
-   "sostituita": "la ceramica graffita ferrarese: nessuna fonte la lega al vicolo del Chiozzino né a via Ripagrande (documentata a Ferrara, ma senza legame con il luogo)."
-  },
-  {
-   "tappa": "1-24",
-   "voce": "la scultura funeraria della Certosa",
-   "gesto": "levigare il marmo con raspa e abrasivi",
-   "legame": "La Certosa, costruita da Borso d'Este nel 1461, fu trasformata in cimitero monumentale all'inizio dell'Ottocento e conserva importanti sculture.",
-   "curiosita": "",
-   "segnalazione": "Scultori e opere non nominati nella fonte letta; legame con il Po non rilevante. Le sculture funerarie sono dell'Ottocento.",
-   "fonti": [
-    "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/memorials/charterhouse"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Certosa di Ferrara sculpture",
-    "scultura funeraria Certosa Ferrara"
-   ]
-  },
-  {
-   "tappa": "1-25",
-   "voce": "il sipario dipinto del Teatro Comunale",
-   "gesto": "stendere il colore sul grande telo con pennelli larghi",
-   "legame": "Francesco Migliari dipinse nel 1833 il sipario del Teatro Comunale, con soggetto tratto dall'Orlando furioso, e il soffitto della Sala Grande.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [
-    "https://www.teatrocomunaleferrara.it/en/?p=2695"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Teatro Comunale Ferrara sipario",
-    "Migliari sipario Ferrara"
-   ],
-   "sostituita": "la scenografia dipinta: nessuna fonte su fondali dipinti a mano; la fonte letta nomina invece il sipario di Migliari (1833)."
-  },
-  {
-   "tappa": "1-26",
-   "voce": "le bandiere dei Bersaglieri del Po",
-   "gesto": "cucire insieme le strisce di stoffa e fissare l'asta",
-   "legame": "Il Museo del Risorgimento e della Resistenza di Ferrara conserva bandiere, tra cui quelle della Repubblica Cispadana e dei Bersaglieri del Po.",
-   "curiosita": "",
-   "segnalazione": "Il museo risulta chiuso al pubblico fino a nuova comunicazione (fonte letta). Il gesto è generico.",
-   "fonti": [
-    "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/museums-and-galleries/museo-del-risorgimento-e-della-resistenza"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Bersaglieri del Po bandiera",
-    "Museo del Risorgimento Ferrara bandiere"
-   ],
-   "sostituita": "la bandiera tricolore cucita: mestiere generico, nessuna bandiera specifica indicata."
-  },
-  {
-   "tappa": "1-27",
-   "voce": "la lavorazione della canapa",
-   "gesto": "sfibrare gli steli battendoli con la gramola",
-   "legame": "Nel 1914 la provincia di Ferrara era la prima in Italia per la canapa (circa 30.000 ettari): gli steli si ammollavano nei maceri e la fibra si separava a mano con le gramole di legno.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [
-    "https://rivista.fondazioneestense.it/en/2003/18/item/149-una-pianta-della-nostra-tradizione.html"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "hemp processing Ferrara",
-    "canapa ferrarese gramolatura"
-   ]
-  },
-  {
-   "tappa": "1-28",
-   "voce": "l'incisione delle lapidi ebraiche",
-   "gesto": "incidere le lettere ebraiche con lo scalpello",
-   "legame": "Il cimitero ebraico di via delle Vigne, nell'Addizione Erculea, ha circa 800 lapidi, poco più di cento in ebraico; la più antica è del 1549.",
-   "curiosita": "",
-   "segnalazione": "Le fonti lette non nominano gli scalpellini delle lapidi.",
-   "fonti": [
-    "https://www.museoferrara.it/en/view/s/49983b0e46e94e83b9ffed4a4ffc1943",
-    "https://www.museoferrara.it/en/view/s/165f1763163644aea4a7b239eae4f377"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Jewish cemetery Ferrara",
-    "cimitero ebraico Ferrara via delle Vigne"
-   ]
-  },
-  {
-   "tappa": "1-29",
-   "voce": "i calchi del Museo di Storia Naturale",
-   "gesto": "colare il materiale liquido nello stampo del fossile e lasciarlo indurire",
-   "legame": "Il Museo civico di Storia Naturale ha sede in Largo Florestano Vancini, 2, in un'ala dell'ex ospedale di Sant'Anna: fra i pezzi più rilevanti dell'itinerario di visita il Catalogo del patrimonio culturale dell'Emilia-Romagna elenca «i calchi di plesiosauro e di tirannosauro», e fra le tipologie di oggetti «Calchi» e «Diorami».",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [
-    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26607"
-   ],
-   "fonti_da_controllare": [
-    "Museo civico di Storia Naturale di Ferrara: scheda sul laboratorio di preparazione dei calchi"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "Museo di Storia Naturale Ferrara",
-    "fossil cast plaster"
-   ],
-   "sostituita": "la lavorazione del cuoio: mestiere generico senza fonte né legame con il vicolo del Chiozzino o con Largo Vancini (Cittadella documenta a Ferrara i «coramari d'oro», ma non in questo luogo)."
-  },
-  {
-   "tappa": "1-30",
-   "voce": "il lavoriero delle valli",
-   "gesto": "disporre e controllare le reti nei recinti a V",
-   "legame": "A Comacchio, vicino al Lido di Spina, il lavoriero è l'impianto di pesca tipico delle valli.",
-   "curiosita": "",
-   "segnalazione": "Che Lido di Spina sia parte di Comacchio non è stato riletto in questa verifica.",
-   "fonti": [
-    "https://www.ferraraterraeacqua.it/en/comacchio/discover-the-area/nature-and-environment/parks-and-natural-reserves/the-valli-di-comacchio-po-delta-park/lavoriero"
-   ],
-   "fonti_da_controllare": [
-    "Comune di Comacchio: Lido di Spina"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "lavoriero Comacchio",
-    "Valli di Comacchio fishing"
-   ]
-  },
-  {
-   "tappa": "2-1",
-   "voce": "la scheggiatura della selce",
-   "gesto": "staccare schegge dalla selce colpendola con un percussore",
-   "legame": "Ötzi portava con sé un pugnale con lama di selce, lavorata per scheggiatura.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Museo archeologico dell'Alto Adige: corredo di Ötzi"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Ötzi flint dagger",
-    "scheggiatura selce"
-   ]
-  },
-  {
-   "tappa": "2-2",
-   "voce": "il conio delle monete incuse",
-   "gesto": "battere il martello sul conio posato sul tondello",
-   "legame": "Crotone batteva monete d'argento con il tripode, a rilievo da un lato e incuso dall'altro.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Crotone, monetazione",
-    "British Museum: Kroton"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Kroton coin tripod",
-    "moneta di Crotone tripode"
-   ]
-  },
-  {
-   "tappa": "2-3",
-   "voce": "la fusione della Lupa capitolina",
-   "gesto": "versare il bronzo fuso nello stampo ricavato dalla cera",
-   "legame": "La Lupa è conservata ai Musei Capitolini, sul Campidoglio.",
-   "curiosita": "",
-   "segnalazione": "Datazione (etrusca/antica o medievale) discussa: da citare con cautela.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Musei Capitolini: Lupa capitolina",
-    "Treccani: Lupa capitolina"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Capitoline Wolf",
-    "Lupa capitolina bronzo"
-   ]
-  },
-  {
-   "tappa": "2-4",
-   "voce": "la copiatura dei codici",
-   "gesto": "scrivere con il calamo riga dopo riga",
-   "legame": "A Vivarium Cassiodoro fece copiare codici ai monaci.",
-   "curiosita": "",
-   "segnalazione": "Da confermare nelle Institutiones il passo preciso sulla copiatura e il legame con Vivarium.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cassiodoro, Institutiones I, 15 (The Latin Library)",
-    "Treccani: Cassiodoro"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Cassiodorus Vivarium scriptorium",
-    "copista monaco"
-   ]
-  },
-  {
-   "tappa": "2-5",
-   "voce": "la follatura nella fullonica",
-   "gesto": "pestare i panni nella vasca con i piedi",
-   "legame": "A Roma i fullones lavavano e ravvivavano i tessuti con acqua e sostanze alcaline.",
-   "curiosita": "",
-   "segnalazione": "Roma generica: nessun luogo preciso della città.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: fullone",
-    "Pompei, fullonica Stephani"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "fullonica Roman",
-    "fullone romano"
-   ]
-  },
-  {
-   "tappa": "2-6",
-   "voce": "la ceramica a vernice nera",
-   "gesto": "tornire l'argilla al tornio e verniciare il vaso",
-   "legame": "Elea fu colonia focea; la ceramica era in uso nel suo porto.",
-   "curiosita": "",
-   "segnalazione": "Voce da confermare: non letto nessun testo su una produzione ceramica a Elea.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Parco archeologico di Paestum e Velia",
-    "Treccani: Velia"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Velia ceramica",
-    "Elea Velia pottery"
-   ]
-  },
-  {
-   "tappa": "2-7",
-   "voce": "lo scalpellino di peperino",
-   "gesto": "squadrare il blocco con mazza e scalpello",
-   "legame": "Tuscolo è sui Colli Albani, la zona delle pietre vulcaniche usate a Roma.",
-   "curiosita": "",
-   "segnalazione": "Legame con Tuscolo solo per la zona geologica: da verificare cava e uso a Tuscolo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: peperino",
-    "Parco archeologico del Tuscolo"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "peperino stone Rome",
-    "peperino Colli Albani"
-   ]
-  },
-  {
-   "tappa": "2-8",
-   "voce": "l'altare d'oro di Sant'Ambrogio",
-   "gesto": "sbalzare la lamina d'oro con punzoni e martelletto",
-   "legame": "A Milano, nella basilica di Sant'Ambrogio, l'altare d'oro fu fatto dall'orafo Volvinio (IX secolo).",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Sant'Ambrogio, altare di Volvinio",
-    "Basilica di Sant'Ambrogio: sito ufficiale"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Golden altar Sant'Ambrogio Milan",
-    "altare di Volvinio"
-   ]
-  },
-  {
-   "tappa": "2-9",
-   "voce": "la porpora della toga senatoria",
-   "gesto": "immergere la stoffa nella vasca del colore",
-   "legame": "I senatori romani, nella Curia, portavano la toga con la fascia di porpora.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: laticlavio",
-    "Britannica: toga"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Roman senator toga purple stripe",
-    "toga laticlavia"
-   ]
-  },
-  {
-   "tappa": "2-10",
-   "voce": "la filatura della lana",
-   "gesto": "torcere il filo con fuso e conocchia",
-   "legame": "Le matrone romane, come Cornelia madre dei Gracchi, erano onorate per l'attività domestica della lana.",
-   "curiosita": "",
-   "segnalazione": "Che Cornelia filasse non è attestato: il legame è col modello della matrona.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plutarco, Tiberio Gracco (Perseus)"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "spinning wool distaff spindle",
-    "filatura lana romana"
-   ]
-  },
-  {
-   "tappa": "2-11",
-   "voce": "la salagione del pesce",
-   "gesto": "disporre pesce e sale a strati nel recipiente",
-   "legame": "Elea era un porto di pescatori nel Mediterraneo; il pesce si conservava con il sale.",
-   "curiosita": "",
-   "segnalazione": "Nessuna fonte letta su una salagione a Elea: voce debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Parco archeologico di Paestum e Velia"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "salted fish ancient",
-    "salagione pesce"
-   ]
-  },
-  {
-   "tappa": "2-12",
-   "voce": "la zecca estense",
-   "gesto": "battere il martello sul conio posato sul tondello",
-   "legame": "Gli Este battevano moneta a Ferrara.",
-   "curiosita": "",
-   "segnalazione": "Cercata ma non aperta una fonte sulla zecca: ubicazione e date da confermare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: zecca di Ferrara",
-    "Museo Civico di Modena: monetazione estense"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Este coin Ferrara",
-    "moneta estense Ferrara"
-   ]
-  },
-  {
-   "tappa": "2-13",
-   "voce": "la lucerna di terracotta",
-   "gesto": "premere l'argilla nelle due metà dello stampo",
-   "legame": "I Romani illuminavano le case con lucerne a olio in terracotta.",
-   "curiosita": "",
-   "segnalazione": "Roma generica: nessun luogo preciso.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Museo Nazionale Romano: lucerne"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Roman oil lamp terracotta",
-    "lucerna romana"
-   ]
-  },
-  {
-   "tappa": "2-14",
-   "voce": "la lavorazione della lana",
-   "gesto": "cardare la lana con i pettini a punte",
-   "legame": "L'Arte della Lana fu una delle corporazioni più potenti di Firenze.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Arte della Lana",
-    "Museo Galileo/Museo Bargello: Arte della Lana"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Arte della Lana Florence",
-    "lana cardatura"
-   ]
-  },
-  {
-   "tappa": "2-15",
-   "voce": "l'opera dei pupi siciliani",
-   "gesto": "muovere il pupo con le aste di ferro",
-   "legame": "I pupi sono un'arte tipica di Palermo, riconosciuta dall'UNESCO (2008).",
-   "curiosita": "",
-   "segnalazione": "Anno dell'iscrizione UNESCO da confermare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO: Opera dei pupi siciliani"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Opera dei Pupi Palermo",
-    "pupi siciliani Palermo"
-   ]
-  },
-  {
-   "tappa": "2-16",
-   "voce": "il bisso di Taranto",
-   "gesto": "pettinare le fibre del mollusco e filarle",
-   "legame": "Taranto fu famosa per il bisso, il «filo di mare» della Pinna nobilis.",
-   "curiosita": "",
-   "segnalazione": "Cercata una fonte (MArTA/Ministero della Cultura): non letta; epoca antica da confermare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "MArTA: Porpora e bisso, Ministero della Cultura"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Taranto bisso",
-    "sea silk Pinna nobilis"
-   ]
-  },
-  {
-   "tappa": "2-17",
-   "voce": "l'intaglio delle gemme",
-   "gesto": "incidere la pietra con una punta e polvere abrasiva",
-   "legame": "A Roma i sigilli e i cammei su gemma erano lavori di pregio.",
-   "curiosita": "",
-   "segnalazione": "Roma generica: nessun laboratorio preciso.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: glittica"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Roman engraved gem",
-    "intaglio gemme romano"
-   ]
-  },
-  {
-   "tappa": "2-18",
-   "voce": "il calcestruzzo romano",
-   "gesto": "gettare malta e pezzi di pietra dentro la cassaforma",
-   "legame": "L'opus caementicium costruì il Pantheon e molti edifici di Roma.",
-   "curiosita": "",
-   "segnalazione": "Roma generica.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: opus caementicium"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "opus caementicium",
-    "calcestruzzo romano"
-   ]
-  },
-  {
-   "tappa": "2-19",
-   "voce": "il bucchero etrusco",
-   "gesto": "levigare il vaso di argilla nera",
-   "legame": "Chiusi è famosa per il bucchero, ceramica nera lucida degli Etruschi.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Museo Archeologico Nazionale di Chiusi",
-    "Treccani: bucchero"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "bucchero Chiusi",
-    "Etruscan bucchero"
-   ]
-  },
-  {
-   "tappa": "2-20",
-   "voce": "le caligae chiodate",
-   "gesto": "inchiodare i chiodi sulla suola di cuoio",
-   "legame": "I soldati romani calzavano caligae con la suola chiodata.",
-   "curiosita": "",
-   "segnalazione": "Roma generica.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: caliga"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "caliga Roman sandal",
-    "caliga romana"
-   ]
-  },
-  {
-   "tappa": "2-21",
-   "voce": "il drappo del Palio",
-   "gesto": "tendere la stoffa pregiata e cucirla",
-   "legame": "Il Palio di Ferrara si corre dal Medioevo e assegna un drappo come premio.",
-   "curiosita": "",
-   "segnalazione": "Porta PT-AQU senza legame specifico; da confermare drappo e tessitori. Lockwood 1987 non parla del drappo né dei tessitori: conferma però il palio di San Giorgio (24 aprile), con la musica dei piffari già nel 1446 (pp. 85, 166), e un secondo palio per San Giovanni (24 giugno) (pp. 187-188).",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Ente Palio di Ferrara: storia"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Palio di Ferrara drappo",
-    "Palio Ferrara"
-   ]
-  },
-  {
-   "tappa": "2-22",
-   "voce": "la forcola del remèr",
-   "gesto": "sagomare il noce con sgorbia e raspa",
-   "legame": "La forcola è l'appoggio del remo della gondola, fatta dai remèri veneziani.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: forcola",
-    "Gondola: Vela spa/Comune di Venezia"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "forcola Venice",
-    "forcola gondola"
-   ]
-  },
-  {
-   "tappa": "2-23",
-   "voce": "le leggi incise sul bronzo",
-   "gesto": "incidere le lettere sulla tavola con lo scalpello",
-   "legame": "A Roma le leggi si incidevano su tavole di bronzo, da esporre nei luoghi pubblici.",
-   "curiosita": "",
-   "segnalazione": "Legame con la Curia indiretto.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: tabula bronzea"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Roman bronze law tablet",
-    "tavola di bronzo romana"
-   ]
-  },
-  {
-   "tappa": "2-24",
-   "voce": "la seta fiorentina",
-   "gesto": "tessere l'ordito di seta al telaio",
-   "legame": "L'Arte di Por Santa Maria e la seta furono celebri a Firenze.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Arte della Seta"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Florentine silk weaving",
-    "seta fiorentina"
-   ]
-  },
-  {
-   "tappa": "2-25",
-   "voce": "il Bucintoro estense",
-   "gesto": "piegare e inchiodare le tavole dello scafo",
-   "legame": "Gli Este navigavano il Po con barche ducali di parata.",
-   "curiosita": "",
-   "segnalazione": "Esistenza di un Bucintoro estense non confermata: voce debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Bucintoro",
-    "Archivio di Stato di Modena"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Bucintoro estense",
-    "Este ducal barge Po"
-   ]
-  },
-  {
-   "tappa": "2-26",
-   "voce": "il sarto di corte",
-   "gesto": "cucire l'abito con ago e ditale",
-   "legame": "La corte aveva sarti per abiti, livree e costumi di festa.",
-   "curiosita": "",
-   "segnalazione": "Voce generica ma vera: nessun nome citato. Lockwood 1987 non nomina sarti: documenta però quasi duecento costumi confezionati per le moresche del carnevale 1499 (p. 340, da una lettera dell'agente Prosperi) e costumi regionali per i balli di un banchetto (p. 112).",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Archivio di Stato di Modena: Camera ducale"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Renaissance tailor",
-    "sarto di corte"
-   ]
-  },
-  {
-   "tappa": "2-27",
-   "voce": "la tintura dei panni",
-   "gesto": "immergere e girare il tessuto nel tino",
-   "legame": "I tintori colorano i panni con vegetali e minerali.",
-   "curiosita": "",
-   "segnalazione": "Legame con Porta PT-CON debole: nessuna fonte.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Archivio storico comunale Ferrara"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "dyeing cloth medieval",
-    "tintura panni"
-   ]
-  },
-  {
-   "tappa": "2-28",
-   "voce": "la rilegatura dei libri di corte",
-   "gesto": "cucire i fascicoli e incollare la copertina di cuoio",
-   "legame": "Alla corte estense i libri di canto si facevano rilegare a Ferrara: nel marzo 1447 fu pagata la rilegatura «in Ferrara» di tre antifonari scritti a Firenze (Lockwood 1987, p. 67) e il 17 dicembre 1448 la rilegatura in cartapecora di un grande libro di canto per Leonello costò 10 soldi (p. 108, nota 79). Al tempo di Ercole I la produzione dei manoscritti era diretta da Andrea dalle Vieze: il cartolaio preparava carta o pergamena e la legava in fascicoli, il copista scriveva, il miniatore decorava, poi il cartolaio faceva rilegare il volume, di solito con coperte di cuoio o di tela, e per i più pregiati una bottega di metalli applicava angoli, pietre preziose e fibbie (p. 268).",
-   "curiosita": "Il manoscritto finito era consegnato al destinatario, talvolta durante una cerimonia (Lockwood 1987, p. 268).",
-   "segnalazione": "",
-   "fonti": [
-    "Lockwood 1987, pp. 67, 108, 268"
-   ],
-   "fonti_da_controllare": [
-    "Biblioteca Estense Universitaria: storia"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "bookbinding Renaissance",
-    "legatoria estense"
-   ]
-  },
-  {
-   "tappa": "2-29",
-   "voce": "l'ebanista di corte",
-   "gesto": "piallare e incastrare tavole di legno pregiato",
-   "legame": "I mobili e gli studioli estensi erano fatti da ebanisti.",
-   "curiosita": "",
-   "segnalazione": "Voce generica: nessuna fonte letta.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Castello Estense: mobili"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Renaissance cabinetmaker",
-    "ebanisteria rinascimentale"
-   ]
-  },
-  {
-   "tappa": "2-30",
-   "voce": "la pianta incisa di Ferrara",
-   "gesto": "incidere il rame con il bulino",
-   "legame": "Le piante di Ferrara furono incise su rame nel Cinquecento.",
-   "curiosita": "",
-   "segnalazione": "Autore (Zaltieri?) e anno da confermare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Biblioteca Ariostea: piante di Ferrara",
-    "Treccani: Zaltieri"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Ferrara map engraving",
-    "pianta di Ferrara incisione"
-   ]
-  },
-  {
-   "tappa": "3-1",
-   "voce": "la fabbricazione del papiro",
-   "gesto": "intrecciare e battere le strisce di papiro",
-   "legame": "Alessandria fu il centro del commercio del papiro nel mondo antico.",
-   "curiosita": "",
-   "segnalazione": "Alessandria d'Egitto è fuori dall'Europa, come la tappa.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: papiro"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "papyrus making",
-    "papiro Alessandria"
-   ]
-  },
-  {
-   "tappa": "3-2",
-   "voce": "la lavorazione dell'ambra",
-   "gesto": "levigare il pezzo con abrasivi",
-   "legame": "Frombork è sul Baltico, costa dell'ambra.",
-   "curiosita": "",
-   "segnalazione": "Legame debole: nessuna fonte letta su ambrai a Frombork.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: ambra"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Baltic amber carving",
-    "ambra baltica"
-   ]
-  },
-  {
-   "tappa": "3-3",
-   "voce": "la scultura della Pietà",
-   "gesto": "scolpire il marmo con subbia e scalpello",
-   "legame": "La Pietà di Michelangelo (1498-99) è nella basilica di San Pietro a Roma.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Pietà vaticana"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Michelangelo Pietà",
-    "Pietà San Pietro"
-   ]
-  },
-  {
-   "tappa": "3-4",
-   "voce": "la ceramica a figure nere",
-   "gesto": "dipingere la sagoma con vernice nera e incidere i dettagli",
-   "legame": "Ad Atene i vasai del Ceramico facevano vasi a figure nere.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: black-figure",
-    "Museo del Ceramico"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Attic black-figure vase",
-    "ceramica attica figure nere"
-   ]
-  },
-  {
-   "tappa": "3-5",
-   "voce": "la ceramica a figure rosse",
-   "gesto": "dipingere lo sfondo lasciando l'argilla rossa",
-   "legame": "Atene inventò la figura rossa verso il 530 a.C.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: red-figure"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Attic red-figure vase",
-    "ceramica attica figure rosse"
-   ]
-  },
-  {
-   "tappa": "3-6",
-   "voce": "il marmo del Partenone",
-   "gesto": "lisciare il marmo con raspa e pomice",
-   "legame": "Il Partenone è in marmo del Pentelico.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Partenone"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Parthenon marble Pentelic",
-    "marmo pentelico"
-   ]
-  },
-  {
-   "tappa": "3-7",
-   "voce": "il mosaico bizantino di Ravenna",
-   "gesto": "incastrare tessere di pasta di vetro nella malta",
-   "legame": "Le chiese di Ravenna hanno mosaici bizantini, patrimonio UNESCO.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO: Early Christian Monuments of Ravenna"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Ravenna mosaic San Vitale",
-    "mosaico di Ravenna"
-   ]
-  },
-  {
-   "tappa": "3-8",
-   "voce": "la lavorazione della breccia corallina",
-   "gesto": "squadrare e levigare il blocco",
-   "legame": "Il portale di Castel del Monte è in breccia corallina.",
-   "curiosita": "",
-   "segnalazione": "Legame con Castel del Monte da confermare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Castel del Monte"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Castel del Monte portal",
-    "breccia corallina"
-   ]
-  },
-  {
-   "tappa": "3-9",
-   "voce": "il mosaico a ciottoli",
-   "gesto": "disporre i ciottoli colorati nella malta",
-   "legame": "Pella ha mosaici a ciottoli del IV secolo a.C.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO/Museo di Pella"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Pella pebble mosaic",
-    "mosaico a ciottoli Pella"
-   ]
-  },
-  {
-   "tappa": "3-10",
-   "voce": "la fusione dei cannoni",
-   "gesto": "versare il bronzo fuso nello stampo di terra",
-   "legame": "Alfonso I d'Este ebbe a Ferrara una celebre fonderia di artiglierie.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Alfonso I d'Este"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Alfonso I d'Este cannon foundry",
-    "fonderia Alfonso I"
-   ]
-  },
-  {
-   "tappa": "3-11",
-   "voce": "la maiolica di Alfonso I",
-   "gesto": "immergere il vaso nello smalto e dipingerlo",
-   "legame": "Alfonso I fece sperimentare ceramiche di pregio in laboratorio.",
-   "curiosita": "",
-   "segnalazione": "Da confermare nelle fonti.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Alfonso I d'Este"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Alfonso I d'Este ceramics",
-    "maiolica estense Alfonso I"
-   ]
-  },
-  {
-   "tappa": "3-12",
-   "voce": "le porte di bronzo di Aquisgrana",
-   "gesto": "versare il bronzo fuso nello stampo",
-   "legame": "Le porte della Cappella Palatina sono di bronzo carolingio.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO: Aachen Cathedral"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Aachen bronze doors",
-    "porte di bronzo Aquisgrana"
-   ]
-  },
-  {
-   "tappa": "3-13",
-   "voce": "l'armatura milanese",
-   "gesto": "battere la lamiera con il martello su una forma",
-   "legame": "Milano era capitale europea delle armature (Missaglia).",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Missaglia"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Milanese armour",
-    "armatura milanese Missaglia"
-   ]
-  },
-  {
-   "tappa": "3-14",
-   "voce": "la terracotta invetriata dei Della Robbia",
-   "gesto": "smaltare il rilievo prima della cottura",
-   "legame": "I Della Robbia, fiorentini, inventarono la terracotta invetriata.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Della Robbia"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Della Robbia glazed terracotta",
-    "terracotta invetriata Della Robbia"
-   ]
-  },
-  {
-   "tappa": "3-15",
-   "voce": "i rilievi di Antonio Lombardo",
-   "gesto": "scolpire a basso rilievo con scalpelli piccoli",
-   "legame": "Antonio Lombardo scolpì rilievi in marmo per il Camerino d'alabastro di Alfonso I.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Lombardo, Antonio"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Antonio Lombardo relief",
-    "Camerino d'alabastro"
-   ]
-  },
-  {
-   "tappa": "3-16",
-   "voce": "il punzone del carattere mobile",
-   "gesto": "incidere la lettera in rilievo su un punzone d'acciaio",
-   "legame": "Gutenberg, di Magonza, aveva formazione di orafo e creò i caratteri di metallo.",
-   "curiosita": "",
-   "segnalazione": "Formazione di orafo da confermare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: Gutenberg"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Gutenberg punch",
-    "punzone tipografico"
-   ]
-  },
-  {
-   "tappa": "3-17",
-   "voce": "il ricamo dei paramenti sacri",
-   "gesto": "ricamare con il filo d'oro e d'argento",
-   "legame": "La cappella ducale aveva paramenti ricamati.",
-   "curiosita": "",
-   "segnalazione": "Voce debole: nessuna fonte letta.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Archivio di Stato di Modena: Camera ducale"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "goldwork embroidery",
-    "ricamo oro paramenti"
-   ]
-  },
-  {
-   "tappa": "3-18",
-   "voce": "la stampa della Bibbia Poliglotta",
-   "gesto": "comporre i caratteri e abbassare il torchio",
-   "legame": "La Poliglotta Complutense fu stampata ad Alcalá (1514-17).",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: Polyglot Bible"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Complutensian Polyglot",
-    "Biblia Políglota Complutense"
-   ]
-  },
-  {
-   "tappa": "3-19",
-   "voce": "la cartiera di Basilea",
-   "gesto": "pescare l'impasto con la forma a setaccio",
-   "legame": "Il Museo della Carta di Basilea ha un'antica cartiera.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Museo della Carta Basilea"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Basel paper mill",
-    "Basler Papiermühle"
-   ]
-  },
-  {
-   "tappa": "3-20",
-   "voce": "la macinazione dei pigmenti",
-   "gesto": "macinare i colori con la mola su lastra di pietra",
-   "legame": "Per i dipinti del Camerino si preparavano colori a olio con pigmenti macinati.",
-   "curiosita": "",
-   "segnalazione": "Voce generica.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Camerino d'alabastro"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "pigment grinding",
-    "macinazione pigmenti"
-   ]
-  },
-  {
-   "tappa": "3-21",
-   "voce": "lo scrigno di Carlo Magno",
-   "gesto": "sbalzare le lamine d'oro e d'argento",
-   "legame": "Il Karlsschrein, scrigno d'oro, è nel duomo di Aquisgrana.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: Aachen"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Karlsschrein Aachen",
-    "scrigno di Carlo Magno"
-   ]
-  },
-  {
-   "tappa": "3-22",
-   "voce": "il laterizio di Certaldo Alto",
-   "gesto": "modellare i mattoni in stampo",
-   "legame": "Il borgo di Certaldo Alto è costruito in laterizio.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Certaldo"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Certaldo Alto brick",
-    "Certaldo laterizio"
-   ]
-  },
-  {
-   "tappa": "3-23",
-   "voce": "le vetrate della Sainte-Chapelle",
-   "gesto": "tagliare il vetro e legarlo con il piombo",
-   "legame": "La Sainte-Chapelle di Parigi ha vetrate del XIII secolo.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Centre des monuments nationaux"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Sainte-Chapelle stained glass",
-    "vetrata Sainte-Chapelle"
-   ]
-  },
-  {
-   "tappa": "3-24",
-   "voce": "l'orologeria di Henlein",
-   "gesto": "regolare gli ingranaggi con pinzette",
-   "legame": "A Norimberga Peter Henlein, fabbro, costruì orologi portatili all'inizio del Cinquecento.",
-   "curiosita": "",
-   "segnalazione": "Data da confermare. Alternativa documentata: Lockwood 1987 (p. 112) dice che Norimberga era il centro più importante per la fabbricazione di trombe e tromboni, esportati in tutta l'Europa occidentale. Henlein non è in Lockwood.",
-   "fonti": [
-    "https://britannica.com/biography/Peter-Henlein"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Peter Henlein watch",
-    "Nuremberg egg watch"
-   ]
-  },
-  {
-   "tappa": "3-25",
-   "voce": "il vetro soffiato di Murano",
-   "gesto": "soffiare nella canna e modellare con le pinze",
-   "legame": "Il vetro di Murano è celebre a Venezia.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Murano"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Murano glass blowing",
-    "vetro di Murano"
-   ]
-  },
-  {
-   "tappa": "3-26",
-   "voce": "la fusione delle campane",
-   "gesto": "versare il bronzo fuso nello stampo della campana",
-   "legame": "La campana Big Ben è nel Palazzo di Westminster.",
-   "curiosita": "",
-   "segnalazione": "Epoca successiva ad Alfonso I.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Parliament UK: Big Ben"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Big Ben bell",
-    "campana Big Ben"
-   ]
-  },
-  {
-   "tappa": "3-27",
-   "voce": "l'ebanisteria di Boulle",
-   "gesto": "incastrare ottone e tartaruga nel legno",
-   "legame": "Boulle lavorò per Luigi XIV nel Louvre.",
-   "curiosita": "",
-   "segnalazione": "Epoca successiva ad Alfonso I.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Boulle"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Boulle marquetry",
-    "Boulle Louvre"
-   ]
-  },
-  {
-   "tappa": "3-28",
-   "voce": "la carrozzeria torinese",
-   "gesto": "battere la lamiera su una sagoma",
-   "legame": "Torino è la città dell'automobile.",
-   "curiosita": "",
-   "segnalazione": "Voce generica.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Museo dell'Automobile di Torino"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Turin coachbuilding",
-    "carrozzeria Torino"
-   ]
-  },
-  {
-   "tappa": "3-29",
-   "voce": "la bolla di piombo papale",
-   "gesto": "premere le due matrici sul disco di piombo",
-   "legame": "La Curia papale sigilla gli atti con bolle di piombo.",
-   "curiosita": "",
-   "segnalazione": "Lockwood 1987 (p. 103, nota al cap. II) ricorda che la bolla papale che scelse Ferrara per il concilio (1437) la definisce «locum quidem gratum Graecis»; non dice nulla del sigillo di piombo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: bolla"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "papal bulla lead seal",
-    "bolla papale piombo"
-   ]
-  },
-  {
-   "tappa": "3-30",
-   "voce": "i bronzetti dell'Antico",
-   "gesto": "ritoccare il bronzetto con il cesello",
-   "legame": "L'Antico lavorò per i Gonzaga di Mantova.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Antico"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Antico bronze Gonzaga",
-    "bronzetti Antico Mantova"
-   ]
-  },
-  {
-   "tappa": "4-1",
-   "voce": "la tavoletta d'argilla cuneiforme",
-   "gesto": "premere lo stilo sull'argilla fresca",
-   "legame": "Uruk è la città delle prime tavolette di scrittura.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: Uruk"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "cuneiform tablet Uruk",
-    "tavoletta cuneiforme"
-   ]
-  },
-  {
-   "tappa": "4-2",
-   "voce": "le tende ricamate khayamiya",
-   "gesto": "cucire a mano i pezzi di stoffa colorata",
-   "legame": "Al Cairo la via dei Tendai (Sharia al-Khayamiya) è famosa per le tende cucite a mano.",
-   "curiosita": "",
-   "segnalazione": "Legame con le carovane debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani/UNESCO: Cairo"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Khayamiya Cairo",
-    "khayamiya tende Cairo"
-   ]
-  },
-  {
-   "tappa": "4-3",
-   "voce": "i guerrieri di terracotta",
-   "gesto": "modellare l'argilla a mano",
-   "legame": "L'esercito di terracotta del primo imperatore Qin è a Xi'an, vicino all'antica capitale Xianyang.",
-   "curiosita": "",
-   "segnalazione": "Xianyang e Xi'an sono città diverse.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO: Mausoleum of First Qin Emperor"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Terracotta Army",
-    "guerrieri di terracotta"
-   ]
-  },
-  {
-   "tappa": "4-4",
-   "voce": "gli artigiani di Deir el-Medina",
-   "gesto": "dipingere i geroglifici sulla parete",
-   "legame": "Gli artigiani delle tombe tebane vivevano a Deir el-Medina.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Deir el-Medina"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Deir el-Medina",
-    "Valle dei Re artigiani"
-   ]
-  },
-  {
-   "tappa": "4-5",
-   "voce": "l'intarsio di pietre dure",
-   "gesto": "incastrare pietre tagliate nel marmo",
-   "legame": "Il Taj Mahal è decorato con pietre dure incastrate (parchin kari).",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO: Taj Mahal"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Taj Mahal pietra dura",
-    "parchin kari"
-   ]
-  },
-  {
-   "tappa": "4-6",
-   "voce": "l'albero d'argento di Karakorum",
-   "gesto": "sbalzare e saldare l'argento",
-   "legame": "Nel palazzo del Khan a Karakorum c'era un albero d'argento.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Rubruck: Itinerarium"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Karakorum silver tree",
-    "albero d'argento Karakorum"
-   ]
-  },
-  {
-   "tappa": "4-7",
-   "voce": "la calcolatrice di Leibniz",
-   "gesto": "girare la manovella e muovere i cilindri a gradini",
-   "legame": "Leibniz visse a Hannover e costruì una calcolatrice.",
-   "curiosita": "",
-   "segnalazione": "Mestiere discutibile come artigianato.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: Leibniz"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Leibniz calculator",
-    "calcolatrice di Leibniz"
-   ]
-  },
-  {
-   "tappa": "4-8",
-   "voce": "le ferriere dell'Uppland",
-   "gesto": "battere la barra rovente sotto il maglio",
-   "legame": "L'Uppland, la regione di Uppsala, ebbe grandi ferriere.",
-   "curiosita": "",
-   "segnalazione": "Legame con Uppsala da confermare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Svezia"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Uppland ironworks",
-    "ferriere Uppland"
-   ]
-  },
-  {
-   "tappa": "4-9",
-   "voce": "i mattoni di fango di Timbuctù",
-   "gesto": "modellare l'impasto di fango e stendere l'intonaco",
-   "legame": "Le moschee di Timbuctù sono costruite in fango (banco).",
-   "curiosita": "",
-   "segnalazione": "Il Cairo A, con Timbuctù S: voce di Timbuctù.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO: Timbuktu"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Timbuktu mud mosque",
-    "moschea Timbuctù"
-   ]
-  },
-  {
-   "tappa": "4-10",
-   "voce": "l'organaro di corte",
-   "gesto": "intonare le canne dell'organo",
-   "legame": "Per gli strumenti a tastiera la corte estense si serviva di Costantino Tantino di Modena: nel 1449 Leonello mandò in dono al re Alfonso di Napoli un organo di legno fabbricato da lui (Lockwood 1987, pp. 61, 161); nel 1464-66 portò strumenti da Modena a Ferrara e ne comprò per Borso (p. 152, nota 40); nell'elenco dei salari del 1476 figura come «maestro de fare organi in Modena» (p. 224). Nel 1460 un «Sesto» Tantino, «costruttore di strumenti di corte», fu pagato per un clavicembalo (p. 185).",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [
-    "Lockwood 1987, pp. 61, 152, 161, 185, 224"
-   ],
-   "fonti_da_controllare": [
-    "Archivio di Stato di Modena"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "organ builder",
-    "organaro rinascimentale"
-   ]
-  },
-  {
-   "tappa": "4-11",
-   "voce": "la carta di Baghdad",
-   "gesto": "setacciare la polpa e stendere il foglio",
-   "legame": "La prima fabbrica di carta del mondo islamico fu a Baghdad nel 794.",
-   "curiosita": "",
-   "segnalazione": "Data da confermare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: paper"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Baghdad paper mill",
-    "carta di Baghdad"
-   ]
-  },
-  {
-   "tappa": "4-12",
-   "voce": "i bronzi rituali di Qufu",
-   "gesto": "colare il bronzo negli stampi",
-   "legame": "Nel tempio di Confucio si usavano vasi rituali.",
-   "curiosita": "",
-   "segnalazione": "Voce debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO: Qufu"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Confucius Temple bronze",
-    "bronzi rituali Qufu"
-   ]
-  },
-  {
-   "tappa": "4-13",
-   "voce": "il vetro alessandrino",
-   "gesto": "avvolgere il vetro fuso intorno all'anima di argilla",
-   "legame": "Alessandria fu centro del vetro.",
-   "curiosita": "",
-   "segnalazione": "Voce generica.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: glass"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Alexandrian glass",
-    "vetro alessandrino"
-   ]
-  },
-  {
-   "tappa": "4-14",
-   "voce": "la piumeria azteca",
-   "gesto": "incollare piumino su piumino su un supporto",
-   "legame": "Gli amantecas di Tenochtitlán facevano mosaici di piume.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: Aztec"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Aztec featherwork",
-    "piumeria azteca"
-   ]
-  },
-  {
-   "tappa": "4-15",
-   "voce": "la raccolta del mastice",
-   "gesto": "incidere la corteccia con un ferro",
-   "legame": "La coltivazione del mastice a Chio è patrimonio UNESCO (2014).",
-   "curiosita": "A luglio si incide la corteccia con un ferro e si raccoglie la resina.",
-   "segnalazione": "",
-   "fonti": [
-    "https://ich.unesco.org/en/RL/mastiha-cultivation-in-chios-00993"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Chios mastic",
-    "mastice di Chio"
-   ]
-  },
-  {
-   "tappa": "4-16",
-   "voce": "la lucidatura della pietra maurya",
-   "gesto": "lisciare la pietra con sabbia fino a specchio",
-   "legame": "I pilastri di Ashoka hanno la superficie lucidata.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: Ashoka"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Ashoka pillar polish",
-    "pilastro di Ashoka"
-   ]
-  },
-  {
-   "tappa": "4-17",
-   "voce": "lo zardozi",
-   "gesto": "ricamare fili d'oro su velluto con l'uncinetto",
-   "legame": "Delhi mogul ebbe ricamatori di zardozi.",
-   "curiosita": "",
-   "segnalazione": "Bombay non è considerata.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: zardozi"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "zardozi Delhi",
-    "zardozi ricamo"
-   ]
-  },
-  {
-   "tappa": "4-18",
-   "voce": "la seta bizantina",
-   "gesto": "tessere il drappo al telaio",
-   "legame": "Giustiniano portò i bachi a Costantinopoli.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: seta"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Byzantine silk",
-    "seta bizantina"
-   ]
-  },
-  {
-   "tappa": "4-19",
-   "voce": "la lampada di vetro smaltato",
-   "gesto": "dipingere lo smalto sul vetro",
-   "legame": "Il Cairo mamelucco produceva lampade di moschea.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Metropolitan Museum: Mamluk glass"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Mamluk glass lamp",
-    "lampada mamelucca"
-   ]
-  },
-  {
-   "tappa": "4-20",
-   "voce": "la tessitura della seta",
-   "gesto": "tessere il filo di seta al telaio",
-   "legame": "Ferrara ebbe tessitori di seta.",
-   "curiosita": "",
-   "segnalazione": "Voce debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Ferrara, economia"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "silk weaving Ferrara",
-    "tessitura seta Ferrara"
-   ]
-  },
-  {
-   "tappa": "4-21",
-   "voce": "la damaschinatura dell'acciaio",
-   "gesto": "incidere l'acciaio e batterci il filo d'oro",
-   "legame": "Toledo fu celebre per le spade damascate.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: Toledo"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Toledo damascene",
-    "damaschinatura Toledo"
-   ]
-  },
-  {
-   "tappa": "4-22",
-   "voce": "i mattoni smaltati di Babilonia",
-   "gesto": "premere l'argilla negli stampi e smaltare",
-   "legame": "La Porta di Ishtar è fatta di mattoni smaltati.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Pergamonmuseum"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Ishtar Gate",
-    "porta di Ishtar"
-   ]
-  },
-  {
-   "tappa": "4-23",
-   "voce": "il calicò di Calicut",
-   "gesto": "tessere e stampare il cotone",
-   "legame": "Calicò prende il nome da Calicut.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: calico"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "calico Calicut",
-    "calicò"
-   ]
-  },
-  {
-   "tappa": "4-24",
-   "voce": "la porcellana blu e bianca",
-   "gesto": "dipingere con il cobalto prima dello smalto",
-   "legame": "Jingdezhen, nella provincia di Jiangxi di cui Nanchang è capoluogo, è la città della porcellana, esportata per mare.",
-   "curiosita": "",
-   "segnalazione": "Jingdezhen non è Nanchang: stessa provincia.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: Jingdezhen"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Jingdezhen porcelain",
-    "porcellana blu bianca"
-   ]
-  },
-  {
-   "tappa": "4-25",
-   "voce": "le trapunte di Baltimora",
-   "gesto": "cucire i ritagli di stoffa sul fondo",
-   "legame": "Le Baltimore Album Quilts furono cucite a Baltimora negli anni 1840-50.",
-   "curiosita": "",
-   "segnalazione": "Epoca successiva a quella di Ercole II.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Maryland Center for History"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Baltimore album quilt",
-    "trapunta Baltimora"
-   ]
-  },
-  {
-   "tappa": "4-26",
-   "voce": "la tintura con la cocciniglia",
-   "gesto": "schiacciare gli insetti essiccati per ottenere il rosso",
-   "legame": "La cocciniglia dal Messico andava in Spagna.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: cochineal"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "cochineal dye",
-    "cocciniglia"
-   ]
-  },
-  {
-   "tappa": "4-27",
-   "voce": "la carta marmorizzata ebru",
-   "gesto": "deporre il colore sull'acqua e adagiarvi la carta",
-   "legame": "Nell'impero ottomano l'ebru è l'arte della carta marmorizzata, UNESCO (2014).",
-   "curiosita": "",
-   "segnalazione": "Anno UNESCO e legame con Costantinopoli da confermare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO: Ebru"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "ebru marbling",
-    "carta marmorizzata"
-   ]
-  },
-  {
-   "tappa": "4-28",
-   "voce": "la tintura con l'indaco",
-   "gesto": "immergere la stoffa nel tino e farla ossidare all'aria",
-   "legame": "Motihari è in Champaran, regione di piantagioni di indaco.",
-   "curiosita": "",
-   "segnalazione": "Da confermare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: Champaran"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "indigo dyeing",
-    "indaco Champaran"
-   ]
-  },
-  {
-   "tappa": "4-29",
-   "voce": "i pianoforti Pleyel",
-   "gesto": "regolare martelletti e corde",
-   "legame": "Chopin, di Varsavia, suonava a Parigi i pianoforti Pleyel.",
-   "curiosita": "",
-   "segnalazione": "Legame con Varsavia solo tramite Chopin.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Chopin"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Pleyel piano Chopin",
-    "pianoforte Pleyel"
-   ]
-  },
-  {
-   "tappa": "4-30",
-   "voce": "il sigillo di cera",
-   "gesto": "premere il sigillo sulla cera fusa",
-   "legame": "Gli archivi hanno atti con sigilli di cera.",
-   "curiosita": "",
-   "segnalazione": "Archivio non specificato.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Archivio di Stato di Ferrara"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "wax seal",
-    "sigillo di cera"
-   ]
-  },
-  {
-   "tappa": "5-1",
-   "voce": "le vetrate Tiffany",
-   "gesto": "avvolgere i bordi del vetro con nastro di rame e saldare",
-   "legame": "A Chicago, il Cultural Center ha una cupola Tiffany.",
-   "curiosita": "",
-   "segnalazione": "Da confermare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Chicago Cultural Center"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Tiffany dome Chicago",
-    "vetrata Tiffany"
-   ]
-  },
-  {
-   "tappa": "5-2",
-   "voce": "il legno curvato Thonet",
-   "gesto": "piegare il legno a vapore su una forma",
-   "legame": "Michael Thonet iniziò la sua produzione a Vienna.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: Thonet"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Thonet bentwood chair",
-    "sedia Thonet"
-   ]
-  },
-  {
-   "tappa": "5-3",
-   "voce": "la molatura dei telescopi",
-   "gesto": "levigare lo specchio con polvere abrasiva",
-   "legame": "Newton presentò il suo telescopio alla Royal Society di Londra.",
-   "curiosita": "",
-   "segnalazione": "Newton lo costruì a Cambridge.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Royal Society"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Newton telescope",
-    "telescopio di Newton"
-   ]
-  },
-  {
-   "tappa": "5-4",
-   "voce": "le protesi su misura",
-   "gesto": "modellare il calco di gesso",
-   "legame": "A Bethesda sorge il Walter Reed National Military Medical Center, dove si costruiscono protesi su misura.",
-   "curiosita": "",
-   "segnalazione": "Legame plausibile ma non letto in una fonte; voce debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Walter Reed"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "prosthetic making",
-    "protesi artigianale"
-   ]
-  },
-  {
-   "tappa": "5-5",
-   "voce": "la ceramica nera di San Ildefonso",
-   "gesto": "lucidare il vaso con una pietra liscia",
-   "legame": "Il pueblo di San Ildefonso è vicino a Los Alamos.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Smithsonian: Maria Martinez"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "San Ildefonso black pottery",
-    "Maria Martinez"
-   ]
-  },
-  {
-   "tappa": "5-6",
-   "voce": "il sigillo cilindrico babilonese",
-   "gesto": "far rotolare il sigillo sull'argilla fresca",
-   "legame": "A Babilonia si usavano sigilli cilindrici.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "British Museum: cylinder seals"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "cylinder seal Babylon",
-    "sigillo cilindrico"
-   ]
-  },
-  {
-   "tappa": "5-7",
-   "voce": "la seta di Spitalfields",
-   "gesto": "tessere al telaio",
-   "legame": "Spitalfields a Londra ebbe tessitori ugonotti.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "V&A: Spitalfields silk"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Spitalfields silk",
-    "seta Spitalfields"
-   ]
-  },
-  {
-   "tappa": "5-8",
-   "voce": "il feltro kazako",
-   "gesto": "arrotolare e pressare la lana inumidita",
-   "legame": "In Kazakistan, il paese di Bajkonur, il feltro (kyiz) è la base di tende e tappeti tradizionali.",
-   "curiosita": "",
-   "segnalazione": "Legame con Bajkonur solo nazionale: nessun mestiere locale della città.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO: Kazakh felt"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Kazakh felt",
-    "kyiz"
-   ]
-  },
-  {
-   "tappa": "5-9",
-   "voce": "la sartoria su misura di Soho",
-   "gesto": "tagliare il tessuto con grandi forbici",
-   "legame": "Soho, il quartiere di Broad Street dove John Snow studiò il colera, ospitava molte sartorie.",
-   "curiosita": "",
-   "segnalazione": "Presenza di sarti a Soho non letta in una fonte.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Survey of London: Soho"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Soho tailor",
-    "sartoria Soho"
-   ]
-  },
-  {
-   "tappa": "5-10",
-   "voce": "le sculture lignee del Vasa",
-   "gesto": "intagliare il legno con la sgorbia",
-   "legame": "La nave Vasa ha sculture in legno.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Vasamuseet"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Vasa ship carvings",
-    "Vasa sculture"
-   ]
-  },
-  {
-   "tappa": "5-11",
-   "voce": "la porcellana di Trenton",
-   "gesto": "colare la barbottina nello stampo",
-   "legame": "Trenton, a pochi chilometri da Princeton, fu un centro americano della porcellana.",
-   "curiosita": "",
-   "segnalazione": "Trenton non è Princeton: legame solo di vicinanza; da confermare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Trenton"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Lenox Trenton porcelain",
-    "porcellana Trenton"
-   ]
-  },
-  {
-   "tappa": "5-12",
-   "voce": "il filete porteño",
-   "gesto": "tracciare linee ornamentali con il pennello lungo",
-   "legame": "Il filete è una tecnica di pittura ornamentale di Buenos Aires, iscritta nel 2015 nella lista UNESCO.",
-   "curiosita": "Si trova su autobus, camion, insegne dei negozi.",
-   "segnalazione": "",
-   "fonti": [
-    "https://ich.unesco.org/en/RL/filete-porteo-in-buenos-aires-a-traditional-painting-technique-01069?RL=01069"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "fileteado porteño",
-    "filete porteño Buenos Aires"
-   ]
-  },
-  {
-   "tappa": "5-13",
-   "voce": "gli strumenti scientifici di Cambridge",
-   "gesto": "limare e tornire pezzi di precisione",
-   "legame": "Cambridge ebbe la Cambridge Scientific Instrument Company.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Whipple Museum"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Cambridge Scientific Instrument Company",
-    "strumenti scientifici Cambridge"
-   ]
-  },
-  {
-   "tappa": "5-14",
-   "voce": "il vetro soffiato del New Jersey",
-   "gesto": "soffiare nella canna",
-   "legame": "Il New Jersey, lo stato di Princeton, ha una lunga tradizione vetraria (Millville, Wheaton).",
-   "curiosita": "",
-   "segnalazione": "Voce debole: nessun vetraio di Princeton noto; legame solo regionale.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Wheaton Arts"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "New Jersey glass",
-    "vetro New Jersey"
-   ]
-  },
-  {
-   "tappa": "5-15",
-   "voce": "gli operai del ferro dei grattacieli",
-   "gesto": "ribattere i rivetti rossi",
-   "legame": "Gli operai mohawk lavorarono sulle strutture d'acciaio dei grattacieli di New York.",
-   "curiosita": "",
-   "segnalazione": "Da confermare su una fonte (Smithsonian).",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Smithsonian"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Mohawk ironworkers",
-    "operai grattacieli"
-   ]
-  },
-  {
-   "tappa": "5-16",
-   "voce": "i totem della costa nord-ovest",
-   "gesto": "intagliare il cedro con l'ascia",
-   "legame": "Seattle prende il nome da Si'ahl, capo dei Duwamish e Suquamish; i totem sono la scultura dei popoli della costa nord-ovest.",
-   "curiosita": "",
-   "segnalazione": "I Coast Salish di Seattle scolpivano pali e case; i totem alti sono di Tlingit e Haida: da precisare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Burke Museum"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Salish totem",
-    "totem Seattle"
-   ]
-  },
-  {
-   "tappa": "5-17",
-   "voce": "i murales di Los Angeles",
-   "gesto": "dipingere su grande parete",
-   "legame": "Los Angeles è la città dei grandi murales, come la Great Wall of Los Angeles.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "SPARC"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Great Wall of Los Angeles",
-    "murales Los Angeles"
-   ]
-  },
-  {
-   "tappa": "5-18",
-   "voce": "i jeans con i rivetti",
-   "gesto": "cucire e fissare i rivetti",
-   "legame": "Levi Strauss fondò a San Francisco la sua azienda.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: Levi Strauss"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Levi Strauss rivets",
-    "jeans rivetti"
-   ]
-  },
-  {
-   "tappa": "5-19",
-   "voce": "gli orologiai di Clerkenwell",
-   "gesto": "regolare il bilanciere",
-   "legame": "Clerkenwell, a Londra, fu per secoli il quartiere degli orologiai.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Clockmakers' Company"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Clerkenwell clockmaker",
-    "orologiaio Clerkenwell"
-   ]
-  },
-  {
-   "tappa": "5-20",
-   "voce": "l'innesto delle mele antiche",
-   "gesto": "inserire la marza nel portainnesto",
-   "legame": "Le mele antiche ferraresi si propagano per innesto, fatto a mano.",
-   "curiosita": "",
-   "segnalazione": "Agricoltura più che artigianato: voce debole come «artigianato».",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani: innesto"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "grafting apple tree",
-    "innesto melo"
-   ]
-  },
-  {
-   "tappa": "5-21",
-   "voce": "il mugnaio dei mulini a vento",
-   "gesto": "regolare le pale del mulino al vento",
-   "legame": "I mulini di Kinderdijk, nella zona di Rotterdam, sono patrimonio UNESCO; il mestiere del mugnaio è patrimonio immateriale (2017).",
-   "curiosita": "",
-   "segnalazione": "UNESCO letta (mestiere 2017 e sito Kinderdijk), ma vicinanza di Kinderdijk a Rotterdam non letta.",
-   "fonti": [
-    "https://ich.unesco.org/en/RL/craft-of-the-miller-operating-windmills-and-watermills-01265?RL=01265"
-   ],
-   "fonti_da_controllare": [
-    "UNESCO: Kinderdijk"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Kinderdijk windmill",
-    "mugnaio mulino"
-   ],
-   "f": [
-    "Comune di Rotterdam: Kinderdijk"
-   ]
-  },
-  {
-   "tappa": "5-22",
-   "voce": "la forgiatura della katana",
-   "gesto": "ripiegare e battere l'acciaio",
-   "legame": "In Giappone la katana è forgiata a mano da fabbri specializzati.",
-   "curiosita": "",
-   "segnalazione": "Il luogo è vago («un documento del 2008»): voce nazionale.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: katana"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "katana forging",
-    "katana forgiatura"
-   ]
-  },
-  {
-   "tappa": "5-23",
-   "voce": "l'orologeria ginevrina",
-   "gesto": "assemblare il movimento con pinzette e lente",
-   "legame": "Ginevra è la capitale svizzera dell'orologeria.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: Geneva"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Geneva watchmaking",
-    "orologeria Ginevra"
-   ]
-  },
-  {
-   "tappa": "5-24",
-   "voce": "i balconi in ghisa di Cheltenham",
-   "gesto": "colare la ghisa negli stampi",
-   "legame": "Cheltenham è una città Regency, nota per i balconi in ferro e ghisa.",
-   "curiosita": "",
-   "segnalazione": "Legame con l'ufficio riservato del 1970 solo per la città (GCHQ).",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cheltenham Civic Society"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Cheltenham ironwork",
-    "balcone Cheltenham"
-   ]
-  },
-  {
-   "tappa": "5-25",
-   "voce": "la saldatura a stagno dei circuiti",
-   "gesto": "appoggiare il saldatore",
-   "legame": "Nel 1948 ai Bell Labs di Murray Hill il transistor era ancora un oggetto fatto a mano.",
-   "curiosita": "",
-   "segnalazione": "Voce generica: saldatura non legata a un testo letto.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: Bell Labs"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "soldering circuit",
-    "saldatura stagno"
-   ]
-  },
-  {
-   "tappa": "5-26",
-   "voce": "l'argenteria di Paul Revere",
-   "gesto": "battere l'argento con il martello",
-   "legame": "Paul Revere, bostoniano, fu argentiere prima che patriota.",
-   "curiosita": "",
-   "segnalazione": "Boston 2018: la voce è storica, non dell'epoca.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica: Paul Revere"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Paul Revere silver",
-    "argenteria Revere"
-   ]
-  },
-  {
-   "tappa": "5-27",
-   "voce": "la canoa di corteccia di betulla",
-   "gesto": "cucire la corteccia sulle centine",
-   "legame": "Toronto sorge sul Toronto Carrying Place, portage usato dalle canoe indigene.",
-   "curiosita": "",
-   "segnalazione": "Voce debole: canoe di corteccia non attestate a Toronto in una fonte letta.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Toronto Carrying-Place"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "birchbark canoe",
-    "canoa di betulla"
-   ]
-  },
-  {
-   "tappa": "5-28",
-   "voce": "il vetro soffiato di Chihuly",
-   "gesto": "soffiare e girare la canna",
-   "legame": "Chihuly Garden and Glass a Seattle.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Chihuly Garden and Glass"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "Chihuly glass",
-    "Chihuly Seattle"
-   ]
-  },
-  {
-   "tappa": "5-29",
-   "voce": "il punzone di garanzia dell'argento",
-   "gesto": "battere il punzone sull'oggetto",
-   "legame": "Il Goldsmiths' Hall di Londra ha dato il nome a «hallmark».",
-   "curiosita": "",
-   "segnalazione": "Da confermare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Goldsmiths' Company"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "hallmark Goldsmiths' Hall",
-    "punzone argento"
-   ]
-  },
-  {
-   "tappa": "5-30",
-   "voce": "il plastico in legno",
-   "gesto": "segare e incollare",
-   "legame": "Per progettare un edificio si costruisce un plastico in legno.",
-   "curiosita": "",
-   "segnalazione": "Nessun legame con Ferrara documentato: tappa da rivedere.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "-"
-   ],
-   "verificata": false,
-   "termini_immagine": [
-    "architectural model",
-    "plastico"
-   ]
-  }
- ]
+  "lingua": "SI",
+  "oggetto": "artigianato tipico",
+  "voci": [
+    {
+      "tappa": "1-1",
+      "voce": "le fornaci romane di Voghenza",
+      "gesto": "impastare l'argilla del Po e modellarla a mano",
+      "legame": "Il «saltus» romano di Voghenza aveva numerose fornaci, alimentate dal legname e dall'argilla degli argini del Po.",
+      "curiosita": "Voghenza fu la prima diocesi del territorio ferrarese, poco dopo il 313 d.C.: ebbe quindici vescovi prima che Ferrara esistesse.",
+      "segnalazione": "",
+      "fonti": [
+        "https://rivista.fondazioneestense.it/en/2003/18/item/145-lantica-voghenza.html"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Voghenza Roman kiln",
+        "Voghenza archeologia fornace"
+      ],
+      "sostituita": "le reti da pesca annodate: nessuna fonte lega la fabbricazione di reti a Voghenza (la fonte aperta cita piscicoltura e fornaci, non reti)."
+    },
+    {
+      "tappa": "1-2",
+      "voce": "il pavimento della basilica di Pomposa",
+      "gesto": "incastrare tessere di marmo e pietra colorata come in un puzzle",
+      "legame": "Nella basilica dell'abbazia di Pomposa il pavimento è lavorato a mosaico e intarsio di pietre e marmi.",
+      "curiosita": "",
+      "segnalazione": "Datazione discordante fra le fonti (Wikipedia: intarsio di tipo cosmatesco XI-XII sec.; scheda regionale IBC: mosaico attribuito a maestranze ravennati del tardo VI sec., forse reimpiego): nel gioco non indicare una data finché non è chiarita.",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Pomposa_Abbey",
+        "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/162043"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Pomposa Abbey floor",
+        "Abbazia di Pomposa pavimento"
+      ]
+    },
+    {
+      "tappa": "1-3",
+      "voce": "la scultura romanica del Duomo",
+      "gesto": "battere lo scalpello con il mazzuolo per far uscire le figure dalla pietra",
+      "legame": "La facciata del Duomo (cattedrale di San Giorgio) ha il protiro e il portale con sculture di Nicholaus, allievo forse di Wiligelmo (XII secolo): il San Giorgio e le Scene del Nuovo Testamento.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.museionline.info/emilia-romagna-musei-monumenti/cattedrale-di-san-giorgio-ferrara",
+        "https://en.wikipedia.org/wiki/Ferrara_Cathedral"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Ferrara Cathedral portal Nicholaus",
+        "Cattedrale di Ferrara facciata"
+      ]
+    },
+    {
+      "tappa": "1-4",
+      "voce": "il barbiere della piazza del Duomo",
+      "gesto": "tagliare i capelli con le forbici e il pettine",
+      "legame": "Nel 1412 maestro Bonaventura, barbiere, compra una bottega nella parrocchia di San Romano che da un lato dà sulla piazza davanti alla Cattedrale (oggi Piazza Trento Trieste, la «Piazza delle Erbe» del gioco), accanto alla bottega dove si esercitava l'«uffizio delle biade» con lo staio del Comune (Frizzi, II, atto del 22 gennaio 1412 del notaio Paolo Sardi).",
+      "curiosita": "Sulla stessa piazza, alla Porta dei Mesi del Duomo, c'era uno staio di marmo che serviva da misura pubblica di riferimento: in piazza i mercanti trovavano il «campione» per pesare e misurare.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/stream/bub_gb_6IoKAAAAIAAJ/bub_gb_6IoKAAAAIAAJ_djvu.txt"
+      ],
+      "fonti_da_controllare": [
+        "Archivio storico comunale Ferrara: arti dei barbieri",
+        "Ferrara Terra e Acqua: Piazza Trento Trieste e Loggia dei Merciai (la pagina letta non spiega i mestieri)"
+      ],
+      "verificata": true,
+      "termini_immagine": [
+        "barber shop medieval",
+        "Piazza Trento Trieste Ferrara"
+      ],
+      "sostituita": "gli speziali e il mortaio: nessuna fonte lega gli speziali a Piazza delle Erbe (la pagina di Ferrara Terra e Acqua nomina solo la Loggia dei Merciai e Cittadella 1868 non ha un mestiere legato a quella piazza); gli speziali ferraresi sono documentati per l'ospedale Sant'Anna (usato in 1-21) e per via Ripagrande (ora in 1-23)."
+    },
+    {
+      "tappa": "1-5",
+      "voce": "l'affresco duecentesco del monastero",
+      "gesto": "stendere un velo di intonaco fresco e dipingervi subito",
+      "legame": "Nell'abside della chiesa di Sant'Antonio in Polesine resta un ciclo di affreschi sulla vita di Cristo della fine del Duecento; il monastero fu fondato nel 1249 da Beatrice II d'Este.",
+      "curiosita": "Il drappo dipinto nell'affresco sembra una tenda islamica: lo ha interpretato così la studiosa Federica Gigante (Burlington Magazine, febbraio 2025).",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.finestresullarte.info/arte-antica/tende-islamiche-affresco-ferrarese-duecento-scoperta"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Sant'Antonio in Polesine frescoes",
+        "Ferrara monastero affreschi"
+      ],
+      "correzione": "era «l'affresco trecentesco delle monache»: la datazione è fine Duecento, non Trecento."
+    },
+    {
+      "tappa": "1-6",
+      "voce": "la medaglia di Pisanello",
+      "gesto": "versare il bronzo fuso nello stampo ricavato dal modello in cera",
+      "legame": "Pisanello ritrasse Leonello d'Este, marchese di Ferrara, in una medaglia fusa (circa 1441-44).",
+      "curiosita": "",
+      "segnalazione": "Il legame con il luogo è il soggetto (il signore di Ferrara): le fonti lette non dicono dove Pisanello fece la medaglia né confermano la gara con Jacopo Bellini.",
+      "fonti": [
+        "https://www.metmuseum.org/art/collection/search/460846",
+        "https://www.nga.gov/collection/art-object-page.44334.html"
+      ],
+      "fonti_da_controllare": [
+        "Treccani: Pisanello",
+        "Britannica: Pisanello"
+      ],
+      "verificata": true,
+      "termini_immagine": [
+        "Pisanello medal Leonello d'Este",
+        "Leonello d'Este medal"
+      ]
+    },
+    {
+      "tappa": "1-7",
+      "voce": "la fusione dei cannoni del Castello",
+      "gesto": "far colare il bronzo fuso dal crogiolo nel grande stampo di terra",
+      "legame": "Alfonso I d'Este fece costruire nel Castello un'armeria ed era esperto nel progettare e fondere i cannoni.",
+      "curiosita": "Nel 1529 Michelangelo visitò Ferrara per studiarne i bastioni: il duca gli mostrò di persona bastioni e artiglierie.",
+      "segnalazione": "L'epoca è quella di Alfonso I (1505-34), posteriore a Borso.",
+      "fonti": [
+        "https://www.castelloestense.it/en/the-castle/the-monument/the-palace/the-castle-under-alfonso-i",
+        "https://www.museoferrara.it/en/view/s/069d83c0d496447daf0cff727f99d80a"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Castello Estense armory",
+        "Renaissance cannon casting"
+      ],
+      "sostituita": "l'armaiolo estense: l'armeria del Castello è documentata, ma nessuna fonte letta nomina armaioli o fabbri."
+    },
+    {
+      "tappa": "1-8",
+      "voce": "il Teatro Anatomico dello Studio",
+      "gesto": "montare le gradinate ad anello, un gradino sopra l'altro, attorno al tavolo anatomico",
+      "legame": "Palazzo Paradiso fu sede dello Studio dal 1567; il Teatro Anatomico ottagonale vi fu costruito nel 1731-32 da Giacinto Agnelli e Francesco Muzzarelli e servì alle lezioni pubbliche di anatomia fino al 1831.",
+      "curiosita": "",
+      "segnalazione": "Il materiale del Teatro non è indicato nella fonte letta: non scrivere «in legno» finché non è confermato.",
+      "fonti": [
+        "https://www.museoferrara.it/en/view/s/a05460e04e6840acbd5f3e916c21cf4f"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Teatro Anatomico Ferrara",
+        "Palazzo Paradiso anatomical theatre"
+      ],
+      "sostituita": "il pergamenaio dello Studio: nessuna fonte su pergamenai legati allo Studio ferrarese."
+    },
+    {
+      "tappa": "1-9",
+      "voce": "la miniatura della Bibbia di Borso",
+      "gesto": "stendere la foglia d'oro e dipingere con pennelli finissimi",
+      "legame": "La Bibbia di Borso d'Este fu miniata nel 1455-61 alla corte di Ferrara da Taddeo Crivelli e Franco dei Russi con la loro équipe: due volumi di pergamena, 604 fogli miniati con molto oro.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.finestresullarte.info/en/works-and-artists/the-bible-of-borso-d-este-the-illuminated-codex-symbolizing-the-splendor-of-ferrara-in-the-15th-century"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Bible of Borso d'Este",
+        "Bibbia di Borso miniatura"
+      ]
+    },
+    {
+      "tappa": "1-10",
+      "voce": "gli arazzi estensi dei Karcher",
+      "gesto": "passare i fili di trama tra quelli d'ordito sul telaio",
+      "legame": "Nel 1536 il duca Ercole II fece venire da Bruxelles i fratelli Nicola e Giovanni Karcher e Giovanni Rost: nacque l'arazzeria ducale ferrarese; poi Giovanni Karcher la diresse per circa venticinque anni.",
+      "curiosita": "Il 15 ottobre 1550 fu firmato il contratto per otto arazzi del Duomo (storie di San Giorgio e di San Maurelio), tessuti da Giovanni Karcher tra il 1550 e il 1553 sui cartoni di Garofalo e Camillo Filippi.",
+      "segnalazione": "L'arazzeria ducale è del 1536 (Ercole II), posteriore a Borso: nel livello non attribuirla a Borso.",
+      "fonti": [
+        "https://rivista.fondazioneestense.it/en/1997/6/item/360-antiche-trame-da-salvare.html"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Karcher tapestry Ferrara",
+        "arazzo estense Karcher"
+      ]
+    },
+    {
+      "tappa": "1-11",
+      "voce": "la Bibbia stampata da Usque",
+      "gesto": "comporre le righe con i caratteri mobili nel compositoio",
+      "legame": "A Ferrara nel 1553 l'ebreo portoghese Abraham Usque, rifugiato in città, e Yom Tov Atias stamparono la «Bibbia di Ferrara», la Bibbia in spagnolo celebre nella storia della tipografia; la comunità ebraica ferrarese, di cui il MEIS racconta la storia, aveva già stamperie proprie.",
+      "curiosita": "La Bibbia di Ferrara uscì in due versioni: una dedicata al duca Ercole II d'Este, l'altra a Grazia Nasi, ebrea.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
+        "https://archive.org/stream/notizieamminist01cittgoog/notizieamminist01cittgoog_djvu.txt",
+        "https://blog.nli.org.il/en/bible_conversos/"
+      ],
+      "fonti_da_controllare": [
+        "MEIS Ferrara: collezione (nessuna scheda letta sulla Bibbia di Ferrara)"
+      ],
+      "verificata": true,
+      "termini_immagine": [
+        "Ferrara Bible 1553",
+        "Abraham Usque"
+      ],
+      "sostituita": "la scrittura del rotolo della Torah: nessuna fonte su uno scriba (sofer) a Ferrara; il Sefer Torah del MEIS è francese del 1250 circa, della comunità di Vercelli. Fonti della nuova voce: Cittadella 1868, Notizie amministrative, storiche, artistiche relative a Ferrara, parte seconda, art. sugli stampatori (p. 481: «Abramo Usque ebreo… Stampò una Bibbia spagnuola… si conosce colla denominazione speciale di Bibbia di Ferrara») e art. «Andrea Belforte stampatore, ed altri» (pp. 302-303: le due edizioni, ad usum christianorum e ad usum Judaeorum, la prima dedicata al duca, l'altra a Grazia Nassi); Biblioteca nazionale di Israele, «The Bible of the Conversos» (Ferrara 1553, Usque e Atias; già prima del 1492 a Ferrara c'erano una comunità ebraica e una stamperia ebraica)."
+    },
+    {
+      "tappa": "1-12",
+      "voce": "il fregio in stucco di Schifanoia",
+      "gesto": "modellare lo stucco ancora molle con spatole e stecche",
+      "legame": "Nella Sala degli Stucchi di Palazzo Schifanoia il fregio in legno e stucco (circa 1467) è opera dello scultore Domenico di Paris, poi dipinto da Buongiovanni da Geminiano.",
+      "curiosita": "Il soffitto della sala è a cassettoni: lo stucco è nel fregio.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.museionline.info/emilia-romagna-musei-monumenti/museo-civico-di-arte-antica-schifanoia"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Palazzo Schifanoia stucchi",
+        "Sala degli Stucchi Ferrara"
+      ]
+    },
+    {
+      "tappa": "1-13",
+      "voce": "il coro ligneo della Certosa",
+      "gesto": "intagliare il legno con sgorbie e scalpelli",
+      "legame": "La chiesa di San Cristoforo alla Certosa, fatta costruire dagli Este (la Certosa è del 1461, voluta da Borso), conserva un coro ligneo intagliato.",
+      "curiosita": "",
+      "segnalazione": "Autore e data del coro non indicati nella fonte letta: non attribuirlo a nessuno finché non è confermato.",
+      "fonti": [
+        "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/churches-baptisteries/church-of-san-cristoforo-alla-certosa",
+        "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/memorials/charterhouse"
+      ],
+      "fonti_da_controllare": [
+        "Chiesa di S. Cristoforo e Certosa, catalogo.beniculturali.it",
+        "Treccani: Canozzi (Enciclopedia Italiana)"
+      ],
+      "verificata": true,
+      "termini_immagine": [
+        "Certosa di Ferrara coro ligneo",
+        "San Cristoforo alla Certosa choir stalls"
+      ],
+      "sostituita": "la tarsia lignea dei Canozzi: Treccani (Enciclopedia Italiana, «Canozi») colloca Cristoforo a Modena, Pisa e Lucca (tarsie di Lucca, 1488; cori del Duomo di Modena negli anni 1460, ora alla Galleria Estense); di Lorenzo non dice dove lavorò. A Ferrara è documentato solo Bernardino, figlio di Cristoforo, che fece un grande coro per la Cattedrale. Nessuna opera di Lorenzo o Cristoforo a Ferrara. Il legame era sbagliato."
+    },
+    {
+      "tappa": "1-14",
+      "voce": "il bugnato a punta di diamante",
+      "gesto": "scalpellare le facce del marmo fino a farne piramidi",
+      "legame": "La facciata del Palazzo dei Diamanti, nell'Addizione Erculea, è rivestita di oltre 8000 conci di marmo rosa e bianco tagliati a forma di piramide, da cui il nome.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/villas-historical-residences-and-theatres/palazzo-dei-diamanti"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Palazzo dei Diamanti facade",
+        "bugnato a punta di diamante"
+      ]
+    },
+    {
+      "tappa": "1-15",
+      "voce": "il monumento funebre di Ariosto",
+      "gesto": "sgrossare il blocco di marmo e poi levigarlo fino a farlo lucido",
+      "legame": "Nella sala principale della Biblioteca Ariostea (Palazzo Paradiso) sta la tomba di Ludovico Ariosto, trasferita qui nel 1801: disegnata da Giovan Battista Aleotti, fu eseguita in marmo di Verona da Alessandro Nani.",
+      "curiosita": "Le spoglie del poeta furono portate qui il 6 giugno 1801 dalla chiesa di San Benedetto.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.museoferrara.it/en/view/s/a05460e04e6840acbd5f3e916c21cf4f"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Tomba di Ariosto Ferrara",
+        "Biblioteca Ariostea Ariosto tomb"
+      ],
+      "sostituita": "l'inchiostro di galla: nessuna fonte su una produzione locale; legame solo generico con la biblioteca."
+    },
+    {
+      "tappa": "1-16",
+      "voce": "il breviario miniato di Caterina Vigri",
+      "gesto": "disegnare e colorare le piccole figure con il pennello fine",
+      "legame": "Caterina Vigri, clarissa del Corpus Domini di Ferrara, miniò il proprio breviario.",
+      "curiosita": "Visse nel convento dal 1431 al 1456 (data da Wikipedia).",
+      "segnalazione": "",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Corpus_Domini,_Ferrara"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Caterina Vigri breviary",
+        "Corpus Domini Ferrara"
+      ]
+    },
+    {
+      "tappa": "1-17",
+      "voce": "la stampa del Furioso",
+      "gesto": "inchiostrare i caratteri e abbassare il torchio sul foglio",
+      "legame": "L'Orlando furioso fu stampato a Ferrara il 22 aprile 1516 da Giovanni Mazzocchi (Mazocco dal Bondeno), come dice il colophon: la Biblioteca Ariostea ne conserva l'editio princeps.",
+      "curiosita": "Il libro fu finito di stampare a Ferrara il 22 aprile 1516.",
+      "segnalazione": "",
+      "fonti": [
+        "https://rivista.fondazioneestense.it/en/2006/item/21-orlando-a-ferrara",
+        "https://www.museoferrara.it/en/view/s/bc8c1079988541cfbed1bddaf0ad6930"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Orlando Furioso 1516 first edition",
+        "Furioso 1516 Ferrara"
+      ]
+    },
+    {
+      "tappa": "1-18",
+      "voce": "la polvere da artiglieria del Castello",
+      "gesto": "dosare e macinare salnitro, zolfo e carbone",
+      "legame": "Cittadella ricorda da una cronaca che il 7 aprile 1482, in una delle torri del Castello, si lavorava la polvere da artiglieria («pestavano la polvere» con un mortaio di bronzo), e che Alfonso I aveva «inventata una fabbrica idraulica per meglio fabbricarla e granirla».",
+      "curiosita": "Il cronista modenese Lancillotti racconta che nel 1494 il Duca gli ordinò di preparare quattrocento libbre di polvere da bombarda: fece macinare salnitro, zolfo e carbone nei mulini (Cittadella).",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
+      ],
+      "fonti_da_controllare": [
+        "Archivio di Stato di Modena e di Ferrara: spese per la polveriera del Castello"
+      ],
+      "verificata": true,
+      "termini_immagine": [
+        "Castello Estense Ferrara",
+        "gunpowder mill medieval"
+      ],
+      "sostituita": "la liuteria estense: nessuna fonte aperta documenta liutai al Castello (Cittadella 1868 registra nel 1475 «Maestro Antonio dai liuti» e fabbricatori di organi non legati al Castello; Lockwood è ad accesso ristretto); sostituita con il mestiere documentato nel Castello stesso."
+    },
+    {
+      "tappa": "1-19",
+      "voce": "la poltrona di noce di Ariosto",
+      "gesto": "piallare e incastrare le assi di noce",
+      "legame": "La Biblioteca Ariostea, a Palazzo Paradiso, conserva la poltrona di noce del poeta, semplice, accanto al calamaio di bronzo.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.museoferrara.it/en/view/s/bc8c1079988541cfbed1bddaf0ad6930"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Ariosto armchair Biblioteca Ariostea",
+        "poltrona Ariosto Ferrara"
+      ],
+      "sostituita": "la scrittura dell'autografo ariostesco: la fonte aperta sulla Biblioteca Ariostea non cita autografi dell'Orlando furioso (i manoscritti autografi nominati sono di Bassani)."
+    },
+    {
+      "tappa": "1-20",
+      "voce": "la bottega dell'orafo del Castello",
+      "gesto": "cesellare il metallo con martelletti e punzoni",
+      "legame": "Sotto Alfonso I nel Castello Estense c'era una bottega d'orafo, accanto alla dispensa.",
+      "curiosita": "",
+      "segnalazione": "L'epoca è quella di Alfonso I (1505-34), posteriore a Borso.",
+      "fonti": [
+        "https://www.castelloestense.it/en/the-castle/the-monument/the-palace/the-castle-under-alfonso-i"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Renaissance goldsmith chasing",
+        "oreficeria rinascimentale"
+      ]
+    },
+    {
+      "tappa": "1-21",
+      "voce": "la spezieria dell'ospedale Sant'Anna",
+      "gesto": "pestare le erbe nel mortaio con il pestello",
+      "legame": "L'ospedale di Sant'Anna (permesso di costruirlo nel 1440) ebbe fin dall'inizio una spezieria, con arredi di pregio e opere di Dosso Dossi e Girolamo da Carpi.",
+      "curiosita": "",
+      "segnalazione": "Il riassunto letto non nomina speziali né mortai: il gesto è generico.",
+      "fonti": [
+        "https://museo.unifarco.it/it/riviste/202204-aprile-2022/la-spezieria-del-magno-spedale-s-anna-di-ferrara-di-chiara-beatrice-vicentini-lorenzo-altieri-stefano-manfredini-240"
+      ],
+      "fonti_da_controllare": [
+        "Vicentini, La spezieria del Magno Spedale S. Anna di Ferrara (PDF completo su iris.unife.it)"
+      ],
+      "verificata": true,
+      "termini_immagine": [
+        "Ospedale Sant'Anna Ferrara spezieria",
+        "antica spezieria mortaio"
+      ],
+      "sostituita": "la stamperia ducale di Baldini: Vittorio Baldini è stampatore ducale (di musica) dal 1582 sotto Alfonso II, ma nessuna fonte letta lo lega a Sant'Anna o al Castello e il collegamento con Tasso non risulta."
+    },
+    {
+      "tappa": "1-22",
+      "voce": "i terrapieni dei bastioni",
+      "gesto": "ammucchiare la terra a strati e compattarla con il pestello",
+      "legame": "Alfonso I ampliò le mura con fossati e terrapieni: nel 1518 circa 1.200 uomini con i carri lavoravano ai terrapieni, mentre il Barbazza seguiva i bastioni.",
+      "curiosita": "Nel 1529 Michelangelo venne a Ferrara a studiare i bastioni orientali, su richiesta della Signoria fiorentina.",
+      "segnalazione": "L'epoca è quella di Alfonso I, posteriore a Borso.",
+      "fonti": [
+        "https://www.museoferrara.it/en/view/s/069d83c0d496447daf0cff727f99d80a"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Ferrara walls bastion",
+        "mura di Ferrara baluardo"
+      ],
+      "sostituita": "la muratura in cotto delle mura: la fonte letta descrive terrapieni, fossati e cammini di ronda, non mattoni cotti."
+    },
+    {
+      "tappa": "1-23",
+      "voce": "gli speziali di via Ripagrande",
+      "gesto": "pesare le droghe sulla bilancia a due piatti",
+      "legame": "Il vicolo del Chiozzino si apre su via Ripagrande, che Cittadella chiama «la Via di Ripa Grande, e comunemente anche Via Grande» e Frizzi «antico argine del Po»: su questa via l'università, cioè l'arte, degli speziali costruì nel Settecento la sua piccola chiesa dei Santi Cosma e Damiano (Frizzi, V).",
+      "curiosita": "Il vicolo ricorda Bartolomeo Chiozzi, il «mago» Chiozzino: il confine fra scienza, mestiere e leggenda è il tema del livello.",
+      "segnalazione": "Il legame è con la via su cui si apre il vicolo (via Ripagrande, documentata), non con il vicolo in sé: nelle fonti scaricate non c'è alcun mestiere nel vicolo del Chiozzino.",
+      "fonti": [
+        "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
+        "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
+      ],
+      "fonti_da_controllare": [
+        "Archivio storico comunale Ferrara: arte degli speziali"
+      ],
+      "verificata": true,
+      "termini_immagine": [
+        "Chiesa dei Santi Cosma e Damiano Ferrara",
+        "apothecary scales"
+      ],
+      "sostituita": "la ceramica graffita ferrarese: nessuna fonte la lega al vicolo del Chiozzino né a via Ripagrande (documentata a Ferrara, ma senza legame con il luogo)."
+    },
+    {
+      "tappa": "1-24",
+      "voce": "la scultura funeraria della Certosa",
+      "gesto": "levigare il marmo con raspa e abrasivi",
+      "legame": "La Certosa, costruita da Borso d'Este nel 1461, fu trasformata in cimitero monumentale all'inizio dell'Ottocento e conserva importanti sculture.",
+      "curiosita": "",
+      "segnalazione": "Scultori e opere non nominati nella fonte letta; legame con il Po non rilevante. Le sculture funerarie sono dell'Ottocento.",
+      "fonti": [
+        "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/memorials/charterhouse"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Certosa di Ferrara sculpture",
+        "scultura funeraria Certosa Ferrara"
+      ]
+    },
+    {
+      "tappa": "1-25",
+      "voce": "il sipario dipinto del Teatro Comunale",
+      "gesto": "stendere il colore sul grande telo con pennelli larghi",
+      "legame": "Francesco Migliari dipinse nel 1833 il sipario del Teatro Comunale, con soggetto tratto dall'Orlando furioso, e il soffitto della Sala Grande.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.teatrocomunaleferrara.it/en/?p=2695"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Teatro Comunale Ferrara sipario",
+        "Migliari sipario Ferrara"
+      ],
+      "sostituita": "la scenografia dipinta: nessuna fonte su fondali dipinti a mano; la fonte letta nomina invece il sipario di Migliari (1833)."
+    },
+    {
+      "tappa": "1-26",
+      "voce": "le bandiere dei Bersaglieri del Po",
+      "gesto": "cucire insieme le strisce di stoffa e fissare l'asta",
+      "legame": "Il Museo del Risorgimento e della Resistenza di Ferrara conserva bandiere, tra cui quelle della Repubblica Cispadana e dei Bersaglieri del Po.",
+      "curiosita": "",
+      "segnalazione": "Il museo risulta chiuso al pubblico fino a nuova comunicazione (fonte letta). Il gesto è generico.",
+      "fonti": [
+        "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/museums-and-galleries/museo-del-risorgimento-e-della-resistenza"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Bersaglieri del Po bandiera",
+        "Museo del Risorgimento Ferrara bandiere"
+      ],
+      "sostituita": "la bandiera tricolore cucita: mestiere generico, nessuna bandiera specifica indicata."
+    },
+    {
+      "tappa": "1-27",
+      "voce": "la lavorazione della canapa",
+      "gesto": "sfibrare gli steli battendoli con la gramola",
+      "legame": "Nel 1914 la provincia di Ferrara era la prima in Italia per la canapa (circa 30.000 ettari): gli steli si ammollavano nei maceri e la fibra si separava a mano con le gramole di legno.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [
+        "https://rivista.fondazioneestense.it/en/2003/18/item/149-una-pianta-della-nostra-tradizione.html"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "hemp processing Ferrara",
+        "canapa ferrarese gramolatura"
+      ]
+    },
+    {
+      "tappa": "1-28",
+      "voce": "l'incisione delle lapidi ebraiche",
+      "gesto": "incidere le lettere ebraiche con lo scalpello",
+      "legame": "Il cimitero ebraico di via delle Vigne, nell'Addizione Erculea, ha circa 800 lapidi, poco più di cento in ebraico; la più antica è del 1549.",
+      "curiosita": "",
+      "segnalazione": "Le fonti lette non nominano gli scalpellini delle lapidi.",
+      "fonti": [
+        "https://www.museoferrara.it/en/view/s/49983b0e46e94e83b9ffed4a4ffc1943",
+        "https://www.museoferrara.it/en/view/s/165f1763163644aea4a7b239eae4f377"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Jewish cemetery Ferrara",
+        "cimitero ebraico Ferrara via delle Vigne"
+      ]
+    },
+    {
+      "tappa": "1-29",
+      "voce": "i calchi del Museo di Storia Naturale",
+      "gesto": "colare il materiale liquido nello stampo del fossile e lasciarlo indurire",
+      "legame": "Il Museo civico di Storia Naturale ha sede in Largo Florestano Vancini, 2, in un'ala dell'ex ospedale di Sant'Anna: fra i pezzi più rilevanti dell'itinerario di visita il Catalogo del patrimonio culturale dell'Emilia-Romagna elenca «i calchi di plesiosauro e di tirannosauro», e fra le tipologie di oggetti «Calchi» e «Diorami».",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [
+        "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26607"
+      ],
+      "fonti_da_controllare": [
+        "Museo civico di Storia Naturale di Ferrara: scheda sul laboratorio di preparazione dei calchi"
+      ],
+      "verificata": true,
+      "termini_immagine": [
+        "Museo di Storia Naturale Ferrara",
+        "fossil cast plaster"
+      ],
+      "sostituita": "la lavorazione del cuoio: mestiere generico senza fonte né legame con il vicolo del Chiozzino o con Largo Vancini (Cittadella documenta a Ferrara i «coramari d'oro», ma non in questo luogo)."
+    },
+    {
+      "tappa": "1-30",
+      "voce": "il lavoriero delle valli",
+      "gesto": "disporre e controllare le reti nei recinti a V",
+      "legame": "A Comacchio, vicino al Lido di Spina, il lavoriero è l'impianto di pesca tipico delle valli.",
+      "curiosita": "",
+      "segnalazione": "Che Lido di Spina sia parte di Comacchio non è stato riletto in questa verifica.",
+      "fonti": [
+        "https://www.ferraraterraeacqua.it/en/comacchio/discover-the-area/nature-and-environment/parks-and-natural-reserves/the-valli-di-comacchio-po-delta-park/lavoriero"
+      ],
+      "fonti_da_controllare": [
+        "Comune di Comacchio: Lido di Spina"
+      ],
+      "verificata": true,
+      "termini_immagine": [
+        "lavoriero Comacchio",
+        "Valli di Comacchio fishing"
+      ]
+    },
+    {
+      "tappa": "2-1",
+      "voce": "la scheggiatura della selce",
+      "gesto": "staccare schegge dalla selce colpendola con un percussore",
+      "legame": "Il Museo archeologico dell'Alto Adige descrive il pugnale di Ötzi: lama di selce e manico di frassino; la selce fu prima martellata fino a darle forma, poi rifinita con il ritoccatore per ottenere il filo e riaffilarla; la selce viene dal Trentino.",
+      "curiosita": "La lama è poco più grande di una punta di freccia, forse perché veniva riaffilata spesso.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.iceman.it/en/oetzi/equipment"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Ötzi flint dagger",
+        "scheggiatura selce"
+      ]
+    },
+    {
+      "tappa": "2-2",
+      "voce": "il conio delle monete incuse",
+      "gesto": "battere il martello sul conio posato sul tondello",
+      "legame": "Intorno alla metà del VI sec. a.C., con Pitagora, Crotone coniò statèri d'argento (ca. 550-480 a.C.) con il tripode a rilievo da un lato e incuso sull'altro; dopo il 480 le monete hanno il rilievo su entrambe le facce (Head, Historia Numorum 1911, s.v. Croton, pp. 95-96).",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/stream/historianumorumm00head/historianumorumm00head_djvu.txt"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Kroton coin tripod",
+        "moneta di Crotone tripode"
+      ]
+    },
+    {
+      "tappa": "2-3",
+      "voce": "i fabbri etruschi del tempio di Giove",
+      "gesto": "squadrare e posare i blocchi del tempio",
+      "legame": "Tarquinio il Superbo, per compiere il tempio di Giove sul monte Tarpeo (il Campidoglio), fece venire da ogni parte fabbri dall'Etruria e impiegò anche il lavoro della plebe (Livio I 55-56).",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [
+        "https://thelatinlibrary.com/livy/liv.1.shtml"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Temple of Jupiter Capitoline reconstruction",
+        "Etruscan craftsmen"
+      ],
+      "sostituita": "la fusione della Lupa capitolina: datazione (etrusca o medievale) discussa e nessuna fonte aperta letta"
+    },
+    {
+      "tappa": "2-4",
+      "voce": "la copiatura dei codici",
+      "gesto": "scrivere con il calamo riga dopo riga",
+      "legame": "A Vivarium Cassiodoro fece copiare codici ai monaci.",
+      "curiosita": "",
+      "segnalazione": "Non verificata. Le Institutiones I 30 (copisti di Vivarium) non sono leggibili: l'OCR di Garet 1679/1729 è illeggibile in quel punto. Garet (Vita) dice che Cassiodoro portò a Vivarium codici da Roma e Ravenna per la biblioteca (archive.org bub_gb_28iRqVUzFtQC): conferma la biblioteca, non la copiatura.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Cassiodoro, Institutiones I, 15 (The Latin Library)",
+        "Treccani: Cassiodoro"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Cassiodorus Vivarium scriptorium",
+        "copista monaco"
+      ]
+    },
+    {
+      "tappa": "2-5",
+      "voce": "la costruzione della Via Appia",
+      "gesto": "posare e battere i blocchi di pietra del fondo stradale",
+      "legame": "Livio IX 29: la censura di Appio Claudio è ricordata perché «viam munivit et aquam in urbem duxit», fece la strada e portò l'acqua a Roma.",
+      "curiosita": "",
+      "segnalazione": "Livio non descrive la tecnica di posa: il gesto è generico.",
+      "fonti": [
+        "https://thelatinlibrary.com/livy/liv.9.shtml"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Via Appia Antica",
+        "Roman road paving"
+      ],
+      "sostituita": "la follatura nella fullonica: Roma generica, nessun luogo né fonte"
+    },
+    {
+      "tappa": "2-6",
+      "voce": "la ceramica a vernice nera",
+      "gesto": "tornire l'argilla al tornio e verniciare il vaso",
+      "legame": "Elea fu colonia focea; la ceramica era in uso nel suo porto.",
+      "curiosita": "",
+      "segnalazione": "Non verificata. La pagina del Parco archeologico di Velia (parchipaestumvelia.cultura.gov.it, aperta il 14/12/2026) parla di artigianato solo in generale: nessuna produzione ceramica a Elea attestata.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Parco archeologico di Paestum e Velia",
+        "Treccani: Velia"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Velia ceramica",
+        "Elea Velia pottery"
+      ]
+    },
+    {
+      "tappa": "2-7",
+      "voce": "lo scalpellino di peperino",
+      "gesto": "squadrare il blocco con mazza e scalpello",
+      "legame": "Tuscolo è sui Colli Albani, la zona delle pietre vulcaniche usate a Roma.",
+      "curiosita": "",
+      "segnalazione": "Non verificata. Nei testi latini locali (Plinio, Cicerone) Tuscolo compare per ville e frutteti, non per cave o lavorazione di pietra: nessuna cava di peperino a Tuscolo documentata.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: peperino",
+        "Parco archeologico del Tuscolo"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "peperino stone Rome",
+        "peperino Colli Albani"
+      ]
+    },
+    {
+      "tappa": "2-8",
+      "voce": "l'altare d'oro di Sant'Ambrogio",
+      "gesto": "sbalzare la lamina d'oro con punzoni e martelletto",
+      "legame": "A Milano, nella basilica di Sant'Ambrogio, l'altare d'oro fu fatto dall'orafo Volvinio (IX secolo).",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Sant'Ambrogio, altare di Volvinio",
+        "Basilica di Sant'Ambrogio: sito ufficiale"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Golden altar Sant'Ambrogio Milan",
+        "altare di Volvinio"
+      ]
+    },
+    {
+      "tappa": "2-9",
+      "voce": "il laticlavio dei senatori",
+      "gesto": "cucire la larga fascia sulla tunica",
+      "legame": "Svetonio (Augusto 38): Augusto permise ai figli dei senatori di indossare subito il latus clavus, la larga fascia della tunica, e di assistere alle sedute della Curia; la canzonetta su Cesare che portava i Galli «in curiam» dice «latum clavum sumpserunt» (Giulio Cesare 80).",
+      "curiosita": "",
+      "segnalazione": "Il colore porpora non è nei passi letti.",
+      "fonti": [
+        "https://thelatinlibrary.com/suetonius/suet.aug.html",
+        "https://thelatinlibrary.com/suetonius/suet.caesar.html"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "latus clavus",
+        "Curia Julia"
+      ],
+      "sostituita": "la porpora della toga senatoria: i passi parlano di latus clavus, non di porpora"
+    },
+    {
+      "tappa": "2-10",
+      "voce": "la statua di Cornelia, madre dei Gracchi",
+      "gesto": "modellare e fondere la figura in bronzo",
+      "legame": "Plinio (XXXIV 31) ricorda a Roma la statua di Cornelia, madre dei Gracchi e figlia dell'Africano maggiore, seduta e con i sandali senza lacci.",
+      "curiosita": "",
+      "segnalazione": "Il libro XXXIV di Plinio tratta del bronzo; il passo letto (OCR) non dice la materia della statua.",
+      "fonti": [
+        "https://archive.org/stream/cplinisecundina03mayhgoog/cplinisecundina03mayhgoog_djvu.txt"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Cornelia mother of the Gracchi",
+        "Roman bronze statue"
+      ],
+      "sostituita": "la filatura della lana: che Cornelia filasse non è attestato"
+    },
+    {
+      "tappa": "2-11",
+      "voce": "la salagione del pesce",
+      "gesto": "disporre pesce e sale a strati nel recipiente",
+      "legame": "Elea era un porto di pescatori nel Mediterraneo; il pesce si conservava con il sale.",
+      "curiosita": "",
+      "segnalazione": "Non verificata. Pagina del Parco di Velia aperta il 14/12/2026: nessun cenno a salagione o produzioni artigianali. Da cercare: Strabone VI 1 su Elea e fonti sul porto.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Parco archeologico di Paestum e Velia"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "salted fish ancient",
+        "salagione pesce"
+      ]
+    },
+    {
+      "tappa": "2-12",
+      "voce": "la zecca estense",
+      "gesto": "battere il martello sul conio posato sul tondello",
+      "legame": "Cittadella (1868): i ferraresi battevano moneta fin dal 1164 per privilegio di zecca concesso da Federico I e confermato da Enrico VI. Frizzi (IV): Borso, divenuto duca (investitura 1452), coniò la prima moneta d'oro di Ferrara, il «ducato ferrarese».",
+      "curiosita": "",
+      "segnalazione": "Il legame è con Ferrara, non con la porta; l'anno del ducato d'oro è dedotto dal contesto del capitolo di Frizzi.",
+      "fonti": [
+        "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
+        "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Este coin Ferrara",
+        "moneta estense Ferrara"
+      ]
+    },
+    {
+      "tappa": "2-13",
+      "voce": "la lucerna di terracotta",
+      "gesto": "premere l'argilla nelle due metà dello stampo",
+      "legame": "I Romani illuminavano le case con lucerne a olio in terracotta.",
+      "curiosita": "",
+      "segnalazione": "Non verificata. Lucerna: Roma generica. Per Catone sarebbe da leggere il De agri cultura (non scaricato; elenca acquisti di attrezzi e vesti «Romae»).",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Museo Nazionale Romano: lucerne"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Roman oil lamp terracotta",
+        "lucerna romana"
+      ]
+    },
+    {
+      "tappa": "2-14",
+      "voce": "la lavorazione della lana",
+      "gesto": "cardare la lana con i pettini a punte",
+      "legame": "L'Arte della Lana fu una delle corporazioni più potenti di Firenze.",
+      "curiosita": "",
+      "segnalazione": "Non verificata. Da cercare: Villani (Nuova Cronica) o fonte museale sull'Arte della Lana nel Trecento.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Arte della Lana",
+        "Museo Galileo/Museo Bargello: Arte della Lana"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Arte della Lana Florence",
+        "lana cardatura"
+      ]
+    },
+    {
+      "tappa": "2-15",
+      "voce": "l'opera dei pupi siciliani",
+      "gesto": "muovere il pupo con le aste di ferro",
+      "legame": "I pupi sono un'arte tipica di Palermo, riconosciuta dall'UNESCO (2008).",
+      "curiosita": "",
+      "segnalazione": "Anno dell'iscrizione UNESCO da confermare.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "UNESCO: Opera dei pupi siciliani"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Opera dei Pupi Palermo",
+        "pupi siciliani Palermo"
+      ]
+    },
+    {
+      "tappa": "2-16",
+      "voce": "la porpora di Taranto",
+      "gesto": "immergere la lana nel bagno di tintura rossa",
+      "legame": "Plinio (IX 137), citando Cornelio Nepote: dopo la porpora violetta venne di moda «rubra Tarentina», la porpora rossa di Taranto.",
+      "curiosita": "",
+      "segnalazione": "L'epoca del passo (I sec. a.C.) è posteriore ad Archita.",
+      "fonti": [
+        "https://archive.org/stream/cplinisecundina02mayhgoog/cplinisecundina02mayhgoog_djvu.txt"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Tyrian purple murex",
+        "Taranto purple dye"
+      ],
+      "sostituita": "il bisso di Taranto: nessuna fonte aperta letta (Plinio nomina la porpora tarantina)"
+    },
+    {
+      "tappa": "2-17",
+      "voce": "l'intaglio delle gemme",
+      "gesto": "incidere la pietra con una punta e polvere abrasiva",
+      "legame": "A Roma i sigilli e i cammei su gemma erano lavori di pregio.",
+      "curiosita": "",
+      "segnalazione": "Non verificata. Intaglio di gemme: Roma generica. Da cercare un mestiere legato ai Gracchi (per esempio i cippi dei triumviri agrari).",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: glittica"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Roman engraved gem",
+        "intaglio gemme romano"
+      ]
+    },
+    {
+      "tappa": "2-18",
+      "voce": "il calcestruzzo romano",
+      "gesto": "gettare malta e pezzi di pietra dentro la cassaforma",
+      "legame": "L'opus caementicium costruì il Pantheon e molti edifici di Roma.",
+      "curiosita": "",
+      "segnalazione": "Non verificata. Calcestruzzo: Roma generica, e il Pantheon è posteriore a Cesare. Da cercare un'opera di Cesare con la sua tecnica (Foro di Cesare).",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: opus caementicium"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "opus caementicium",
+        "calcestruzzo romano"
+      ]
+    },
+    {
+      "tappa": "2-19",
+      "voce": "il bucchero etrusco",
+      "gesto": "levigare il vaso di argilla nera",
+      "legame": "Chiusi è famosa per il bucchero, ceramica nera lucida degli Etruschi.",
+      "curiosita": "",
+      "segnalazione": "Non verificata. Commons (14/12/2026): bucchero VII-IV sec. a.C., forse nato a Cerveteri; Chiusi non nominata. Manca una fonte museale su Chiusi.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Museo Archeologico Nazionale di Chiusi",
+        "Treccani: bucchero"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "bucchero Chiusi",
+        "Etruscan bucchero"
+      ]
+    },
+    {
+      "tappa": "2-20",
+      "voce": "la Roma di marmo di Augusto",
+      "gesto": "squadrare e levigare un blocco di marmo con lo scalpello",
+      "legame": "Svetonio (Augusto 28): Augusto abbellì la città e poté vantarsi di lasciarla di marmo dopo averla ricevuta di mattoni («marmoream se relinquere, quam latericiam accepisset»).",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [
+        "https://thelatinlibrary.com/suetonius/suet.aug.html"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Ara Pacis marble",
+        "Augustus marble Rome"
+      ],
+      "sostituita": "le caligae chiodate: Roma generica, nessun legame con Augusto"
+    },
+    {
+      "tappa": "2-21",
+      "voce": "il drappo del Palio",
+      "gesto": "tendere la stoffa pregiata e cucirla",
+      "legame": "Il Palio di Ferrara si corre dal Medioevo e assegna un drappo come premio.",
+      "curiosita": "",
+      "segnalazione": "Non verificata. Nei testi di Cittadella e Frizzi letti non c'è una fonte sul drappo del Palio; nessun legame fra Porta PT-AQU, Carlo Magno e il palio.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Ente Palio di Ferrara: storia"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Palio di Ferrara drappo",
+        "Palio Ferrara"
+      ]
+    },
+    {
+      "tappa": "2-22",
+      "voce": "la forcola del remèr",
+      "gesto": "sagomare il noce con sgorbia e raspa",
+      "legame": "La forcola è l'appoggio del remo della gondola, fatta dai remèri veneziani.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: forcola",
+        "Gondola: Vela spa/Comune di Venezia"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "forcola Venice",
+        "forcola gondola"
+      ]
+    },
+    {
+      "tappa": "2-23",
+      "voce": "la tavola dipinta della Curia Ostilia",
+      "gesto": "dipingere a pennello una tavola",
+      "legame": "Plinio (XXXV 22): Marco Valerio Messalla espose, per primo a Roma, una tavola dipinta della battaglia contro Cartaginesi e Ierone sul fianco della Curia Ostilia, nell'anno 490 di Roma (circa 263 a.C.).",
+      "curiosita": "Lucio Scipione fece lo stesso con una tavola della vittoria sull'Asia, posta sul Campidoglio (Plinio XXXV 22).",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/stream/cplinisecundina05plingoog/cplinisecundina05plingoog_djvu.txt"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Curia Hostilia",
+        "Roman painted panel"
+      ],
+      "sostituita": "le leggi incise sul bronzo: legame con la Curia indiretto (Livio III 57 le dice esposte «in publico»)"
+    },
+    {
+      "tappa": "2-24",
+      "voce": "la seta fiorentina",
+      "gesto": "tessere l'ordito di seta al telaio",
+      "legame": "L'Arte di Por Santa Maria e la seta furono celebri a Firenze.",
+      "curiosita": "",
+      "segnalazione": "Non verificata. Seta fiorentina: nessuna fonte aperta letta. Da cercare: fonte museale su Arte della Seta e cupola di Brunelleschi (epoca di Alberti).",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Arte della Seta"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Florentine silk weaving",
+        "seta fiorentina"
+      ]
+    },
+    {
+      "tappa": "2-25",
+      "voce": "il Bucintoro estense",
+      "gesto": "piegare e inchiodare le tavole dello scafo",
+      "legame": "Gli Este navigavano il Po con barche ducali di parata.",
+      "curiosita": "",
+      "segnalazione": "Non verificata. Bucintoro estense non confermato; Frizzi IV descrive l'Addizione Erculea ma non un mestiere. Da cercare: laterizio e posa dei mattoni, o la scalpellatura per Biagio Rossetti.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Bucintoro",
+        "Archivio di Stato di Modena"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Bucintoro estense",
+        "Este ducal barge Po"
+      ]
+    },
+    {
+      "tappa": "2-26",
+      "voce": "il sarto di corte",
+      "gesto": "cucire l'abito con ago e ditale",
+      "legame": "La corte aveva sarti per abiti, livree e costumi di festa.",
+      "curiosita": "",
+      "segnalazione": "Non verificata. Voce generica; nei testi letti non c'è un sarto di Lucrezia (Cittadella ricorda un ricamatore del 1456 per i paramenti, già usato a 3-17).",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Archivio di Stato di Modena: Camera ducale"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Renaissance tailor",
+        "sarto di corte"
+      ]
+    },
+    {
+      "tappa": "2-27",
+      "voce": "la manifattura dei panni ferraresi",
+      "gesto": "battere e follare il panno di lana",
+      "legame": "Frizzi (IV): un editto di Borso, firmato a Portomaggiore il 17 luglio, vieta nel Ferrarese, a Melara e in Romagna di usare panni non lavorati a Ferrara, e ricorda che la manifattura non era recente. Cittadella (1868) registra tessitori di pannilani a Ferrara nel 1414.",
+      "curiosita": "",
+      "segnalazione": "Il legame è con Ferrara, non con la porta né con Giustiniano; l'anno dell'editto (1452) è dedotto dal contesto del capitolo.",
+      "fonti": [
+        "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
+        "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Ferrara wool cloth",
+        "fulling cloth"
+      ],
+      "sostituita": "la tintura dei panni: generica, nessuna fonte"
+    },
+    {
+      "tappa": "2-28",
+      "voce": "la rilegatura dei libri di corte",
+      "gesto": "cucire i fascicoli e incollare la copertina di cuoio",
+      "legame": "Alla corte estense i libri di canto si facevano rilegare a Ferrara: nel marzo 1447 fu pagata la rilegatura «in Ferrara» di tre antifonari scritti a Firenze (Lockwood 1987, p. 67) e il 17 dicembre 1448 la rilegatura in cartapecora di un grande libro di canto per Leonello costò 10 soldi (p. 108, nota 79). Al tempo di Ercole I la produzione dei manoscritti era diretta da Andrea dalle Vieze: il cartolaio preparava carta o pergamena e la legava in fascicoli, il copista scriveva, il miniatore decorava, poi il cartolaio faceva rilegare il volume, di solito con coperte di cuoio o di tela, e per i più pregiati una bottega di metalli applicava angoli, pietre preziose e fibbie (p. 268).",
+      "curiosita": "Il manoscritto finito era consegnato al destinatario, talvolta durante una cerimonia (Lockwood 1987, p. 268).",
+      "segnalazione": "",
+      "fonti": [
+        "Lockwood 1987, pp. 67, 108, 268"
+      ],
+      "fonti_da_controllare": [
+        "Biblioteca Estense Universitaria: storia"
+      ],
+      "verificata": true,
+      "termini_immagine": [
+        "bookbinding Renaissance",
+        "legatoria estense"
+      ]
+    },
+    {
+      "tappa": "2-29",
+      "voce": "l'intarsio del soffitto ducale",
+      "gesto": "intarsiare e fissare tavole di legno a rilievo",
+      "legame": "Cittadella (1868, Intarsiatori): rogito del 3 aprile 1467, con cui Domenico de Parisi di Padova, intarsiatore di legname, si impegna con la Camera del duca a fare il soffitto della camera superiore del duca, circa 508 piedi quadrati, a 10 soldi al piede.",
+      "curiosita": "",
+      "segnalazione": "Il legame con Vespucci è solo di epoca; l'OCR nomina il palazzo come «Schivonoj» (forse Schifanoia), non verificato.",
+      "fonti": [
+        "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "wooden inlay ceiling",
+        "intarsia Ferrara"
+      ],
+      "sostituita": "l'ebanista di corte: voce generica, nessuna fonte"
+    },
+    {
+      "tappa": "2-30",
+      "voce": "la pianta incisa di Ferrara",
+      "gesto": "incidere il rame con il bulino",
+      "legame": "Le piante di Ferrara furono incise su rame nel Cinquecento.",
+      "curiosita": "",
+      "segnalazione": "Non verificata. Nessuna fonte letta su autore e anno delle piante incise di Ferrara (Zaltieri?).",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Biblioteca Ariostea: piante di Ferrara",
+        "Treccani: Zaltieri"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Ferrara map engraving",
+        "pianta di Ferrara incisione"
+      ]
+    },
+    {
+      "tappa": "3-1",
+      "voce": "la fabbricazione del papiro",
+      "gesto": "intrecciare e battere le strisce di papiro",
+      "legame": "Alessandria fu il centro del commercio del papiro nel mondo antico.",
+      "curiosita": "",
+      "segnalazione": "Alessandria d'Egitto è fuori dall'Europa, come la tappa.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: papiro"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "papyrus making",
+        "papiro Alessandria"
+      ]
+    },
+    {
+      "tappa": "3-2",
+      "voce": "la lavorazione dell'ambra",
+      "gesto": "levigare il pezzo con abrasivi",
+      "legame": "Frombork è sul Baltico, costa dell'ambra.",
+      "curiosita": "",
+      "segnalazione": "Legame debole: nessuna fonte letta su ambrai a Frombork.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: ambra"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Baltic amber carving",
+        "ambra baltica"
+      ]
+    },
+    {
+      "tappa": "3-3",
+      "voce": "la scultura della Pietà",
+      "gesto": "scolpire il marmo con subbia e scalpello",
+      "legame": "La Pietà di Michelangelo (1498-99) è nella basilica di San Pietro a Roma.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Pietà vaticana"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Michelangelo Pietà",
+        "Pietà San Pietro"
+      ]
+    },
+    {
+      "tappa": "3-4",
+      "voce": "la ceramica a figure nere",
+      "gesto": "dipingere la sagoma con vernice nera e incidere i dettagli",
+      "legame": "Ad Atene i vasai del Ceramico facevano vasi a figure nere.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: black-figure",
+        "Museo del Ceramico"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Attic black-figure vase",
+        "ceramica attica figure nere"
+      ]
+    },
+    {
+      "tappa": "3-5",
+      "voce": "la ceramica a figure rosse",
+      "gesto": "dipingere lo sfondo lasciando l'argilla rossa",
+      "legame": "Atene inventò la figura rossa verso il 530 a.C.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: red-figure"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Attic red-figure vase",
+        "ceramica attica figure rosse"
+      ]
+    },
+    {
+      "tappa": "3-6",
+      "voce": "il marmo del Partenone",
+      "gesto": "lisciare il marmo con raspa e pomice",
+      "legame": "Il Partenone è in marmo del Pentelico.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Partenone"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Parthenon marble Pentelic",
+        "marmo pentelico"
+      ]
+    },
+    {
+      "tappa": "3-7",
+      "voce": "il mosaico bizantino di Ravenna",
+      "gesto": "incastrare tessere di pasta di vetro nella malta",
+      "legame": "Le chiese di Ravenna hanno mosaici bizantini, patrimonio UNESCO.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "UNESCO: Early Christian Monuments of Ravenna"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Ravenna mosaic San Vitale",
+        "mosaico di Ravenna"
+      ]
+    },
+    {
+      "tappa": "3-8",
+      "voce": "la lavorazione della breccia corallina",
+      "gesto": "squadrare e levigare il blocco",
+      "legame": "Il portale di Castel del Monte è in breccia corallina.",
+      "curiosita": "",
+      "segnalazione": "Legame con Castel del Monte da confermare.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Castel del Monte"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Castel del Monte portal",
+        "breccia corallina"
+      ]
+    },
+    {
+      "tappa": "3-9",
+      "voce": "il mosaico a ciottoli",
+      "gesto": "disporre i ciottoli colorati nella malta",
+      "legame": "Pella ha mosaici a ciottoli del IV secolo a.C.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "UNESCO/Museo di Pella"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Pella pebble mosaic",
+        "mosaico a ciottoli Pella"
+      ]
+    },
+    {
+      "tappa": "3-10",
+      "voce": "la fusione dei cannoni",
+      "gesto": "versare il bronzo fuso nello stampo di terra",
+      "legame": "Alfonso I d'Este ebbe a Ferrara una celebre fonderia di artiglierie.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Alfonso I d'Este"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Alfonso I d'Este cannon foundry",
+        "fonderia Alfonso I"
+      ]
+    },
+    {
+      "tappa": "3-11",
+      "voce": "la maiolica di Alfonso I",
+      "gesto": "immergere il vaso nello smalto e dipingerlo",
+      "legame": "Alfonso I fece sperimentare ceramiche di pregio in laboratorio.",
+      "curiosita": "",
+      "segnalazione": "Da confermare nelle fonti.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Alfonso I d'Este"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Alfonso I d'Este ceramics",
+        "maiolica estense Alfonso I"
+      ]
+    },
+    {
+      "tappa": "3-12",
+      "voce": "le porte di bronzo di Aquisgrana",
+      "gesto": "versare il bronzo fuso nello stampo",
+      "legame": "Le porte della Cappella Palatina sono di bronzo carolingio.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "UNESCO: Aachen Cathedral"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Aachen bronze doors",
+        "porte di bronzo Aquisgrana"
+      ]
+    },
+    {
+      "tappa": "3-13",
+      "voce": "l'armatura milanese",
+      "gesto": "battere la lamiera con il martello su una forma",
+      "legame": "Milano era capitale europea delle armature (Missaglia).",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Missaglia"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Milanese armour",
+        "armatura milanese Missaglia"
+      ]
+    },
+    {
+      "tappa": "3-14",
+      "voce": "la terracotta invetriata dei Della Robbia",
+      "gesto": "smaltare il rilievo prima della cottura",
+      "legame": "I Della Robbia, fiorentini, inventarono la terracotta invetriata.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Della Robbia"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Della Robbia glazed terracotta",
+        "terracotta invetriata Della Robbia"
+      ]
+    },
+    {
+      "tappa": "3-15",
+      "voce": "i rilievi di Antonio Lombardo",
+      "gesto": "scolpire a basso rilievo con scalpelli piccoli",
+      "legame": "Antonio Lombardo scolpì rilievi in marmo per il Camerino d'alabastro di Alfonso I.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Lombardo, Antonio"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Antonio Lombardo relief",
+        "Camerino d'alabastro"
+      ]
+    },
+    {
+      "tappa": "3-16",
+      "voce": "il punzone del carattere mobile",
+      "gesto": "incidere la lettera in rilievo su un punzone d'acciaio",
+      "legame": "Gutenberg, di Magonza, aveva formazione di orafo e creò i caratteri di metallo.",
+      "curiosita": "",
+      "segnalazione": "Formazione di orafo da confermare.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: Gutenberg"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Gutenberg punch",
+        "punzone tipografico"
+      ]
+    },
+    {
+      "tappa": "3-17",
+      "voce": "il ricamo dei paramenti sacri",
+      "gesto": "ricamare con il filo d'oro e d'argento",
+      "legame": "La cappella ducale aveva paramenti ricamati.",
+      "curiosita": "",
+      "segnalazione": "Voce debole: nessuna fonte letta.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Archivio di Stato di Modena: Camera ducale"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "goldwork embroidery",
+        "ricamo oro paramenti"
+      ]
+    },
+    {
+      "tappa": "3-18",
+      "voce": "la stampa della Bibbia Poliglotta",
+      "gesto": "comporre i caratteri e abbassare il torchio",
+      "legame": "La Poliglotta Complutense fu stampata ad Alcalá (1514-17).",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: Polyglot Bible"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Complutensian Polyglot",
+        "Biblia Políglota Complutense"
+      ]
+    },
+    {
+      "tappa": "3-19",
+      "voce": "la cartiera di Basilea",
+      "gesto": "pescare l'impasto con la forma a setaccio",
+      "legame": "Il Museo della Carta di Basilea ha un'antica cartiera.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Museo della Carta Basilea"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Basel paper mill",
+        "Basler Papiermühle"
+      ]
+    },
+    {
+      "tappa": "3-20",
+      "voce": "la macinazione dei pigmenti",
+      "gesto": "macinare i colori con la mola su lastra di pietra",
+      "legame": "Per i dipinti del Camerino si preparavano colori a olio con pigmenti macinati.",
+      "curiosita": "",
+      "segnalazione": "Voce generica.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Camerino d'alabastro"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "pigment grinding",
+        "macinazione pigmenti"
+      ]
+    },
+    {
+      "tappa": "3-21",
+      "voce": "lo scrigno di Carlo Magno",
+      "gesto": "sbalzare le lamine d'oro e d'argento",
+      "legame": "Il Karlsschrein, scrigno d'oro, è nel duomo di Aquisgrana.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: Aachen"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Karlsschrein Aachen",
+        "scrigno di Carlo Magno"
+      ]
+    },
+    {
+      "tappa": "3-22",
+      "voce": "il laterizio di Certaldo Alto",
+      "gesto": "modellare i mattoni in stampo",
+      "legame": "Il borgo di Certaldo Alto è costruito in laterizio.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Certaldo"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Certaldo Alto brick",
+        "Certaldo laterizio"
+      ]
+    },
+    {
+      "tappa": "3-23",
+      "voce": "le vetrate della Sainte-Chapelle",
+      "gesto": "tagliare il vetro e legarlo con il piombo",
+      "legame": "La Sainte-Chapelle di Parigi ha vetrate del XIII secolo.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Centre des monuments nationaux"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Sainte-Chapelle stained glass",
+        "vetrata Sainte-Chapelle"
+      ]
+    },
+    {
+      "tappa": "3-24",
+      "voce": "l'orologeria di Henlein",
+      "gesto": "regolare gli ingranaggi con pinzette",
+      "legame": "A Norimberga Peter Henlein, fabbro, costruì orologi portatili all'inizio del Cinquecento.",
+      "curiosita": "",
+      "segnalazione": "Data da confermare. Alternativa documentata: Lockwood 1987 (p. 112) dice che Norimberga era il centro più importante per la fabbricazione di trombe e tromboni, esportati in tutta l'Europa occidentale. Henlein non è in Lockwood.",
+      "fonti": [
+        "https://britannica.com/biography/Peter-Henlein"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Peter Henlein watch",
+        "Nuremberg egg watch"
+      ]
+    },
+    {
+      "tappa": "3-25",
+      "voce": "il vetro soffiato di Murano",
+      "gesto": "soffiare nella canna e modellare con le pinze",
+      "legame": "Il vetro di Murano è celebre a Venezia.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Murano"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Murano glass blowing",
+        "vetro di Murano"
+      ]
+    },
+    {
+      "tappa": "3-26",
+      "voce": "la fusione delle campane",
+      "gesto": "versare il bronzo fuso nello stampo della campana",
+      "legame": "La campana Big Ben è nel Palazzo di Westminster.",
+      "curiosita": "",
+      "segnalazione": "Epoca successiva ad Alfonso I.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Parliament UK: Big Ben"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Big Ben bell",
+        "campana Big Ben"
+      ]
+    },
+    {
+      "tappa": "3-27",
+      "voce": "l'ebanisteria di Boulle",
+      "gesto": "incastrare ottone e tartaruga nel legno",
+      "legame": "Boulle lavorò per Luigi XIV nel Louvre.",
+      "curiosita": "",
+      "segnalazione": "Epoca successiva ad Alfonso I.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Boulle"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Boulle marquetry",
+        "Boulle Louvre"
+      ]
+    },
+    {
+      "tappa": "3-28",
+      "voce": "la carrozzeria torinese",
+      "gesto": "battere la lamiera su una sagoma",
+      "legame": "Torino è la città dell'automobile.",
+      "curiosita": "",
+      "segnalazione": "Voce generica.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Museo dell'Automobile di Torino"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Turin coachbuilding",
+        "carrozzeria Torino"
+      ]
+    },
+    {
+      "tappa": "3-29",
+      "voce": "la bolla di piombo papale",
+      "gesto": "premere le due matrici sul disco di piombo",
+      "legame": "La Curia papale sigilla gli atti con bolle di piombo.",
+      "curiosita": "",
+      "segnalazione": "Lockwood 1987 (p. 103, nota al cap. II) ricorda che la bolla papale che scelse Ferrara per il concilio (1437) la definisce «locum quidem gratum Graecis»; non dice nulla del sigillo di piombo.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: bolla"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "papal bulla lead seal",
+        "bolla papale piombo"
+      ]
+    },
+    {
+      "tappa": "3-30",
+      "voce": "i bronzetti dell'Antico",
+      "gesto": "ritoccare il bronzetto con il cesello",
+      "legame": "L'Antico lavorò per i Gonzaga di Mantova.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Antico"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Antico bronze Gonzaga",
+        "bronzetti Antico Mantova"
+      ]
+    },
+    {
+      "tappa": "4-1",
+      "voce": "la tavoletta d'argilla cuneiforme",
+      "gesto": "premere lo stilo sull'argilla fresca",
+      "legame": "Uruk è la città delle prime tavolette di scrittura.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: Uruk"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "cuneiform tablet Uruk",
+        "tavoletta cuneiforme"
+      ]
+    },
+    {
+      "tappa": "4-2",
+      "voce": "le tende ricamate khayamiya",
+      "gesto": "cucire a mano i pezzi di stoffa colorata",
+      "legame": "Al Cairo la via dei Tendai (Sharia al-Khayamiya) è famosa per le tende cucite a mano.",
+      "curiosita": "",
+      "segnalazione": "Legame con le carovane debole.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani/UNESCO: Cairo"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Khayamiya Cairo",
+        "khayamiya tende Cairo"
+      ]
+    },
+    {
+      "tappa": "4-3",
+      "voce": "i guerrieri di terracotta",
+      "gesto": "modellare l'argilla a mano",
+      "legame": "L'esercito di terracotta del primo imperatore Qin è a Xi'an, vicino all'antica capitale Xianyang.",
+      "curiosita": "",
+      "segnalazione": "Xianyang e Xi'an sono città diverse.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "UNESCO: Mausoleum of First Qin Emperor"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Terracotta Army",
+        "guerrieri di terracotta"
+      ]
+    },
+    {
+      "tappa": "4-4",
+      "voce": "gli artigiani di Deir el-Medina",
+      "gesto": "dipingere i geroglifici sulla parete",
+      "legame": "Gli artigiani delle tombe tebane vivevano a Deir el-Medina.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Deir el-Medina"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Deir el-Medina",
+        "Valle dei Re artigiani"
+      ]
+    },
+    {
+      "tappa": "4-5",
+      "voce": "l'intarsio di pietre dure",
+      "gesto": "incastrare pietre tagliate nel marmo",
+      "legame": "Il Taj Mahal è decorato con pietre dure incastrate (parchin kari).",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "UNESCO: Taj Mahal"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Taj Mahal pietra dura",
+        "parchin kari"
+      ]
+    },
+    {
+      "tappa": "4-6",
+      "voce": "l'albero d'argento di Karakorum",
+      "gesto": "sbalzare e saldare l'argento",
+      "legame": "Nel palazzo del Khan a Karakorum c'era un albero d'argento.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Rubruck: Itinerarium"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Karakorum silver tree",
+        "albero d'argento Karakorum"
+      ]
+    },
+    {
+      "tappa": "4-7",
+      "voce": "la calcolatrice di Leibniz",
+      "gesto": "girare la manovella e muovere i cilindri a gradini",
+      "legame": "Leibniz visse a Hannover e costruì una calcolatrice.",
+      "curiosita": "",
+      "segnalazione": "Mestiere discutibile come artigianato.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: Leibniz"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Leibniz calculator",
+        "calcolatrice di Leibniz"
+      ]
+    },
+    {
+      "tappa": "4-8",
+      "voce": "le ferriere dell'Uppland",
+      "gesto": "battere la barra rovente sotto il maglio",
+      "legame": "L'Uppland, la regione di Uppsala, ebbe grandi ferriere.",
+      "curiosita": "",
+      "segnalazione": "Legame con Uppsala da confermare.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Svezia"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Uppland ironworks",
+        "ferriere Uppland"
+      ]
+    },
+    {
+      "tappa": "4-9",
+      "voce": "i mattoni di fango di Timbuctù",
+      "gesto": "modellare l'impasto di fango e stendere l'intonaco",
+      "legame": "Le moschee di Timbuctù sono costruite in fango (banco).",
+      "curiosita": "",
+      "segnalazione": "Il Cairo A, con Timbuctù S: voce di Timbuctù.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "UNESCO: Timbuktu"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Timbuktu mud mosque",
+        "moschea Timbuctù"
+      ]
+    },
+    {
+      "tappa": "4-10",
+      "voce": "l'organaro di corte",
+      "gesto": "intonare le canne dell'organo",
+      "legame": "Per gli strumenti a tastiera la corte estense si serviva di Costantino Tantino di Modena: nel 1449 Leonello mandò in dono al re Alfonso di Napoli un organo di legno fabbricato da lui (Lockwood 1987, pp. 61, 161); nel 1464-66 portò strumenti da Modena a Ferrara e ne comprò per Borso (p. 152, nota 40); nell'elenco dei salari del 1476 figura come «maestro de fare organi in Modena» (p. 224). Nel 1460 un «Sesto» Tantino, «costruttore di strumenti di corte», fu pagato per un clavicembalo (p. 185).",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [
+        "Lockwood 1987, pp. 61, 152, 161, 185, 224"
+      ],
+      "fonti_da_controllare": [
+        "Archivio di Stato di Modena"
+      ],
+      "verificata": true,
+      "termini_immagine": [
+        "organ builder",
+        "organaro rinascimentale"
+      ]
+    },
+    {
+      "tappa": "4-11",
+      "voce": "la carta di Baghdad",
+      "gesto": "setacciare la polpa e stendere il foglio",
+      "legame": "La prima fabbrica di carta del mondo islamico fu a Baghdad nel 794.",
+      "curiosita": "",
+      "segnalazione": "Data da confermare.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: paper"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Baghdad paper mill",
+        "carta di Baghdad"
+      ]
+    },
+    {
+      "tappa": "4-12",
+      "voce": "i bronzi rituali di Qufu",
+      "gesto": "colare il bronzo negli stampi",
+      "legame": "Nel tempio di Confucio si usavano vasi rituali.",
+      "curiosita": "",
+      "segnalazione": "Voce debole.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "UNESCO: Qufu"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Confucius Temple bronze",
+        "bronzi rituali Qufu"
+      ]
+    },
+    {
+      "tappa": "4-13",
+      "voce": "il vetro alessandrino",
+      "gesto": "avvolgere il vetro fuso intorno all'anima di argilla",
+      "legame": "Alessandria fu centro del vetro.",
+      "curiosita": "",
+      "segnalazione": "Voce generica.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: glass"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Alexandrian glass",
+        "vetro alessandrino"
+      ]
+    },
+    {
+      "tappa": "4-14",
+      "voce": "la piumeria azteca",
+      "gesto": "incollare piumino su piumino su un supporto",
+      "legame": "Gli amantecas di Tenochtitlán facevano mosaici di piume.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: Aztec"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Aztec featherwork",
+        "piumeria azteca"
+      ]
+    },
+    {
+      "tappa": "4-15",
+      "voce": "la raccolta del mastice",
+      "gesto": "incidere la corteccia con un ferro",
+      "legame": "La coltivazione del mastice a Chio è patrimonio UNESCO (2014).",
+      "curiosita": "A luglio si incide la corteccia con un ferro e si raccoglie la resina.",
+      "segnalazione": "",
+      "fonti": [
+        "https://ich.unesco.org/en/RL/mastiha-cultivation-in-chios-00993"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Chios mastic",
+        "mastice di Chio"
+      ]
+    },
+    {
+      "tappa": "4-16",
+      "voce": "la lucidatura della pietra maurya",
+      "gesto": "lisciare la pietra con sabbia fino a specchio",
+      "legame": "I pilastri di Ashoka hanno la superficie lucidata.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: Ashoka"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Ashoka pillar polish",
+        "pilastro di Ashoka"
+      ]
+    },
+    {
+      "tappa": "4-17",
+      "voce": "lo zardozi",
+      "gesto": "ricamare fili d'oro su velluto con l'uncinetto",
+      "legame": "Delhi mogul ebbe ricamatori di zardozi.",
+      "curiosita": "",
+      "segnalazione": "Bombay non è considerata.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: zardozi"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "zardozi Delhi",
+        "zardozi ricamo"
+      ]
+    },
+    {
+      "tappa": "4-18",
+      "voce": "la seta bizantina",
+      "gesto": "tessere il drappo al telaio",
+      "legame": "Giustiniano portò i bachi a Costantinopoli.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: seta"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Byzantine silk",
+        "seta bizantina"
+      ]
+    },
+    {
+      "tappa": "4-19",
+      "voce": "la lampada di vetro smaltato",
+      "gesto": "dipingere lo smalto sul vetro",
+      "legame": "Il Cairo mamelucco produceva lampade di moschea.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Metropolitan Museum: Mamluk glass"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Mamluk glass lamp",
+        "lampada mamelucca"
+      ]
+    },
+    {
+      "tappa": "4-20",
+      "voce": "la tessitura della seta",
+      "gesto": "tessere il filo di seta al telaio",
+      "legame": "Ferrara ebbe tessitori di seta.",
+      "curiosita": "",
+      "segnalazione": "Voce debole.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Ferrara, economia"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "silk weaving Ferrara",
+        "tessitura seta Ferrara"
+      ]
+    },
+    {
+      "tappa": "4-21",
+      "voce": "la damaschinatura dell'acciaio",
+      "gesto": "incidere l'acciaio e batterci il filo d'oro",
+      "legame": "Toledo fu celebre per le spade damascate.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: Toledo"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Toledo damascene",
+        "damaschinatura Toledo"
+      ]
+    },
+    {
+      "tappa": "4-22",
+      "voce": "i mattoni smaltati di Babilonia",
+      "gesto": "premere l'argilla negli stampi e smaltare",
+      "legame": "La Porta di Ishtar è fatta di mattoni smaltati.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Pergamonmuseum"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Ishtar Gate",
+        "porta di Ishtar"
+      ]
+    },
+    {
+      "tappa": "4-23",
+      "voce": "il calicò di Calicut",
+      "gesto": "tessere e stampare il cotone",
+      "legame": "Calicò prende il nome da Calicut.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: calico"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "calico Calicut",
+        "calicò"
+      ]
+    },
+    {
+      "tappa": "4-24",
+      "voce": "la porcellana blu e bianca",
+      "gesto": "dipingere con il cobalto prima dello smalto",
+      "legame": "Jingdezhen, nella provincia di Jiangxi di cui Nanchang è capoluogo, è la città della porcellana, esportata per mare.",
+      "curiosita": "",
+      "segnalazione": "Jingdezhen non è Nanchang: stessa provincia.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: Jingdezhen"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Jingdezhen porcelain",
+        "porcellana blu bianca"
+      ]
+    },
+    {
+      "tappa": "4-25",
+      "voce": "le trapunte di Baltimora",
+      "gesto": "cucire i ritagli di stoffa sul fondo",
+      "legame": "Le Baltimore Album Quilts furono cucite a Baltimora negli anni 1840-50.",
+      "curiosita": "",
+      "segnalazione": "Epoca successiva a quella di Ercole II.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Maryland Center for History"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Baltimore album quilt",
+        "trapunta Baltimora"
+      ]
+    },
+    {
+      "tappa": "4-26",
+      "voce": "la tintura con la cocciniglia",
+      "gesto": "schiacciare gli insetti essiccati per ottenere il rosso",
+      "legame": "La cocciniglia dal Messico andava in Spagna.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: cochineal"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "cochineal dye",
+        "cocciniglia"
+      ]
+    },
+    {
+      "tappa": "4-27",
+      "voce": "la carta marmorizzata ebru",
+      "gesto": "deporre il colore sull'acqua e adagiarvi la carta",
+      "legame": "Nell'impero ottomano l'ebru è l'arte della carta marmorizzata, UNESCO (2014).",
+      "curiosita": "",
+      "segnalazione": "Anno UNESCO e legame con Costantinopoli da confermare.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "UNESCO: Ebru"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "ebru marbling",
+        "carta marmorizzata"
+      ]
+    },
+    {
+      "tappa": "4-28",
+      "voce": "la tintura con l'indaco",
+      "gesto": "immergere la stoffa nel tino e farla ossidare all'aria",
+      "legame": "Motihari è in Champaran, regione di piantagioni di indaco.",
+      "curiosita": "",
+      "segnalazione": "Da confermare.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: Champaran"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "indigo dyeing",
+        "indaco Champaran"
+      ]
+    },
+    {
+      "tappa": "4-29",
+      "voce": "i pianoforti Pleyel",
+      "gesto": "regolare martelletti e corde",
+      "legame": "Chopin, di Varsavia, suonava a Parigi i pianoforti Pleyel.",
+      "curiosita": "",
+      "segnalazione": "Legame con Varsavia solo tramite Chopin.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Chopin"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Pleyel piano Chopin",
+        "pianoforte Pleyel"
+      ]
+    },
+    {
+      "tappa": "4-30",
+      "voce": "il sigillo di cera",
+      "gesto": "premere il sigillo sulla cera fusa",
+      "legame": "Gli archivi hanno atti con sigilli di cera.",
+      "curiosita": "",
+      "segnalazione": "Archivio non specificato.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Archivio di Stato di Ferrara"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "wax seal",
+        "sigillo di cera"
+      ]
+    },
+    {
+      "tappa": "5-1",
+      "voce": "le vetrate Tiffany",
+      "gesto": "avvolgere i bordi del vetro con nastro di rame e saldare",
+      "legame": "A Chicago, il Cultural Center ha una cupola Tiffany.",
+      "curiosita": "",
+      "segnalazione": "Da confermare.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Chicago Cultural Center"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Tiffany dome Chicago",
+        "vetrata Tiffany"
+      ]
+    },
+    {
+      "tappa": "5-2",
+      "voce": "il legno curvato Thonet",
+      "gesto": "piegare il legno a vapore su una forma",
+      "legame": "Michael Thonet iniziò la sua produzione a Vienna.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: Thonet"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Thonet bentwood chair",
+        "sedia Thonet"
+      ]
+    },
+    {
+      "tappa": "5-3",
+      "voce": "la molatura dei telescopi",
+      "gesto": "levigare lo specchio con polvere abrasiva",
+      "legame": "Newton presentò il suo telescopio alla Royal Society di Londra.",
+      "curiosita": "",
+      "segnalazione": "Newton lo costruì a Cambridge.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Royal Society"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Newton telescope",
+        "telescopio di Newton"
+      ]
+    },
+    {
+      "tappa": "5-4",
+      "voce": "le protesi su misura",
+      "gesto": "modellare il calco di gesso",
+      "legame": "A Bethesda sorge il Walter Reed National Military Medical Center, dove si costruiscono protesi su misura.",
+      "curiosita": "",
+      "segnalazione": "Legame plausibile ma non letto in una fonte; voce debole.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Walter Reed"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "prosthetic making",
+        "protesi artigianale"
+      ]
+    },
+    {
+      "tappa": "5-5",
+      "voce": "la ceramica nera di San Ildefonso",
+      "gesto": "lucidare il vaso con una pietra liscia",
+      "legame": "Il pueblo di San Ildefonso è vicino a Los Alamos.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Smithsonian: Maria Martinez"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "San Ildefonso black pottery",
+        "Maria Martinez"
+      ]
+    },
+    {
+      "tappa": "5-6",
+      "voce": "il sigillo cilindrico babilonese",
+      "gesto": "far rotolare il sigillo sull'argilla fresca",
+      "legame": "A Babilonia si usavano sigilli cilindrici.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "British Museum: cylinder seals"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "cylinder seal Babylon",
+        "sigillo cilindrico"
+      ]
+    },
+    {
+      "tappa": "5-7",
+      "voce": "la seta di Spitalfields",
+      "gesto": "tessere al telaio",
+      "legame": "Spitalfields a Londra ebbe tessitori ugonotti.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "V&A: Spitalfields silk"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Spitalfields silk",
+        "seta Spitalfields"
+      ]
+    },
+    {
+      "tappa": "5-8",
+      "voce": "il feltro kazako",
+      "gesto": "arrotolare e pressare la lana inumidita",
+      "legame": "In Kazakistan, il paese di Bajkonur, il feltro (kyiz) è la base di tende e tappeti tradizionali.",
+      "curiosita": "",
+      "segnalazione": "Legame con Bajkonur solo nazionale: nessun mestiere locale della città.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "UNESCO: Kazakh felt"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Kazakh felt",
+        "kyiz"
+      ]
+    },
+    {
+      "tappa": "5-9",
+      "voce": "la sartoria su misura di Soho",
+      "gesto": "tagliare il tessuto con grandi forbici",
+      "legame": "Soho, il quartiere di Broad Street dove John Snow studiò il colera, ospitava molte sartorie.",
+      "curiosita": "",
+      "segnalazione": "Presenza di sarti a Soho non letta in una fonte.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Survey of London: Soho"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Soho tailor",
+        "sartoria Soho"
+      ]
+    },
+    {
+      "tappa": "5-10",
+      "voce": "le sculture lignee del Vasa",
+      "gesto": "intagliare il legno con la sgorbia",
+      "legame": "La nave Vasa ha sculture in legno.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Vasamuseet"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Vasa ship carvings",
+        "Vasa sculture"
+      ]
+    },
+    {
+      "tappa": "5-11",
+      "voce": "la porcellana di Trenton",
+      "gesto": "colare la barbottina nello stampo",
+      "legame": "Trenton, a pochi chilometri da Princeton, fu un centro americano della porcellana.",
+      "curiosita": "",
+      "segnalazione": "Trenton non è Princeton: legame solo di vicinanza; da confermare.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Trenton"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Lenox Trenton porcelain",
+        "porcellana Trenton"
+      ]
+    },
+    {
+      "tappa": "5-12",
+      "voce": "il filete porteño",
+      "gesto": "tracciare linee ornamentali con il pennello lungo",
+      "legame": "Il filete è una tecnica di pittura ornamentale di Buenos Aires, iscritta nel 2015 nella lista UNESCO.",
+      "curiosita": "Si trova su autobus, camion, insegne dei negozi.",
+      "segnalazione": "",
+      "fonti": [
+        "https://ich.unesco.org/en/RL/filete-porteo-in-buenos-aires-a-traditional-painting-technique-01069?RL=01069"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "fileteado porteño",
+        "filete porteño Buenos Aires"
+      ]
+    },
+    {
+      "tappa": "5-13",
+      "voce": "gli strumenti scientifici di Cambridge",
+      "gesto": "limare e tornire pezzi di precisione",
+      "legame": "Cambridge ebbe la Cambridge Scientific Instrument Company.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Whipple Museum"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Cambridge Scientific Instrument Company",
+        "strumenti scientifici Cambridge"
+      ]
+    },
+    {
+      "tappa": "5-14",
+      "voce": "il vetro soffiato del New Jersey",
+      "gesto": "soffiare nella canna",
+      "legame": "Il New Jersey, lo stato di Princeton, ha una lunga tradizione vetraria (Millville, Wheaton).",
+      "curiosita": "",
+      "segnalazione": "Voce debole: nessun vetraio di Princeton noto; legame solo regionale.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Wheaton Arts"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "New Jersey glass",
+        "vetro New Jersey"
+      ]
+    },
+    {
+      "tappa": "5-15",
+      "voce": "gli operai del ferro dei grattacieli",
+      "gesto": "ribattere i rivetti rossi",
+      "legame": "Gli operai mohawk lavorarono sulle strutture d'acciaio dei grattacieli di New York.",
+      "curiosita": "",
+      "segnalazione": "Da confermare su una fonte (Smithsonian).",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Smithsonian"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Mohawk ironworkers",
+        "operai grattacieli"
+      ]
+    },
+    {
+      "tappa": "5-16",
+      "voce": "i totem della costa nord-ovest",
+      "gesto": "intagliare il cedro con l'ascia",
+      "legame": "Seattle prende il nome da Si'ahl, capo dei Duwamish e Suquamish; i totem sono la scultura dei popoli della costa nord-ovest.",
+      "curiosita": "",
+      "segnalazione": "I Coast Salish di Seattle scolpivano pali e case; i totem alti sono di Tlingit e Haida: da precisare.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Burke Museum"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Salish totem",
+        "totem Seattle"
+      ]
+    },
+    {
+      "tappa": "5-17",
+      "voce": "i murales di Los Angeles",
+      "gesto": "dipingere su grande parete",
+      "legame": "Los Angeles è la città dei grandi murales, come la Great Wall of Los Angeles.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "SPARC"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Great Wall of Los Angeles",
+        "murales Los Angeles"
+      ]
+    },
+    {
+      "tappa": "5-18",
+      "voce": "i jeans con i rivetti",
+      "gesto": "cucire e fissare i rivetti",
+      "legame": "Levi Strauss fondò a San Francisco la sua azienda.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: Levi Strauss"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Levi Strauss rivets",
+        "jeans rivetti"
+      ]
+    },
+    {
+      "tappa": "5-19",
+      "voce": "gli orologiai di Clerkenwell",
+      "gesto": "regolare il bilanciere",
+      "legame": "Clerkenwell, a Londra, fu per secoli il quartiere degli orologiai.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Clockmakers' Company"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Clerkenwell clockmaker",
+        "orologiaio Clerkenwell"
+      ]
+    },
+    {
+      "tappa": "5-20",
+      "voce": "l'innesto delle mele antiche",
+      "gesto": "inserire la marza nel portainnesto",
+      "legame": "Le mele antiche ferraresi si propagano per innesto, fatto a mano.",
+      "curiosita": "",
+      "segnalazione": "Agricoltura più che artigianato: voce debole come «artigianato».",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Treccani: innesto"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "grafting apple tree",
+        "innesto melo"
+      ]
+    },
+    {
+      "tappa": "5-21",
+      "voce": "il mugnaio dei mulini a vento",
+      "gesto": "regolare le pale del mulino al vento",
+      "legame": "I mulini di Kinderdijk, nella zona di Rotterdam, sono patrimonio UNESCO; il mestiere del mugnaio è patrimonio immateriale (2017).",
+      "curiosita": "",
+      "segnalazione": "UNESCO letta (mestiere 2017 e sito Kinderdijk), ma vicinanza di Kinderdijk a Rotterdam non letta.",
+      "fonti": [
+        "https://ich.unesco.org/en/RL/craft-of-the-miller-operating-windmills-and-watermills-01265?RL=01265"
+      ],
+      "fonti_da_controllare": [
+        "UNESCO: Kinderdijk"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Kinderdijk windmill",
+        "mugnaio mulino"
+      ],
+      "f": [
+        "Comune di Rotterdam: Kinderdijk"
+      ]
+    },
+    {
+      "tappa": "5-22",
+      "voce": "la forgiatura della katana",
+      "gesto": "ripiegare e battere l'acciaio",
+      "legame": "In Giappone la katana è forgiata a mano da fabbri specializzati.",
+      "curiosita": "",
+      "segnalazione": "Il luogo è vago («un documento del 2008»): voce nazionale.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: katana"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "katana forging",
+        "katana forgiatura"
+      ]
+    },
+    {
+      "tappa": "5-23",
+      "voce": "l'orologeria ginevrina",
+      "gesto": "assemblare il movimento con pinzette e lente",
+      "legame": "Ginevra è la capitale svizzera dell'orologeria.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: Geneva"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Geneva watchmaking",
+        "orologeria Ginevra"
+      ]
+    },
+    {
+      "tappa": "5-24",
+      "voce": "i balconi in ghisa di Cheltenham",
+      "gesto": "colare la ghisa negli stampi",
+      "legame": "Cheltenham è una città Regency, nota per i balconi in ferro e ghisa.",
+      "curiosita": "",
+      "segnalazione": "Legame con l'ufficio riservato del 1970 solo per la città (GCHQ).",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Cheltenham Civic Society"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Cheltenham ironwork",
+        "balcone Cheltenham"
+      ]
+    },
+    {
+      "tappa": "5-25",
+      "voce": "la saldatura a stagno dei circuiti",
+      "gesto": "appoggiare il saldatore",
+      "legame": "Nel 1948 ai Bell Labs di Murray Hill il transistor era ancora un oggetto fatto a mano.",
+      "curiosita": "",
+      "segnalazione": "Voce generica: saldatura non legata a un testo letto.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: Bell Labs"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "soldering circuit",
+        "saldatura stagno"
+      ]
+    },
+    {
+      "tappa": "5-26",
+      "voce": "l'argenteria di Paul Revere",
+      "gesto": "battere l'argento con il martello",
+      "legame": "Paul Revere, bostoniano, fu argentiere prima che patriota.",
+      "curiosita": "",
+      "segnalazione": "Boston 2018: la voce è storica, non dell'epoca.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Britannica: Paul Revere"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Paul Revere silver",
+        "argenteria Revere"
+      ]
+    },
+    {
+      "tappa": "5-27",
+      "voce": "la canoa di corteccia di betulla",
+      "gesto": "cucire la corteccia sulle centine",
+      "legame": "Toronto sorge sul Toronto Carrying Place, portage usato dalle canoe indigene.",
+      "curiosita": "",
+      "segnalazione": "Voce debole: canoe di corteccia non attestate a Toronto in una fonte letta.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Toronto Carrying-Place"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "birchbark canoe",
+        "canoa di betulla"
+      ]
+    },
+    {
+      "tappa": "5-28",
+      "voce": "il vetro soffiato di Chihuly",
+      "gesto": "soffiare e girare la canna",
+      "legame": "Chihuly Garden and Glass a Seattle.",
+      "curiosita": "",
+      "segnalazione": "",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Chihuly Garden and Glass"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Chihuly glass",
+        "Chihuly Seattle"
+      ]
+    },
+    {
+      "tappa": "5-29",
+      "voce": "il punzone di garanzia dell'argento",
+      "gesto": "battere il punzone sull'oggetto",
+      "legame": "Il Goldsmiths' Hall di Londra ha dato il nome a «hallmark».",
+      "curiosita": "",
+      "segnalazione": "Da confermare.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Goldsmiths' Company"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "hallmark Goldsmiths' Hall",
+        "punzone argento"
+      ]
+    },
+    {
+      "tappa": "5-30",
+      "voce": "il plastico in legno",
+      "gesto": "segare e incollare",
+      "legame": "Per progettare un edificio si costruisce un plastico in legno.",
+      "curiosita": "",
+      "segnalazione": "Nessun legame con Ferrara documentato: tappa da rivedere.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "-"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "architectural model",
+        "plastico"
+      ]
+    }
+  ]
 }

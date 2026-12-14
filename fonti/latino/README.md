@@ -142,3 +142,11 @@ Per le epigrafi e i fatti dei luoghi ferraresi si usano anche i file di `fonti/i
 | File | Opera | Fonte |
 |---|---|---|
 | `falcando-liber-de-regno-sicilie.txt` | Ugo Falcando, *Liber de Regno Sicilie* (corte normanna di Palermo; astrologi del re alle righe 281 e 283) | https://thelatinlibrary.com/falcandus.html |
+
+## Aggiunte del 14/12/2026 (verifica dell'anno 2)
+
+| File | Opera | Fonte |
+|---|---|---|
+| `censorino-de-die-natali.txt` | Censorino, De die natali (XII: i flautisti che banchettano «in Capitolio»; XVII: i ludi secolari di Augusto) | https://thelatinlibrary.com/censorinus.html |
+| `quintiliano-institutio-oratoria-1.txt` | Quintiliano, Institutio oratoria, libro I (I 6,40: i carmi dei Salii) | https://thelatinlibrary.com/quintilian/quintilian.institutio1.shtml |
+| `macrobio-opera-jan-1848-vol2-saturnalia.txt` | Macrobio, Opera, ed. Jan, 1848, vol. II (Saturnalia III 14: Scipione e le scuole di danza; OCR con apparato critico) | https://archive.org/details/macrobiiambrosii02macr |

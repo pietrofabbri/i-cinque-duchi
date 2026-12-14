@@ -48,3 +48,9 @@ Le pagine IMSLP lette il 09/12/2026 (tramite l'API `https://imslp.org/api.php`, 
 - Le citazioni nei JSON («Lockwood 1987, p. N») riportano la **pagina a stampa** del libro (la pagina del PDF è quella a stampa + 1).
 - Copre solo il periodo 1400-1505: non tratta Gesualdo, Luzzaschi, Agostini, Frescobaldi, Baldini, il «Lauro verde» né il Risorgimento e il Novecento.
 - Usato per chiudere o rafforzare le voci dell'anno 1 (tappe 1-1, 1-3, 1-8, 1-9, 1-10, 1-11, 1-13, 1-14, 1-16, 1-17, 1-23, 1-24, 1-29, 1-30). Restano aperte 1-26, 1-27, 1-28 (nessun legame in Lockwood).
+
+## Aggiunta del 14/12/2026
+
+| File | Opera | archive.org |
+|---|---|---|
+| `head-historia-numorum-1911.txt` | Barclay V. Head, Historia Numorum, 2a ed. 1911 (s.v. Croton, pp. 95-96: statèri incusi del VI-V sec. a.C.) | https://archive.org/details/historianumorumm00head |

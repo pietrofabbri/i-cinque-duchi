@@ -31,3 +31,11 @@ tipo: catalogo
 
 Altri volumi scaricati e **non usati** (OCR scadente o non pertinenti): Diogene Laerzio (Cobet, `diogenislaertii00cobegoog`), Diodoro (Vogel, `diodoribiblioth00vogegoog`), Plutarco (Sintenis, `plutarchivitaepa07plutuoft`, `plutarchivitaepa09plutuoft`): non salvati.
 Ricerca nel testo greco: confrontare senza accenti e con `ϑ`=`θ`.
+
+## Aggiunte del 14/12/2026 (verifica dell'anno 2, musiche e mestieri)
+
+| File | Opera | archive.org |
+|---|---|---|
+| `diogene-laerzio-hicks-1925-vol2.txt` | Diogene Laerzio, Vite dei filosofi, ed. Hicks (Loeb 1925), vol. II (IX 18-20: Senofane a Elea; OCR con testo greco a fronte rumoroso) | https://archive.org/details/diogeneslaertius0000rdhi |
+| `ateneo-deipnosofisti-yonge-vol2.txt` | Ateneo, Deipnosofisti, trad. Yonge 1854, vol. II (libro XI: elegia di Senofane sul simposio) | https://archive.org/details/deipnosophistsor02atheuoft |
+| `smith-dictionary-greek-roman-biography-vol1.txt` | Smith, Dictionary of Greek and Roman Biography and Mythology, 1849, vol. I (voci Aristoxenus, Archytas; OCR rumoroso) | https://archive.org/details/dictionarygreek02smitgoog |

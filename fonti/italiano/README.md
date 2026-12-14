@@ -21,3 +21,9 @@ tipo: catalogo
 - *Libro della natura* 1576: scaricato, non ancora spogliato.
 - Altri ricettari ferraresi antichi: la ricerca su archive.org non ne ha trovati in pubblico dominio oltre Messisbugo. Trovati ma **non scaricati** perché non ferraresi: Bartolomeo Scappi, *Opera* (Venezia 1570, `operavenetiascap00scap`); Cesare Evitascandalo, *Libro dello scalco* (Roma 1609, `bub_gb_Nh8aveLyo4QC`); Vincenzo Cervio, *Il trinciante* (Roma 1593, `iltrinciantedimv00cerv`). Da cercare ancora: Giovanni Battista Rossetti, *Dello scalco* (Ferrara 1584).
 - Artusi: la trascrizione di Liber Liber dichiara «diritti d'autore: no» e contiene solo il testo di Artusi; l'edizione Einaudi 1985 con introduzione e note di Camporesi è solo la fonte da cui fu trascritta, e quei testi non sono nel file (controllato il 09/12/2026).
+
+## Aggiunta del 14/12/2026
+
+| File | Opera | archive.org |
+|---|---|---|
+| `dante-divina-commedia-borghi-1837.txt` | Dante, Divina Commedia, ed. Borghi 1837, volume unico (Inf. XXI: l'Arsenale di Venezia; Purg. II: Casella; OCR con note) | https://archive.org/details/bub_gb_8lNQz_guT7oC |
