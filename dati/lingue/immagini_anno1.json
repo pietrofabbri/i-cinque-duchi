@@ -1142,17 +1142,100 @@
      "file": "File:Coppia-ferrarese.jpg",
      "titolo": "Coppia-ferrarese.jpg",
      "url_pagina": "https://commons.wikimedia.org/wiki/File:Coppia-ferrarese.jpg",
-     "url_file": "",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Coppia-ferrarese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
      "autore": "The original uploader was  Andycowboy  at  Italian Wikipedia .",
      "licenza": "CC BY-SA 3.0",
-     "data": "",
-     "larghezza": null,
-     "altezza": null,
-     "termine": "(scelta precedente)",
-     "solo_scelta_precedente": true
+     "data": "31 October 2009 (original upload date)",
+     "larghezza": 2000,
+     "altezza": 1500,
+     "termine": "coppia ferrarese"
+    },
+    {
+     "file": "File:0 Coppia ferrarese 02.jpg",
+     "titolo": "0 Coppia ferrarese 02.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:0_Coppia_ferrarese_02.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/e/ef/0_Coppia_ferrarese_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Lungoleno",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2016-07-14 12:16:04",
+     "larghezza": 5184,
+     "altezza": 3888,
+     "termine": "coppia ferrarese"
+    },
+    {
+     "file": "File:Coppia-ferrarese con-pezzi.jpg",
+     "titolo": "Coppia-ferrarese con-pezzi.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Coppia-ferrarese_con-pezzi.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Coppia-ferrarese_con-pezzi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Andrea Vaccari",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2009-10-30",
+     "larghezza": 1096,
+     "altezza": 822,
+     "termine": "coppia ferrarese"
+    },
+    {
+     "file": "File:0 Coppia ferrarese 01.jpg",
+     "titolo": "0 Coppia ferrarese 01.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:0_Coppia_ferrarese_01.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/d/d3/0_Coppia_ferrarese_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Lungoleno",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2016-07-14 12:15:51",
+     "larghezza": 5184,
+     "altezza": 3888,
+     "termine": "coppia ferrarese"
+    },
+    {
+     "file": "File:Coppia ferrarese (03).jpg",
+     "titolo": "Coppia ferrarese (03).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Coppia_ferrarese_(03).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/7/71/Coppia_ferrarese_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Gianni Careddu",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-09-25 14:28:09",
+     "larghezza": 5184,
+     "altezza": 3456,
+     "termine": "coppia ferrarese"
+    },
+    {
+     "file": "File:Coppia-ferrarese du-panitt-coi-mulinott.jpg",
+     "titolo": "Coppia-ferrarese du-panitt-coi-mulinott.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Coppia-ferrarese_du-panitt-coi-mulinott.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Coppia-ferrarese_du-panitt-coi-mulinott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Andrea Vaccari",
+     "licenza": "CC BY-SA 3.0",
+     "data": "2009-10-31",
+     "larghezza": 2000,
+     "altezza": 1500,
+     "termine": "coppia ferrarese"
+    },
+    {
+     "file": "File:Coppia ferrarese (01).jpg",
+     "titolo": "Coppia ferrarese (01).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Coppia_ferrarese_(01).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Coppia_ferrarese_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Gianni Careddu",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-09-25 14:28:06",
+     "larghezza": 5184,
+     "altezza": 3456,
+     "termine": "coppia ferrarese"
+    },
+    {
+     "file": "File:Coppia ferrarese (02).jpg",
+     "titolo": "Coppia ferrarese (02).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Coppia_ferrarese_(02).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/2/27/Coppia_ferrarese_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Gianni Careddu",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-09-25 14:28:07",
+     "larghezza": 5184,
+     "altezza": 3456,
+     "termine": "coppia ferrarese"
     }
    ],
-   "stato": "da_cercare",
+   "stato": "cercata",
    "scelta_precedente": {
     "esito": "scelta",
     "voce_allora": "la coppia ferrarese",
@@ -1161,7 +1244,7 @@
     "licenza": "CC BY-SA 3.0",
     "autore": "The original uploader was  Andycowboy  at  Italian Wikipedia .",
     "url": "https://commons.wikimedia.org/wiki/File:Coppia-ferrarese.jpg",
-    "tra_i_candidati": false
+    "tra_i_candidati": true
    }
   },
   {
@@ -1178,8 +1261,105 @@
     "Palazzo Municipale Ferrara",
     "Piazza Municipale Ferrara"
    ],
-   "candidati": [],
-   "stato": "da_cercare"
+   "candidati": [
+    {
+     "file": "File:Ferrara - Palazzo Municipale.jpg",
+     "titolo": "Ferrara - Palazzo Municipale.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara_-_Palazzo_Municipale.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ferrara_-_Palazzo_Municipale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Ingo Mehling",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2021-09-24 09:30:30",
+     "larghezza": 7428,
+     "altezza": 5407,
+     "termine": "Palazzo Municipale Ferrara"
+    },
+    {
+     "file": "File:Palazzo Municipale (Ferrara).jpg",
+     "titolo": "Palazzo Municipale (Ferrara).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Palazzo_Municipale_(Ferrara).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/9/91/Palazzo_Municipale_%28Ferrara%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Sergio Spolti",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-12-31 14:17:58",
+     "larghezza": 4032,
+     "altezza": 3024,
+     "termine": "Palazzo Municipale Ferrara"
+    },
+    {
+     "file": "File:Palazzo Municipale (Ferrara) BN.jpg",
+     "titolo": "Palazzo Municipale (Ferrara) BN.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Palazzo_Municipale_(Ferrara)_BN.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/9/93/Palazzo_Municipale_%28Ferrara%29_BN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Sergio Spolti",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-12-31 14:17:58",
+     "larghezza": 4032,
+     "altezza": 3024,
+     "termine": "Palazzo Municipale Ferrara"
+    },
+    {
+     "file": "File:Ferrara, palazzo municipale (03).jpg",
+     "titolo": "Ferrara, palazzo municipale (03).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara,_palazzo_municipale_(03).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ferrara%2C_palazzo_municipale_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Gianni Careddu",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-09-25 14:35:54",
+     "larghezza": 5184,
+     "altezza": 3456,
+     "termine": "Palazzo Municipale Ferrara"
+    },
+    {
+     "file": "File:Ferrara, palazzo municipale (04).jpg",
+     "titolo": "Ferrara, palazzo municipale (04).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara,_palazzo_municipale_(04).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ferrara%2C_palazzo_municipale_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Gianni Careddu",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-09-25 14:36:10",
+     "larghezza": 5184,
+     "altezza": 3456,
+     "termine": "Palazzo Municipale Ferrara"
+    },
+    {
+     "file": "File:Ferrara, palazzo municipale (09).jpg",
+     "titolo": "Ferrara, palazzo municipale (09).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara,_palazzo_municipale_(09).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ferrara%2C_palazzo_municipale_%2809%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Gianni Careddu",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-09-25 13:44:07",
+     "larghezza": 5184,
+     "altezza": 3456,
+     "termine": "Palazzo Municipale Ferrara"
+    },
+    {
+     "file": "File:Ferrara, palazzo municipale (01).jpg",
+     "titolo": "Ferrara, palazzo municipale (01).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara,_palazzo_municipale_(01).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ferrara%2C_palazzo_municipale_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Gianni Careddu",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-09-25 13:49:43",
+     "larghezza": 4995,
+     "altezza": 3330,
+     "termine": "Palazzo Municipale Ferrara"
+    },
+    {
+     "file": "File:Ferrara, palazzo municipale (02).jpg",
+     "titolo": "Ferrara, palazzo municipale (02).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara,_palazzo_municipale_(02).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ferrara%2C_palazzo_municipale_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Gianni Careddu",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-09-25 13:49:46",
+     "larghezza": 4660,
+     "altezza": 3106,
+     "termine": "Palazzo Municipale Ferrara"
+    }
+   ],
+   "stato": "cercata"
   },
   {
    "chiave": "LA-1-03",
@@ -1195,8 +1375,21 @@
     "Bibbia di Borso d'Este unicorno",
     "unicorn Borso d'Este impresa"
    ],
-   "candidati": [],
-   "stato": "da_cercare"
+   "candidati": [
+    {
+     "file": "File:Unicorno portale schifanoia ferrara.JPG",
+     "titolo": "Unicorno portale schifanoia ferrara.JPG",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Unicorno_portale_schifanoia_ferrara.JPG",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Unicorno_portale_schifanoia_ferrara.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Nicola Quirico",
+     "licenza": "CC BY-SA 3.0",
+     "data": "2007-11-02",
+     "larghezza": 2432,
+     "altezza": 2261,
+     "termine": "unicorn Borso d'Este impresa"
+    }
+   ],
+   "stato": "cercata"
   },
   {
    "chiave": "EN-1-03",
@@ -1213,8 +1406,105 @@
     "Piazza Municipale Ferrara",
     "Renaissance trumpeters herald"
    ],
-   "candidati": [],
-   "stato": "da_cercare"
+   "candidati": [
+    {
+     "file": "File:Ferrara - Palazzo Municipale.jpg",
+     "titolo": "Ferrara - Palazzo Municipale.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara_-_Palazzo_Municipale.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ferrara_-_Palazzo_Municipale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Ingo Mehling",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2021-09-24 09:30:30",
+     "larghezza": 7428,
+     "altezza": 5407,
+     "termine": "Palazzo Municipale Ferrara"
+    },
+    {
+     "file": "File:Palazzo Municipale (Ferrara).jpg",
+     "titolo": "Palazzo Municipale (Ferrara).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Palazzo_Municipale_(Ferrara).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/9/91/Palazzo_Municipale_%28Ferrara%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Sergio Spolti",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-12-31 14:17:58",
+     "larghezza": 4032,
+     "altezza": 3024,
+     "termine": "Palazzo Municipale Ferrara"
+    },
+    {
+     "file": "File:Palazzo Municipale (Ferrara) BN.jpg",
+     "titolo": "Palazzo Municipale (Ferrara) BN.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Palazzo_Municipale_(Ferrara)_BN.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/9/93/Palazzo_Municipale_%28Ferrara%29_BN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Sergio Spolti",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-12-31 14:17:58",
+     "larghezza": 4032,
+     "altezza": 3024,
+     "termine": "Palazzo Municipale Ferrara"
+    },
+    {
+     "file": "File:Ferrara, palazzo municipale (03).jpg",
+     "titolo": "Ferrara, palazzo municipale (03).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara,_palazzo_municipale_(03).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ferrara%2C_palazzo_municipale_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Gianni Careddu",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-09-25 14:35:54",
+     "larghezza": 5184,
+     "altezza": 3456,
+     "termine": "Palazzo Municipale Ferrara"
+    },
+    {
+     "file": "File:Ferrara, palazzo municipale (04).jpg",
+     "titolo": "Ferrara, palazzo municipale (04).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara,_palazzo_municipale_(04).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ferrara%2C_palazzo_municipale_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Gianni Careddu",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-09-25 14:36:10",
+     "larghezza": 5184,
+     "altezza": 3456,
+     "termine": "Palazzo Municipale Ferrara"
+    },
+    {
+     "file": "File:Ferrara, palazzo municipale (09).jpg",
+     "titolo": "Ferrara, palazzo municipale (09).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara,_palazzo_municipale_(09).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ferrara%2C_palazzo_municipale_%2809%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Gianni Careddu",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-09-25 13:44:07",
+     "larghezza": 5184,
+     "altezza": 3456,
+     "termine": "Palazzo Municipale Ferrara"
+    },
+    {
+     "file": "File:Ferrara, palazzo municipale (01).jpg",
+     "titolo": "Ferrara, palazzo municipale (01).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara,_palazzo_municipale_(01).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ferrara%2C_palazzo_municipale_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Gianni Careddu",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-09-25 13:49:43",
+     "larghezza": 4995,
+     "altezza": 3330,
+     "termine": "Palazzo Municipale Ferrara"
+    },
+    {
+     "file": "File:Ferrara, palazzo municipale (02).jpg",
+     "titolo": "Ferrara, palazzo municipale (02).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara,_palazzo_municipale_(02).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ferrara%2C_palazzo_municipale_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Gianni Careddu",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2018-09-25 13:49:46",
+     "larghezza": 4660,
+     "altezza": 3106,
+     "termine": "Palazzo Municipale Ferrara"
+    }
+   ],
+   "stato": "cercata"
   },
   {
    "chiave": "SI-1-03",
@@ -1231,7 +1521,7 @@
     "Cattedrale di Ferrara facciata"
    ],
    "candidati": [],
-   "stato": "da_cercare"
+   "stato": "cercata"
   },
   {
    "chiave": "EL-1-03",
@@ -1248,7 +1538,7 @@
     "Albarello Ferrara spezieria"
    ],
    "candidati": [],
-   "stato": "da_cercare"
+   "stato": "cercata"
   },
   {
    "chiave": "IT-1-04",
@@ -1264,8 +1554,45 @@
     "zucca violina Piazza delle Erbe",
     "Piazza delle Erbe"
    ],
-   "candidati": [],
-   "stato": "da_cercare",
+   "candidati": [
+    {
+     "file": "File:Cucurbita moschata Zucca violina.jpg",
+     "titolo": "Cucurbita moschata Zucca violina.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Cucurbita_moschata_Zucca_violina.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cucurbita_moschata_Zucca_violina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "nociveglia",
+     "licenza": "CC BY 2.0",
+     "data": "2012-08-24 15:55:22",
+     "larghezza": 754,
+     "altezza": 1255,
+     "termine": "zucca violina"
+    },
+    {
+     "file": "File:Cucurbita moschata Zucca violina2.jpg",
+     "titolo": "Cucurbita moschata Zucca violina2.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Cucurbita_moschata_Zucca_violina2.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Cucurbita_moschata_Zucca_violina2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "nociveglia",
+     "licenza": "CC BY 2.0",
+     "data": "2009-08-15 12:53:56",
+     "larghezza": 1543,
+     "altezza": 1149,
+     "termine": "zucca violina"
+    },
+    {
+     "file": "File:Cucurbita moschata Zucca violina2 cropped.jpg",
+     "titolo": "Cucurbita moschata Zucca violina2 cropped.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Cucurbita_moschata_Zucca_violina2_cropped.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cucurbita_moschata_Zucca_violina2_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "nociveglia  (cropped by  User:RoRo )",
+     "licenza": "CC BY 2.0",
+     "data": "2009-08-15 12:53:56",
+     "larghezza": 1062,
+     "altezza": 950,
+     "termine": "zucca violina"
+    }
+   ],
+   "stato": "cercata",
    "scelta_precedente": {
     "esito": "nessuna",
     "voce_allora": "la zucca violina",
@@ -1286,8 +1613,105 @@
     "Piazza delle Erbe Ferrara",
     "mercato Ferrara"
    ],
-   "candidati": [],
-   "stato": "da_cercare"
+   "candidati": [
+    {
+     "file": "File:01 Ex MOF Ferrara in corso Isonzo.jpg",
+     "titolo": "01 Ex MOF Ferrara in corso Isonzo.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:01_Ex_MOF_Ferrara_in_corso_Isonzo.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/f/f1/01_Ex_MOF_Ferrara_in_corso_Isonzo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Lungoleno",
+     "licenza": "CC BY-SA 2.5",
+     "data": "2019-01-22 15:00:58",
+     "larghezza": 11136,
+     "altezza": 7574,
+     "termine": "mercato Ferrara"
+    },
+    {
+     "file": "File:Ex Mercato Ortofrutticolo (M.O.F.) di Ferrara - Pensilina.jpg",
+     "titolo": "Ex Mercato Ortofrutticolo (M.O.F.) di Ferrara - Pensilina.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ex_Mercato_Ortofrutticolo_(M.O.F.)_di_Ferrara_-_Pensilina.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/3/39/Ex_Mercato_Ortofrutticolo_%28M.O.F.%29_di_Ferrara_-_Pensilina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Lungoleno",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2015-06-09",
+     "larghezza": 1600,
+     "altezza": 1200,
+     "termine": "mercato Ferrara"
+    },
+    {
+     "file": "File:Ex Mercato Ortofrutticolo (M.O.F.) di Ferrara - Facciata in Corso Isonzo.jpg",
+     "titolo": "Ex Mercato Ortofrutticolo (M.O.F.) di Ferrara - Facciata in Corso Isonzo.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ex_Mercato_Ortofrutticolo_(M.O.F.)_di_Ferrara_-_Facciata_in_Corso_Isonzo.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/2/26/Ex_Mercato_Ortofrutticolo_%28M.O.F.%29_di_Ferrara_-_Facciata_in_Corso_Isonzo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Lungoleno",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2015-06-09",
+     "larghezza": 1600,
+     "altezza": 1200,
+     "termine": "mercato Ferrara"
+    },
+    {
+     "file": "File:Ex Mercato Ortofrutticolo (M.O.F.) di Ferrara (dal piazzale interno).jpg",
+     "titolo": "Ex Mercato Ortofrutticolo (M.O.F.) di Ferrara (dal piazzale interno).jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ex_Mercato_Ortofrutticolo_(M.O.F.)_di_Ferrara_(dal_piazzale_interno).jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Ex_Mercato_Ortofrutticolo_%28M.O.F.%29_di_Ferrara_%28dal_piazzale_interno%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Lungoleno",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2015-05-28",
+     "larghezza": 3264,
+     "altezza": 2448,
+     "termine": "mercato Ferrara"
+    },
+    {
+     "file": "File:Ex Mercato Ortofrutticolo (M.O.F.) di Ferrara - Palazzina vista dal parcheggio attuale.jpg",
+     "titolo": "Ex Mercato Ortofrutticolo (M.O.F.) di Ferrara - Palazzina vista dal parcheggio attuale.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ex_Mercato_Ortofrutticolo_(M.O.F.)_di_Ferrara_-_Palazzina_vista_dal_parcheggio_attuale.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ex_Mercato_Ortofrutticolo_%28M.O.F.%29_di_Ferrara_-_Palazzina_vista_dal_parcheggio_attuale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Lungoleno",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2015-06-09",
+     "larghezza": 1600,
+     "altezza": 1200,
+     "termine": "mercato Ferrara"
+    },
+    {
+     "file": "File:Ex Mercato Ortofrutticolo (M.O.F.) di Ferrara - Facciata in Corso Isonzo, con torre dell'orologio.jpg",
+     "titolo": "Ex Mercato Ortofrutticolo (M.O.F.) di Ferrara - Facciata in Corso Isonzo, con torre dell'orologio.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ex_Mercato_Ortofrutticolo_(M.O.F.)_di_Ferrara_-_Facciata_in_Corso_Isonzo,_con_torre_dell%27orologio.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/9/95/Ex_Mercato_Ortofrutticolo_%28M.O.F.%29_di_Ferrara_-_Facciata_in_Corso_Isonzo%2C_con_torre_dell%27orologio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Lungoleno",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2015-06-09",
+     "larghezza": 1200,
+     "altezza": 1600,
+     "termine": "mercato Ferrara"
+    },
+    {
+     "file": "File:Ex Mercato Ortofrutticolo (M.O.F.) di Ferrara - Palazzina vista dall'ampio parcheggio attuale.jpg",
+     "titolo": "Ex Mercato Ortofrutticolo (M.O.F.) di Ferrara - Palazzina vista dall'ampio parcheggio attuale.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ex_Mercato_Ortofrutticolo_(M.O.F.)_di_Ferrara_-_Palazzina_vista_dall%27ampio_parcheggio_attuale.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ex_Mercato_Ortofrutticolo_%28M.O.F.%29_di_Ferrara_-_Palazzina_vista_dall%27ampio_parcheggio_attuale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Lungoleno",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2015-06-09",
+     "larghezza": 1600,
+     "altezza": 1200,
+     "termine": "mercato Ferrara"
+    },
+    {
+     "file": "File:Ex Mercato Ortofrutticolo (M.O.F.) di Ferrara - Ingresso principale su Corso Isonzo.jpg",
+     "titolo": "Ex Mercato Ortofrutticolo (M.O.F.) di Ferrara - Ingresso principale su Corso Isonzo.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ex_Mercato_Ortofrutticolo_(M.O.F.)_di_Ferrara_-_Ingresso_principale_su_Corso_Isonzo.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/5/59/Ex_Mercato_Ortofrutticolo_%28M.O.F.%29_di_Ferrara_-_Ingresso_principale_su_Corso_Isonzo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Lungoleno",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2015-05-28",
+     "larghezza": 2581,
+     "altezza": 1840,
+     "termine": "mercato Ferrara"
+    }
+   ],
+   "stato": "cercata"
   },
   {
    "chiave": "LA-1-04",
@@ -1322,7 +1746,7 @@
     "choir loft"
    ],
    "candidati": [],
-   "stato": "da_cercare"
+   "stato": "cercata"
   },
   {
    "chiave": "SI-1-04",
@@ -1338,8 +1762,105 @@
     "barber shop medieval",
     "Piazza Trento Trieste Ferrara"
    ],
-   "candidati": [],
-   "stato": "da_cercare"
+   "candidati": [
+    {
+     "file": "File:Piazza Trento e Trieste - Ex Palazzo della Ragione, Torre Della Vittoria and Cathedral of Ferrara. Ferrara, Italy.jpg",
+     "titolo": "Piazza Trento e Trieste - Ex Palazzo della Ragione, Torre Della Vittoria and Cathedral of Ferrara. Ferrara, Italy.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Piazza_Trento_e_Trieste_-_Ex_Palazzo_della_Ragione,_Torre_Della_Vittoria_and_Cathedral_of_Ferrara._Ferrara,_Italy.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/7/73/Piazza_Trento_e_Trieste_-_Ex_Palazzo_della_Ragione%2C_Torre_Della_Vittoria_and_Cathedral_of_Ferrara._Ferrara%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Ввласенко",
+     "licenza": "CC BY-SA 3.0",
+     "data": "2016-06-07 12:50:28",
+     "larghezza": 5774,
+     "altezza": 3926,
+     "termine": "Piazza Trento Trieste Ferrara"
+    },
+    {
+     "file": "File:Cortevecchia (via) Ferrara - piazza Trento e Trieste Torre Vittoria 01.jpg",
+     "titolo": "Cortevecchia (via) Ferrara - piazza Trento e Trieste Torre Vittoria 01.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Cortevecchia_(via)_Ferrara_-_piazza_Trento_e_Trieste_Torre_Vittoria_01.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Cortevecchia_%28via%29_Ferrara_-_piazza_Trento_e_Trieste_Torre_Vittoria_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Lungoleno",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2014-05-19 12:51:47",
+     "larghezza": 5067,
+     "altezza": 3801,
+     "termine": "Piazza Trento Trieste Ferrara"
+    },
+    {
+     "file": "File:Ferrara Piazza Trento-Trieste 5.jpg",
+     "titolo": "Ferrara Piazza Trento-Trieste 5.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara_Piazza_Trento-Trieste_5.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ferrara_Piazza_Trento-Trieste_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Zairon",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2022-04-28 09:11:35",
+     "larghezza": 4583,
+     "altezza": 3110,
+     "termine": "Piazza Trento Trieste Ferrara"
+    },
+    {
+     "file": "File:Ferrara Piazza Trento-Trieste 1.jpg",
+     "titolo": "Ferrara Piazza Trento-Trieste 1.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara_Piazza_Trento-Trieste_1.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ferrara_Piazza_Trento-Trieste_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Zairon",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2022-04-28 09:10:59",
+     "larghezza": 4499,
+     "altezza": 3035,
+     "termine": "Piazza Trento Trieste Ferrara"
+    },
+    {
+     "file": "File:Ferrara Piazza Trento-Trieste 2.jpg",
+     "titolo": "Ferrara Piazza Trento-Trieste 2.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara_Piazza_Trento-Trieste_2.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/4/45/Ferrara_Piazza_Trento-Trieste_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Zairon",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2022-04-28 09:10:14",
+     "larghezza": 4559,
+     "altezza": 3079,
+     "termine": "Piazza Trento Trieste Ferrara"
+    },
+    {
+     "file": "File:Ferrara Piazza Trento-Trieste 4.jpg",
+     "titolo": "Ferrara Piazza Trento-Trieste 4.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara_Piazza_Trento-Trieste_4.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ferrara_Piazza_Trento-Trieste_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Zairon",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2022-04-28 09:09:16",
+     "larghezza": 4499,
+     "altezza": 3162,
+     "termine": "Piazza Trento Trieste Ferrara"
+    },
+    {
+     "file": "File:Ferrara Piazza Trento-Trieste 3.jpg",
+     "titolo": "Ferrara Piazza Trento-Trieste 3.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Ferrara_Piazza_Trento-Trieste_3.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/1/10/Ferrara_Piazza_Trento-Trieste_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Zairon",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2022-04-28 09:09:44",
+     "larghezza": 4446,
+     "altezza": 3148,
+     "termine": "Piazza Trento Trieste Ferrara"
+    },
+    {
+     "file": "File:Piazza Trento e Trieste Ferrara 2023.jpg",
+     "titolo": "Piazza Trento e Trieste Ferrara 2023.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Piazza_Trento_e_Trieste_Ferrara_2023.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/7/78/Piazza_Trento_e_Trieste_Ferrara_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Aki 01",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2023-04-03",
+     "larghezza": 3648,
+     "altezza": 2736,
+     "termine": "Piazza Trento Trieste Ferrara"
+    }
+   ],
+   "stato": "cercata"
   },
   {
    "chiave": "EL-1-04",
