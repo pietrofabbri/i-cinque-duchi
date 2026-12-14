@@ -1,6 +1,6 @@
 # Scelta delle immagini dell'anno 1
 
-Questa cartella contiene la pagina con cui Pietro sceglie un'immagine per ognuna delle 180 voci dell'anno 1 (30 tappe, sei lingue: IT, FE, LA, EN, SI, EL), e le miniature dei candidati. **Non è stata pubblicata**: questo file dice come farlo.
+Questa cartella contiene la pagina con cui Pietro sceglie un'immagine per ognuna delle 180 voci dell'anno 1 (30 tappe, sei lingue: IT, FE, LA, EN, SI, EL), e le miniature dei candidati. **Pubblicata il 15/12/2026**: https://claude.ai/artifact/4cnPtQf6qFe3uYSqy8NaBh (collezione db `scelte_anno1`). Le miniature (`miniature-N.json`) non sono nel repository (`.gitignore`): si rigenerano con gli script qui sotto. La ricerca su Commons e le miniature sono state fatte dal Mac di Pietro, perché dal cloud Commons risponde 429.
 
 Chi riprende il lavoro senza altro contesto: i candidati vengono da `dati/lingue/immagini_anno1.json`, prodotto da `sorgenti/lingue/cerca_immagini_anno.py`; le regole sulle immagini sono in `docs/videogioco-5-duchi-lingue-immagini.md` (§6.3 descrive questo flusso).
 

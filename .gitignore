@@ -11,3 +11,6 @@ node_modules/
 
 # pagine di verifica delle carte, rigenerate da sorgenti/gis/verifica_mappe_disegno.py
 verifica/
+
+# miniature delle pagine di scelta: rigenerabili, pubblicate come file della pagina
+sorgenti/lingue/scelta/anno*/miniature-[0-9]*.json
