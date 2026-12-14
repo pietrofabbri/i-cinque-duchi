@@ -1,8 +1,8 @@
 ---
 titolo: Videogioco "I cinque duchi" — le immagini degli oggetti di interazione: dove vengono e perché si dichiarano
 tipo: normativo
-versione: 0.11
-data: 2026-11-20
+versione: 0.12
+data: 2026-12-14
 autore: Pietro Fabbri (con Claude)
 fonte: ricerca su Wikimedia Commons del 02/10/2026
 documenti collegati: videogioco-5-duchi-lingue.md (v0.11), videogioco-5-duchi-ritratti.md (v0.6), videogioco-5-duchi-luoghi-edifici.md (v0.7), videogioco-5-duchi-esercizi.md (v0.3), AGENTS.md, FONTI-E-LICENZE.md
@@ -249,12 +249,22 @@ Le voci degli oggetti servono alle tappe facoltative, ma gli stessi oggetti comp
 **Q6 — Chi ridimensiona, e quando? (non bloccante, tecnica)**
 Ridurre a 96×72 gli spinelli di Commons richiede un'immagine minima (§4.1), un taglio che non alteri la proporzione, e una decisione sul formato. Il metodo (`ritratto_reale.py` per i ritratti) esiste già e va ripreso, ma nessuna immagine degli oggetti è ancora stata ridotta, perché nessuna è stata scelta.
 
+### 6.3 La scelta per anno (dal 14/12/2026)
+
+Le voci sono state riscritte **una per tappa e per lingua** (`dati/lingue/bozze_150/<SIGLA>.json`, campo `termini_immagine`; l'italiano in `cibi_per_tappa.json`, campo `piatto`), e i candidati dei due giri precedenti riguardano le voci di prima. Per non scegliere sul vecchio, la scelta si fa **anno per anno**, e per ora solo per l'anno 1 (180 voci: 30 tappe per sei lingue, IT, FE, LA, EN, SI, EL).
+
+- **Ricerca**: `python3 sorgenti/lingue/cerca_immagini_anno.py --anno 1` scrive `dati/lingue/immagini_anno1.json`. Per ogni voce cerca su Commons fino a 8 candidati con licenza libera **e autore noto** (i file senza autore si scartano, come in G5/G8), con titolo, url della pagina, url del file, autore, licenza e dimensioni. Per l'italiano cerca il piatto e, solo se i candidati sono meno di tre, il luogo della tappa. Salva dopo ogni voce e riprende da dove era; sul 429 di Commons fa backoff esponenziale e allunga la pausa di base.
+- **Scelte precedenti**: le scelte provvisorie di Pietro (`scelte_immagini_pietro.json`) si riportano come `scelta_precedente` **solo se la voce è rimasta identica**; è una proposta da confermare, non una scelta. Le altre non valgono e non compaiono.
+- **Pagina**: `python3 sorgenti/lingue/scelta/miniature_anno.py --anno 1` e poi `genera_pagina_anno.py --anno 1` producono `sorgenti/lingue/scelta/anno1/` (pagina `index.html`, miniature a 250 px da upload.wikimedia.org in file `miniature-N.json` sotto i 15 MB). La pagina mostra una tappa per volta, sei voci, e salva nella collezione `scelte_anno1` (la collezione `scelte` della prima pagina resta separata). Come si pubblica: `sorgenti/lingue/scelta/anno1/README.md`.
+- **Limite noto**: la rete del progetto riceve spesso 429 da Commons; la ricerca può richiedere più lanci, e un lancio interrotto non perde il lavoro fatto.
+
 ---
 
 ## 7. Registro delle modifiche
 
 | Data | Versione | Che cosa è cambiato |
 |---|---|---|
+| 14/12/2026 | 0.12 | Aggiunta §6.3: la scelta delle immagini per anno (anno 1, 180 voci), con ricerca, scelte precedenti valide solo a voce invariata e pagina per tappa. |
 | 20/11/2026 | 0.11 | Tolti 5 candidati senza l'autore che la licenza richiede; conti dei respinti aggiornati (10 per merito, 0 per metadati); voci dei cibi cambiate dalla validazione da ricercare. |
 | 08/10/2026 | 0.10 | Q2 chiusa con la revisione delle voci; la ricerca è rifatta per le voci nuove (cerca_immagini_v2.py) e lo strumento di scelta esiste (sorgenti/lingue/scelta/), con l'accesso a Commons aperto da Pietro l'08/10/2026. |
 | 07/10/2026 | 0.9 | Q1: Pietro sceglie le immagini con uno strumento che il progetto prepara, dopo la revisione delle voci; Q3 chiusa: latino e greco dai corpus epigrafici e dalle biblioteche digitali (decisioni di Pietro del 07/10/2026). |

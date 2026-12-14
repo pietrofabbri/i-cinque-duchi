@@ -8021,6 +8021,42 @@
    "riga": 250,
    "scritto": "72",
    "soggetto": "gli"
+  },
+  {
+   "numero": null,
+   "riga": 254,
+   "scritto": "due",
+   "soggetto": "giri"
+  },
+  {
+   "numero": 180,
+   "riga": 254,
+   "scritto": "180",
+   "soggetto": "voci"
+  },
+  {
+   "numero": 30,
+   "riga": 254,
+   "scritto": "30",
+   "soggetto": "tappe"
+  },
+  {
+   "numero": 6,
+   "riga": 254,
+   "scritto": "sei",
+   "soggetto": "lingue"
+  },
+  {
+   "numero": 8,
+   "riga": 256,
+   "scritto": "8",
+   "soggetto": "candidati"
+  },
+  {
+   "numero": 6,
+   "riga": 258,
+   "scritto": "sei",
+   "soggetto": "voci"
   }
  ],
  "videogioco-5-duchi-lingue.md": [

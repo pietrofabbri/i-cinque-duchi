@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "data": "2026-12-11",
+ "data": "2026-12-14",
  "anno": 1,
  "nota": "Proposte, non scelte. Candidati su Wikimedia Commons con licenza libera e autore dichiarato (i file senza autore sono scartati, regola del progetto), cercati per le voci attuali di ogni tappa. `scelta_precedente` c'è solo se la voce è rimasta la stessa di quando Pietro scelse (dati/lingue/scelte_immagini_pietro.json): è da confermare, non è definitiva. Le scelte si fanno con sorgenti/lingue/scelta/anno1/ e si registrano poi in dati/lingue/attestazione_oggetti.json.",
  "risultati": [
@@ -892,8 +892,105 @@
     "Guido d'Arezzo",
     "Abbazia di Pomposa"
    ],
-   "candidati": [],
-   "stato": "da_cercare"
+   "candidati": [
+    {
+     "file": "File:Guido d'Arezzo crater EN0242885549M.jpg",
+     "titolo": "Guido d'Arezzo crater EN0242885549M.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Guido_d%27Arezzo_crater_EN0242885549M.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/d/de/Guido_d%27Arezzo_crater_EN0242885549M.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "NASA",
+     "licenza": "Public domain",
+     "data": "2012-04-14",
+     "larghezza": 512,
+     "altezza": 509,
+     "termine": "Guido d'Arezzo"
+    },
+    {
+     "file": "File:Guido d'Arezzo crater EN1035298482M.jpg",
+     "titolo": "Guido d'Arezzo crater EN1035298482M.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Guido_d%27Arezzo_crater_EN1035298482M.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/0/08/Guido_d%27Arezzo_crater_EN1035298482M.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "James Stuby based on NASA image",
+     "licenza": "Public domain",
+     "data": "2014-02-21",
+     "larghezza": 1228,
+     "altezza": 1226,
+     "termine": "Guido d'Arezzo"
+    },
+    {
+     "file": "File:Guido van Arezzo.jpg",
+     "titolo": "Guido van Arezzo.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Guido_van_Arezzo.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/5/53/Guido_van_Arezzo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "The original uploader was  Robbot  at  Dutch Wikipedia .",
+     "licenza": "Public domain",
+     "data": "20 April 2004 (original upload date)",
+     "larghezza": 371,
+     "altezza": 552,
+     "termine": "Guido d'Arezzo"
+    },
+    {
+     "file": "File:Guido Aretino.jpg",
+     "titolo": "Guido Aretino.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Guido_Aretino.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/1/12/Guido_Aretino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "No machine-readable author provided.  RicciSpeziari~commonswiki  assumed (based on copyright claims).",
+     "licenza": "CC BY-SA 3.0",
+     "data": "7 August 2007 (original upload date)",
+     "larghezza": 862,
+     "altezza": 1640,
+     "termine": "Guido d'Arezzo"
+    },
+    {
+     "file": "File:Guido d'Arezzo apprenant monocorde Theobald.jpg",
+     "titolo": "Guido d'Arezzo apprenant monocorde Theobald.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Guido_d%27Arezzo_apprenant_monocorde_Theobald.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Guido_d%27Arezzo_apprenant_monocorde_Theobald.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Unknown author Unknown author",
+     "licenza": "CC BY-SA 3.0",
+     "data": "12 th  century date QS:P,+1150-00-00T00:00:00Z/7",
+     "larghezza": 870,
+     "altezza": 1164,
+     "termine": "Guido d'Arezzo"
+    },
+    {
+     "file": "File:Casa Frisia (via Guido d'Arezzo) 1.jpg",
+     "titolo": "Casa Frisia (via Guido d'Arezzo) 1.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Casa_Frisia_(via_Guido_d%27Arezzo)_1.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Casa_Frisia_%28via_Guido_d%27Arezzo%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Plumbago Capensis",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2021-02-02",
+     "larghezza": 3888,
+     "altezza": 5184,
+     "termine": "Guido d'Arezzo"
+    },
+    {
+     "file": "File:Casa Frisia (via Guido d'Arezzo) 4.png",
+     "titolo": "Casa Frisia (via Guido d'Arezzo) 4.png",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Casa_Frisia_(via_Guido_d%27Arezzo)_4.png",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Casa_Frisia_%28via_Guido_d%27Arezzo%29_4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Plumbago Capensis",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2021-02-02",
+     "larghezza": 3888,
+     "altezza": 3284,
+     "termine": "Guido d'Arezzo"
+    },
+    {
+     "file": "File:Casa Frisia (via Guido d'Arezzo) 2.jpg",
+     "titolo": "Casa Frisia (via Guido d'Arezzo) 2.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Casa_Frisia_(via_Guido_d%27Arezzo)_2.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/6/60/Casa_Frisia_%28via_Guido_d%27Arezzo%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Plumbago Capensis",
+     "licenza": "CC BY-SA 4.0",
+     "data": "2021-02-02",
+     "larghezza": 3888,
+     "altezza": 5184,
+     "termine": "Guido d'Arezzo"
+    }
+   ],
+   "stato": "cercata"
   },
   {
    "chiave": "SI-1-02",
@@ -910,7 +1007,7 @@
     "Abbazia di Pomposa pavimento"
    ],
    "candidati": [],
-   "stato": "da_cercare"
+   "stato": "cercata"
   },
   {
    "chiave": "EL-1-02",
@@ -926,8 +1023,105 @@
     "Abbazia di Pomposa",
     "Pomposa abbey Codigoro"
    ],
-   "candidati": [],
-   "stato": "da_cercare"
+   "candidati": [
+    {
+     "file": "File:Abbazia di Pomposa - Belltower.jpg",
+     "titolo": "Abbazia di Pomposa - Belltower.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Abbazia_di_Pomposa_-_Belltower.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Abbazia_di_Pomposa_-_Belltower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "This Photo  was taken by    Miha Peče   .  Feel free to use my photos, but please mention me as the author.  I would muc",
+     "licenza": "CC BY 4.0",
+     "data": "2024-06-28 10:29:08",
+     "larghezza": 5520,
+     "altezza": 8288,
+     "termine": "Abbazia di Pomposa"
+    },
+    {
+     "file": "File:Abbazia di Pomposa chapter house 3.jpg",
+     "titolo": "Abbazia di Pomposa chapter house 3.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Abbazia_di_Pomposa_chapter_house_3.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/6/64/Abbazia_di_Pomposa_chapter_house_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Periegetes",
+     "licenza": "CC BY-SA 4.0",
+     "data": "14 September 2022 (according to   Exif   data)",
+     "larghezza": 3468,
+     "altezza": 4624,
+     "termine": "Abbazia di Pomposa"
+    },
+    {
+     "file": "File:Abbazia di Pomposa, Refectory, fresco.jpg",
+     "titolo": "Abbazia di Pomposa, Refectory, fresco.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Abbazia_di_Pomposa,_Refectory,_fresco.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/8/86/Abbazia_di_Pomposa%2C_Refectory%2C_fresco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Periegetes",
+     "licenza": "CC BY-SA 4.0",
+     "data": "14 September 2022 (according to   Exif   data)",
+     "larghezza": 4624,
+     "altezza": 3468,
+     "termine": "Abbazia di Pomposa"
+    },
+    {
+     "file": "File:Abbazia di Pomposa refectory, Christ.jpg",
+     "titolo": "Abbazia di Pomposa refectory, Christ.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Abbazia_di_Pomposa_refectory,_Christ.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Abbazia_di_Pomposa_refectory%2C_Christ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Periegetes",
+     "licenza": "CC BY-SA 4.0",
+     "data": "14 September 2022 (according to   Exif   data)",
+     "larghezza": 4624,
+     "altezza": 3468,
+     "termine": "Abbazia di Pomposa"
+    },
+    {
+     "file": "File:Abbazia di Pomposa chapter house.jpg",
+     "titolo": "Abbazia di Pomposa chapter house.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Abbazia_di_Pomposa_chapter_house.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/7/79/Abbazia_di_Pomposa_chapter_house.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Periegetes",
+     "licenza": "CC BY-SA 4.0",
+     "data": "14 September 2022 (according to   Exif   data)",
+     "larghezza": 3468,
+     "altezza": 4624,
+     "termine": "Abbazia di Pomposa"
+    },
+    {
+     "file": "File:Abbazia di Pomposa - Refectory, last supper.jpg",
+     "titolo": "Abbazia di Pomposa - Refectory, last supper.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Abbazia_di_Pomposa_-_Refectory,_last_supper.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/4/45/Abbazia_di_Pomposa_-_Refectory%2C_last_supper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Periegetes",
+     "licenza": "CC BY-SA 4.0",
+     "data": "14 September 2022 (according to   Exif   data)",
+     "larghezza": 4624,
+     "altezza": 3468,
+     "termine": "Abbazia di Pomposa"
+    },
+    {
+     "file": "File:Abbazia di pomposa 02.jpg",
+     "titolo": "Abbazia di pomposa 02.jpg",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Abbazia_di_pomposa_02.jpg",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Abbazia_di_pomposa_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Marieke Kuijjer",
+     "licenza": "CC BY-SA 2.0",
+     "data": "2009-03-01 10:45:12",
+     "larghezza": 900,
+     "altezza": 1107,
+     "termine": "Abbazia di Pomposa"
+    },
+    {
+     "file": "File:Abbazia di Pomposa - Front view.JPG",
+     "titolo": "Abbazia di Pomposa - Front view.JPG",
+     "url_pagina": "https://commons.wikimedia.org/wiki/File:Abbazia_di_Pomposa_-_Front_view.JPG",
+     "url_file": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Abbazia_di_Pomposa_-_Front_view.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "autore": "Patrice78500",
+     "licenza": "CC BY-SA 3.0",
+     "data": "2010-04-21",
+     "larghezza": 1536,
+     "altezza": 2048,
+     "termine": "Abbazia di Pomposa"
+    }
+   ],
+   "stato": "cercata"
   },
   {
    "chiave": "IT-1-03",
