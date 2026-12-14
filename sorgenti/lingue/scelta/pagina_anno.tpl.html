@@ -1,0 +1,280 @@
+<title>Scelta immagini anno 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,700;1,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#f6f1e7; --carta:#fffcf5; --fg:#2a241c; --tenue:#6f6556; --linea:#ddd2bf;
+  --accento:#8a2f1d; --accento-tenue:#f3e2d9; --ok:#2f6b3a; --ok-tenue:#e1eedf;
+  --no:#8a2f1d; --no-tenue:#f3dfd9; --curio:#2f5a6b; --curio-fondo:#e3eef1; --velo:rgba(30,25,18,.82);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1c1915; --carta:#25211b; --fg:#ece4d6; --tenue:#a99d8a; --linea:#3d362c;
+  --accento:#e08a6c; --accento-tenue:#3f2a22; --ok:#86c58f; --ok-tenue:#22352a;
+  --no:#e08a6c; --no-tenue:#3f2a22; --curio:#8cc3d6; --curio-fondo:#1f2e33; --velo:rgba(0,0,0,.85); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1c1915; --carta:#25211b; --fg:#ece4d6; --tenue:#a99d8a; --linea:#3d362c;
+  --accento:#e08a6c; --accento-tenue:#3f2a22; --ok:#86c58f; --ok-tenue:#22352a;
+  --no:#e08a6c; --no-tenue:#3f2a22; --curio:#8cc3d6; --curio-fondo:#1f2e33; --velo:rgba(0,0,0,.85); color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 "IBM Plex Sans",system-ui,sans-serif}
+.pagina{max-width:980px;margin:0 auto;padding-inline:16px;padding-block:28px 64px}
+h1{font:700 2rem/1.15 Spectral,Georgia,serif;margin:0 0 6px;text-wrap:balance}
+.sopra{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tenue);margin:0 0 6px}
+.intro{color:var(--tenue);max-width:65ch;margin:0 0 14px}
+.stato{font-size:.8rem;color:var(--tenue);display:flex;gap:8px;align-items:center;margin-bottom:14px}
+.stato .punto{width:8px;height:8px;border-radius:50%;background:var(--tenue);flex:none}
+.stato.ok .punto{background:var(--ok)} .stato.errore .punto{background:var(--no)}
+.barra{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:2;padding-block:8px;border-bottom:1px solid var(--linea);display:flex;flex-direction:column;gap:8px}
+.schede{display:flex;flex-wrap:wrap;gap:6px}
+.scheda{border:1px solid var(--linea);background:var(--carta);color:var(--fg);border-radius:999px;padding:6px 12px;font:inherit;font-size:.85rem;cursor:pointer;display:flex;gap:6px;align-items:baseline}
+.scheda .conto{font-size:.75rem;color:var(--tenue);font-variant-numeric:tabular-nums}
+.scheda[aria-selected="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.scheda[aria-selected="true"] .conto{color:var(--bg);opacity:.75}
+.filtri{display:flex;flex-wrap:wrap;gap:14px;font-size:.85rem;color:var(--tenue)}
+.filtri label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.voci{list-style:none;margin:0;padding:0}
+.anno{font:700 1.05rem Spectral,Georgia,serif;color:var(--accento);padding:20px 0 4px}
+.voce{padding:14px 0;border-bottom:1px solid var(--linea);display:flex;flex-direction:column;gap:8px}
+.capo{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:space-between}
+.capo .nome{font:500 1.12rem/1.3 Spectral,Georgia,serif;min-width:0}
+.capo .n{font:500 .8rem "IBM Plex Sans",sans-serif;color:var(--tenue);margin-right:6px;font-variant-numeric:tabular-nums}
+.capo .luogo{display:block;font:400 .78rem "IBM Plex Sans",sans-serif;color:var(--tenue)}
+.esito{font-size:.78rem;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--accento-tenue);color:var(--accento)}
+.esito.fatto{background:var(--ok-tenue);color:var(--ok)}
+.curio{font-size:.82rem;color:var(--curio);background:var(--curio-fondo);padding:6px 10px;border-radius:4px;max-width:75ch}
+.griglia{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px}
+.cand{position:relative;border:2px solid transparent;border-radius:6px;padding:0;background:var(--carta);cursor:pointer;overflow:hidden;font:inherit;color:inherit;text-align:left}
+.cand img,.cand .vuota{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--linea)}
+.cand .vuota{display:grid;place-items:center;font-size:.72rem;color:var(--tenue)}
+.cand .lic{display:block;font-size:.68rem;color:var(--tenue);padding:3px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cand[aria-pressed="true"]{border-color:var(--ok);box-shadow:0 0 0 2px var(--ok-tenue)}
+.cand[aria-pressed="true"]::after{content:"✓";position:absolute;top:6px;right:6px;width:24px;height:24px;border-radius:50%;background:var(--ok);color:var(--bg);display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.lente{position:absolute;top:6px;left:6px;width:26px;height:26px;border-radius:50%;border:none;background:var(--velo);color:#fff;font-size:.8rem;cursor:pointer;display:grid;place-items:center}
+.azioni{display:flex;gap:8px;flex-wrap:wrap}
+.azioni button{font:inherit;font-size:.8rem;padding:5px 10px;border:1px solid var(--linea);background:var(--carta);color:var(--fg);border-radius:4px;cursor:pointer}
+.azioni button[aria-pressed="true"]{background:var(--no-tenue);border-color:var(--no);color:var(--no);font-weight:600}
+.niente{font-size:.85rem;color:var(--tenue)}
+.vista{position:fixed;inset:0;background:var(--velo);z-index:10;display:flex;align-items:center;justify-content:center;padding:16px}
+[hidden]{display:none!important}
+.vista figure{margin:0;max-width:min(720px,100%);background:var(--carta);border-radius:8px;overflow:hidden;color:var(--fg)}
+.vista img{display:block;width:100%;max-height:70vh;object-fit:contain;background:#000}
+.vista figcaption{padding:10px 14px;font-size:.82rem;display:flex;flex-direction:column;gap:6px}
+.vista .riga{display:flex;gap:8px;flex-wrap:wrap}
+.vista .riga button,.vista .riga a{font:inherit;font-size:.82rem;padding:6px 12px;border-radius:4px;border:1px solid var(--linea);background:var(--carta);color:var(--fg);cursor:pointer;text-decoration:none}
+.vista .riga .scegli{background:var(--ok);color:var(--bg);border-color:var(--ok);font-weight:600}
+.tappe{display:flex;flex-wrap:wrap;gap:4px}
+.tappa-b{border:1px solid var(--linea);background:var(--carta);color:var(--fg);border-radius:6px;min-width:44px;padding:5px 6px;font:inherit;font-size:.8rem;cursor:pointer;display:flex;flex-direction:column;align-items:center;line-height:1.2}
+.tappa-b .conto{font-size:.68rem;color:var(--tenue);font-variant-numeric:tabular-nums}
+.tappa-b[aria-selected="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tappa-b[aria-selected="true"] .conto{color:var(--bg);opacity:.75}
+.tappa-b.completa:not([aria-selected="true"]){background:var(--ok-tenue);border-color:var(--ok)}
+.testa{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;justify-content:space-between;padding:16px 0 4px}
+.testa h2{font:700 1.3rem Spectral,Georgia,serif;margin:0;color:var(--accento)}
+.testa .luogo{font-size:.85rem;color:var(--tenue)}
+.nav{display:flex;gap:8px;padding-block:12px}
+.nav button{font:inherit;font-size:.85rem;padding:6px 14px;border:1px solid var(--linea);background:var(--carta);color:var(--fg);border-radius:4px;cursor:pointer}
+.nav button:disabled{opacity:.4;cursor:default}
+.lingua{display:inline-block;font:600 .72rem "IBM Plex Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--bg);background:var(--curio);border-radius:4px;padding:1px 7px;margin-right:8px;vertical-align:2px}
+.prec{font-size:.82rem;background:var(--accento-tenue);color:var(--fg);border-left:3px solid var(--accento);padding:6px 10px;border-radius:4px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;max-width:75ch}
+.prec button{font:inherit;font-size:.8rem;padding:3px 10px;border:1px solid var(--accento);background:var(--carta);color:var(--accento);border-radius:4px;cursor:pointer;font-weight:600}
+.cand .etich{position:absolute;bottom:22px;left:0;right:0;font-size:.64rem;font-weight:600;text-align:center;background:var(--accento);color:#fff;padding:1px 0}
+.cand .aut{display:block;font-size:.64rem;color:var(--tenue);padding:0 6px 3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+</style>
+
+<div class="pagina">
+  <p class="sopra">I cinque duchi · anno 1 · scelta delle immagini</p>
+  <h1>Un'immagine per ogni voce, tappa per tappa</h1>
+  <p class="intro">Ogni tappa ha sei voci, una per lingua. Tocca l'immagine che la rappresenta meglio: la scelta si salva da sola, un secondo tocco la toglie. La lente ingrandisce e mostra autore e licenza. Se nessuna va bene, premi <b>Nessuna va bene</b>: la voce verrà disegnata. Dove vedi <b>scelta precedente</b>, la voce è la stessa di quando avevi già scelto: conferma o cambia. Per le voci cambiate le scelte vecchie non valgono e non compaiono.</p>
+  <div class="stato" id="stato"><span class="punto"></span><span id="stato-testo">Collegamento all'archivio…</span></div>
+  <div class="barra">
+    <div class="tappe" id="tappe" role="tablist"></div>
+    <div class="filtri">
+      <label><input type="checkbox" id="f-da"> solo le voci ancora da scegliere</label>
+    </div>
+  </div>
+  <div id="testa" class="testa"></div>
+  <ol class="voci" id="voci"></ol>
+  <div class="nav"><button id="prec">← tappa precedente</button><button id="succ">tappa successiva →</button></div>
+</div>
+<div class="vista" id="vista" hidden></div>
+
+<script>
+const VOCI = /*DATI*/;
+const COLLEZIONE = "scelte_anno1";
+const NOMI = {IT:"italiano", FE:"ferrarese", LA:"latino", EN:"inglese", SI:"lingua dei segni", EL:"greco"};
+const TAPPE = [...new Set(VOCI.map(v => v.tappa))];
+const scelte = {};             // chiave -> {file|null, nessuna}
+const miniature = {};          // nome del file -> {file: dataURI}
+const caricamento = {};
+let db = null, tappa = TAPPE[0], soloDa = false;
+try { const h = decodeURIComponent(location.hash.slice(1)); if (TAPPE.includes(h)) tappa = h; } catch (e) {}
+
+function stato(t, tipo) { const s = document.getElementById("stato"); s.className = "stato " + (tipo || ""); document.getElementById("stato-testo").textContent = t; }
+const fatta = k => scelte[k] && (scelte[k].file || scelte[k].nessuna);
+const voceDi = k => VOCI.find(v => v.k === k);
+
+const mini = v => miniature[v.pacco] || null;
+async function carica(nome) {
+  if (!nome || miniature[nome] || caricamento[nome]) return caricamento[nome];
+  caricamento[nome] = fetch(nome).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+    .then(m => { miniature[nome] = m; if (nome === (VOCI.find(v => v.tappa === tappa) || {}).pacco) disegnaVoci(); });
+  return caricamento[nome];
+}
+
+function disegnaTappe() {
+  const el = document.getElementById("tappe");
+  el.replaceChildren(...TAPPE.map(t => {
+    const tutte = VOCI.filter(v => v.tappa === t);
+    const n = tutte.filter(v => fatta(v.k)).length;
+    const b = document.createElement("button");
+    b.className = "tappa-b" + (n === tutte.length ? " completa" : "");
+    b.setAttribute("role", "tab"); b.setAttribute("aria-selected", t === tappa);
+    const s1 = document.createElement("span"); s1.textContent = t;
+    const s2 = document.createElement("span"); s2.className = "conto"; s2.textContent = n + "/" + tutte.length;
+    b.append(s1, s2);
+    b.onclick = () => vai(t);
+    return b;
+  }));
+}
+
+function vai(t) {
+  tappa = t; try { history.replaceState(null, "", "#" + t); } catch (e) {}
+  disegna(); window.scrollTo({ top: 0 });
+}
+
+function salva(k, v, dati) {
+  scelte[k] = dati;
+  disegnaTappe(); aggiornaVoce(k);
+  if (!db) return;
+  stato("Salvataggio…");
+  const c = v.candidati.find(x => x.file === dati.file) || {};
+  const doc = { ...dati, lingua: v.lingua, tappa: v.tappa, voce: v.voce,
+                autore: dati.file ? (c.autore || "") : "", licenza: dati.file ? (c.licenza || "") : "",
+                url: dati.file ? (c.url || "") : "",
+                conferma_precedente: !!(dati.file && v.prec && v.prec.file === dati.file) || !!(dati.nessuna && v.prec && v.prec.esito === "nessuna"),
+                aggiornato: new Date().toISOString() };
+  db.collection(COLLEZIONE).doc(k).set(doc)
+    .then(() => stato("Scelte salvate nell'archivio", "ok"))
+    .catch(e => stato(e && e.code === "permission_denied" ? "Non hai il permesso di salvare: le scelte restano solo in questa vista" : "Salvataggio non riuscito: riprova fra poco", "errore"));
+}
+
+function scegli(v, file) {
+  const prima = scelte[v.k] || {};
+  salva(v.k, v, prima.file === file ? { file: null, nessuna: false } : { file, nessuna: false });
+}
+function nessuna(v) { const p = scelte[v.k] || {}; salva(v.k, v, p.nessuna ? { file: null, nessuna: false } : { file: null, nessuna: true }); }
+
+function apriVista(v, c) {
+  const vista = document.getElementById("vista");
+  const src = (mini(v) || {})[c.file];
+  vista.innerHTML = `<figure><img alt=""><figcaption><b></b><span class="meta"></span><div class="riga"><button class="scegli">Scegli questa</button><a target="_blank" rel="noopener">Apri su Commons</a><button class="chiudi">Chiudi</button></div></figcaption></figure>`;
+  const img = vista.querySelector("img"); if (src) img.src = src; img.alt = c.file;
+  vista.querySelector("b").textContent = v.voce + " · " + c.file.replace(/^File:/, "");
+  vista.querySelector(".meta").textContent = [c.autore, c.licenza, c.data, c.larghezza ? c.larghezza + "×" + c.altezza + " px" : ""].filter(Boolean).join(" · ");
+  vista.querySelector("a").href = c.url;
+  vista.querySelector(".scegli").textContent = (scelte[v.k]?.file === c.file) ? "Togli la scelta" : "Scegli questa";
+  vista.querySelector(".scegli").onclick = () => { scegli(v, c.file); chiudi(); };
+  const chiudi = () => { vista.hidden = true; vista.replaceChildren(); };
+  vista.querySelector(".chiudi").onclick = chiudi;
+  vista.onclick = e => { if (e.target === vista) chiudi(); };
+  vista.hidden = false;
+  vista.querySelector(".chiudi").focus();
+}
+document.addEventListener("keydown", e => { if (e.key === "Escape") { const v = document.getElementById("vista"); v.hidden = true; v.replaceChildren(); } });
+
+function voceEl(v) {
+  const li = document.createElement("li"); li.className = "voce"; li.dataset.k = v.k;
+  const capo = document.createElement("div"); capo.className = "capo";
+  const nome = document.createElement("div"); nome.className = "nome";
+  const lg = document.createElement("span"); lg.className = "lingua"; lg.textContent = NOMI[v.lingua] || v.lingua;
+  nome.append(lg, v.voce);
+  const es = document.createElement("span"); es.className = "esito";
+  capo.append(nome, es); li.append(capo);
+  if (v.curiosita) { const c = document.createElement("div"); c.className = "curio"; c.textContent = v.curiosita; li.append(c); }
+  if (v.prec) {
+    const p = document.createElement("div"); p.className = "prec";
+    const t = document.createElement("span");
+    const bt = document.createElement("button");
+    if (v.prec.file) {
+      t.textContent = "Scelta precedente: " + v.prec.file.replace(/^File:/, "") + (v.prec.fra_i_candidati ? "" : " (non ritrovata dalla ricerca nuova)");
+      bt.textContent = "Conferma"; bt.onclick = () => { if ((scelte[v.k] || {}).file !== v.prec.file) scegli(v, v.prec.file); };
+    } else {
+      t.textContent = "Scelta precedente: nessuna va bene.";
+      bt.textContent = "Conferma"; bt.onclick = () => { if (!(scelte[v.k] || {}).nessuna) nessuna(v); };
+    }
+    p.append(t, bt); li.append(p);
+  }
+  if (!v.candidati.length) {
+    const p = document.createElement("p"); p.className = "niente";
+    p.textContent = "Nessuna immagine libera con autore trovata: la voce verrà disegnata, a meno che tu non ne conosca una.";
+    li.append(p);
+  } else {
+    const g = document.createElement("div"); g.className = "griglia";
+    for (const c of v.candidati) {
+      const b = document.createElement("button"); b.className = "cand"; b.dataset.file = c.file;
+      const src = (mini(v) || {})[c.file];
+      if (src) { const img = document.createElement("img"); img.src = src; img.alt = c.file.replace(/^File:/, ""); img.loading = "lazy"; b.append(img); }
+      else { const d = document.createElement("span"); d.className = "vuota"; d.textContent = mini(v) ? "miniatura assente" : "carico…"; b.append(d); }
+      if (v.prec && v.prec.file === c.file) { const e = document.createElement("span"); e.className = "etich"; e.textContent = "scelta precedente"; b.append(e); }
+      const lic = document.createElement("span"); lic.className = "lic"; lic.textContent = c.licenza; b.append(lic);
+      const au = document.createElement("span"); au.className = "aut"; au.textContent = c.autore; b.append(au);
+      const lente = document.createElement("span"); lente.className = "lente"; lente.setAttribute("role", "button"); lente.setAttribute("aria-label", "Ingrandisci"); lente.textContent = "⤢";
+      lente.onclick = e => { e.stopPropagation(); apriVista(v, c); };
+      b.append(lente);
+      b.onclick = () => scegli(v, c.file);
+      g.append(b);
+    }
+    li.append(g);
+  }
+  const az = document.createElement("div"); az.className = "azioni";
+  const nn = document.createElement("button"); nn.className = "nessuna"; nn.textContent = "Nessuna va bene";
+  nn.onclick = () => nessuna(v);
+  az.append(nn); li.append(az);
+  aggiornaVoce(v.k, li);
+  return li;
+}
+
+function aggiornaVoce(k, li) {
+  li = li || document.querySelector(`.voce[data-k="${k}"]`);
+  if (!li) return;
+  const v = voceDi(k), s = scelte[k] || {};
+  li.querySelectorAll(".cand").forEach(b => b.setAttribute("aria-pressed", s.file === b.dataset.file));
+  const nn = li.querySelector(".nessuna"); if (nn) nn.setAttribute("aria-pressed", !!s.nessuna);
+  const es = li.querySelector(".esito");
+  es.className = "esito" + (fatta(k) ? " fatto" : "");
+  es.textContent = s.file ? "scelta fatta" : s.nessuna ? "da disegnare" : v && v.prec ? "da confermare" : "da scegliere";
+}
+
+function disegnaVoci() {
+  const ol = document.getElementById("voci");
+  const vs = VOCI.filter(v => v.tappa === tappa && (!soloDa || !fatta(v.k)));
+  const t = VOCI.find(v => v.tappa === tappa);
+  const testa = document.getElementById("testa");
+  const h = document.createElement("h2"); h.textContent = "Tappa " + tappa;
+  const l = document.createElement("span"); l.className = "luogo"; l.textContent = t ? t.luogo : "";
+  testa.replaceChildren(h, l);
+  const nodi = vs.map(voceEl);
+  if (!vs.length) { const p = document.createElement("li"); p.className = "niente"; p.textContent = "Tutte le voci di questa tappa hanno una scelta."; nodi.push(p); }
+  ol.replaceChildren(...nodi);
+  const i = TAPPE.indexOf(tappa);
+  document.getElementById("prec").disabled = i <= 0;
+  document.getElementById("succ").disabled = i >= TAPPE.length - 1;
+}
+
+function disegna() { disegnaTappe(); disegnaVoci(); const t = VOCI.find(v => v.tappa === tappa); if (t) carica(t.pacco); }
+document.getElementById("f-da").onchange = e => { soloDa = e.target.checked; disegnaVoci(); };
+document.getElementById("prec").onclick = () => vai(TAPPE[TAPPE.indexOf(tappa) - 1]);
+document.getElementById("succ").onclick = () => vai(TAPPE[TAPPE.indexOf(tappa) + 1]);
+disegna();
+
+(async () => {
+  try { db = await window.claude?.use("db"); } catch (e) { db = null; }
+  if (!db) { stato("L'archivio non è raggiungibile da questa vista: le scelte restano solo qui e si perdono chiudendo la pagina", "errore"); return; }
+  stato("Archivio collegato", "ok");
+  db.collection(COLLEZIONE).onSnapshot(snap => {
+    for (const d of snap.docs) { const x = d.data() || {}; scelte[d.id] = { file: x.file || null, nessuna: !!x.nessuna }; }
+    disegnaTappe();
+    document.querySelectorAll(".voce").forEach(li => aggiornaVoce(li.dataset.k, li));
+  }, () => stato("L'archivio si è scollegato: ricarica la pagina", "errore"));
+})();
+</script>
