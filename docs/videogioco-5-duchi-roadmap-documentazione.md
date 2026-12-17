@@ -4,7 +4,7 @@ tipo: piano
 versione: 0.12
 data: 2026-11-27
 autore: Pietro Fabbri (con Claude)
-documenti collegati: videogioco-5-duchi-audit.md (v0.34), videogioco-5-duchi-gioco.md (v0.9), videogioco-5-duchi-esercizi.md (v0.3), videogioco-5-duchi-meccaniche.md (v0.7), videogioco-5-duchi-tappa-1-01.md (v0.6)
+documenti collegati: videogioco-5-duchi-audit.md (v0.34), videogioco-5-duchi-gioco.md (v0.9), videogioco-5-duchi-esercizi.md (v0.3), videogioco-5-duchi-meccaniche.md (v0.7), videogioco-5-duchi-tappa-1-01.md (v1.0)
 ---
 
 # Roadmap: risistemare la documentazione

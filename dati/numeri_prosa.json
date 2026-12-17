@@ -17879,142 +17879,1024 @@
    "soggetto": "duchi"
   },
   {
+   "numero": 7,
+   "riga": 2,
+   "scritto": "sette",
+   "soggetto": "livelli"
+  },
+  {
+   "numero": 6,
+   "riga": 7,
+   "scritto": "sei",
+   "soggetto": "livelli"
+  },
+  {
+   "numero": 7,
+   "riga": 17,
+   "scritto": "sette",
+   "soggetto": "livelli"
+  },
+  {
+   "numero": 6,
+   "riga": 17,
+   "scritto": "sei",
+   "soggetto": "livelli"
+  },
+  {
+   "numero": 15,
+   "riga": 28,
+   "scritto": "quindici",
+   "soggetto": "parti"
+  },
+  {
    "numero": null,
-   "riga": 37,
+   "riga": 28,
+   "scritto": "due",
+   "soggetto": "controlli"
+  },
+  {
+   "numero": 18,
+   "riga": 53,
+   "scritto": "18",
+   "soggetto": "parole"
+  },
+  {
+   "numero": 4,
+   "riga": 53,
+   "scritto": "4",
+   "soggetto": "per"
+  },
+  {
+   "numero": 10,
+   "riga": 53,
+   "scritto": "10",
+   "soggetto": "parole"
+  },
+  {
+   "numero": 6,
+   "riga": 88,
+   "scritto": "sei",
+   "soggetto": "livelli"
+  },
+  {
+   "numero": null,
+   "riga": 110,
    "scritto": "due",
    "soggetto": "informazioni"
   },
   {
-   "numero": 900,
-   "riga": 62,
-   "scritto": "novecento",
-   "soggetto": "anni"
-  },
-  {
-   "numero": 3,
-   "riga": 63,
-   "scritto": "tre",
-   "soggetto": "parti"
-  },
-  {
-   "numero": 3,
-   "riga": 63,
-   "scritto": "tre",
-   "soggetto": "punte"
+   "numero": 6,
+   "riga": 112,
+   "scritto": "sei",
+   "soggetto": "livelli"
   },
   {
    "numero": null,
-   "riga": 63,
+   "riga": 112,
+   "scritto": "uno",
+   "soggetto": "per"
+  },
+  {
+   "numero": 3,
+   "riga": 118,
+   "scritto": "3",
+   "soggetto": "con"
+  },
+  {
+   "numero": 6,
+   "riga": 118,
+   "scritto": "sei",
+   "soggetto": "arrivato"
+  },
+  {
+   "numero": null,
+   "riga": 118,
    "scritto": "due",
-   "soggetto": "epoche"
+   "soggetto": "domini"
   },
   {
-   "numero": 11,
-   "riga": 70,
-   "scritto": "undici",
-   "soggetto": "anni"
+   "numero": 6,
+   "riga": 127,
+   "scritto": "sei",
+   "soggetto": "arrivato"
+  },
+  {
+   "numero": 3,
+   "riga": 127,
+   "scritto": "tre",
+   "soggetto": "risposte"
   },
   {
    "numero": null,
-   "riga": 70,
+   "riga": 127,
+   "scritto": "due",
+   "soggetto": "informazioni"
+  },
+  {
+   "numero": 5,
+   "riga": 131,
+   "scritto": "5",
+   "soggetto": "livelli"
+  },
+  {
+   "numero": null,
+   "riga": 175,
    "scritto": "due",
    "soggetto": "statue"
   },
   {
    "numero": 4,
-   "riga": 70,
+   "riga": 175,
    "scritto": "quattro",
    "soggetto": "fotogrammi"
   },
   {
    "numero": 3,
-   "riga": 70,
+   "riga": 175,
    "scritto": "tre",
    "soggetto": "ritratti"
   },
   {
+   "numero": null,
+   "riga": 194,
+   "scritto": "due",
+   "soggetto": "cose"
+  },
+  {
+   "numero": null,
+   "riga": 194,
+   "scritto": "due",
+   "soggetto": "chicche"
+  },
+  {
+   "numero": 4,
+   "riga": 194,
+   "scritto": "quattro",
+   "soggetto": "lingue"
+  },
+  {
+   "numero": null,
+   "riga": 194,
+   "scritto": "due",
+   "soggetto": "diventa"
+  },
+  {
+   "numero": 4,
+   "riga": 196,
+   "scritto": "quattro",
+   "soggetto": "momenti"
+  },
+  {
+   "numero": 13,
+   "riga": 208,
+   "scritto": "13",
+   "soggetto": "gennaio"
+  },
+  {
+   "numero": 1137,
+   "riga": 208,
+   "scritto": "1137",
+   "soggetto": "con"
+  },
+  {
+   "numero": 1567,
+   "riga": 209,
+   "scritto": "1567",
+   "soggetto": "contano"
+  },
+  {
+   "numero": null,
+   "riga": 216,
+   "scritto": "due",
+   "soggetto": "file"
+  },
+  {
+   "numero": null,
+   "riga": 216,
+   "scritto": "due",
+   "soggetto": "luoghi"
+  },
+  {
+   "numero": null,
+   "riga": 216,
+   "scritto": "due",
+   "soggetto": "colonne"
+  },
+  {
+   "numero": 5,
+   "riga": 216,
+   "scritto": "cinque",
+   "soggetto": "lingue"
+  },
+  {
+   "numero": null,
+   "riga": 216,
+   "scritto": "due",
+   "soggetto": "valga"
+  },
+  {
+   "numero": 7,
+   "riga": 220,
+   "scritto": "sette",
+   "soggetto": "ingressi"
+  },
+  {
+   "numero": 7,
+   "riga": 232,
+   "scritto": "sette",
+   "soggetto": "colori"
+  },
+  {
+   "numero": 150,
+   "riga": 232,
+   "scritto": "150",
+   "soggetto": "tappe"
+  },
+  {
+   "numero": 4,
+   "riga": 240,
+   "scritto": "quattro",
+   "soggetto": "momenti"
+  },
+  {
+   "numero": 18,
+   "riga": 242,
+   "scritto": "18",
+   "soggetto": "parole"
+  },
+  {
+   "numero": null,
+   "riga": 252,
+   "scritto": "due",
+   "soggetto": "posti"
+  },
+  {
+   "numero": 7,
+   "riga": 254,
+   "scritto": "7",
+   "soggetto": "maggio"
+  },
+  {
    "numero": 1000,
-   "riga": 93,
+   "riga": 264,
    "scritto": "mille",
    "soggetto": "anni"
   },
   {
+   "numero": 18,
+   "riga": 271,
+   "scritto": "18",
+   "soggetto": "parole"
+  },
+  {
    "numero": 4,
-   "riga": 102,
+   "riga": 271,
+   "scritto": "4",
+   "soggetto": "battute"
+  },
+  {
+   "numero": 11,
+   "riga": 273,
+   "scritto": "11",
+   "soggetto": "parole"
+  },
+  {
+   "numero": 30,
+   "riga": 284,
+   "scritto": "30",
+   "soggetto": "giorni"
+  },
+  {
+   "numero": 6,
+   "riga": 284,
+   "scritto": "sei",
+   "soggetto": "carte"
+  },
+  {
+   "numero": 4,
+   "riga": 286,
+   "scritto": "4",
+   "soggetto": "alle"
+  },
+  {
+   "numero": 10,
+   "riga": 286,
+   "scritto": "10",
+   "soggetto": "parole"
+  },
+  {
+   "numero": null,
+   "riga": 291,
+   "scritto": "due",
+   "soggetto": "falsi"
+  },
+  {
+   "numero": 4,
+   "riga": 297,
    "scritto": "4",
    "soggetto": "esercizi"
   },
   {
    "numero": 9,
-   "riga": 113,
+   "riga": 308,
    "scritto": "9",
    "soggetto": "fatti"
   },
   {
    "numero": 10,
-   "riga": 114,
+   "riga": 309,
    "scritto": "10",
    "soggetto": "valori"
   },
   {
    "numero": 3,
-   "riga": 114,
+   "riga": 309,
    "scritto": "tre",
    "soggetto": "pezzi"
   },
   {
    "numero": 12,
-   "riga": 115,
+   "riga": 310,
    "scritto": "12",
    "soggetto": "affermazioni"
   },
   {
    "numero": 3,
-   "riga": 115,
+   "riga": 310,
    "scritto": "tre",
    "soggetto": "parole"
   },
   {
-   "numero": null,
-   "riga": 117,
-   "scritto": "due",
-   "soggetto": "esercizi"
-  },
-  {
-   "numero": 4,
-   "riga": 123,
-   "scritto": "4",
-   "soggetto": "esercizi"
-  },
-  {
-   "numero": null,
-   "riga": 124,
-   "scritto": "due",
-   "soggetto": "errori"
-  },
-  {
-   "numero": 4,
-   "riga": 124,
-   "scritto": "4",
-   "soggetto": "secondi"
-  },
-  {
-   "numero": 1,
-   "riga": 124,
-   "scritto": "1",
-   "soggetto": "del"
+   "numero": 6,
+   "riga": 315,
+   "scritto": "sei",
+   "soggetto": "arrivato"
   },
   {
    "numero": 3,
-   "riga": 125,
+   "riga": 316,
+   "scritto": "tre",
+   "soggetto": "fatti"
+  },
+  {
+   "numero": 3,
+   "riga": 316,
+   "scritto": "3",
+   "soggetto": "può"
+  },
+  {
+   "numero": 4,
+   "riga": 326,
+   "scritto": "4",
+   "soggetto": "esercizi"
+  },
+  {
+   "numero": 3,
+   "riga": 327,
    "scritto": "3",
    "soggetto": "date"
   },
   {
    "numero": 6,
-   "riga": 125,
+   "riga": 327,
    "scritto": "6",
    "soggetto": "secondi"
+  },
+  {
+   "numero": 6,
+   "riga": 329,
+   "scritto": "sei",
+   "soggetto": "livelli"
+  },
+  {
+   "numero": null,
+   "riga": 331,
+   "scritto": "due",
+   "soggetto": "errori"
+  },
+  {
+   "numero": 4,
+   "riga": 331,
+   "scritto": "4",
+   "soggetto": "secondi"
+  },
+  {
+   "numero": 6,
+   "riga": 331,
+   "scritto": "sei",
+   "soggetto": "livelli"
+  },
+  {
+   "numero": 3,
+   "riga": 346,
+   "scritto": "tre",
+   "soggetto": "fatti"
+  },
+  {
+   "numero": 3,
+   "riga": 348,
+   "scritto": "tre",
+   "soggetto": "fatti"
+  },
+  {
+   "numero": 3,
+   "riga": 356,
+   "scritto": "tre",
+   "soggetto": "righe"
+  },
+  {
+   "numero": 4,
+   "riga": 356,
+   "scritto": "quattro",
+   "soggetto": "prove"
+  },
+  {
+   "numero": null,
+   "riga": 366,
+   "scritto": "due",
+   "soggetto": "visioni"
+  },
+  {
+   "numero": null,
+   "riga": 374,
+   "scritto": "due",
+   "soggetto": "approfondimenti"
+  },
+  {
+   "numero": null,
+   "riga": 381,
+   "scritto": "due",
+   "soggetto": "slot"
+  },
+  {
+   "numero": 18,
+   "riga": 388,
+   "scritto": "18",
+   "soggetto": "parole"
+  },
+  {
+   "numero": 100,
+   "riga": 390,
+   "scritto": "cento",
+   "soggetto": "autori"
+  },
+  {
+   "numero": 4,
+   "riga": 393,
+   "scritto": "quattro",
+   "soggetto": "piani"
+  },
+  {
+   "numero": 9,
+   "riga": 418,
+   "scritto": "nove",
+   "soggetto": "componenti"
+  },
+  {
+   "numero": 20,
+   "riga": 430,
+   "scritto": "venti",
+   "soggetto": "istanze"
+  },
+  {
+   "numero": 10,
+   "riga": 434,
+   "scritto": "dieci",
+   "soggetto": "domande"
+  },
+  {
+   "numero": null,
+   "riga": 434,
+   "scritto": "due",
+   "soggetto": "minuti"
+  },
+  {
+   "numero": 10,
+   "riga": 434,
+   "scritto": "dieci",
+   "soggetto": "domande"
+  },
+  {
+   "numero": 10,
+   "riga": 434,
+   "scritto": "dieci",
+   "soggetto": "domande"
+  },
+  {
+   "numero": 10,
+   "riga": 448,
+   "scritto": "10",
+   "soggetto": "parole"
+  },
+  {
+   "numero": 4,
+   "riga": 460,
+   "scritto": "quattro",
+   "soggetto": "carte"
+  },
+  {
+   "numero": null,
+   "riga": 464,
+   "scritto": "due",
+   "soggetto": "frasi"
+  },
+  {
+   "numero": null,
+   "riga": 468,
+   "scritto": "due",
+   "soggetto": "indizi"
+  },
+  {
+   "numero": null,
+   "riga": 468,
+   "scritto": "due",
+   "soggetto": "frasi"
+  },
+  {
+   "numero": 4,
+   "riga": 470,
+   "scritto": "quattro",
+   "soggetto": "versi"
+  },
+  {
+   "numero": 100,
+   "riga": 470,
+   "scritto": "cento",
+   "soggetto": "trenta"
+  },
+  {
+   "numero": 10,
+   "riga": 476,
+   "scritto": "dieci",
+   "soggetto": "domande"
+  },
+  {
+   "numero": 3,
+   "riga": 476,
+   "scritto": "3",
+   "soggetto": "vero"
+  },
+  {
+   "numero": 3,
+   "riga": 476,
+   "scritto": "3",
+   "soggetto": "significati"
+  },
+  {
+   "numero": 2,
+   "riga": 476,
+   "scritto": "2",
+   "soggetto": "famiglie"
+  },
+  {
+   "numero": 1,
+   "riga": 476,
+   "scritto": "1",
+   "soggetto": "ordine"
+  },
+  {
+   "numero": 1,
+   "riga": 476,
+   "scritto": "1",
+   "soggetto": "dal"
+  },
+  {
+   "numero": null,
+   "riga": 488,
+   "scritto": "due",
+   "soggetto": "detti"
+  },
+  {
+   "numero": null,
+   "riga": 497,
+   "scritto": "due",
+   "soggetto": "varietà"
+  },
+  {
+   "numero": 3,
+   "riga": 503,
+   "scritto": "tre",
+   "soggetto": "cesti"
+  },
+  {
+   "numero": null,
+   "riga": 512,
+   "scritto": "due",
+   "soggetto": "fonti"
+  },
+  {
+   "numero": null,
+   "riga": 516,
+   "scritto": "due",
+   "soggetto": "detti"
+  },
+  {
+   "numero": 10,
+   "riga": 522,
+   "scritto": "dieci",
+   "soggetto": "domande"
+  },
+  {
+   "numero": 2,
+   "riga": 522,
+   "scritto": "2",
+   "soggetto": "ricomposizioni"
+  },
+  {
+   "numero": 2,
+   "riga": 522,
+   "scritto": "2",
+   "soggetto": "abbinamenti"
+  },
+  {
+   "numero": 3,
+   "riga": 522,
+   "scritto": "3",
+   "soggetto": "luoghi"
+  },
+  {
+   "numero": 1,
+   "riga": 522,
+   "scritto": "1",
+   "soggetto": "sul"
+  },
+  {
+   "numero": 1,
+   "riga": 522,
+   "scritto": "1",
+   "soggetto": "sulla"
+  },
+  {
+   "numero": null,
+   "riga": 530,
+   "scritto": "due",
+   "soggetto": "pronunce"
+  },
+  {
+   "numero": 1567,
+   "riga": 545,
+   "scritto": "1567",
+   "soggetto": "scrivono"
+  },
+  {
+   "numero": null,
+   "riga": 555,
+   "scritto": "due",
+   "soggetto": "cesti"
+  },
+  {
+   "numero": null,
+   "riga": 557,
+   "scritto": "due",
+   "soggetto": "scansioni"
+  },
+  {
+   "numero": 10,
+   "riga": 567,
+   "scritto": "dieci",
+   "soggetto": "domande"
+  },
+  {
+   "numero": 2,
+   "riga": 567,
+   "scritto": "2",
+   "soggetto": "vero"
+  },
+  {
+   "numero": null,
+   "riga": 567,
+   "scritto": "due",
+   "soggetto": "pronunce"
+  },
+  {
+   "numero": 2,
+   "riga": 567,
+   "scritto": "2",
+   "soggetto": "sulle"
+  },
+  {
+   "numero": 2,
+   "riga": 567,
+   "scritto": "2",
+   "soggetto": "parole"
+  },
+  {
+   "numero": 1,
+   "riga": 567,
+   "scritto": "1",
+   "soggetto": "sull'etimologia"
+  },
+  {
+   "numero": null,
+   "riga": 579,
+   "scritto": "due",
+   "soggetto": "pagine"
+  },
+  {
+   "numero": 3,
+   "riga": 583,
+   "scritto": "tre",
+   "soggetto": "grafie"
+  },
+  {
+   "numero": 3,
+   "riga": 583,
+   "scritto": "tre",
+   "soggetto": "vocali"
+  },
+  {
+   "numero": 3,
+   "riga": 589,
+   "scritto": "tre",
+   "soggetto": "pronunce"
+  },
+  {
+   "numero": 3,
+   "riga": 593,
+   "scritto": "tre",
+   "soggetto": "carte"
+  },
+  {
+   "numero": 3,
+   "riga": 593,
+   "scritto": "tre",
+   "soggetto": "etichette"
+  },
+  {
+   "numero": 10,
+   "riga": 601,
+   "scritto": "dieci",
+   "soggetto": "domande"
+  },
+  {
+   "numero": 3,
+   "riga": 601,
+   "scritto": "3",
+   "soggetto": "ascolti"
+  },
+  {
+   "numero": 3,
+   "riga": 601,
+   "scritto": "3",
+   "soggetto": "stesso"
+  },
+  {
+   "numero": 2,
+   "riga": 601,
+   "scritto": "2",
+   "soggetto": "dall'inglese"
+  },
+  {
+   "numero": 1,
+   "riga": 601,
+   "scritto": "1",
+   "soggetto": "sull'onomatopea"
+  },
+  {
+   "numero": 1,
+   "riga": 601,
+   "scritto": "1",
+   "soggetto": "sul"
+  },
+  {
+   "numero": 49,
+   "riga": 613,
+   "scritto": "49",
+   "soggetto": "articoli"
+  },
+  {
+   "numero": 54,
+   "riga": 613,
+   "scritto": "54",
+   "soggetto": "dei"
+  },
+  {
+   "numero": 55,
+   "riga": 613,
+   "scritto": "55",
+   "soggetto": "video"
+  },
+  {
+   "numero": 4,
+   "riga": 617,
+   "scritto": "quattro",
+   "soggetto": "cose"
+  },
+  {
+   "numero": 4,
+   "riga": 623,
+   "scritto": "quattro",
+   "soggetto": "voci"
+  },
+  {
+   "numero": 15,
+   "riga": 631,
+   "scritto": "quindici",
+   "soggetto": "vescovi"
+  },
+  {
+   "numero": 10,
+   "riga": 635,
+   "scritto": "dieci",
+   "soggetto": "domande"
+  },
+  {
+   "numero": 3,
+   "riga": 635,
+   "scritto": "3",
+   "soggetto": "sui"
+  },
+  {
+   "numero": 2,
+   "riga": 635,
+   "scritto": "2",
+   "soggetto": "gesto"
+  },
+  {
+   "numero": 2,
+   "riga": 635,
+   "scritto": "2",
+   "soggetto": "sul"
+  },
+  {
+   "numero": 2,
+   "riga": 635,
+   "scritto": "2",
+   "soggetto": "sui"
+  },
+  {
+   "numero": 4,
+   "riga": 635,
+   "scritto": "quattro",
+   "soggetto": "parametri"
+  },
+  {
+   "numero": 1,
+   "riga": 635,
+   "scritto": "1",
+   "soggetto": "sul"
+  },
+  {
+   "numero": null,
+   "riga": 645,
+   "scritto": "ventiquattro",
+   "soggetto": "lettere"
+  },
+  {
+   "numero": 10,
+   "riga": 673,
+   "scritto": "dieci",
+   "soggetto": "domande"
+  },
+  {
+   "numero": 3,
+   "riga": 673,
+   "scritto": "3",
+   "soggetto": "lettere"
+  },
+  {
+   "numero": 3,
+   "riga": 673,
+   "scritto": "3",
+   "soggetto": "traslitterazioni"
+  },
+  {
+   "numero": 2,
+   "riga": 673,
+   "scritto": "2",
+   "soggetto": "parole"
+  },
+  {
+   "numero": 1,
+   "riga": 673,
+   "scritto": "1",
+   "soggetto": "sull'ordine"
+  },
+  {
+   "numero": 1,
+   "riga": 673,
+   "scritto": "1",
+   "soggetto": "sul"
+  },
+  {
+   "numero": null,
+   "riga": 681,
+   "scritto": "due",
+   "soggetto": "volte"
+  },
+  {
+   "numero": null,
+   "riga": 681,
+   "scritto": "due",
+   "soggetto": "autori"
+  },
+  {
+   "numero": null,
+   "riga": 681,
+   "scritto": "due",
+   "soggetto": "lingue"
+  },
+  {
+   "numero": null,
+   "riga": 689,
+   "scritto": "due",
+   "soggetto": "colonne"
+  },
+  {
+   "numero": null,
+   "riga": 689,
+   "scritto": "due",
+   "soggetto": "lingue"
+  },
+  {
+   "numero": 7,
+   "riga": 697,
+   "scritto": "sette",
+   "soggetto": "livelli"
+  },
+  {
+   "numero": 3,
+   "riga": 698,
+   "scritto": "3",
+   "soggetto": "date"
+  },
+  {
+   "numero": 6,
+   "riga": 698,
+   "scritto": "6",
+   "soggetto": "secondi"
+  },
+  {
+   "numero": 3,
+   "riga": 701,
+   "scritto": "tre",
+   "soggetto": "righe"
+  },
+  {
+   "numero": 10,
+   "riga": 702,
+   "scritto": "dieci",
+   "soggetto": "domande"
+  },
+  {
+   "numero": 6,
+   "riga": 706,
+   "scritto": "sei",
+   "soggetto": "livelli"
+  },
+  {
+   "numero": 3,
+   "riga": 738,
+   "scritto": "tre",
+   "soggetto": "righe"
+  },
+  {
+   "numero": 4,
+   "riga": 738,
+   "scritto": "quattro",
+   "soggetto": "prove"
+  },
+  {
+   "numero": 3,
+   "riga": 738,
+   "scritto": "tre",
+   "soggetto": "righe"
+  },
+  {
+   "numero": 1,
+   "riga": 738,
+   "scritto": "1",
+   "soggetto": "resta"
+  },
+  {
+   "numero": 7,
+   "riga": 740,
+   "scritto": "sette",
+   "soggetto": "duplica"
+  },
+  {
+   "numero": 2500,
+   "riga": 773,
+   "scritto": "2500",
+   "soggetto": "anni"
+  },
+  {
+   "numero": null,
+   "riga": 782,
+   "scritto": "due",
+   "soggetto": "scansioni"
+  },
+  {
+   "numero": 48,
+   "riga": 800,
+   "scritto": "48",
+   "soggetto": "athlete"
+  },
+  {
+   "numero": 2500,
+   "riga": 801,
+   "scritto": "2500",
+   "soggetto": "anni"
   }
  ]
 }

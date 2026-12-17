@@ -66,7 +66,7 @@ riferimenti/mappa-informatica/   mappa delle propedeuticità dell'informatica (2
 | 6 | `videogioco-5-duchi-quadro-trasversale.md` | Diritto, Etica, Filosofia, Psicologia, Arti sui cinque anni; agganci per le 30 tappe dell'anno 1 | 0.2 |
 | 7 | `videogioco-5-duchi-anno1-ferrara.md` | Anno 1: le otto Ferrara, classificazioni, catalogo di 93 personaggi e 32 luoghi | 0.3 |
 | 8 | `videogioco-5-duchi-anno1-mappa.md` | Anno 1: il percorso unico delle 30 tappe, posizioni, zone, mappa della città | 0.10 |
-| 9 | `videogioco-5-duchi-tappa-1-01.md` | Tappa 1-1 (San Maurelio, Cattedrale): la prima tappa completa, modello per le altre | 0.6 |
+| 9 | `videogioco-5-duchi-tappa-1-01.md` | Tappa 1-1 (San Maurelio, Cattedrale): la prima tappa completa, modello per le altre | 1.0 |
 | 10 | `videogioco-5-duchi-motore-e-grafica.md` | Motore, fonti GIS, sistema di coordinate, rendering 3/4, nebbia, grafica dei personaggi | 0.2 |
 | 11 | `videogioco-5-duchi-anno2-penisola.md` | Anno 2: la penisola attraverso le persone. Carta a strati, 30 tappe, 30 schede, il secondo protagonistto | 0.3 |
 | 12 | `videogioco-5-duchi-anno3-europa.md` | Anno 3: i personaggi d'Europa. La corte di Ferrara, 30 tappe, il decreto del 1510, il Novecento recuperato con una sostituzione e un atlante | 0.6 |
@@ -233,7 +233,7 @@ I7 confronta i numeri che **una** sezione dichiara con il suo file. La regola ch
 |---|---|
 | Documenti con un controllo dichiarato | **15** |
 | Documenti senza controllo | **21** |
-| Numeri in prosa contati | **2991** |
+| Numeri in prosa contati | **3138** |
 | Documenti interamente guardati | **0** |
 | Dichiarazioni senza riscontro nel codice | **0** |
 
