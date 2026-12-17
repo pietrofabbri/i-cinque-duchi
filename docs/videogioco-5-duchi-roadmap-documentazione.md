@@ -1,8 +1,8 @@
 ---
 titolo: Videogioco "I cinque duchi" — Roadmap per la risistemazione della documentazione
 tipo: piano
-versione: 0.12
-data: 2026-11-27
+versione: 0.13
+data: 2026-12-17
 autore: Pietro Fabbri (con Claude)
 documenti collegati: videogioco-5-duchi-audit.md (v0.34), videogioco-5-duchi-gioco.md (v0.9), videogioco-5-duchi-esercizi.md (v0.3), videogioco-5-duchi-meccaniche.md (v0.7), videogioco-5-duchi-tappa-1-01.md (v1.0)
 ---
@@ -34,7 +34,7 @@ Quattro problemi, in ordine di peso.
 | 1 | Architettura della documentazione | Ogni documento ha un tipo dichiarato; i documenti normativi dicono il presente; lo storico è separato; `AGENTS.md` contiene solo decisioni, convenzioni e procedura | **fatta il 06/10/2026** (§4) |
 | 2 | Allineare il nucleo di gioco e scrivere il modello di livello | Nessuna contraddizione fra `gioco`, `esercizi`, `meccaniche`, `motore-e-grafica`, `ripassi`, `premi`, `inventario`, `pedagogia`; esiste `modello-di-livello.md` | **fatta il 07/10/2026** (§5) |
 | 3 | Le decisioni di Pietro | Ogni domanda bloccante o importante ha una risposta registrata, oppure è dichiarata rinviata con il perché | **chiusa** l'08/10/2026 (§6) |
-| 4 | Colmare i buchi di contenuto | Anno 1 completo nelle schede delle 30 tappe; correzioni già decise applicate; verifiche storiche aperte chiuse o dichiarate | da fare |
+| 4 | Colmare i buchi di contenuto | Anno 1 completo nelle schede delle 30 tappe; correzioni già decise applicate; verifiche storiche aperte chiuse o dichiarate | **in corso** (§7) |
 | 5 | Rifinitura e README | README breve; numeri e refusi corretti; rimandi chiusi | da fare |
 | 6 | Collaudo di portabilità | Verificatori verdi; un agente senza contesto specifica la tappa 1-2 leggendo solo i documenti, e dove indovina si apre un buco | da fare |
 
@@ -163,7 +163,50 @@ I quattro rossi del 06/10/2026 e che cosa erano:
 
 **Lavoro per la fase 4 nato da queste decisioni**, senza altre domande: riscrivere i 15 livelli ex prova di corte come livelli normali con un argomento proprio (`schema-livelli.md` §6); scegliere in ogni anno i 5 livelli su 30 a coppie o di gruppo per ciascun ambito; scegliere i sette colori delle frecce dalla tavolozza; scrivere i campi `processi` e `modalità` nella scheda di ogni livello.
 
-## 7. Registro delle modifiche
+## 7. Stato al 17/12/2026 e dove si riprende
+
+**Questa sezione è il punto di ripresa.** Chi apre una chat nuova, su qualunque macchina, riparte da qui e dal repository GitHub `pietrofabbri/i-cinque-duchi` (ramo `main`), che è sempre aggiornato: tutto ciò che serve è nel repository, e niente dipende dal contesto di una conversazione o da file locali. Le sezioni precedenti sono il racconto delle fasi chiuse; dove dicono cose diverse da questa, vale questa.
+
+### 7.1 Che cosa è fatto
+
+| Lavoro | Stato | Dove |
+|---|---|---|
+| Voci degli oggetti, 150 per lingua (una per tappa, legata al luogo) | scritte per tutte e sei le lingue | `dati/lingue/cibi_per_tappa.json` (italiano), `dati/lingue/bozze_150/{FE,LA,EN,SI,EL}.json` |
+| Verifica dell'anno 1 su fonti lette | chiusa: FE, LA, SI, EL 30/30; EN 27/30 (aperte 1-26, 1-27, 1-28: Lockwood si ferma al 1505); italiano validato sui ricettari | stessi file, campo `verificata` e `segnalazione` |
+| Verifica dell'anno 2 | parziale: EN 25/30, FE 19/30, LA 19/30, SI 13/30, **EL 2/30** (il greco dell'anno 2 è il lavoro rimasto a metà) | stessi file |
+| Verifica degli anni 3–5 | non cominciata, salvo le voci toccate da Lockwood | — |
+| Fonti scaricate (pubblico dominio) | circa 100 MB di testi: dialetto, italiano, latino (anche ecclesiastico e medievale), greco, inglese | `fonti/<lingua>/`, ognuna con un README che dice come citare |
+| Fonti di verità per lingua | catalogo | `docs/videogioco-5-duchi-fonti-di-verita.md` |
+| Immagini dell'anno 1 | 180 voci cercate su Commons, 598 miniature; Pietro ha scelto (14–17/12/2026): **39 immagini, 141 «nessuna»** (vanno disegnate o ricercate) | `dati/lingue/immagini_anno1.json`, `dati/lingue/scelte_immagini_anno1.json`; pagina: `sorgenti/lingue/scelta/anno1/` |
+| Tappa 1-1 riscritta con il modello di livello | **bozza v1.0, da approvare da Pietro** (sezione «Da approvare» in fondo al documento) | `docs/videogioco-5-duchi-tappa-1-01.md` |
+
+### 7.2 Che cosa aspetta Pietro (in ordine di urgenza)
+
+1. **I luoghi dell'anno 1 nelle voci delle lingue (17/12/2026, bloccante).** `dati/lingue/bozze_150/tappe.json` prende i luoghi dell'anno 1 dalla tabella superata di `anno1-ferrara.md` §6.2, non dalla catena della mappa (`anno1-mappa.md`, che è quella valida dal 28/09/2026). Coincide solo la 1-1; dalla 1-2 in poi le voci sono legate a un altro luogo (1-2 Pomposa invece della Loggia dei Merciai, 1-8 lo Studio invece del Castello, ecc.). Strade proposte: (a) **consigliata** — riassegnare ogni voce alla tappa della mappa che ha lo stesso luogo (Castello, Schifanoia, MEIS, Sant'Antonio in Polesine, Palazzo Paradiso, Casa di Ariosto, Certosa compaiono in entrambe le tabelle) e rifare le voci dei luoghi rimasti scoperti; (b) rifare tutte le voci sui luoghi della mappa; (c) tornare alla vecchia tabella (sconsigliata: personaggi, mappa e prototipo seguono la mappa). **Da controllare anche per gli anni 2–5**: da quale tabella vengono i luoghi di `tappe.json`, e se coincidono con le tabelle delle tappe di `anno2-penisola.md`, `anno3-europa.md`, `anno4-mondo.md`, `anno5-mondo.md`.
+2. **Le decisioni della tappa 1-1**: i sette premi proposti (le licenze delle immagini sono ancora da verificare su Commons), il nuovo dialogo di San Maurelio (il vecchio diceva «fui vescovo qui», che nessuna fonte sostiene), Plinio come personaggio facoltativo alla lapide, i testi autentici incerti, la soglia provvisoria dei livelli linguistici. Elenco completo: §«Da approvare» di `tappa-1-01.md`.
+3. **Il ferrarese per luoghi lontani**: negli anni 2–5 molte tappe non hanno un detto ferrarese legato al luogo. Proposta: ammettere un legame per tema (per esempio un detto sul vino a una tappa del vino). Da decidere.
+4. **Le tappe «porta» dell'anno 2** (2-12, 2-21, 2-27, 2-29): la voce si lega al mondo del personaggio dietro la porta, non a Ferrara? Applicato in via provvisoria solo a 2-12.
+5. **Come si disegnano le 141 immagini «nessuna»** dell'anno 1: è il lavoro più grosso sulle immagini.
+
+### 7.3 Prossimi passi, nell'ordine
+
+1. Applicare la decisione 7.2.1 sui luoghi (riassegnare o rifare le voci), poi rifare la ricerca delle immagini per le voci spostate.
+2. Chiudere la tappa 1-1 con le approvazioni di Pietro; poi i punti di costruzione della lista di controllo (`modello-di-livello.md` §7: generatori, prototipo, test, verificatori).
+3. Finire il greco dell'anno 2, poi gli anni 3–5, un anno alla volta, con il metodo di `dati/lingue/bozze_150/VERIFICA_ANNO1.md`.
+4. Scrivere le tappe 1-2 … 1-30 con il modello, sull'esempio della 1-1.
+
+### 7.4 Come si lavora (cose pratiche imparate)
+
+- **Ogni lavoro si salva subito con un commit e un push** su `main`: l'ambiente di lavoro nel cloud può essere azzerato fra una sessione e l'altra (è successo, e si è perso lavoro). Il repository è l'unica memoria.
+- **Le decisioni di Pietro** si scrivono in `AGENTS.md` (decisioni) e nel documento che toccano; le domande aperte qui, in §7.2.
+- **Rete dal cloud**: raggiungibili archive.org (testi: `https://archive.org/stream/<id>/<id>_djvu.txt`, ricerca `advancedsearch.php`), thelatinlibrary.com, books.google.com, imslp.org, fulcrum.org (Lockwood è riservato), upload.wikimedia.org. **Bloccati**: Wikipedia, Treccani, Perseus, Gutenberg, Wikisource. **L'API di Commons risponde 429 dal cloud**: la ricerca e le miniature si fanno dal computer di Pietro (Mac collegato alla chat), poi i file passano per la cartella `Progetti/i-cinque-duchi-miniature/` e vengono messi nel repository.
+- **Lockwood**, *La musica a Ferrara nel Rinascimento* (Il Mulino 1987), è stato letto su una copia in prestito di Pietro e **non è nel repository** (diritto d'autore): le pagine utili sono nella scheda `fonti/inglese/lockwood_1987_schede.md`, e le voci citano la pagina a stampa.
+- **Le pagine pubblicate** (private di Pietro): scelta delle immagini dell'anno 1, https://claude.ai/artifact/4cnPtQf6qFe3uYSqy8NaBh (collezione `scelte_anno1`, già copiata nel repository); revisione delle voci, https://claude.ai/artifact/RQYiQBVW77VRwmwkkhECg4; scelta delle immagini di ottobre, https://claude.ai/artifact/AjCHKi8HWeqPKhiHKRKT8Z.
+- **Controlli**: `for f in sorgenti/verifica*.py sorgenti/*/verifica*.py; do python3 $f; done`. Rossi noti e accettati, tutti e due per la rete: `verifica_tavolozza.py` (Wikidata) e `lingue/verifica_metadati_mancanti.py` (Commons).
+- **Versioni dei documenti**: `python3 sorgenti/nuova_versione.py docs/<file>.md "messaggio"`, poi `python3 sorgenti/verifica_numeri.py --rigenera` e `python3 sorgenti/allinea_conti_readme.py`. Un documento nuovo in `docs/` ha bisogno di un controllo dei numeri o di una voce in `dati/buchi_aperto.json` (elenco `SENZA`).
+- **Progetto collegato**: `pietrofabbri/traduttore-ferrarese` è la fonte di verità del ferrarese (glossario e proverbi); non si modifica da qui, se non con un ramo e una richiesta di modifica.
+
+## 8. Registro delle modifiche
 
 | Data | Versione | Modifica |
 |---|---|---|
@@ -179,3 +222,4 @@ I quattro rossi del 06/10/2026 e che cosa erano:
 | 08/10/2026 | 0.10 | Fase 3 chiusa l'08/10/2026 con B2; le due regole nuove della revisione (curiosità, personaggi citati). |
 | 20/11/2026 | 0.11 | Decisione delle 150 voci per lingua; cibi validati (v3); dove si riprende. |
 | 27/11/2026 | 0.12 | Stato della verifica dell'anno 1 delle voci per lingua e fonti che mancano. |
+| 17/12/2026 | 0.13 | §7: stato al 17/12/2026 e punto di ripresa per una chat nuova |

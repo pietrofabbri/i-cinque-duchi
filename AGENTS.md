@@ -1,6 +1,6 @@
 # Istruzioni per chi lavora al progetto (persone e IA)
 
-Questo file serve a chiunque riprenda il lavoro senza il contesto delle conversazioni in cui è nato, per esempio un'altra IA o un altro progetto di Claude. Va letto prima di modificare qualsiasi cosa.
+Questo file serve a chiunque riprenda il lavoro senza il contesto delle conversazioni in cui è nato, per esempio un'altra IA o un altro progetto di Claude. Va letto prima di modificare qualsiasi cosa. **Per riprendere il lavoro da una chat nuova**: lo stato, le decisioni che aspettano Pietro e i prossimi passi sono in `docs/videogioco-5-duchi-roadmap-documentazione.md` §7, aggiornato a ogni sessione; il repository GitHub (`main`) è sempre la versione corrente.
 
 ## 1. Che cos'è
 
