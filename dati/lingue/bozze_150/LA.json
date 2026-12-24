@@ -1936,20 +1936,23 @@
    "tappa": "4-4",
    "voce": "Il colosso di Memnone che canta",
    "latino": "Memnon",
-   "legame": "Presso Tebe la statua «cantava» all'alba; Plinio e Giovenale ne parlano.",
+   "legame": "Vicino a Tebe, in Egitto, c'era una statua che si credeva di Memnone, un eroe del mito. Plinio racconta che ogni giorno, toccata dai raggi del sole che sorge, mandava uno scricchiolio. Giovenale lo paragona a corde magiche che risuonano.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio, NH 36.58; Giovenale 15.5"
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi1276/phi001/phi1276.phi001.perseus-lat2.xml",
+    "Giovenale, Saturae 15.5-6",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml",
+    "Plinio il Vecchio, NH 36.58"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Colossi of Memnon",
     "Thebes"
    ],
    "latino_testo": "Giovenale, Saturae 15.5-6: «dimidio magicae resonant ubi Memnone chordae / atque vetus Thebe centum iacet obruta portis»; Plinio il Vecchio, NH 36.58: «Memnonis statuae dicatus, quem cotidiano solis ortu contactum radiis crepare tradunt» (OCR di Mayhoff vol. V).",
-   "verifica_testi_locali": "Passi riscontrati; Giovenale nomina Tebe («vetus Thebe centum ... portis») accanto alla statua di Memnone."
+   "verifica_testi_locali": "Passi riscontrati; Giovenale nomina Tebe («vetus Thebe centum ... portis») accanto alla statua di Memnone. Riscontrato il 24/12/2026 anche nel testo Perseus."
   },
   {
    "tappa": "4-5",
@@ -2016,15 +2019,14 @@
    "tappa": "4-8",
    "voce": "Le feste di sacrificio di Uppsala",
    "latino": "Ubsola",
-   "legame": "Adamo di Brema descrive ogni nove anni sacrifici di nove maschi.",
+   "legame": "A Uppsala, in Svezia, ogni nove anni si teneva una grande festa di sacrifici. Lo racconta Adamo di Brema, nell'XI secolo: di ogni specie si offrivano nove maschi, animali e uomini.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Adamo scrive per sentito dire ed è un cristiano che parla di pagani. Il tema è crudo: valutare come mostrarlo.",
    "fonti": [
-    "https://en.wikipedia.org/wiki/Temple_at_Uppsala"
+    "https://archive.org/details/gestahammaburgen00adamuoft",
+    "Adamo di Brema, Gesta Hammaburgensis ecclesiae pontificum 4.27"
    ],
-   "fonti_da_controllare": [
-    "https://en.wikipedia.org/wiki/Temple_at_Uppsala"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Gamla Uppsala",
@@ -2080,11 +2082,12 @@
    "tappa": "4-11",
    "voce": "L'Introduttorio di Abu Ma'shar",
    "latino": "Introductorium in astronomiam",
-   "legame": "Abu Ma'shar fu il più celebre astrologo di Baghdad, al tempo dei califfi. Nel XII secolo il suo libro fu tradotto due volte in latino, e l'Europa studiò le stelle, e le superstizioni sulle stelle, anche grazie a lui.",
+   "legame": "Abu Ma'shar fu il più celebre astrologo della corte dei califfi a Baghdad. Nel 1133 e nel 1140 la sua grande introduzione fu tradotta in latino, e l'Europa studiò le stelle, e le superstizioni sulle stelle, anche grazie a lui.",
    "curiosita": "",
    "segnalazione": "",
    "fonti": [
-    "https://en.wikipedia.org/wiki/Abu_Ma%27shar_al-Balkhi"
+    "https://islamsci.mcgill.ca/RASI/BEA/Abu_Mashar_BEA.htm",
+    "The Biographical Encyclopedia of Astronomers, s.v. «Abu Ma'shar»"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -2138,10 +2141,12 @@
    "tappa": "4-14",
    "voce": "I presagi prima di Cortés",
    "latino": "omina",
-   "legame": "Il Codice fiorentino, scritto in Messico nel Cinquecento, racconta otto prodigi che avrebbero annunciato a Tenochtitlán l'arrivo degli spagnoli: una cometa, un tempio in fiamme, una donna fantasma che piangeva nella notte.",
+   "legame": "Gli antichi storici del Messico raccontano prodigi che avrebbero annunciato l'arrivo degli spagnoli a Tenochtitlán: il lago che inonda la città, una torre del grande tempio in fiamme, tre comete, voci che piangono nell'aria.",
    "curiosita": "",
    "segnalazione": "I presagi furono scritti dopo la conquista: può darsi che siano stati immaginati a cose fatte.",
    "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/History-of-the-Conquest-of-Mexico-vol-24_59820/master/59820-0.txt",
+    "W. H. Prescott, History of the Conquest of Mexico, libro II",
     "https://en.wikipedia.org/wiki/Moctezuma_II"
    ],
    "fonti_da_controllare": [],
@@ -2150,26 +2155,27 @@
     "Tenochtitlan",
     "omens"
    ],
-   "verifica_testi_locali": "Nessun testo latino locale sui presagi: la voce si regge sulla pagina aperta, che cita il libro XII del Codice fiorentino."
+   "verifica_testi_locali": "Nessun testo latino locale sui presagi: la voce si regge su Prescott, che cita i cronisti antichi."
   },
   {
    "tappa": "4-15",
    "voce": "La Sibilla Eritrea e l'acrostico",
    "latino": "acrostichis",
-   "legame": "Eritre è di fronte a Chio; Cicerone cita l'acrostico delle Sibille.",
+   "legame": "Una delle Sibille, le profetesse antiche, era di Eritre, città della Ionia di fronte a Chio. Cicerone nota che nelle profezie delle Sibille le lettere iniziali dei versi formano una frase: è un acrostico. Per lui è la prova che chi scriveva era attento, non in preda al delirio.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cicerone, De divinatione 2.111"
+   "segnalazione": "Cicerone parla dell'acrostico per i versi sibillini in generale, non per la Sibilla di Eritre. La posizione di Eritre è una nota di geografia.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0474/phi053/phi0474.phi053.perseus-lat3.xml",
+    "Cicerone, De divinatione 1.34 e 2.112"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Erythrae",
     "Sibyl"
    ],
    "latino_testo": "Cicerone, De divinatione 1.34: «ut Sibylla Erythrea»; 2.112: «Atque in Sibyllinis ex primo versu cuiusque sententiae primis litteris illius sententiae carmen omne praetexitur. Hoc scriptoris est, non furentis, adhibentis diligentiam, non insani».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). La posizione di Eritre di fronte a Chio è nota geografica, non scritta da Cicerone."
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). La posizione di Eritre di fronte a Chio è nota geografica, non scritta da Cicerone. Riscontrato il 24/12/2026 anche nel testo Perseus."
   },
   {
    "tappa": "4-16",
@@ -2222,6 +2228,8 @@
    "curiosita": "",
    "segnalazione": "",
    "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/History-of-the-Decline-and-Fall-of-the-Roman-Empire---Volume-2_732/master/732.txt",
+    "E. Gibbon, Decline and Fall, cap. XVII, nota 46 (aggiunta di Milman da von Hammer)",
     "https://en.wikipedia.org/wiki/Column_of_Constantine"
    ],
    "fonti_da_controllare": [],
@@ -2301,20 +2309,21 @@
    "tappa": "4-22",
    "voce": "I numeri babilonesi di Orazio",
    "latino": "nec Babylonios temptaris numeros",
-   "legame": "Orazio avverte di non consultare i numeri babilonesi.",
-   "curiosita": "",
+   "legame": "Per i Romani i calcoli sulle stelle venivano da Babilonia. Orazio consiglia a Leuconoe di non provare i «numeri babilonesi» per sapere quanto vivrà: è meglio non saperlo.",
+   "curiosita": "È la stessa poesia che finisce con «carpe diem», cogli il giorno.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Orazio, Odi 1.11"
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0893/phi001/phi0893.phi001.perseus-lat2.xml",
+    "Orazio, Carmina 1.11"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Babylon",
     "Horace"
    ],
    "latino_testo": "Orazio, Carmina 1.11.2-3: «Tu ne quaesieris (scire nefas) quem mihi, quem tibi / finem di dederint, Leuconoe, nec Babylonios / temptaris numeros».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): i «Babylonii numeri» sono i calcoli astrologici dei Caldei."
+   "verifica_testi_locali": "Passo riscontrato (Latin Library): i «Babylonii numeri» sono i calcoli astrologici dei Caldei. Riscontrato il 24/12/2026 anche nel testo Perseus."
   },
   {
    "tappa": "4-23",

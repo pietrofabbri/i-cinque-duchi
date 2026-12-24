@@ -327,17 +327,16 @@
     {
       "tappa": "1-17",
       "voce": "il balletto delle dame",
-      "legame": "Marfisa d'Este viveva a corte negli anni in cui la duchessa Margherita Gonzaga guidava il suo «balletto delle donne»: nel gennaio 1582 danzò con undici dame, alcune in abiti maschili, mentre cantava il Concerto delle dame.",
+      "legame": "Marfisa d'Este ballava a corte nel «balletto delle donne» della duchessa Margherita Gonzaga. Il 24 gennaio 1582 metà delle dame era vestita da uomo, e fra quelle in abiti maschili c'era proprio Marfisa.",
       "curiosita": "Le musiche erano di Luzzaschi e Fiorini, ma il duca teneva così riservati questi spettacoli che non ne resta una nota.",
-      "segnalazione": "Che Marfisa fosse una delle dame che ballavano è da verificare: le pagine aperte non lo dicono.",
+      "segnalazione": "Che le musiche siano perdute viene solo da Wikipedia. Il legame è con Marfisa, non con la palazzina.",
       "fonti": [
-        "https://en.wikipedia.org/wiki/Margherita_Gonzaga,_Duchess_of_Ferrara",
-        "https://en.wikipedia.org/wiki/Marfisa_d%27Este"
+        "https://journals.qucosa.de/troja/article/download/2969/2961/5250",
+        "I. Fenlon, The Claims of Choreography: Women Courtiers and Danced Spectacle in Late Sixteenth-Century Paris and Ferrara, pp. 75-77",
+        "https://en.wikipedia.org/wiki/Margherita_Gonzaga,_Duchess_of_Ferrara"
       ],
-      "fonti_da_controllare": [
-        "Newcomb, The Madrigal at Ferrara"
-      ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Margherita Gonzaga d'Este",
         "Palazzina Marfisa d'Este"
@@ -368,10 +367,12 @@
     {
       "tappa": "1-19",
       "voce": "l'aria di Ruggiero",
-      "legame": "In cima alla colonna sta Ludovico Ariosto. Le ottave del suo Orlando furioso si cantavano su melodie fisse, e una di queste, «Ruggier, qual sempre fui, tal esser voglio», diede probabilmente il nome all'aria di Ruggiero, usata da molti musicisti fra Cinque e Seicento.",
-      "curiosita": "Nessuno sa quale fosse la melodia esatta: si improvvisava ogni volta sopra gli stessi accordi.",
-      "segnalazione": "",
+      "legame": "In cima alla colonna sta Ludovico Ariosto. Le ottave del suo Orlando furioso si cantavano su melodie fisse. Una di queste comincia «Ruggier, qual sempre fui», e per molto tempo si è creduto che avesse dato il nome all'aria di Ruggiero, usata da molti musicisti.",
+      "curiosita": "Uno studio del 2023 non è d'accordo: il Ruggiero sarebbe nato come ballo. Anche gli storici della musica cambiano idea.",
+      "segnalazione": "Corretto il 24/12/2026: l'origine del nome dal verso di Ariosto è discussa (Staiti la nega).",
       "fonti": [
+        "https://artes.unibo.it/article/download/18300/16913/72027",
+        "N. Staiti, Il Ruggiero: storia di una forma di danza, «Artes» II (2023)",
         "https://en.wikipedia.org/wiki/Ruggiero_(music)"
       ],
       "fonti_da_controllare": [
@@ -1947,10 +1948,12 @@
     {
       "tappa": "4-15",
       "voce": "il modo ionico",
-      "legame": "Il modo ionico prende il nome dai Greci della Ionia. Glielo diede il teorico Glareano nel 1547, al tempo di Ercole II: è la nostra scala maggiore, quella di do.",
+      "legame": "Il modo ionico porta il nome degli Ioni, i Greci della Ionia. Lo descrisse il teorico Glareano in un libro del 1547, al tempo di Ercole II. È l'antenato della nostra scala maggiore, quella di do.",
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
+        "https://musiclib-exhibits.library.yale.edu/exhibits/histories/dodekachordon.html",
+        "Yale University Library, scheda del Dodekachordon di Glareano (Basilea 1547)",
         "https://en.wikipedia.org/wiki/Ionian_mode"
       ],
       "fonti_da_controllare": [],
@@ -1984,10 +1987,11 @@
       "tappa": "4-17",
       "voce": "le voci del playback indiano",
       "legame": "Nei film indiani gli attori spesso non cantano davvero: la voce è di un cantante di playback, registrata prima. Le più famose, Lata Mangeshkar e Asha Bhosle, cantarono soprattutto nei film in hindi, il cinema di Bombay.",
-      "curiosita": "Nel 2011 il Guinness dei primati riconobbe Asha Bhosle come l'artista con più registrazioni della storia.",
+      "curiosita": "Asha Bhosle diceva di aver registrato circa 12.000 canzoni in ottant'anni di carriera. Lata era sua sorella maggiore.",
       "segnalazione": "",
       "fonti": [
-        "https://en.wikipedia.org/wiki/Playback_singer"
+        "https://www.bfi.org.uk/news/lata-mangeshkar-1929-2022",
+        "https://www.npr.org/2026/04/12/834433236/asha-bhosle-voice-of-bollywood-has-died-92"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
@@ -2018,11 +2022,12 @@
     {
       "tappa": "4-19",
       "voce": "la voce di Umm Kulthum",
-      "legame": "Umm Kulthum si trasferì al Cairo nei primi anni Venti e lì diventò la cantante più amata d'Egitto. Per quarant'anni tenne un concerto ogni primo giovedì del mese.",
-      "curiosita": "In Egitto la chiamano «El Sett», la Signora. Al suo funerale, al Cairo nel 1975, si raccolsero milioni di persone.",
+      "legame": "Umm Kulthum si trasferì al Cairo da ragazza, intorno al 1920, e lì diventò la cantante più amata d'Egitto. Dagli anni Trenta ai primi Settanta la radio trasmise dal vivo dal Cairo il suo concerto del primo giovedì del mese.",
+      "curiosita": "In Egitto la chiamavano «la Signora». Ai suoi funerali, nel 1975, la folla portò la bara a braccia per tre ore nelle vie del Cairo.",
       "segnalazione": "",
       "fonti": [
-        "https://en.wikipedia.org/wiki/Umm_Kulthum"
+        "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kulthum-umm",
+        "https://www.npr.org/2010/03/15/124612595/umm-kulthum-the-lady-of-cairo"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
@@ -2035,10 +2040,11 @@
     {
       "tappa": "4-20",
       "voce": "la musica di Cipriano de Rore",
-      "legame": "Il fiammingo Cipriano de Rore fu maestro di cappella di Ercole II a Ferrara dal 1546. Scrisse per lui messe, mottetti, canzoni e madrigali, e lasciò il posto nel 1559.",
+      "legame": "Il fiammingo Cipriano de Rore era maestro di cappella di Ercole II a Ferrara già nel 1546. È famoso soprattutto per i madrigali, ma scrisse anche messe e mottetti. Dal 1561 passò alla corte di Parma.",
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
+        "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rore-cipriano-de",
         "https://en.wikipedia.org/wiki/Cipriano_de_Rore"
       ],
       "fonti_da_controllare": [],

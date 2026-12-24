@@ -411,21 +411,23 @@
    "tappa": "1-19",
    "voce": "l'acqua delle fontane d'Ardenna",
    "legame": "In cima alla colonna sta Ludovico Ariosto. Nel suo Orlando furioso chi beve a una fontana della selva d'Ardenna si innamora, chi beve all'altra, lì vicino, smette di amare: così Rinaldo insegue Angelica, che lo detesta.",
-   "curiosita": "I due si erano scambiati le parti: nel poema di Boiardo, scritto prima sempre per gli Este, era Angelica ad amare e Rinaldo a fuggire.",
-   "segnalazione": "Bevanda di fantasia. I versi sono citati a memoria: vanno riscontrati su un'edizione aperta prima di usarli.",
-   "fonti": [],
-   "fonti_da_controllare": [
+   "curiosita": "I due si erano scambiati le parti: nel poema di Boiardo, scritto prima sempre per gli Este, Rinaldo beve alla fonte costruita da Merlino e smette di amare, mentre Angelica beve al fiume dell'amore e si innamora di lui.",
+   "segnalazione": "Bevanda di fantasia. I versi di Ariosto e di Boiardo sono stati riscontrati il 24/12/2026.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Orlando-Furioso_3747/master/3747-0.txt",
     "Ariosto, Orlando furioso I, 78",
-    "Boiardo, Orlando innamorato I, III"
+    "https://raw.githubusercontent.com/GITenberg/Orlando-innamorato_57787/master/57787-8.txt",
+    "Boiardo, Orlando innamorato, libro I, canto III"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Piazza Ariostea Ferrara",
     "Orlando furioso Rinaldo Angelica fountain"
    ],
    "parola_greca": "ἔρως (érōs)",
    "legame_greco": "indiretto: l'acqua che dà e toglie l'amore; érōs è la parola greca per l'amore-desiderio",
-   "passo": "Ariosto, Orlando furioso I, 78: «E questo hanno causato due fontane / che di diverso effetto hanno liquore, / ambe in Ardenna, e non sono lontane» (da riscontrare).",
+   "passo": "Ariosto, Orlando furioso I, 78: «E questo hanno causato due fontane / che di diverso effetto hanno liquore, / ambe in Ardenna, e non sono lontane». Boiardo, Orlando innamorato I, III: «Questa fontana avea cotal natura, / che ciascun cavalliero inamorato, / bevendo a quella, amor da sé cacciava».",
    "sostituita": "«l'ossimiele dello speziale»: non c'entrava con Piazza Ariostea e colonna (24/12/2026)."
   },
   {
@@ -2059,11 +2061,12 @@
   {
    "tappa": "4-10",
    "voce": "gli sciroppi di Brasavola",
-   "legame": "Antonio Musa Brasavola, medico e amico di Ercole II, scrisse nel 1540 l'Examen omnium syruporum.",
-   "curiosita": "Brasavola nacque e morì a Ferrara.",
-   "segnalazione": "Non ho letto l'elenco degli sciroppi trattati: voce generica.",
+   "legame": "Antonio Musa Brasavola, medico ferrarese al servizio di Ercole II, scrisse nel 1540 un libro su tutti gli sciroppi in uso. È un dialogo con un vecchio speziale. Fra gli sciroppi c'è l'ossimele: miele, aceto e acqua, cotti e schiumati.",
+   "curiosita": "Nel libro Brasavola chiama Ercole II «mio protettore» e dice quali sciroppi il duca prendeva.",
+   "segnalazione": "Letto il 24/12/2026 nell'OCR di fonti/greco/, che è rumoroso.",
    "fonti": [
-    "https://en.wikipedia.org/wiki/Antonio_Musa_Brassavola"
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "Brasavola, Examen omnium syruporum (1540), indice e capitolo «Oxymel simplex»"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
