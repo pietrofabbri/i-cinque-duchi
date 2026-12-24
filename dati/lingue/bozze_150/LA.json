@@ -1821,39 +1821,46 @@
    "tappa": "4-1",
    "voce": "I Caldei e le stelle",
    "latino": "Chaldaei",
-   "legame": "Uruk fu centro di astronomi mesopotamici; per i Romani i Caldei erano gli astrologi per eccellenza.",
+   "legame": "Uruk, che i Romani chiamavano Orchoe, ebbe una celebre scuola di astronomi. Plinio la mette fra i tre centri della sapienza dei Caldei; per i Romani «caldeo» finì per significare astrologo.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cicerone, De divinatione 2.87-97; Giovenale 6.553"
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml",
+    "Plinio il Vecchio, NH 6.123",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+    "Strabone, Geografia 16.1.6",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-9-Slice-7-Equation--to--Ethics-_35398/master/35398-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Erech»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Uruk",
     "Chaldean astrologer"
    ],
-   "latino_testo": "Cicerone, De divinatione 1.2: «Qua in natione Chaldaei, non ex artis sed ex gentis vocabulo nominati, diuturna observatione siderum scientiam putantur effecisse, ut praedici posset, quid cuique eventurum et quo quisque fato natus esset»; 1.91: «In Syria Chaldaei cognitione astrorum sollertiaque ingeniorum antecellunt»; Gellio, Noctes Atticae 3.10.9: «quae 'climacteras' Chaldaei appellant».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). Nessun testo locale nomina Uruk: Plinio colloca i Caldei a Babilonia e a Orchoe (Uruk) in NH 6.123, ma il passo non è leggibile nell'OCR; legame con Uruk non provato."
+   "latino_testo": "Plinio il Vecchio, NH 6.123: «Orcheni quoque, tertia Chaldaeorum doctrina». Cicerone, De divinatione 1.2: «Chaldaei… diuturna observatione siderum scientiam putantur effecisse, ut praedici posset, quid cuique eventurum et quo quisque fato natus esset».",
+   "verifica_testi_locali": "Cicerone riscontrato in cicerone-de-divinatione.txt; Plinio 6.123 riscontrato sul testo Perseus, perché l'OCR locale non è leggibile. Orchoe = Uruk: Encyclopaedia Britannica 1911, «Erech»; Strabone 16.1.6 nomina gli astronomi Orcheni."
   },
   {
    "tappa": "4-2",
-   "voce": "Gli dèi animali dell'Egitto",
-   "latino": "portenta",
-   "legame": "Giovenale deride gli Egiziani che adorano animali (Sat. 15.1-2).",
-   "curiosita": "",
-   "segnalazione": "Satira, non fonte neutrale.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Giovenale 15.1-8"
+   "voce": "Il bue Api di Menfi",
+   "latino": "Apis",
+   "legame": "Menfi, l'antica capitale vicino al Cairo, ospitava il toro sacro Api. Secondo Plinio dava responsi a chi gli offriva cibo con la mano: se lo rifiutava era cattivo segno.",
+   "curiosita": "Plinio racconta che Api rifiutò il cibo dalla mano di Germanico, che morì poco dopo.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml",
+    "Plinio il Vecchio, NH 8.184-186"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Cairo cats",
-    "Egyptian animal cult"
+    "Apis bull Memphis",
+    "Serapeum Saqqara"
    ],
-   "latino_testo": "Giovenale, Saturae 15.2-3: «crocodilon adorat / pars haec, illa pavet saturam serpentibus ibin» (l'attacco, 15.1-2, nomina «Aegyptos»: «qualia demens / Aegyptos portenta colat»).",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library). Correzione: i versi 2-3 nominano coccodrillo e ibis; la satira non è ambientata al Cairo (che non esisteva) ma tra Ombi e Tentira nell'Alto Egitto: legame con Il Cairo non provato."
+   "latino_testo": "Plinio il Vecchio, NH 8.184-185: «Bos in Aegypto etiam numinis vice colitur; Apin vocant… responsa privatis dat e manu consulentium cibum capiendo. Germanici Caesaris manum aversatus est haut multo postea extincti».",
+   "verifica_testi_locali": "Passo riscontrato sul testo Perseus di Plinio.",
+   "sostituita": "«Gli dèi animali dell'Egitto»: la satira di Giovenale è ambientata nell'Alto Egitto, lontano dal Cairo."
   },
   {
    "tappa": "4-3",
@@ -1896,56 +1903,61 @@
    "tappa": "4-5",
    "voce": "Il diamante che porta sventura",
    "latino": "adamas",
-   "legame": "Il Koh-i-Noor, legato ad Agra, avrebbe portato sventura; Plinio descrive l'adamas.",
-   "curiosita": "",
-   "segnalazione": "La «maledizione» è racconto moderno.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio, NH 37.55-61"
+   "legame": "Il grande diamante arrivò nelle mani di Babur dopo la presa di Agra, nel 1526, e di solito lo si identifica con il Koh-i-Noor. Una voce nata sui giornali dell'Ottocento lo disse maledetto. Plinio invece credeva il contrario: il diamante scaccia veleni e paure.",
+   "curiosita": "Per prudenza, in Gran Bretagna il Koh-i-Noor è stato portato solo da donne della famiglia reale.",
+   "segnalazione": "L'identificazione fra il diamante di Babur e il Koh-i-Noor è discussa. La maledizione è una diceria moderna.",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Koh-i-Noor",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-8-Slice-4-Diameter--to--Dinarchus-_32607/master/32607-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Diamond»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Koh-i-Noor",
     "Agra"
    ],
    "latino_testo": "Plinio il Vecchio, NH 37.55: «Maximum in rebus humanis, non solum inter gemmas, pretium habet adamas, diu non nisi regibus et iis admodum paucis cognitus»; NH 37.61: «adamas et venena vincit atque inrita facit et lymphationes abigit metusque vanos expellit a mente».",
-   "verifica_testi_locali": "Passi riscontrati (Mayhoff vol. V, OCR; paragrafi 55 e 61). Plinio non nomina Agra né il Koh-i-Noor e non parla di sventura: attribuisce all'adamante la virtù opposta (scaccia i «metus vani»). Legame con Agra non provato; la sventura del Koh-i-Noor è tradizione moderna."
+   "verifica_testi_locali": "Passi riscontrati (Mayhoff vol. V, OCR; paragrafi 55 e 61). Plinio non parla di Agra né del Koh-i-Noor."
   },
   {
    "tappa": "4-6",
-   "voce": "I tabù mongoli",
-   "latino": "Historia Mongalorum",
-   "legame": "Carpini e Rubruck descrivono i tabù: non toccare la soglia, non versare il latte.",
-   "curiosita": "",
-   "segnalazione": "Dettagli da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Giovanni da Pian del Carpine, Historia Mongalorum"
+   "voce": "La soglia proibita dei Mongoli",
+   "latino": "limen",
+   "legame": "Giovanni da Pian del Carpine, frate mandato dal papa nel Duecento alla corte dei Mongoli, vicino a Karakorum, racconta che calpestare la soglia della tenda di un capo era punito con la morte.",
+   "curiosita": "Prima di entrare dall'imperatore i frati furono avvertiti: attenti a non toccare la soglia.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Principal-Navigations-Voyages-Traffiques-and-Discoveries-of-the-English-Nation-Volume-02_7466/master/7466-8.txt",
+    "Giovanni da Pian del Carpine, in R. Hakluyt, Principal Navigations, vol. II"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Karakorum",
     "Mongol yurt"
    ],
-   "verifica_testi_locali": "Passo non trovato: Giovanni da Pian del Carpine e Guglielmo di Rubruck non sono in fonti/latino."
+   "latino_testo": "Giovanni da Pian del Carpine: «si aliquis calcat limen stationis alicuius ducis interficitur»; e più avanti: «monuerunt, ne tangeremus limen».",
+   "verifica_testi_locali": "Passi riscontrati nel testo latino stampato da Hakluyt (Project Gutenberg 7466); non sono in fonti/latino."
   },
   {
    "tappa": "4-7",
    "voce": "Il tocco del re contro le scrofole",
-   "latino": "scrofula",
-   "legame": "I sovrani inglesi toccavano i malati di scrofole; i Hannover abbandonarono il rito.",
-   "curiosita": "",
-   "segnalazione": "Da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica «royal touch»"
+   "latino": "scrofulae",
+   "legame": "Per secoli i re d'Inghilterra «guarirono» le scrofole toccando i malati. I re della casa di Hannover, saliti al trono nel 1714, rifiutarono di farlo e il rito finì.",
+   "curiosita": "Fra gli ultimi bambini toccati dalla regina Anna ci fu Samuel Johnson, il futuro autore del dizionario inglese.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-15-Slice-7-Kelly-Edward--to--Kite-_40769/master/40769-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «King's Evil»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Royal touch",
     "Hannover"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sul tocco regale contro le scrofole."
+   "verifica_testi_locali": "Nessun testo latino locale sul tocco regale: la voce si regge sull'Encyclopaedia Britannica 1911."
   },
   {
    "tappa": "4-8",
@@ -1972,37 +1984,44 @@
    "tappa": "4-9",
    "voce": "Leone l'Africano e gli indovini",
    "latino": "De totius Africae descriptione",
-   "legame": "Leone visitò Il Cairo e Timbuctù e descrisse magia e indovini.",
-   "curiosita": "",
-   "segnalazione": "Da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Leone Africano"
+   "legame": "Leone l'Africano viaggiò a Timbuctù e al Cairo. Nel suo libro sull'Africa descrive gli indovini che aveva visto a Fez: versavano acqua e una goccia d'olio in un catino di vetro e dicevano di vederci dentro i demoni, come in uno specchio.",
+   "curiosita": "Leone ricorda che la legge islamica vieta la divinazione: solo Dio conosce il futuro.",
+   "segnalazione": "Gli indovini descritti sono di Fez, non di Timbuctù né del Cairo.",
+   "fonti": [
+    "https://archive.org/details/ioannisleonisafr00leoa",
+    "G. Leone Africano, De totius Africae descriptione (1556), libro III",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-16-Slice-4-Lefebvre-Tanneguy--to--Letronne-Jean-__42048/master/42048-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Leo, Johannes»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Timbuktu",
     "Leo Africanus"
    ],
-   "verifica_testi_locali": "Passo non trovato: l'OCR del De totius Africae descriptione (1556) è scaricato, ma i passi sul Cairo e Timbuctù non sono stati individuati con certezza (s lunga letta «f», indici confusi); da riscontrare sulla scansione."
+   "latino_testo": "Leone Africano, De totius Africae descriptione, libro III: «Venio ad fatidicos et divinatores, quorum ingens est numerus, triaque genera… tanquam in speculo daemones confertim se videre».",
+   "verifica_testi_locali": "Passo riscontrato in leone-africano-de-totius-africae-descriptione-1556.txt, sciogliendo le s lunghe che l'OCR legge «f»."
   },
   {
    "tappa": "4-10",
-   "voce": "Calvino contro le reliquie",
-   "latino": "reliquiae",
-   "legame": "Calvino, ospite a Ferrara nel 1536, criticò il culto delle reliquie.",
+   "voce": "Averrunco, il dio che scaccia i mali",
+   "latino": "Averruncus",
+   "legame": "Il ferrarese Lilio Gregorio Giraldi, al tempo di Ercole II, raccolse in un grande libro gli dèi degli antichi (1548). Fra loro c'è Averrunco, che i Romani pregavano perché tenesse lontani i pericoli.",
    "curiosita": "",
-   "segnalazione": "Titolo latino da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Calvino, Admonitio de reliquiis"
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/dedeisgentivmvar01gira",
+    "L. G. Giraldi, De deis gentium (Basilea 1548)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Calvin Ferrara",
-    "Renée de France"
+    "Lilio Gregorio Giraldi",
+    "De deis gentium 1548"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo di Calvino in fonti/latino (il soggiorno a Ferrara del 1536 non è in testi locali)."
+   "latino_testo": "Giraldi, De deis gentium (1548): «Averruncus deus, quia avertere credebatur mala».",
+   "verifica_testi_locali": "Riscontrato in giraldi-de-deis-gentium-1548.txt, che rimanda a Varrone, De lingua Latina.",
+   "sostituita": "«Calvino contro le reliquie»: il soggiorno di Calvino a Ferrara è confermato, ma nessuna fonte aperta tratta il suo scritto sulle reliquie."
   },
   {
    "tappa": "4-11",
@@ -2026,37 +2045,41 @@
    "tappa": "4-12",
    "voce": "I riti cinesi",
    "latino": "ritus Sinenses",
-   "legame": "Controversia sui riti confuciani: superstizione o rito civile.",
+   "legame": "Qufu è la città di Confucio. I missionari gesuiti in Cina permettevano ai convertiti di onorare gli antenati e Confucio; altri lo giudicavano superstizione. La lite durò un secolo, finché nel 1744 papa Benedetto XIV vietò i «riti cinesi».",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Ex illa die 1715"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-15-Slice-3-Japan---part--to--Jeveros-_41156/master/41156-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Jesuits»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Qufu Confucius temple",
     "Chinese rites"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sulla controversia dei riti cinesi."
+   "verifica_testi_locali": "Nessun testo latino locale sulla controversia: la voce si regge sull'Encyclopaedia Britannica 1911."
   },
   {
    "tappa": "4-13",
-   "voce": "Le statue animate",
-   "latino": "statuae animatae",
-   "legame": "L'Asclepius ermetico parla di statue animate.",
-   "curiosita": "",
+   "voce": "Il sogno di Tolomeo e Serapide",
+   "latino": "Serapis",
+   "legame": "Mentre costruiva Alessandria, re Tolomeo sognò un giovane bellissimo che gli ordinava di far venire la sua statua dal Ponto. Era Serapide, che ebbe poi in città un tempio grandioso.",
+   "curiosita": "Si diceva che il dio, stanco di aspettare, fosse salito sulla nave da solo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Asclepius 24"
+   "fonti": [
+    "https://thelatinlibrary.com/tacitus/tac.hist4.shtml",
+    "Tacito, Historiae 4.83-84"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Hermes Trismegistus",
-    "Alexandria"
+    "Serapis Alexandria",
+    "Serapeum Alexandria"
    ],
-   "verifica_testi_locali": "Passo non trovato: l'Asclepius ermetico latino non è in fonti/latino (non è sul sito The Latin Library)."
+   "latino_testo": "Tacito, Historiae 4.83: «oblatum per quietem decore eximio et maiore quam humana specie iuvenem, qui moneret ut fidissimis amicorum in Pontum missis effigiem suam acciret».",
+   "verifica_testi_locali": "Riscontrato in tacito-historiae.txt, 4.83-84.",
+   "sostituita": "«Le statue animate»: l'Asclepius non parla di Alessandria e il testo non è fra quelli aperti; Tacito racconta invece un episodio alessandrino."
   },
   {
    "tappa": "4-14",
@@ -2099,111 +2122,127 @@
    "tappa": "4-16",
    "voce": "Le razze mostruose dell'India",
    "latino": "monstra",
-   "legame": "Megastene a Pataliputra; Plinio descrive popoli mostruosi.",
+   "legame": "Megastene, ambasciatore greco a Pataliputra, scrisse che in India vivevano uomini con i piedi all'indietro e altri con la testa di cane. Plinio lo copiò, e per secoli l'Europa ci credette.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio, NH 6.65 e 7.23-30"
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml",
+    "Plinio il Vecchio, NH 6.68 e 7.22-23",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+    "Strabone, Geografia 2.1.9"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Pataliputra",
     "Pliny monstrous races"
    ],
    "latino_testo": "Plinio il Vecchio, NH 6.68: «Prasi amplissima urbe ditissimaque Palibothra»; NH 7.22-23: «homines esse aversis plantis octonos digitos in singulis habentes auctor est Megasthenes ... in multis autem montibus genus hominum capitibus caninis ferarum pellibus velari, pro voce latratum edere».",
-   "verifica_testi_locali": "Passi riscontrati (Mayhoff vol. I e II, OCR). Pataliputra = Palibothra è identificazione dei moderni, non nel testo; Megastene è citato anche in NH 6.58 e 8.35."
+   "verifica_testi_locali": "Passi riscontrati (Mayhoff vol. I e II, OCR). Megastene inviato a Palimbothra (Pataliputra): Strabone 2.1.9."
   },
   {
    "tappa": "4-17",
-   "voce": "La pietra bezoar",
-   "latino": "lapis bezoar",
-   "legame": "Garcia da Orta ne scrisse; Clusius lo tradusse in latino.",
+   "voce": "I sapienti che fissano il sole",
+   "latino": "gymnosophistae",
+   "legame": "Bombay e Delhi sono in India, la terra dei gimnosofisti, i «sapienti nudi». Plinio riferisce che restavano dall'alba al tramonto a guardare il sole senza muovere gli occhi, sulla sabbia rovente.",
    "curiosita": "",
-   "segnalazione": "Legame Bombay da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Clusius 1567"
+   "segnalazione": "Plinio parla dell'India in generale, non di queste due città. Non si guarda mai il sole a occhio nudo: fa male alla vista.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml",
+    "Plinio il Vecchio, NH 7.22"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Bezoar",
-    "Garcia da Orta"
+    "gymnosophists",
+    "sadhu India"
    ],
-   "verifica_testi_locali": "Passo non trovato: Garcia da Orta tradotto da Clusius non è in fonti/latino."
+   "latino_testo": "Plinio il Vecchio, NH 7.22: «philosophos eorum, quos gymnosophistas vocant, ab exortu ad occasum perstare contuentes solem inmobilibus oculis, ferventibus harenis toto die alternis pedibus insistere».",
+   "verifica_testi_locali": "Passo riscontrato sul testo Perseus di Plinio.",
+   "sostituita": "«La pietra bezoar»: nessuna fonte aperta sul bezoar e su Garcia da Orta."
   },
   {
    "tappa": "4-18",
    "voce": "Il Palladio di Costantinopoli",
    "latino": "Palladium",
-   "legame": "Si diceva che il Palladio di Roma fosse sotto la colonna di Costantino.",
+   "legame": "Il Palladio era la statua di Atena venuta da Troia, che proteggeva Roma. Una tradizione bizantina lo voleva sepolto a Costantinopoli, sotto la colonna di Costantino, a proteggere la nuova capitale.",
    "curiosita": "",
-   "segnalazione": "Leggenda bizantina.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Ovidio, Fasti 6.417-436"
+   "segnalazione": "",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Column_of_Constantine"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Column of Constantine",
     "Palladium"
    ],
-   "verifica_testi_locali": "Passo non trovato: il Palladio sotto la colonna di Costantino non è in fonti/latino (Ovidio, Fasti 6.419-436, parla del Palladio nel tempio di Vesta a Roma, ma il passo non è stato ritrovato con precisione nel testo scaricato)."
+   "verifica_testi_locali": "La tradizione bizantina non è in fonti/latino: la voce si regge sulla pagina aperta."
   },
   {
    "tappa": "4-19",
-   "voce": "La mummia come medicina",
-   "latino": "mumia",
-   "legame": "La polvere di mummia era un rimedio.",
-   "curiosita": "",
+   "voce": "La fenice di Eliopoli",
+   "latino": "phoenix",
+   "legame": "Eliopoli, la città del Sole, era alle porte del Cairo di oggi. Lì, dicevano gli Egizi, volava la fenice ogni cinquecento anni per portare sull'altare del Sole il corpo del padre.",
+   "curiosita": "Tacito racconta che la fenice ricomparve in Egitto al tempo di Tiberio, ma avverte: sono cose incerte, gonfiate dalle favole.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Farmacopee"
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi1351/phi005/phi1351.phi005.perseus-lat2.xml",
+    "Tacito, Annales 6.28"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Mumia",
-    "Egyptian mummy"
+    "phoenix bird",
+    "Heliopolis obelisk Cairo"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sulla «mumia» come medicina."
+   "latino_testo": "Tacito, Annales 6.28: «avis phoenix in Aegyptum venit… in civitatem cui Heliopolis nomen… haec incerta et fabulosis aucta».",
+   "verifica_testi_locali": "Riscontrato in tacito-annales.txt, 6.28.",
+   "sostituita": "«La mummia come medicina»: nessuna fonte aperta sulla polvere di mummia."
   },
   {
    "tappa": "4-20",
-   "voce": "L'anno climaterico",
-   "latino": "annus climactericus",
-   "legame": "Alcuni anni erano ritenuti pericolosi.",
+   "voce": "La scarpa di Augusto",
+   "latino": "laevus calceus",
+   "legame": "Celio Calcagnini, umanista ferrarese, dedicò a Ercole II alcuni dialoghi. In una lettera ricorda un presagio famoso: il giorno in cui rischiò la vita in una rivolta di soldati, Augusto si era infilato la scarpa sinistra al posto della destra.",
    "curiosita": "",
-   "segnalazione": "Legame debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Gellio 15.7"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml",
+    "Plinio il Vecchio, NH 2.24",
+    "https://archive.org/details/bub_gb_HErTCJrgVJ0C",
+    "C. Calcagnini, Opera aliquot (Basilea 1544)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Ferrara court",
-    "climacteric"
+    "Celio Calcagnini",
+    "caligae Roman shoes"
    ],
-   "latino_testo": "Gellio, Noctes Atticae 3.10.9: «Pericula quoque vitae fortunarumque hominum, quae 'climacteras' Chaldaei appellant, gravissimos quosque fieri affirmat septenarios».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library; Gellio riferisce Varrone, Hebdomades). L'aggettivo «climactericus» non è ritrovato nei testi locali. Legame con Ferrara: analogia."
+   "latino_testo": "Plinio il Vecchio, NH 2.24: «Divus Augustus prodidit laevum sibi calceum praepostere inductum quo die seditione militari prope adflictus est». Calcagnini riprende il passo quasi parola per parola.",
+   "verifica_testi_locali": "Riscontrato in calcagnini-opera-aliquot-1544.txt, nelle Epistolicae quaestiones; nell'indice dello stesso volume i dialoghi «ad Herculem secundum ducem Ferrariae quartum».",
+   "sostituita": "«L'anno climaterico»: legame solo generico con Ferrara; Calcagnini dedicò invece a Ercole II alcuni suoi dialoghi."
   },
   {
    "tappa": "4-21",
    "voce": "La scuola di negromanzia di Toledo",
-   "latino": "Dialogus miraculorum",
-   "legame": "Toledo era nota per la negromanzia.",
+   "latino": "necromantia",
+   "legame": "Nel Medioevo Toledo aveva fama di essere una scuola di arti magiche. Si raccontava che ci avesse studiato anche Eustachio il Monaco, un pirata francese del Duecento.",
    "curiosita": "",
-   "segnalazione": "Fonte da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cesario di Heisterbach"
+   "segnalazione": "È una fama leggendaria: a Toledo si traducevano libri arabi di scienza e di astrologia.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-8-Slice-6-Dodwell--to--Drama-_32758/master/32758-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), notizia su Eustachio il Monaco",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-11-Slice-7-Geoponici--to--Germany-_37523/master/37523-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Gerard of Cremona»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Toledo",
     "necromancy"
    ],
-   "verifica_testi_locali": "Passo non trovato: Cesario di Heisterbach (Dialogus miraculorum) non è in fonti/latino."
+   "verifica_testi_locali": "Nessun testo latino locale: la voce si regge sull'Encyclopaedia Britannica 1911."
   },
   {
    "tappa": "4-22",
@@ -2226,21 +2265,26 @@
   },
   {
    "tappa": "4-23",
-   "voce": "Il fuoco di Sant'Elmo",
-   "latino": "Castor et Pollux",
-   "legame": "Plinio descrive i fuochi sugli alberi delle navi.",
+   "voce": "Le cavalle fecondate dal vento",
+   "latino": "equae favonio flante",
+   "legame": "Plinio dà per certo che vicino a Lisbona, l'antica Olisipo, e al fiume Tago, le cavalle concepissero dal vento di ponente. I puledri, diceva, erano velocissimi ma vivevano solo tre anni.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio, NH 2.101"
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml",
+    "Plinio il Vecchio, NH 8.166",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-16-Slice-7-Liquid-Gases--to--Logar-_42173/master/42173-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Lisbon»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "St Elmo's fire",
-    "caravel"
+    "Lusitano horse",
+    "Tagus Lisbon"
    ],
-   "verifica_testi_locali": "Passo non trovato: NH 2.101 sui fuochi di sant'Elmo («Castores») non è leggibile nell'OCR di Mayhoff vol. I; nessun altro testo locale."
+   "latino_testo": "Plinio il Vecchio, NH 8.166: «Constat in Lusitania circa Olisiponem oppidum et Tagum amnem equas favonio flante obversas animalem concipere spiritum, idque partum fieri et gigni pernicissimum ita, sed triennium vitae non excedere».",
+   "verifica_testi_locali": "Passo riscontrato sul testo Perseus di Plinio; la stessa leggenda in Varrone, varrone-res-rusticae.txt, 2.1.19.",
+   "sostituita": "«Il fuoco di Sant'Elmo»: fenomeno di tutti i mari, senza legame con Lisbona; Plinio ha invece una leggenda proprio su Lisbona."
   },
   {
    "tappa": "4-24",
@@ -2262,76 +2306,91 @@
   },
   {
    "tappa": "4-25",
-   "voce": "Tecumseh e i penny",
-   "latino": "Ex scientia tridens",
-   "legame": "Gli allievi dell'Accademia navale lanciano monete a Tecumseh; il motto è latino.",
+   "voce": "Il corvo di Edgar Allan Poe",
+   "latino": "corvus",
+   "legame": "Edgar Allan Poe, il poeta del «Corvo», è sepolto a Baltimora. Il corvo come uccello del malaugurio è un'idea antica: per Plinio il presagio peggiore era quando gracchiava con la voce strozzata.",
    "curiosita": "",
-   "segnalazione": "Da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "USNA"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml",
+    "Plinio il Vecchio, NH 10.33",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Part-1-Slice-2-Baconthorpe--to--Bankruptcy-_27479/master/27479-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Baltimore»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Tecumseh USNA",
-    "Annapolis"
+    "Edgar Allan Poe grave Baltimore",
+    "raven"
    ],
-   "verifica_testi_locali": "Passo non trovato: il motto «Ex scientia tridens» è moderno, non in fonti/latino."
+   "latino_testo": "Plinio il Vecchio, NH 10.33: «pessima eorum significatio, cum gluttiunt vocem velut strangulati».",
+   "verifica_testi_locali": "Passo riscontrato sul testo Perseus di Plinio.",
+   "sostituita": "«Tecumseh e i penny»: nessuna fonte aperta sull'usanza degli allievi dell'Accademia navale."
   },
   {
    "tappa": "4-26",
-   "voce": "Il pomodoro creduto velenoso",
-   "latino": "Solanum lycopersicum",
-   "legame": "Il pomodoro fu creduto velenoso.",
-   "curiosita": "",
+   "voce": "La cerva bianca di Sertorio",
+   "latino": "cerva alba",
+   "legame": "In Spagna il generale romano Sertorio aveva una cerva bianca. Fece credere ai soldati iberici che venisse dalla dea Diana e gli rivelasse i segreti dei nemici: per questo gli obbedivano come a un dio.",
+   "curiosita": "Quando la cerva si perse e fu ritrovata, Sertorio finse di averne sognato il ritorno e la fece entrare all'improvviso davanti a tutti.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Linneo"
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi1254/phi001/phi1254.phi001.perseus-lat2.xml",
+    "Gellio, Noctes Atticae 15.22"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Tomato",
-    "history"
+    "Sertorius white fawn",
+    "Quintus Sertorius"
    ],
-   "verifica_testi_locali": "Passo non trovato: «Solanum lycopersicum» è nome linneano, non in testi latini antichi."
+   "latino_testo": "Gellio, Noctes Atticae 15.22: «cerva alba eximiae pulchritudinis… Eaque hominum barbarorum credulitas Sertorio in magnis rebus magno usui fuit».",
+   "verifica_testi_locali": "Passo riscontrato sul testo Perseus di Gellio.",
+   "sostituita": "«Il pomodoro creduto velenoso»: credenza di altri paesi, senza legame con la Spagna né con Tenochtitlán; nessuna fonte aperta."
   },
   {
    "tappa": "4-27",
-   "voce": "Il malocchio e l'occhio blu",
-   "latino": "invidia",
-   "legame": "Il nazar turco; Cicerone etimologizza invidia da «guardare».",
+   "voce": "L'oracolo della città dei ciechi",
+   "latino": "caecorum terrae",
+   "legame": "Apollo disse ai Greci di fondare Bisanzio, la futura Costantinopoli, «di fronte alla terra dei ciechi». I ciechi erano gli abitanti di Calcedonia, accanto a Scutari: arrivati per primi, non avevano visto che la riva migliore era l'altra.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cicerone, Tusc. 3.20"
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi1351/phi005/phi1351.phi005.perseus-lat2.xml",
+    "Tacito, Annales 12.63",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-5-Slice-7-Cerargyrite--to--Charing-Cross-_33365/master/33365-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Chalcedon»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Nazar",
-    "Istanbul"
+    "Bosphorus Istanbul",
+    "Byzantium founding"
    ],
-   "latino_testo": "Cicerone, Tusculanae disputationes 3.20: «ab incidendo autem invidentia recte dici potest, ut effugiamus ambiguum nomen invidiae. Quod verbum ductum est a nimis intuendo fortunam alterius».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library). Il nazar turco non è in testi locali: legame con Scutari/Costantinopoli non provato."
+   "latino_testo": "Tacito, Annales 12.63: «redditum oraculum est, quaererent sedem caecorum terris adversam. ea ambage Chalcedonii monstrabantur».",
+   "verifica_testi_locali": "Riscontrato in tacito-annales.txt, 12.63.",
+   "sostituita": "«Il malocchio e l'occhio blu»: Cicerone non parla del nazar né di Costantinopoli."
   },
   {
    "tappa": "4-28",
-   "voce": "Il venerdì dei marinai",
-   "latino": "dies Veneris",
-   "legame": "Il venerdì era giorno infausto per salpare.",
+   "voce": "I presagi sul Tamigi",
+   "latino": "aestuarium Tamesae",
+   "legame": "Prima della rivolta di Budicca, che distrusse anche Londra, si raccontavano segni paurosi: nell'estuario del Tamigi qualcuno aveva visto riflessa una città in rovina.",
    "curiosita": "",
-   "segnalazione": "Legame debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Chaucer"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi1351/phi005/phi1351.phi005.perseus-lat2.xml",
+    "Tacito, Annales 14.32-33"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Friday sailing",
-    "Motihari"
+    "Boudica",
+    "Thames estuary"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sul venerdì dei marinai."
+   "latino_testo": "Tacito, Annales 14.32: «visamque speciem in aestuario Tamesae subversae coloniae».",
+   "verifica_testi_locali": "Passo riscontrato sul testo Perseus di Tacito.",
+   "sostituita": "«Il venerdì dei marinai»: nessun legame con Motihari o Londra e nessuna fonte aperta."
   },
   {
    "tappa": "4-29",
@@ -2355,19 +2414,20 @@
    "tappa": "4-30",
    "voce": "I giorni egiziaci",
    "latino": "dies Aegyptiaci",
-   "legame": "I calendari medievali segnano giorni nefasti.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Beda"
+   "legame": "In molti calendari medievali, come quelli che si trovano negli archivi, due giorni di ogni mese sono segnati come «egiziaci»: giorni sfortunati, in cui era meglio non cominciare niente.",
+   "curiosita": "In inglese da «dies mali», giorni cattivi, viene la parola «dismal», cupo.",
+   "segnalazione": "Non risulta un calendario di questo tipo in un archivio ferrarese: il legame è con gli archivi in generale.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-8-Slice-5-Dinard--to--Dodsworth-_32689/master/32689-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Dismal»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Medieval calendar",
     "Archive Ferrara"
    ],
-   "verifica_testi_locali": "Passo non trovato: i «dies Aegyptiaci» non compaiono nei testi locali (cercati Gellio, Isidoro, Cassiodoro)."
+   "verifica_testi_locali": "Nei testi locali l'espressione non compare; la Britannica 1911 rimanda al glossario di Du Cange."
   },
   {
    "tappa": "5-1",
