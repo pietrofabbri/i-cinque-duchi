@@ -2322,20 +2322,34 @@
     },
     {
       "tappa": "4-4",
-      "voce": "i detti sulle piene dei fiumi",
-      "legame": "Tebe sta sul Nilo, fiume dalle piene annuali, come il Po.",
+      "voce": "i detti sul gatto",
+      "legame": "Tebe è nell'antico Egitto, dove i gatti erano animali sacri. Erodoto racconta che, quando un gatto di casa moriva, la famiglia si radeva le sopracciglia in segno di lutto.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml",
+        "Erodoto, Storie 2.66-67"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Tebe Luxor",
-        "Nilo piena"
+        "Egyptian cat mummy",
+        "Tebe Luxor"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Cascar in pie com' i gat",
+          "significato": "Cadere in piedi come i gatti: avere fortuna, cavarsela sempre.",
+          "fonte": "Ferri 1889, s.v. Cascar"
+        },
+        {
+          "detto": "Aver 'na gata da patnar",
+          "significato": "Avere una gatta da pettinare: avere molti impicci, una gatta da pelare.",
+          "fonte": "Ferri 1889, s.v. Gàta"
+        }
+      ],
+      "sostituita": "«i detti sulle piene dei fiumi»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "4-5",
@@ -2369,20 +2383,29 @@
     },
     {
       "tappa": "4-6",
-      "voce": "i detti sui viaggiatori e la posta",
-      "legame": "Karakorum fu capitale dei Mongoli, che avevano un sistema postale.",
+      "voce": "i detti sulla lepre e la caccia",
+      "legame": "Karakorum fu la capitale dei Mongoli. Guglielmo di Rubruck, che ci arrivò nel Duecento, scrive che una buona parte del loro cibo veniva dalla caccia.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/The-Principal-Navigations-Voyages-Traffiques-and-Discoveries-of-the-English-Nation-Volume-02_7466/master/7466-8.txt",
+        "Guglielmo di Rubruck, Itinerario (ed. Hakluyt)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Karakorum",
-        "Yam sistema postale"
+        "Mongol hunting",
+        "Karakorum"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Ciapàr i lièvar senza córar",
+          "significato": "Prendere le lepri senza correre: prendersi la rivincita quando l'avversario meno se l'aspetta.",
+          "fonte": "Ferri 1889, s.v. Lièvar"
+        }
+      ],
+      "sostituita": "«i detti sui viaggiatori e la posta»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "4-7",
@@ -2409,20 +2432,29 @@
     },
     {
       "tappa": "4-8",
-      "voce": "i detti sul nord e il buio",
-      "legame": "Uppsala è una città del nord della Svezia.",
+      "voce": "i detti sulle lucciole e le lanterne",
+      "legame": "A Uppsala insegnava Linneo, che diede un nome preciso a piante e animali. Con i nomi giusti non si scambiano lucciole per lanterne.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile. («Perdere la tramontana» compare solo in italiano.)",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Il legame con Linneo è un'analogia.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-16-Slice-6-Lightfoot-Joseph--to--Liquidation-_41472/master/41472-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Linnaeus»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Uppsala cattedrale",
-        "Uppsala inverno"
+        "Linnaeus Uppsala",
+        "lucciola insetto"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Dar d'intèndar lùzzal par lantèran",
+          "significato": "Far credere lucciole per lanterne: dare a intendere una cosa per un'altra.",
+          "fonte": "Ferri 1889, s.v. Lùzzal"
+        }
+      ],
+      "sostituita": "«i detti sul nord e il buio»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "4-9",
@@ -2502,71 +2534,112 @@
     },
     {
       "tappa": "4-12",
-      "voce": "i detti sul rispetto dei genitori",
-      "legame": "Qufu è la città di Confucio.",
+      "voce": "i detti sulla testa e il giudizio",
+      "legame": "Qufu è la città di Confucio. Nei Dialoghi (2.15) dice che studiare senza pensare è fatica persa, e pensare senza studiare è pericoloso. Il detto ferrarese ricorda che cosa succede a chi non usa la testa.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/The-Chinese-Classics---Volume-1--Confucian-Analects_4094/master/4094-0.txt",
+        "Confucio, Dialoghi 2.15 (trad. J. Legge)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Qufu",
         "Confucio"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Chi nn' à testa, ha gamb",
+          "significato": "Chi non ha cervello abbia gambe: chi non pensa prima deve poi camminare il doppio.",
+          "fonte": "Ferri 1889, s.v. Gamba"
+        }
+      ],
+      "sostituita": "«i detti sul rispetto dei genitori»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "4-13",
-      "voce": "i detti sulle biblioteche",
-      "legame": "Alessandria ebbe la celebre Biblioteca.",
+      "voce": "i detti sulla carta scritta",
+      "legame": "Alessandria ebbe le biblioteche più importanti del mondo antico, dove si raccoglievano e si copiavano i libri. Quello che è scritto resta: lo dice anche il detto.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-16-Slice-5-Letter--to--Lightfoot-John-_41567/master/41567-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Libraries»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Biblioteca di Alessandria",
-        "Alessandria d'Egitto"
+        "papiro"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Carta canta e vilàn dorm",
+          "significato": "La carta canta e il contadino dorme: chi ha un accordo scritto può stare tranquillo.",
+          "fonte": "Ferri 1889, s.v. Carta"
+        }
+      ],
+      "sostituita": "«i detti sulle biblioteche»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "4-14",
-      "voce": "i detti sul mais e il granoturco",
-      "legame": "Tenochtitlán era la città del mais; il mais è coltura della pianura padana.",
+      "voce": "i detti sui fagioli",
+      "legame": "Tenochtitlán è oggi Città del Messico. Un viaggiatore dell'Ottocento racconta che per i messicani, ricchi o poveri, nessun pasto è finito senza i fagioli neri, i «frijoles».",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/Anahuac---or-Mexico-and-the-Mexicans-Ancient-and-Modern_13115/master/13115-8.txt",
+        "E. B. Tylor, Anahuac, or Mexico and the Mexicans (1861)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Tenochtitlán",
-        "Mais"
+        "fagioli Messico",
+        "Tenochtitlán"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Andar a fasòl",
+          "significato": "Andare a fagiolo: detto di una persona o di una cosa che piace, che va a genio.",
+          "fonte": "Ferri 1889, s.v. Fasòl"
+        }
+      ],
+      "sostituita": "«i detti sul mais e il granoturco»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "4-15",
-      "voce": "i detti sui poeti e le storie",
-      "legame": "Chio e la Ionia sono legate a Omero.",
+      "voce": "i detti sui ciechi e il buio",
+      "legame": "Gli antichi immaginavano Omero cieco: un inno parla del «cieco che vive nella rocciosa Chio», autore dei canti più belli.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-13-Slice-6-Home-Daniel--to--Hortensius-Quintus-_39127/master/39127-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Homer»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Omero",
-        "Chio Ionia"
+        "Omero cieco",
+        "Chio"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Essar al' orba",
+          "significato": "Essere al buio.",
+          "fonte": "Ferri 1889, s.v. Orb"
+        },
+        {
+          "detto": "Piciàr zò al' orba",
+          "significato": "Menare le mani alla cieca, colpire senza guardare.",
+          "fonte": "Ferri 1889, s.v. Orb"
+        }
+      ],
+      "sostituita": "«i detti sui poeti e le storie»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "4-16",
@@ -2628,20 +2701,29 @@
     },
     {
       "tappa": "4-18",
-      "voce": "i detti sull'Oriente e l'ignoto",
-      "legame": "Costantinopoli era la porta d'Oriente: il campo senza stereotipi sui popoli.",
+      "voce": "i detti sulla bandiera",
+      "legame": "Costantinopoli fu per undici secoli la capitale dell'impero romano d'Oriente; il 29 maggio 1453 la presero gli Ottomani e la città cambiò bandiera.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-7-Slice-2-Constantine-Pavlovich--to--Convention-_30935/master/30935-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Constantinople»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Costantinopoli",
+        "Costantinopoli 1453",
         "Santa Sofia"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Vultàr bandiera",
+          "significato": "Voltare bandiera: cambiare partito, passare dall'altra parte.",
+          "fonte": "Ferri 1889, s.v. Bandiera"
+        }
+      ],
+      "sostituita": "«i detti sull'Oriente e l'ignoto»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "4-19",
@@ -2779,20 +2861,29 @@
     },
     {
       "tappa": "4-24",
-      "voce": "i detti sul mare e le tempeste",
-      "legame": "Nanchang e il mare: la Cina e le navi.",
+      "voce": "i detti sulla barca",
+      "legame": "Nanchang è vicino al grande lago Poyang e al fiume Gan, da sempre percorsi dalle barche che scendono verso lo Yangzi e il mare.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-15-Slice-7-Kelly-Edward--to--Kite-_40769/master/40769-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Kiang-si»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Nanchang",
         "Giunca cinese"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Andar in barca",
+          "significato": "Andare in barca: si dice scherzando di chi porta scarpe troppo larghe.",
+          "fonte": "Ferri 1889, s.v. Barca"
+        }
+      ],
+      "sostituita": "«i detti sul mare e le tempeste»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "4-25",
