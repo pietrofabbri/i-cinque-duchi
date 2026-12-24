@@ -1678,14 +1678,15 @@
     {
       "tappa": "4-1",
       "voce": "la lira sumerica",
-      "legame": "Le lire ritrovate a Ur, nella stessa regione sumerica di Uruk, sono tra gli strumenti più antichi conservati.",
+      "legame": "Su un rilievo trovato a Uruk si vede un suonatore di liuto insieme a uno di lira. Le lire sumeriche vere e proprie sono uscite dalle tombe di Ur, un'altra città della stessa regione, e hanno circa 4500 anni.",
       "curiosita": "",
-      "segnalazione": "Le lire sono di Ur, non di Uruk: stessa regione ma altra città.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "British Museum: «Lyres of Ur»"
+      "segnalazione": "",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Music_of_Mesopotamia",
+        "https://en.wikipedia.org/wiki/Lyres_of_Ur"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Lira di Ur",
         "Uruk"
@@ -1695,14 +1696,15 @@
     {
       "tappa": "4-2",
       "voce": "il canto dei cammellieri",
-      "legame": "Il canto dei cammellieri (ḥudāʾ) accompagnava le carovane arabe ed è considerato all'origine del canto arabo.",
-      "curiosita": "",
-      "segnalazione": "Da confermare su Grove o Britannica.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Arab music»"
+      "legame": "Il ḥudāʾ, il canto di chi guida i cammelli, è una delle forme più antiche del canto arabo: accompagnava il passo delle carovane, come quelle che facevano capo al Cairo.",
+      "curiosita": "Nel 2022 l'UNESCO ha iscritto fra i patrimoni dell'umanità l'alheda'a, l'arte di chiamare e guidare i cammelli con la voce, ancora viva in Arabia Saudita, Oman ed Emirati.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.jstage.jst.go.jp/article/jorient1962/14/1/14_1_43/_article/-char/en",
+        "https://ich.unesco.org/en/RL/alheda-a-oral-traditions-of-calling-camel-flocks-01717"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Carovana Cairo",
         "Camel caravan"
@@ -1712,14 +1714,14 @@
     {
       "tappa": "4-3",
       "voce": "il guzheng dei Qin",
-      "legame": "Xianyang fu capitale del regno dei Qin, a cui la tradizione attribuisce la nascita della cetra guzheng.",
+      "legame": "Xianyang fu la capitale dei Qin. Una delle leggende sulla nascita del guzheng, la grande cetra cinese, ne fa inventore Meng Tian, un generale dei Qin; di certo lo strumento si diffuse in quell'epoca.",
       "curiosita": "",
-      "segnalazione": "Origine tradizionale, da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Zheng»"
+      "segnalazione": "",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Guzheng"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Guzheng",
         "Xianyang"
@@ -1729,14 +1731,14 @@
     {
       "tappa": "4-4",
       "voce": "le musiciste della tomba di Nakht",
-      "legame": "Nella tomba di Nakht, a Tebe, un banchetto è animato da musiciste con strumenti diversi.",
+      "legame": "Nella tomba di Nakht, a Tebe (oggi numero TT52), una scena di banchetto dipinta mostra un gruppo di musiciste.",
       "curiosita": "",
-      "segnalazione": "Numero della tomba (TT52) e strumenti da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Metropolitan Museum"
+      "segnalazione": "",
+      "fonti": [
+        "https://www.metmuseum.org/art/collection/search/548576"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Tomba di Nakht",
         "Tebe musiciste"
@@ -1746,19 +1748,21 @@
     {
       "tappa": "4-5",
       "voce": "il cantore Tansen di Akbar",
-      "legame": "Tansen fu musicista alla corte di Akbar, il cui impero aveva Agra come capitale.",
+      "legame": "Tansen arrivò nel 1562 alla corte di Akbar e fu contato fra le sue «nove gemme». Akbar regnava da Agra e fondò lì vicino la città di Fatehpur Sikri, dove si ricorda ancora il musicista.",
       "curiosita": "",
-      "segnalazione": "Da confermare su Britannica.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Tansen»"
+      "segnalazione": "",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Tansen",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-10-Slice-2-Fairbanks-Erastus--to--Fens-_36452/master/36452-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Fatehpur Sikri»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Tansen",
         "Akbar Agra"
       ],
-      "aggancio_inglese": "George Harrison usò il sitar in «Norwegian Wood»."
+      "aggancio_inglese": ""
     },
     {
       "tappa": "4-6",
@@ -1782,14 +1786,14 @@
     {
       "tappa": "4-7",
       "voce": "gli Scorpions",
-      "legame": "Gli Scorpions, band hard rock, nacquero a Hannover nel 1965.",
-      "curiosita": "",
-      "segnalazione": "Solo titoli.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Scorpions»"
+      "legame": "Gli Scorpions sono una band hard rock di Hannover: nel 2025 la città ha festeggiato i loro sessant'anni di musica.",
+      "curiosita": "Per l'anniversario anche l'aeroporto di Hannover ha reso omaggio alla band.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.hannover.de/Service/Presse-Medien/Landeshauptstadt-Hannover/Meldungsarchiv-f%C3%BCr-das-Jahr-2025/Flughafen-Hannover-ist-%E2%80%9EHub-of-the-Scorpions%E2%80%9C"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Scorpions band",
         "Hannover"
@@ -1799,14 +1803,14 @@
     {
       "tappa": "4-8",
       "voce": "la collezione Düben di Uppsala",
-      "legame": "La biblioteca dell'università di Uppsala conserva la collezione Düben di musica del Seicento.",
+      "legame": "La biblioteca dell'università di Uppsala conserva la collezione Düben: circa 2300 composizioni, quasi tutte manoscritte, di oltre 300 autori. La donò Anders von Düben nel 1732.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Biblioteca di Uppsala: Düben"
+      "segnalazione": "",
+      "fonti": [
+        "https://www2.musik.uu.se/duben/DubenCollectionInfo.php"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Düben Collection",
         "Uppsala"
@@ -1816,48 +1820,52 @@
     {
       "tappa": "4-9",
       "voce": "il disco «Talking Timbuktu»",
-      "legame": "Il disco «Talking Timbuktu» (1994) di Ali Farka Touré e Ry Cooder porta Timbuctù nel titolo; Touré veniva dalla regione.",
+      "legame": "Il disco «Talking Timbuktu» (1994), del chitarrista maliano Ali Farka Touré con l'americano Ry Cooder, porta Timbuctù nel titolo e vinse un Grammy.",
       "curiosita": "",
-      "segnalazione": "Solo titolo. Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Ali Farka Touré»"
+      "segnalazione": "",
+      "fonti": [
+        "https://www.npr.org/2006/03/07/5249942/ali-farka-toure-brought-malis-sound-to-the-world"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Ali Farka Touré",
         "Timbuktu"
       ],
-      "aggancio_inglese": "Il blues, nato negli USA, ha radici nella musica dell'Africa occidentale."
+      "aggancio_inglese": "Il titolo inglese vuol dire «Timbuctù che parla»."
     },
     {
       "tappa": "4-10",
       "voce": "i salmi di Clément Marot",
-      "legame": "Il poeta Clément Marot fu a Ferrara presso Renata di Francia nel 1535; tradusse in francese salmi poi cantati nel Salterio ginevrino.",
-      "curiosita": "",
-      "segnalazione": "Data e legame da confermare su Britannica. Lockwood 1987 (p. 25) conferma solo che Ercole II sposò nel 1529 la principessa Renée (Renata di Francia); non tratta Marot.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Clément Marot»"
+      "legame": "Il poeta Clément Marot, fuggito dalla Francia nel 1535, trovò rifugio a Ferrara presso la duchessa Renata, moglie di Ercole II. Le sue traduzioni dei salmi in francese furono poi cantate dai riformati di Ginevra.",
+      "curiosita": "Ercole II non condivideva le idee della moglie sulla Riforma, e Marot dovette lasciare Ferrara per Venezia.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-17-Slice-6-Map--to--Mars-_42638/master/42638-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Marot, Clément»",
+        "https://hls-dhs-dss.ch/it/articles/011254/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Clément Marot",
         "Renata di Francia"
       ],
-      "aggancio_inglese": "La melodia «Old Hundredth» viene dal Salterio ginevrino."
+      "aggancio_inglese": ""
     },
     {
       "tappa": "4-11",
-      "voce": "il trattato musicale di Al-Kindi",
-      "legame": "Al-Kindi lavorò a Baghdad e scrisse trattati di musica.",
+      "voce": "gli scritti musicali di al-Kindi",
+      "legame": "Il filosofo al-Kindi studiò a Baghdad e scrisse molte opere, fra cui parecchie sulla musica.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «al-Kindi»"
+      "segnalazione": "",
+      "fonti": [
+        "https://plato.stanford.edu/entries/al-kindi/",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-15-Slice-7-Kelly-Edward--to--Kite-_40769/master/40769-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Kindi»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Al-Kindi",
         "Baghdad"
@@ -1867,31 +1875,33 @@
     {
       "tappa": "4-12",
       "voce": "la musica rituale confuciana",
-      "legame": "Il tempio di Confucio a Qufu conserva la tradizione dei riti con musica; Confucio parla di musica negli Analecta.",
+      "legame": "Qufu è la città di Confucio, nell'antico stato di Lu. Nei Dialoghi il maestro racconta di aver rimesso in ordine la musica al suo ritorno a Lu (9.14), e ragiona con il maestro di musica di corte (3.23). Nel tempio di Qufu si conservano ancora gli arredi dei riti.",
       "curiosita": "",
-      "segnalazione": "Passo degli Analecta da riaprire.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Analecta 7.14"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/The-Chinese-Classics---Volume-1--Confucian-Analects_4094/master/4094-0.txt",
+        "Confucio, Dialoghi 3.23 e 9.14 (trad. J. Legge)",
+        "https://whc.unesco.org/en/list/704"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Tempio di Confucio",
         "Qufu"
       ],
-      "aggancio_inglese": "James Legge tradusse gli Analecta in inglese."
+      "aggancio_inglese": "James Legge tradusse i Dialoghi in inglese nell'Ottocento: è la traduzione usata qui."
     },
     {
       "tappa": "4-13",
       "voce": "la musica di Sayyid Darwish",
-      "legame": "Sayyid Darwish nacque ad Alessandria d'Egitto nel 1892 e fu un riformatore della musica egiziana.",
+      "legame": "Sayyid Darwish nacque ad Alessandria d'Egitto il 17 marzo 1892 e rinnovò la canzone egiziana.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Sayyid Darwish»"
+      "segnalazione": "",
+      "fonti": [
+        "https://english.ahram.org.eg/News/507864.aspx"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Sayyid Darwish",
         "Alessandria"
@@ -1900,17 +1910,18 @@
     },
     {
       "tappa": "4-14",
-      "voce": "il teponaztli e l'huehuetl",
-      "legame": "Nella Tenochtitlán azteca si suonavano il tamburo verticale huehuetl e il teponaztli, tamburo a fessura.",
-      "curiosita": "",
-      "segnalazione": "Da confermare su una fonte (Codice fiorentino).",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Codice fiorentino"
+      "voce": "il teponaztli, tamburo azteco",
+      "legame": "Il teponaztli è il tamburo di legno delle cerimonie azteche. Sul grande tempio di Tenochtitlán i soldati di Cortés videro anche un altro tamburo enorme, coperto di pelle di serpente.",
+      "curiosita": "Bernal Díaz, che era con Cortés, raccontò che il suono del grande tamburo si sentiva a due leghe di distanza.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Anahuac---or-Mexico-and-the-Mexicans-Ancient-and-Modern_13115/master/13115-8.txt",
+        "E. B. Tylor, Anahuac, or Mexico and the Mexicans (1861)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Huehuetl",
+        "Teponaztli",
         "Tenochtitlán"
       ],
       "aggancio_inglese": ""
@@ -2090,14 +2101,15 @@
     {
       "tappa": "4-25",
       "voce": "l'inno «The Star-Spangled Banner»",
-      "legame": "Francis Scott Key scrisse il testo dell'inno americano a Baltimora nel 1814.",
+      "legame": "Nel 1814 gli inglesi attaccarono Fort McHenry, che difendeva Baltimora. Francis Scott Key, trattenuto su una delle loro navi, scrisse durante l'attacco il testo di quello che è oggi l'inno americano.",
       "curiosita": "",
-      "segnalazione": "Solo titolo.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Smithsonian"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Part-1-Slice-2-Baconthorpe--to--Bankruptcy-_27479/master/27479-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Baltimore»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Star-Spangled Banner",
         "Fort McHenry"
@@ -2158,14 +2170,15 @@
     {
       "tappa": "4-29",
       "voce": "la musica di Fryderyk Chopin",
-      "legame": "Chopin nacque presso Varsavia e visse a Parigi, dove si affermò come pianista e compositore.",
+      "legame": "Chopin nacque a Żelazowa Wola, un villaggio a una cinquantina di chilometri da Varsavia, e a Parigi si affermò come pianista e compositore.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Frédéric Chopin»"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Frederick-Chopin-as-a-Man-and-Musician---Complete_4973/master/4973-8.txt",
+        "F. Niecks, Frederick Chopin as a Man and Musician"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Chopin",
         "Varsavia"

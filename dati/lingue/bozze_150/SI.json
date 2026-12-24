@@ -1692,16 +1692,17 @@
     },
     {
       "tappa": "4-5",
-      "voce": "l'intarsio di pietre dure",
+      "voce": "l'intarsio di pietre dure del Taj",
       "gesto": "incastrare pietre tagliate nel marmo",
-      "legame": "Il Taj Mahal è decorato con pietre dure incastrate (parchin kari).",
-      "curiosita": "",
+      "legame": "Il Taj Mahal, ad Agra, è decorato con pietre dure tagliate e incastrate nel marmo bianco. Per il cantiere arrivarono pietre da tutta l'Asia, come diamanti e onici.",
+      "curiosita": "Il cantiere durò diciassette anni e, secondo i racconti, vi lavorarono ventimila uomini.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "UNESCO: Taj Mahal"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/A-Handbook-to-Agra-and-the-Taj-Sikandra-Fatehpur-Sikri-and-the-Neighbourhood_12006/master/12006-8.txt",
+        "E. B. Havell, A Handbook to Agra and the Taj"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Taj Mahal pietra dura",
         "parchin kari"
@@ -1727,15 +1728,16 @@
     {
       "tappa": "4-7",
       "voce": "la calcolatrice di Leibniz",
-      "gesto": "girare la manovella e muovere i cilindri a gradini",
-      "legame": "Leibniz visse a Hannover e costruì una calcolatrice.",
-      "curiosita": "",
-      "segnalazione": "Mestiere discutibile come artigianato.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Leibniz"
+      "gesto": "far girare gli ingranaggi per moltiplicare e dividere",
+      "legame": "Leibniz inventò una macchina che faceva le quattro operazioni ed estraeva radici. Dal 1676 visse a Hannover, dove dirigeva la biblioteca del duca.",
+      "curiosita": "La macchina fu mostrata all'Accademia di Parigi e alla Royal Society di Londra, che nel 1673 accolse Leibniz fra i suoi membri.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-16-Slice-4-Lefebvre-Tanneguy--to--Letronne-Jean-__42048/master/42048-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Leibnitz»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Leibniz calculator",
         "calcolatrice di Leibniz"
@@ -1813,50 +1815,55 @@
     },
     {
       "tappa": "4-12",
-      "voce": "i bronzi rituali di Qufu",
-      "gesto": "colare il bronzo negli stampi",
-      "legame": "Nel tempio di Confucio si usavano vasi rituali.",
+      "voce": "i draghi di pietra di Qufu",
+      "gesto": "scolpire la pietra a rilievo con lo scalpello",
+      "legame": "Nel complesso del tempio di Confucio a Qufu gli scalpellini delle dinastie Ming e Qing lasciarono sculture in pietra, fra cui i draghi.",
       "curiosita": "",
-      "segnalazione": "Voce debole.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "UNESCO: Qufu"
+      "segnalazione": "",
+      "fonti": [
+        "https://whc.unesco.org/en/list/704"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Confucius Temple bronze",
-        "bronzi rituali Qufu"
-      ]
+        "Qufu dragon columns",
+        "Temple of Confucius Qufu stone carving"
+      ],
+      "sostituita": "«i bronzi rituali di Qufu»: nessuna fonte aperta sulla fusione di bronzi a Qufu; l'UNESCO descrive invece le sculture in pietra."
     },
     {
       "tappa": "4-13",
-      "voce": "il vetro alessandrino",
-      "gesto": "avvolgere il vetro fuso intorno all'anima di argilla",
-      "legame": "Alessandria fu centro del vetro.",
+      "voce": "il vetro dorato di Alessandria",
+      "gesto": "chiudere una foglia d'oro fra due strati di vetro",
+      "legame": "Nel I secolo, probabilmente ad Alessandria, i vetrai impararono a chiudere una foglia d'oro fra due strati di vetro. Strabone parlò di persona con i vetrai della città: gli dissero che in Egitto c'era una terra speciale, necessaria per i vetri colorati più preziosi.",
       "curiosita": "",
-      "segnalazione": "Voce generica.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: glass"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+        "Strabone, Geografia 16.2.25",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-12-Slice-1-Gichtel-Johann--to--Glory-_38539/master/38539-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Glass»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Alexandrian glass",
-        "vetro alessandrino"
+        "Alexandrian gold glass",
+        "vetro dorato alessandrino"
       ]
     },
     {
       "tappa": "4-14",
       "voce": "la piumeria azteca",
-      "gesto": "incollare piumino su piumino su un supporto",
-      "legame": "Gli amantecas di Tenochtitlán facevano mosaici di piume.",
-      "curiosita": "",
+      "gesto": "disporre le piume, colore accanto a colore, fino a formare la figura",
+      "legame": "Gli aztechi componevano ornamenti e figure con le piume di colibrì. I conquistatori di Tenochtitlán ne rimasero ammirati.",
+      "curiosita": "Era un'arte così stimata che la praticavano anche i nobili.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Aztec"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Anahuac---or-Mexico-and-the-Mexicans-Ancient-and-Modern_13115/master/13115-8.txt",
+        "E. B. Tylor, Anahuac, or Mexico and the Mexicans (1861)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Aztec featherwork",
         "piumeria azteca"
@@ -1917,14 +1924,15 @@
       "tappa": "4-18",
       "voce": "la seta bizantina",
       "gesto": "tessere il drappo al telaio",
-      "legame": "Giustiniano portò i bachi a Costantinopoli.",
-      "curiosita": "",
+      "legame": "Al tempo di Giustiniano alcuni monaci portarono a Costantinopoli le uova dei bachi da seta. Nutrirono i bachi con foglie di gelso, e da allora anche l'impero bizantino produsse la sua seta.",
+      "curiosita": "Prima di allora la seta si comprava soprattutto dai Persiani, che erano spesso i nemici.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: seta"
+      "fonti": [
+        "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg4029/tlg001/tlg4029.tlg001.perseus-grc2.xml",
+        "Procopio, Guerre 8.17"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Byzantine silk",
         "seta bizantina"
@@ -1932,16 +1940,17 @@
     },
     {
       "tappa": "4-19",
-      "voce": "la lampada di vetro smaltato",
+      "voce": "la lampada da moschea smaltata",
       "gesto": "dipingere lo smalto sul vetro",
-      "legame": "Il Cairo mamelucco produceva lampade di moschea.",
+      "legame": "Al Cairo si facevano lampade di vetro per le moschee, dipinte con smalti colorati. Gran parte di quelle rimaste è del Trecento, l'epoca dei Mamelucchi.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Metropolitan Museum: Mamluk glass"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-12-Slice-1-Gichtel-Johann--to--Glory-_38539/master/38539-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Glass»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Mamluk glass lamp",
         "lampada mamelucca"
@@ -1949,20 +1958,22 @@
     },
     {
       "tappa": "4-20",
-      "voce": "la tessitura della seta",
-      "gesto": "tessere il filo di seta al telaio",
-      "legame": "Ferrara ebbe tessitori di seta.",
-      "curiosita": "",
-      "segnalazione": "Voce debole.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Ferrara, economia"
+      "voce": "i corami d'oro ferraresi",
+      "gesto": "imprimere e dorare il cuoio",
+      "legame": "A Ferrara si facevano i corami d'oro, cuoi dorati per pareti e cuscini. Nel 1543, quando papa Paolo III fu ospite di Ercole II, le stanze del Boschetto ne erano tutte tappezzate; nel 1554 il maestro Pietro Ruinetti li lavorava per il Comune.",
+      "curiosita": "Gli Estensi li regalavano ai sovrani: nel 1575 Alfonso II ne mandò al principe di Sassonia.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/notizieamminist00cittgoog",
+        "L. N. Cittadella, Notizie relative a Ferrara (1868), p. 653-654"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "silk weaving Ferrara",
-        "tessitura seta Ferrara"
-      ]
+        "corami dorati",
+        "gilt leather wall hanging"
+      ],
+      "sostituita": "«la tessitura della seta»: voce generica e senza fonte aperta per gli anni di Ercole II; Cittadella documenta invece i corami dorati ferraresi."
     },
     {
       "tappa": "4-21",
@@ -2001,15 +2012,16 @@
     {
       "tappa": "4-23",
       "voce": "il calicò di Calicut",
-      "gesto": "tessere e stampare il cotone",
-      "legame": "Calicò prende il nome da Calicut.",
+      "gesto": "tessere il cotone al telaio",
+      "legame": "Il calicò, tela di cotone, prende il nome da Calicut, il porto indiano dove si tesseva. Nel Cinquecento era uno dei principali scali fra India ed Europa: da lì partivano le navi per Lisbona.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: calico"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-5-Slice-1-Calhoun--to--Camoens-_32975/master/32975-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Calico»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "calico Calicut",
         "calicò"
@@ -2053,14 +2065,15 @@
       "tappa": "4-26",
       "voce": "la tintura con la cocciniglia",
       "gesto": "schiacciare gli insetti essiccati per ottenere il rosso",
-      "legame": "La cocciniglia dal Messico andava in Spagna.",
-      "curiosita": "",
+      "legame": "In Messico la cocciniglia, un insetto che vive sui fichi d'India, dava il rosso e si pagava perfino come tributo. Nel 1523 la corte di Spagna ordinò a Cortés di procurarne il più possibile.",
+      "curiosita": "In Italia, dove l'arte della tintura fioriva, la cocciniglia pare fosse ancora ignota nel 1548.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: cochineal"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-5-Clervaux--to--Cockade-_31793/master/31793-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Cochineal»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "cochineal dye",
         "cocciniglia"
@@ -2087,14 +2100,17 @@
       "tappa": "4-28",
       "voce": "la tintura con l'indaco",
       "gesto": "immergere la stoffa nel tino e farla ossidare all'aria",
-      "legame": "Motihari è in Champaran, regione di piantagioni di indaco.",
+      "legame": "Motihari è il capoluogo del Champaran, che fu la zona più importante del Bihar per le piantagioni di indaco.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Champaran"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-5-Slice-7-Cerargyrite--to--Charing-Cross-_33365/master/33365-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Champaran»",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-14-Slice-4-Independence-Declaration-of--to--Indo__40096/master/40096-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Indigo»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "indigo dyeing",
         "indaco Champaran"
@@ -2103,15 +2119,16 @@
     {
       "tappa": "4-29",
       "voce": "i pianoforti Pleyel",
-      "gesto": "regolare martelletti e corde",
-      "legame": "Chopin, di Varsavia, suonava a Parigi i pianoforti Pleyel.",
-      "curiosita": "",
-      "segnalazione": "Legame con Varsavia solo tramite Chopin.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Chopin"
+      "gesto": "tendere le corde e regolare i martelletti",
+      "legame": "Chopin, cresciuto a Varsavia, a Parigi preferiva i pianoforti Pleyel, per il suono argentino e il tasto leggero.",
+      "curiosita": "Quando suonava in casa di amici, spesso ci mandava il suo pianoforte, se non c'era un Pleyel.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Frederick-Chopin-as-a-Man-and-Musician---Complete_4973/master/4973-8.txt",
+        "F. Niecks, Frederick Chopin as a Man and Musician"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Pleyel piano Chopin",
         "pianoforte Pleyel"
@@ -2119,20 +2136,22 @@
     },
     {
       "tappa": "4-30",
-      "voce": "il sigillo di cera",
-      "gesto": "premere il sigillo sulla cera fusa",
-      "legame": "Gli archivi hanno atti con sigilli di cera.",
+      "voce": "la carta di capretto degli Statuti",
+      "gesto": "raschiare e tendere la pelle per scriverci sopra",
+      "legame": "Nel 1456 il Comune di Ferrara pagò il cartolaro Gregorio de Guasparino per le «carte de chapreto», fogli di pelle di capretto, su cui scrivere gli Statuti. Sono notizie che Cittadella ha tratto dalle carte d'archivio.",
       "curiosita": "",
-      "segnalazione": "Archivio non specificato.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Archivio di Stato di Ferrara"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/notizieamminist00cittgoog",
+        "L. N. Cittadella, Notizie relative a Ferrara (1868)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "wax seal",
-        "sigillo di cera"
-      ]
+        "parchment making",
+        "pergamena statuti Ferrara"
+      ],
+      "sostituita": "«il sigillo di cera»: nessuna fonte aperta su sigilli di cera nell'archivio di Ferrara."
     },
     {
       "tappa": "5-1",
