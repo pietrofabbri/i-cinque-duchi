@@ -723,7 +723,8 @@
    "curiosita": "Tarpea chiese in cambio ciò che i Sabini portavano al braccio sinistro: pensava ai bracciali d'oro, ma loro le gettarono addosso gli scudi.",
    "segnalazione": "Livio presenta il racconto come leggenda. È acqua per i riti, non detta da bere.",
    "fonti": [
-    "Livio, Ab urbe condita 1.11 (fonti/latino/livio-ab-urbe-condita.txt)"
+    "Livio, Ab urbe condita 1.11 (fonti/latino/livio-ab-urbe-condita.txt)",
+    "https://thelatinlibrary.com/livy/liv.1.shtml"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -841,7 +842,9 @@
    "segnalazione": "La fonte è nel Foro, non dentro la Curia. Il rapporto fra il latino «lympha» e il greco «nýmphē» è probabile, non sicuro.",
    "fonti": [
     "Varrone, De lingua Latina 5.71 (fonti/latino/varrone-de-lingua-latina.txt)",
-    "Ovidio, Fasti 1.705-708 (fonti/latino/ovidio-fasti.txt)"
+    "Ovidio, Fasti 1.705-708 (fonti/latino/ovidio-fasti.txt)",
+    "https://thelatinlibrary.com/varro.ll5.html",
+    "https://thelatinlibrary.com/ovid/ovid.fasti1.shtml"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -901,7 +904,8 @@
    "curiosita": "Da métron vengono «metro», «termometro» e «simmetria».",
    "segnalazione": "Livio non nomina una bevanda precisa.",
    "fonti": [
-    "Livio, Ab urbe condita 21.4 (fonti/latino/livio-ab-urbe-condita.txt)"
+    "Livio, Ab urbe condita 21.4 (fonti/latino/livio-ab-urbe-condita.txt)",
+    "https://thelatinlibrary.com/livy/liv.21.shtml"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -982,7 +986,9 @@
    "segnalazione": "",
    "fonti": [
     "Orazio, Carmina 2.6.10-12 (fonti/latino/orazio-carmina.txt)",
-    "Virgilio, Georgica 4.125-133 (fonti/latino/virgilio-georgica.txt)"
+    "Virgilio, Georgica 4.125-133 (fonti/latino/virgilio-georgica.txt)",
+    "https://thelatinlibrary.com/horace/carm2.shtml",
+    "https://thelatinlibrary.com/vergil/geo4.shtml"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -1038,7 +1044,8 @@
    "curiosita": "Il medico di Orazio gli aveva ordinato bagni di acqua gelata in pieno inverno.",
    "segnalazione": "Orazio parla di bagni, non di bere.",
    "fonti": [
-    "Orazio, Epistulae 1.15.2-9 (fonti/latino/orazio-epistulae.txt)"
+    "Orazio, Epistulae 1.15.2-9 (fonti/latino/orazio-epistulae.txt)",
+    "https://thelatinlibrary.com/horace/epist1.shtml"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -1078,7 +1085,8 @@
    "curiosita": "Eginardo aggiunge che Carlo Magno non sopportava gli ubriachi.",
    "segnalazione": "",
    "fonti": [
-    "Eginardo, Vita Karoli Magni 24 (fonti/latino/einardo-vita-karoli.txt)"
+    "Eginardo, Vita Karoli Magni 24 (fonti/latino/einardo-vita-karoli.txt)",
+    "https://thelatinlibrary.com/ein.html"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -1119,7 +1127,9 @@
    "segnalazione": "La fonte era presso porta Capena, non nella Curia. Il legame con i copisti passa dalle Muse.",
    "fonti": [
     "Livio, Ab urbe condita 1.21 (fonti/latino/livio-ab-urbe-condita.txt)",
-    "Varrone, De lingua Latina 7.26-27 (fonti/latino/varrone-de-lingua-latina.txt)"
+    "Varrone, De lingua Latina 7.26-27 (fonti/latino/varrone-de-lingua-latina.txt)",
+    "https://thelatinlibrary.com/livy/liv.1.shtml",
+    "https://thelatinlibrary.com/varro.ll7.html"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
