@@ -1290,8 +1290,8 @@
    "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Carta marina",
-    "Olaus Magnus"
+    "Baltic amber",
+    "Germanic boar figurine"
    ],
    "latino_testo": "Tacito, Germania 45: «Insigne superstitionis formas aprorum gestant: id pro armis omniumque tutela securum deae cultorem etiam inter hostis praestat».",
    "verifica_testi_locali": "Passo riscontrato (Latin Library). Tacito colloca gli Estii sulla riva destra del mare Suebico (il Baltico), dove si raccoglie l'ambra («glesum»); che Frombork stia su quella costa lo dice la Britannica del 1911 (Frauenburg, sul Frisches Haff).",
@@ -1464,8 +1464,8 @@
    "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Alfonso Lucrezia",
-    "Ovid"
+    "Ilex aquifolium",
+    "agrifoglio"
    ],
    "latino_testo": "Plinio il Vecchio, NH 24.116: «aquifolia arbor in domo aut villa sata veneficia arcet»; Calcagnini, Opera aliquot (1544), lettera al nipote Tommaso Calcagnini che comincia «Est apud me fragmentum magiae Zoroastris graece scriptum»: «in domo aut villa sata veneficia arceat» (trascrizione normalizzata dall'OCR).",
    "verifica_testi_locali": "Passi riscontrati nei due file locali (Mayhoff vol. IV e Calcagnini 1544, OCR).",
@@ -1586,8 +1586,8 @@
    "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Tritone",
-    "Josquin"
+    "David plays harp for Saul",
+    "David Saul"
    ],
    "verifica_testi_locali": "Passo riscontrato (Latin Library, 3.17 e 4.13). Il legame con la cappella è il repertorio, non un fatto accaduto a Ferrara.",
    "sostituita": "«Il diavolo nella musica»: il divieto del tritono è un mito moderno: nessuna fonte medievale e nessun legame con la cappella di Ferrara.",
@@ -1645,8 +1645,8 @@
    "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Dosso Dossi Circe",
-    "Circe"
+    "Golden Bough Aeneas",
+    "Enea Sibilla"
    ],
    "latino_testo": "Virgilio, Eneide 6.136-137: «latet arbore opaca / aureus et foliis et lento vimine ramus».",
    "verifica_testi_locali": "Passo riscontrato (Latin Library). Le storie di Enea dipinte da Dosso sono in Vasari (vita di Tiziano), aperto. Vasari non dice quali episodi: il ramo d'oro non risulta tra le scene.",
@@ -1665,8 +1665,8 @@
    "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Aachen springs",
-    "Grannus"
+    "Aachen thermal spring",
+    "Pepin the Short"
    ],
    "verifica_testi_locali": "Notker non è in fonti/latino. Il racconto è nel libro 2, capitolo 15, letto nella traduzione inglese di A. J. Grant.",
    "sostituita": "«Apollo Granno»: nessuna fonte aperta prova il culto di Granno ad Aquisgrana."
@@ -1712,21 +1712,23 @@
   },
   {
    "tappa": "3-24",
-   "voce": "Il quadrato magico di Dürer",
-   "latino": "Melencolia I",
-   "legame": "L'incisione ha un quadrato magico, amuleto di Giove.",
-   "curiosita": "",
+   "voce": "I ghiaccioli di san Sebaldo",
+   "latino": "frigidus hospes",
+   "legame": "A Norimberga si raccontava che san Sebaldo, patrono della città, accese il fuoco con un fascio di ghiaccioli.",
+   "curiosita": "Il padrone di casa, avaro, gli aveva negato la legna: dopo il miracolo diventò subito più gentile.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Dürer 1514"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Story-of-Nuremberg_46401/master/46401-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Melencolia I",
-    "Nuremberg"
+    "Saint Sebaldus Nuremberg",
+    "Sebalduskirche"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale su Dürer e il quadrato magico."
+   "verifica_testi_locali": "Nessun testo locale. Racconto e frase latina sono in C. Headlam, The Story of Nuremberg (1899), aperto.",
+   "sostituita": "«Il quadrato magico di Dürer»: del quadrato magico come amuleto di Giove non è stata aperta una fonte.",
+   "latino_testo": "Dalla leggenda latina citata da C. Headlam, The Story of Nuremberg: «frigidus hospes ad ipsum factus est liberalis» (l'ospite freddo diventò generoso con lui)."
   },
   {
    "tappa": "3-25",
@@ -1750,19 +1752,21 @@
    "tappa": "3-26",
    "voce": "La profezia della Pietra di Scone",
    "latino": "Ni fallat fatum",
-   "legame": "Il verso latino della pietra nel trono di Westminster.",
-   "curiosita": "",
-   "segnalazione": "Verso da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Boece"
+   "legame": "Un verso latino dice che gli Scozzesi regneranno dove si trova la pietra: Edoardo I la portò a Westminster nel 1296.",
+   "curiosita": "Nel 1603 il re di Scozia Giacomo VI diventò anche re d'Inghilterra, e molti dissero che la profezia si era avverata.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.westminster-abbey.org/about-the-abbey/history/the-coronation-chair",
+    "https://raw.githubusercontent.com/GITenberg/The-Story-of-Westminster-Abbey_55373/master/55373-0.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Stone of Scone",
     "Westminster"
    ],
-   "verifica_testi_locali": "Passo non trovato: il verso «Ni fallat fatum» non è in fonti/latino."
+   "verifica_testi_locali": "Il verso non è in fonti/latino. Testo, traduzione e date sono sul sito dell'abbazia di Westminster, aperto. Che fosse inciso sulla pietra è tradizione, non un fatto accertato.",
+   "latino_testo": "«Ni fallat fatum, Scoti, quocunque locatum / Invenient lapidem, regnare tenentur ibidem» (tradizione: verso inciso sulla pietra)."
   },
   {
    "tappa": "3-27",
