@@ -669,21 +669,24 @@
   },
   {
    "tappa": "2-1",
-   "voce": "La «maledizione» di Ötzi",
-   "latino": "post hoc ergo propter hoc",
-   "legame": "Dopo il ritrovamento della mummia di Ötzi (1991) si parlò di una maledizione per alcune morti di chi l'aveva studiata: l'errore logico si chiama «post hoc ergo propter hoc».",
-   "curiosita": "Ötzi visse circa 5300 anni fa e fu trovato sul Similaun.",
-   "segnalazione": "Manca un testo latino su una superstizione legata a Bolzano/Alto Adige o all'epoca di Ötzi (non esiste per il Calcolitico). Da cercare: fonti tirolesi latine (non scaricate).",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Museo archeologico dell'Alto Adige; Britannica, «Iceman»"
+   "voce": "Il ghiaccio che diventa cristallo",
+   "latino": "crystallus",
+   "legame": "Ötzi rimase nel ghiaccio delle Alpi per più di cinquemila anni. Gli antichi credevano che lassù la neve e il ghiaccio, dopo tanti anni, diventassero pietra: il cristallo di rocca.",
+   "curiosita": "Il nome viene dal greco krýstallos, che vuol dire «ghiaccio».",
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/isidore/16.shtml",
+    "Plinio il Vecchio, Naturalis historia 37.23 (fonti/latino, Mayhoff vol. V)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Ötzi Museo archeologico Bolzano",
-    "Iceman Similaun"
+    "rock crystal Alps",
+    "Ötzi Similaun glacier"
    ],
-   "verifica_testi_locali": "Cercato 11/12/2026 nei testi latini locali (Raeti in Plinio, Giustino, Orazio, Cassiodoro): nessuna superstizione legata a Bolzano o ai Reti; «post hoc ergo propter hoc» è formula scolastica medievale, non attestata nei file."
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/isidoro-etymologiae.txt (16.13.1). Plinio, NH 37.23 (OCR), dice lo stesso: «glaciem esse certum est; unde nomen Graeci dedere», e loda il cristallo delle Alpi.",
+   "latino_testo": "Isidoro, Etymologiae 16.13.1: «Traditur quod nix sit glacie durata per annos; unde et nomen ei Graeci dederunt. Gignitur autem in Asia et Cypro, maxime in septentrionum Alpibus».",
+   "sostituita": "«La «maledizione» di Ötzi»: non è una superstizione e la formula «post hoc ergo propter hoc» non è attestata per Ötzi né per il luogo."
   },
   {
    "tappa": "2-2",
@@ -715,10 +718,11 @@
    "legame": "Sul Campidoglio, quando si costruì il tempio di Giove, il dio Termine non volle lasciare il suo posto: fu preso come segno di stabilità.",
    "curiosita": "Il tempio ebbe un'apertura nel tetto perché Termine stesse all'aperto (Ovidio, Fasti 2.667-670).",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Livio 1.55; Ovidio, Fasti 2.667-670"
+   "fonti": [
+    "https://thelatinlibrary.com/livy/liv.1.shtml",
+    "https://thelatinlibrary.com/ovid/ovid.fasti2.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Capitoline Hill",
@@ -755,10 +759,10 @@
    "legame": "Romolo e Remo si affidarono all'auspicio: Remo vide sei avvoltoi, Romolo dodici.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Livio 1.6-7; Cicerone, De re publica 2.10"
+   "fonti": [
+    "https://thelatinlibrary.com/livy/liv.1.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Romulus Remus vultures",
@@ -774,10 +778,10 @@
    "legame": "Presso Elea cade Palinuro: nell'Eneide l'insepolto non attraversa lo Stige.",
    "curiosita": "Le anime insepolte vagano cent'anni (Aen. 6.327-329).",
    "segnalazione": "Legame: Capo Palinuro è nel Cilento, vicino a Velia.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Virgilio, Eneide 6.325-383"
+   "fonti": [
+    "https://thelatinlibrary.com/vergil/aen6.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Velia Elea",
@@ -790,13 +794,14 @@
    "tappa": "2-7",
    "voce": "Cicerone contro gli indovini",
    "latino": "divinatio",
-   "legame": "Cicerone scrisse il De divinatione vicino al Tuscolo, dove aveva una villa.",
+   "legame": "Nella sua villa di Tuscolo Cicerone immagina la conversazione con il fratello Quinto sugli indovini: è il De divinatione, dove spiega perché non crede a loro.",
    "curiosita": "Fa difendere la divinazione al fratello Quinto e la smonta lui.",
-   "segnalazione": "Luogo di composizione da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cicerone, De divinatione 1-2"
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/cicero/divinatione1.shtml",
+    "https://thelatinlibrary.com/cicero/divinatione2.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Tusculum",
@@ -808,15 +813,16 @@
   {
    "tappa": "2-8",
    "voce": "L'astrologo di Ludovico il Moro",
-   "latino": "horoscopus",
-   "legame": "Ludovico il Moro, sposo di Beatrice d'Este, consultava l'astrologo Ambrogio da Rosate.",
-   "curiosita": "",
-   "segnalazione": "Ruolo di Ambrogio da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "DBI, «Varesi, Ambrogio»"
+   "latino": "astrologus",
+   "legame": "Ludovico il Moro, signore di Milano e sposo di Beatrice d'Este, non decideva nulla senza l'astrologo Ambrogio da Rosate. Fu lui a scegliere anche il giorno delle nozze: un martedì, il giorno di Marte.",
+   "curiosita": "Leonardo da Vinci, che lavorava alla stessa corte, scrisse frasi pungenti contro di lui.",
+   "segnalazione": "La fonte è una biografia moderna; nessun testo latino locale.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Beatrice-d-Este-Duchess-of-Milan-1475-1497_25622/master/25622-8.txt",
+    "J. Cartwright, Beatrice d'Este, Duchess of Milan"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Ludovico Sforza",
     "Milan astrologer"
@@ -913,10 +919,10 @@
    "legame": "Le oche sacre a Giunone svegliarono i Romani contro i Galli.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Livio 5.47"
+   "fonti": [
+    "https://thelatinlibrary.com/livy/liv.5.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Capitoline geese",
@@ -929,14 +935,17 @@
    "tappa": "2-14",
    "voce": "Il fulmine sulla cupola nel 1492",
    "latino": "praesagium",
-   "legame": "Si disse che un fulmine colpì il Duomo prima della morte di Lorenzo il Magnifico.",
-   "curiosita": "",
-   "segnalazione": "Fonte latina da cercare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Machiavelli, Istorie fiorentine 8"
+   "legame": "Nel 1492, poco prima che morisse Lorenzo il Magnifico, un fulmine colpì la cupola del Duomo di Firenze. Molti ci videro un segno del cielo, e lo storico Machiavelli lo racconta fra gli annunci di grandi disgrazie.",
+   "curiosita": "Il fulmine cadde sul lato verso il palazzo dei Medici: a molti sembrò un avviso.",
+   "segnalazione": "È di quasi due secoli dopo Dante: il legame è con Firenze. Manca un testo latino dell'epoca.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/History-of-Florence-and-of-the-Affairs-of-Italy--13-From-the-Earliest-Times-to-the-Death-of-Lo__2464/master/2464-8.txt",
+    "Machiavelli, Istorie fiorentine 8 (trad. inglese)",
+    "https://raw.githubusercontent.com/GITenberg/The-Story-of-Florence_37793/master/37793-8.txt",
+    "E. G. Gardner, The Story of Florence"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Duomo Firenze",
     "Lorenzo de' Medici"
@@ -980,7 +989,7 @@
     "Fabius Maximus Cunctator"
    ],
    "verifica_testi_locali": "Passo riscontrato in fonti/latino/livio-ab-urbe-condita.txt (libro 27, ortografia con «u» per «v»).",
-   "latino_testo": "Livio 27.16.7-8: «sed maiore animo generis eius praeda abstinuit Fabius quam Marcellus; qui interroganti scribae quid fieri signis uellet ingentis magnitudinis—di sunt, suo quisque habitu in modum pugnantium formati—deos iratos Tarentinis relinqui iussit».",
+   "latino_testo": "Livio 27.16.7-8: «sed maiore animo generis eius praeda abstinuit Fabius quam Marcellus; qui interroganti scribae quid fieri signis uellet ingentis magnitudinis (di sunt, suo quisque habitu in modum pugnantium formati) deos iratos Tarentinis relinqui iussit».",
    "sostituita": "Vecchia voce: «Il tarantismo» (tarantula). Sostituita perché tarantismo e «tarantula» non compaiono in nessun testo latino disponibile."
   },
   {
@@ -1011,10 +1020,11 @@
    "legame": "I Romani traevano auspici dal modo in cui mangiavano i polli.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cicerone, De divinatione 2.71-72"
+   "fonti": [
+    "https://thelatinlibrary.com/cicero/divinatione1.shtml",
+    "https://thelatinlibrary.com/livy/liv.10.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "sacred chickens",
@@ -1070,35 +1080,41 @@
   },
   {
    "tappa": "2-21",
-   "voce": "Le porte di Giano",
-   "latino": "Ianus geminus",
-   "legame": "Le porte del tempio di Giano si aprivano in guerra.",
-   "curiosita": "",
-   "segnalazione": "Voce romana (Giano) fuori epoca per Carlo Magno e legata alla porta solo per analogia. Candidata: Capitulatio de partibus Saxoniae, c. 6 (pena per chi crede alle «strigae»), non scaricata; Einhard, già locale, è usato alla 3-12.",
-   "fonti": [],
+   "voce": "Carlo Magno e la caccia alle streghe",
+   "latino": "striga",
+   "legame": "La porta porta ad Aquisgrana, da Carlo Magno. Per i Sassoni appena conquistati fece una legge sorprendente: a morte chi bruciava una persona credendola una strega. Gli indovini, invece, andavano consegnati alla Chiesa.",
+   "curiosita": "La gente credeva che le streghe mangiassero gli uomini. Qualcuno arrivava a mangiare la presunta strega.",
+   "segnalazione": "Contenuto della legge confermato in inglese (Fordham, Lea). La parola «striga» non è ancora riscontrata sull'edizione latina: il volume di Boretius è in linea ma non si è riusciti ad aprire quella pagina (24/12/2026).",
+   "fonti": [
+    "https://sourcebooks.web.fordham.edu/source/carol-saxony.asp",
+    "Capitolare per la Sassonia (775-790), cap. 6 e 23",
+    "https://raw.githubusercontent.com/GITenberg/A-History-of-The-Inquisition-of-The-Middle-Ages--volume-III_39580/master/39580-0.txt",
+    "H. C. Lea, A History of the Inquisition of the Middle Ages, vol. III"
+   ],
    "fonti_da_controllare": [
-    "Virgilio, Eneide 7.607-615"
+    "Capitularia regum Francorum I, ed. Boretius, n. 26, cap. 6: https://archive.org/details/capitulariaregum01bore"
    ],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
-    "Janus temple",
-    "Ferrara gate"
+    "Charlemagne Saxons",
+    "Charlemagne Aachen"
    ],
-   "latino_testo": "Livio 1.19.2: «Ianum ad infimum Argiletum indicem pacis bellique fecit, apertus ut in armis esse civitatem, clausus pacatos circa omnes populos significaret»; Virgilio, Eneide 1.293-294: «dirae ferro et compagibus artis / claudentur Belli portae».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con la porta ferrarese è un'analogia."
+   "sostituita": "«Le porte di Giano»: Giano è un dio romano, fuori epoca per Carlo Magno e legato alla porta solo per analogia."
   },
   {
    "tappa": "2-22",
    "voce": "Il leone di San Marco",
-   "latino": "Pax tibi Marce evangelista meus",
-   "legame": "Il motto sul libro del leone ricorda la profezia dell'angelo a san Marco.",
-   "curiosita": "",
-   "segnalazione": "Leggenda, da citare con fonte.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Scheda sulla leggenda"
+   "latino": "Pax tibi, Marce, evangelista meus",
+   "legame": "Il leone di Venezia tiene un libro con le parole «Pace a te, Marco, mio evangelista». Secondo la leggenda le disse Cristo a san Marco, apparendogli in prigione.",
+   "curiosita": "Quando arrivò Napoleone, le parole sul libro del leone furono cambiate con «Diritti dell'uomo e del cittadino».",
+   "segnalazione": "È una leggenda. Altre versioni parlano di un angelo.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/A-Wanderer-in-Venice_16705/master/16705-8.txt",
+    "E. V. Lucas, A Wanderer in Venice",
+    "https://raw.githubusercontent.com/GITenberg/Venice-b-The-Queen-of-the-Adriatic_71915/master/71915-0.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Lion of St Mark",
     "Venice"
@@ -1112,10 +1128,10 @@
    "legame": "Spurinna avvisò Cesare di guardarsi dagli Idi di marzo.",
    "curiosita": "",
    "segnalazione": "Cesare morì nella Curia di Pompeo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Svetonio, Iulius 81"
+   "fonti": [
+    "https://thelatinlibrary.com/suetonius/suet.caesar.html"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Ides of March",
@@ -1128,14 +1144,17 @@
    "tappa": "2-24",
    "voce": "Pico contro gli astrologi",
    "latino": "adversus astrologiam",
-   "legame": "Pico scrisse a Firenze le Disputationes contro l'astrologia.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Pico, Disputationes adversus astrologiam divinatricem"
+   "legame": "Pico della Mirandola, amico di Lorenzo il Magnifico a Firenze, scrisse un'opera famosa contro gli astrologi. Per lui la vita dipende dalla libertà di ognuno, non dalle stelle.",
+   "curiosita": "Per un mese controllò le previsioni del tempo degli astrologi: tre su quattro erano sbagliate.",
+   "segnalazione": "Pico è della generazione dopo l'Alberti. Titolo riscontrato: «Disputationes adversus astrologiam», stampate nel 1496, dopo la morte di Pico. Il testo latino non è stato aperto.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Civilisation-of-the-Renaissance-in-Italy_2074/master/2074-0.txt",
+    "J. Burckhardt, The Civilisation of the Renaissance in Italy, parte VI, cap. 4",
+    "https://cyonline.unife.it/article/view/1995/1809",
+    "V. Perrone Compagni, Il cardinale e i caldei. Paolo Cortesi lettore di Giovanni Pico, «I Castelli di Yale» III (1998)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Pico della Mirandola",
     "Florence"
@@ -1144,21 +1163,30 @@
   },
   {
    "tappa": "2-25",
-   "voce": "Il morbo gallico e le stelle",
-   "latino": "morbus Gallicus",
-   "legame": "Leoniceno scrisse a Ferrara sul morbo gallico (1497).",
-   "curiosita": "",
-   "segnalazione": "Nessun testo latino locale su una superstizione legata all'Addizione Erculea; Prisciani e Leoniceno non sono scaricati.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Leoniceno, De epidemia quam vulgo morbum Gallicum vocant (1497)"
+   "voce": "Leoniceno e gli errori di Plinio",
+   "latino": "De Plinii erroribus",
+   "legame": "Nel 1492 cominciava l'Addizione Erculea. Lo stesso anno Nicolò Leoniceno, medico e professore a Ferrara, pubblicò un libro sugli errori di Plinio: anche un autore antico e famoso può sbagliare, e non va creduto a occhi chiusi.",
+   "curiosita": "Non tutti furono d'accordo: l'anno dopo Pandolfo Collenuccio scrisse una risposta a Leoniceno.",
+   "segnalazione": "Il titolo intero del 1492 è «De Plinii et aliorum in medicina erroribus».",
+   "fonti": [
+    "https://wellcomecollection.org/works/awvjsv7a",
+    "N. Leoniceno, De Plinii et aliorum in medicina erroribus, Ferrara 1492 (scheda della Wellcome Collection)",
+    "https://wellcomecollection.org/works/jcwzvjpv",
+    "P. Collenuccio, Pliniana defensio adversus Nicolai Leoniceni accusationem, Ferrara 1493 (scheda della Wellcome Collection)",
+    "https://archive.org/details/bub_gb_HErTCJrgVJ0C",
+    "Calcagnini, Opera aliquot (1544), dialogo a p. 609",
+    "https://archive.org/details/historiaalmifer00barugoog",
+    "Lockwood 1987, p. 168 (inizio dell'Addizione, 1492)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Leoniceno",
-    "syphilis"
+    "Niccolò Leoniceno",
+    "Pliny Naturalis historia incunabulum"
    ],
-   "verifica_testi_locali": "Passo non trovato: lo scritto di Leoniceno sul morbo gallico non è in fonti/latino."
+   "verifica_testi_locali": "Leoniceno è fra i maestri dello Studio in borsetti-historia-almi-ferrariae-gymnasii-1735.txt. In calcagnini-opera-aliquot-1544.txt un dialogo ricorda la sua lotta contro Plinio.",
+   "sostituita": "«Il morbo gallico e le stelle»: nessuna fonte aperta lega lo scritto di Leoniceno sul morbo gallico alle stelle.",
+   "latino_testo": "Calcagnini, Opera aliquot 1544, p. 609 (righe 39103-39104 del file): «apud clarissimum virum Nicolaum Leonicenum acerrimum Plinianae dignitatis oppugnatorem» (trascrizione normalizzata dall'OCR: «apud clarifsimu uirum Nicolaum Lconiccnum accrrimu Plinianae dignitatis oppugnatorem»)."
   },
   {
    "tappa": "2-26",
@@ -1178,84 +1206,93 @@
     "Roman knucklebones astragali",
     "Venus throw dice"
    ],
-   "verifica_testi_locali": "Cicerone riscontrato nel file locale (righe 146 e 660); Calcagnini nel file calcagnini-opera-aliquot-1544.txt. Il legame con la corte è l'autore ferrarese; il trattato non nomina Lucrezia Borgia.",
+   "verifica_testi_locali": "Cicerone riscontrato nel file locale (righe 146 e 660); Calcagnini nel file calcagnini-opera-aliquot-1544.txt. Il legame con la corte è l'autore ferrarese; il trattato non nomina Lucrezia Borgia. Cicerone confrontato il 24/12/2026 anche con il testo Perseus.",
    "latino_testo": "Cicerone, De divinatione 1.23: «Quattuor tali iacti casu Venerium efficiunt; num etiam centum Venerios, si quadringentos talos ieceris, casu futuros putas?»; 2.121: «Quid est tam incertum quam talorum iactus? Tamen nemo est quin saepe iactans Venerium iaciat aliquando ... Num igitur, ut inepti, Veneris id impulsu fieri malumus quam casu dicere?». Calcagnini, De talorum ... ludis (Opera aliquot 1544, righe 18799-18800 del file): «tum felix ille casus, qui Veneris nomine censebatur, affulgebat» (OCR: «tum felix ille cafus, qui Veneris nomine ccfebatur, affulgebat»).",
    "sostituita": "Vecchia voce: «I trionfi dei tarocchi» (triumphi). Era segnata verificata senza alcun passo (nessun testo latino locale sui tarocchi estensi): sostituita con una voce latina riscontrata e legata a Ferrara tramite Calcagnini."
   },
   {
    "tappa": "2-27",
-   "voce": "Cave canem",
-   "latino": "cave canem",
-   "legame": "Alla porta dei Romani si metteva un cane dipinto con la scritta.",
-   "curiosita": "",
-   "segnalazione": "Cave canem è di Pompei/Petronio, legato alla porta solo per analogia. Candidato: Codex Iustinianus 9.18 (mathematici), non scaricato.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Petronio 29.1"
+   "voce": "Gli indovini nel Codice di Giustiniano",
+   "latino": "de maleficiis et mathematicis",
+   "legame": "La porta porta a Costantinopoli, dove l'imperatore Giustiniano fece raccogliere le leggi in un Codice. Un titolo intero vieta maghi e indovini: nessuno può andare a consultarli.",
+   "curiosita": "La geometria invece si poteva studiare, perché era utile a tutti. I «mathematici» vietati erano gli astrologi.",
+   "segnalazione": "Titolo e leggi riscontrati il 24/12/2026 sul testo latino in linea. Prima la voce diceva «de maleficis»: il testo aperto ha «de maleficiis».",
+   "fonti": [
+    "https://droitromain.univ-grenoble-alpes.fr/Corpus/CJ9.htm",
+    "Codex Iustinianus 9.18, leggi 2 e 5 (testo latino)",
+    "https://droitromain.univ-grenoble-alpes.fr/Anglica/CJ9_Scott.gr.htm"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Cave canem Pompeii",
-    "Ferrara gate"
+    "Justinian mosaic Ravenna",
+    "Codex Justinianus"
    ],
-   "latino_testo": "Petronio, Satyricon 29.1: «canis ingens, catena vinctus, in pariete erat pictus superque quadrata littera scriptum CAVE CANEM».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library). Il legame con la porta ferrarese è un'analogia."
+   "sostituita": "«Cave canem»: «Cave canem» è di Pompei e di Petronio, senza legame con Costantinopoli.",
+   "latino_testo": "Codex Iustinianus 9.18: «De maleficiis et mathematicis et ceteris similibus»; 9.18.2: «Artem geometriae discere atque exerceri publice intersit. Ars autem mathematica damnabilis interdicta est»; 9.18.5: «Nemo haruspicem consulat aut mathematicum, nemo hariolum»."
   },
   {
    "tappa": "2-28",
-   "voce": "Savonarola contro gli astrologi",
-   "latino": "contra astrologos",
-   "legame": "Girolamo Savonarola, nato a Ferrara, scrisse contro gli astrologi.",
-   "curiosita": "",
-   "segnalazione": "Titolo latino da verificare. Lockwood 1987 non tratta l'astrologia di Savonarola. Su Girolamo Savonarola dice che Ercole I ne ebbe simpatia (p. 242), che negli anni Ottanta denunciò la polifonia elaborata delle cappelle di corte (p. 314) e che la sua meditazione sul salmo 50 fu stampata a Ferrara prima che altrove (p. 322); il medico Michele Savonarola insegnava allo Studio (p. 47) ed era nel ruolo dei salariati di corte del 1456 (p. 222).",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Savonarola, Tractato contra li astrologi"
+   "voce": "I due cavalieri che portano la notizia",
+   "latino": "Castor et Pollux",
+   "legame": "I corrieri portano notizie. Cicerone racconta di due misteriosi: di notte due giovani su cavalli bianchi dissero a Vatinio che il re Perseo era stato preso quel giorno. Per i Romani erano gli dèi Castore e Polluce.",
+   "curiosita": "Il Senato all'inizio non credette a Vatinio e lo mise in prigione. Quando arrivò la lettera vera, con lo stesso giorno, gli regalò un campo.",
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/cicero/nd2.shtml",
+    "Cicerone, De natura deorum 2.6"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Girolamo Savonarola",
-    "Ferrara"
+    "Castor and Pollux horses",
+    "Dioscuri Rome statue"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo di Girolamo Savonarola in fonti/latino."
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/cicerone-de-natura-deorum.txt (2.6).",
+   "latino_testo": "Cicerone, De natura deorum 2.6: «P. enim Vatinius ... cum e praefectura Reatina Romam venienti noctu duo iuvenes cum equis albis dixissent regem Persem illo die captum».",
+   "sostituita": "«Savonarola contro gli astrologi»: titolo e tesi di Savonarola non riscontrati su una fonte aperta; nessun legame con i corrieri."
   },
   {
    "tappa": "2-29",
-   "voce": "Il corallo dei bambini",
-   "latino": "corallium",
-   "legame": "Plinio dice il corallo amuleto per i bambini.",
-   "curiosita": "",
-   "segnalazione": "Legame con Ferrara generico.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio, NH 32.24"
+   "voce": "La profezia di Seneca sui nuovi mondi",
+   "latino": "ultima Thule",
+   "legame": "La porta porta al Nuovo Mondo di Vespucci. Più di mille e quattrocento anni prima, il poeta Seneca aveva scritto che un giorno l'Oceano avrebbe mostrato nuovi mondi: dopo il viaggio di Colombo sembrò una profezia.",
+   "curiosita": "Per gli antichi Thule era l'ultima terra del mondo, lontana nel Nord.",
+   "segnalazione": "Seneca scriveva una tragedia, non una previsione.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi1017/phi004/phi1017.phi004.perseus-lat2.xml",
+    "Seneca, Medea 375-379"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "coral amulet",
-    "Renaissance child coral"
+    "Amerigo Vespucci",
+    "Thule Carta Marina"
    ],
-   "latino_testo": "Plinio il Vecchio, NH 32.23: «auctoritas bacarum eius non minus Indorum viris quoque pretiosa est quam feminis nostris uniones Indici, haruspices eorum vatesque inprimis religiosum id gestamen amoliendis periculis arbitrantur» (OCR di Mayhoff vol. V).",
-   "verifica_testi_locali": "Il passo ritrovato riguarda il corallo come amuleto degli Indiani contro i pericoli; la parte sui bambini (NH 32.24) non è leggibile nell'OCR. Altro: NH 37.44 attesta l'ambra come amuleto per i bambini. Legame con la porta ferrarese: analogia."
+   "latino_testo": "Seneca, Medea 376-379: «quibus Oceanus vincula rerum / laxet et ingens pateat tellus / Tethysque novos detegat orbes / nec sit terris ultima Thule».",
+   "sostituita": "«Il corallo dei bambini»: il corallo non ha legame con Vespucci né con la porta, e il passo sui bambini non è leggibile."
   },
   {
    "tappa": "2-30",
-   "voce": "Le Robigalia",
-   "latino": "Robigalia",
-   "legame": "Si sacrificava un cane rosso contro la ruggine del grano.",
-   "curiosita": "",
-   "segnalazione": "Legame generico.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Ovidio, Fasti 4.905-942"
+   "voce": "Robigo, il dio della ruggine del grano",
+   "latino": "Robigus",
+   "legame": "Al consiglio ci sono anche i contadini. Il ferrarese Giraldi, nel suo grande libro sugli dèi (1548), spiega che i Romani ad aprile facevano sacrifici a Robigo, perché la ruggine non rovinasse il grano.",
+   "curiosita": "La ruggine del grano non è metallo: è una malattia delle piante causata da funghi.",
+   "segnalazione": "I sacrifici erano di un cane e di una pecora.",
+   "fonti": [
+    "https://archive.org/details/dedeisgentivmvar01gira",
+    "L. G. Giraldi, De deis gentium (1548), voce «Rubigus»",
+    "https://thelatinlibrary.com/ovid/ovid.fasti4.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Robigalia",
     "wheat rust"
    ],
-   "latino_testo": "Ovidio, Fasti 4.907-908: «flamen in antiquae lucum Robiginis ibat, / exta canis flammis, exta daturus ovis»; 4.911: «aspera Robigo, parcas Cerialibus herbis».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library): il sacrificio del cane e della pecora alla Robigine contro la ruggine del grano. Ovidio non dice «rosso» (l'aggettivo viene da Plinio 18.14 e da Festo, non ritrovati). Legame con la corte di Ferrara: analogia."
+   "latino_testo": "Giraldi, De deis gentium: «Huic deo res diuina fiebat, ne rubigo occuparet segetes»; Ovidio, Fasti 4.907-908: «flamen in antiquae lucum Robiginis ibat, / exta canis flammis, exta daturus ovis».",
+   "verifica_testi_locali": "Passi riscontrati in fonti/latino/giraldi-de-deis-gentium-1548.txt (righe 3453-3455, OCR ripulito) e ovidio-fasti.txt.",
+   "sostituita": "«Le Robigalia»: voce precisata: ora parte dal libro del ferrarese Giraldi, che lega il rito a Ferrara."
   },
   {
    "tappa": "3-1",
@@ -1264,10 +1301,10 @@
    "legame": "Ad Alessandria Vespasiano guarì un cieco e uno storpio.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Tacito, Hist. 4.81-82; Svetonio, Vesp. 7"
+   "fonti": [
+    "https://thelatinlibrary.com/tacitus/tac.hist4.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Serapeum Alexandria",
@@ -1278,58 +1315,61 @@
   },
   {
    "tappa": "3-2",
-   "voce": "I venti dei maghi del Nord",
-   "latino": "Historia de gentibus septentrionalibus",
-   "legame": "Olao Magno racconta maghi che vendevano venti in nodi.",
-   "curiosita": "",
-   "segnalazione": "Legame con Frombork debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Olao Magno, 1555"
+   "voce": "I cinghiali portafortuna degli Estii",
+   "latino": "formas aprorum",
+   "legame": "Tacito racconta che gli Estii, sulla costa baltica dell'ambra dove oggi c'è Frombork, portavano figure di cinghiale come protezione.",
+   "curiosita": "Secondo Tacito raccoglievano l'ambra sulla riva e si stupivano che qualcuno la pagasse.",
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/tacitus/tac.ger.shtml",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-11-Slice-1--Franciscans--to--French-Language-_37806/master/37806-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Carta marina",
-    "Olaus Magnus"
+    "Baltic amber",
+    "Germanic boar figurine"
    ],
-   "latino_testo": "Olao Magno, Historiae de gentibus septentrionalibus (Epitome, 1557), libro 3, capitolo 'De magis et maleficiis Finnorum': i marinai ricevevano dai Finni «tres nodos magicos ... loro constrictos» e, sciolto il primo, avrebbero avuto «ventos placidos», sciolto il secondo venti più forti, sciolto il terzo tempeste (trascrizione normalizzata dall'OCR, molto scadente).",
-   "verifica_testi_locali": "Passo riscontrato nell'Epitome (OCR con molti errori; il numero del capitolo non è leggibile). Il legame con Frombork (dove Olao Magno non risulta e dove visse Copernico) non è in fonti/latino: voce non verificata."
+   "latino_testo": "Tacito, Germania 45: «Insigne superstitionis formas aprorum gestant: id pro armis omniumque tutela securum deae cultorem etiam inter hostis praestat».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library). Tacito colloca gli Estii sulla riva destra del mare Suebico (il Baltico), dove si raccoglie l'ambra («glesum»); che Frombork stia su quella costa lo dice la Britannica del 1911 (Frauenburg, sul Frisches Haff).",
+   "sostituita": "«I venti dei maghi del Nord»: nessuna fonte lega Olao Magno o i maghi finnici a Frombork."
   },
   {
    "tappa": "3-3",
    "voce": "La Sibilla e Augusto",
-   "latino": "Ara Coeli",
-   "legame": "La leggenda vuole che la Sibilla mostrò ad Augusto la Madonna sull'Ara Coeli.",
-   "curiosita": "",
+   "latino": "ara primogeniti Dei",
+   "legame": "Una leggenda medievale dice che Augusto, avvertito dalla Sibilla, eresse l'altare da cui prende il nome la chiesa dell'Aracoeli a Roma.",
+   "curiosita": "La chiesa sta sul Campidoglio, proprio dove i Romani avevano i loro templi.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Mirabilia Urbis Romae"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Roman-MosaicsOr-Studies-in-Rome-and-Its-Neighbourhood_16180/master/16180-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Ara Coeli",
     "Sibyl Augustus"
    ],
-   "verifica_testi_locali": "Passo non trovato: la leggenda della Sibilla e di Augusto sull'Ara Coeli è medievale (Mirabilia Urbis Romae); nessun testo locale la contiene."
+   "verifica_testi_locali": "La leggenda è medievale e non è nei testi locali. L'iscrizione «Ara primogeniti Dei» e il nome della chiesa sono in H. Macmillan, Roman Mosaics (capitolo sulla Sibilla cumana), aperto."
   },
   {
    "tappa": "3-4",
    "voce": "Il demone di Socrate",
    "latino": "daemonium",
-   "legame": "Socrate ascoltava una voce divina.",
-   "curiosita": "",
+   "legame": "Ad Atene Socrate diceva di sentire un segno divino che lo fermava prima di un errore.",
+   "curiosita": "Il segno non gli diceva mai che cosa fare: soltanto che cosa non fare.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cicerone, De divinatione 1.122"
+   "fonti": [
+    "https://thelatinlibrary.com/cicero/divinatione1.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Socrates",
     "Athens"
    ],
-   "verifica_testi_locali": "Passo non trovato: il «daimonion» di Socrate non è nominato nei testi locali (il De divinatione di Cicerone cita Socrate solo per il sogno di Critone, 1.52, e non usa il termine). Le fonti sono Platone e Senofonte, in greco."
+   "verifica_testi_locali": "Passo riscontrato (Latin Library, 1.122-123). Cicerone usa la parola greca «daimonion»; «daemonium» è la forma latina.",
+   "latino_testo": "Cicerone, De divinatione 1.122: «esse divinum quiddam, quod daimonion appellat, cui semper ipse paruerit numquam impellenti, saepe revocanti»."
   },
   {
    "tappa": "3-5",
@@ -1338,10 +1378,10 @@
    "legame": "Nel 415 a.C. le Erme di Atene furono mutilate: sacrilegio.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cornelio Nepote, Alcibiades 3"
+   "fonti": [
+    "https://thelatinlibrary.com/nepos/nepos.alc.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Herm",
@@ -1375,93 +1415,99 @@
    "tappa": "3-7",
    "voce": "La dannazione di Teodorico",
    "latino": "visio",
-   "legame": "Gregorio Magno racconta la visione della dannazione di Teodorico.",
-   "curiosita": "",
+   "legame": "Gregorio Magno racconta che un eremita vide Teodorico, re a Ravenna, gettato in un vulcano dalle sue vittime.",
+   "curiosita": "A trascinarlo sarebbero stati papa Giovanni e Simmaco. Il mausoleo di Teodorico a Ravenna è oggi vuoto.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Gregorio Magno, Dialogi 4.31"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Theodoric-the-GothBarbarian-Champion-of-Civilisation_20063/master/20063-0.txt",
+    "https://raw.githubusercontent.com/GITenberg/Ravenna-a-Study_12542/master/12542.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Mausoleum Theodoric",
     "Ravenna"
    ],
-   "verifica_testi_locali": "Passo non trovato: i Dialoghi di Gregorio Magno (4.31-36) non sono in fonti/latino; l'incunabolo di archive.org (id 202137) e l'altra scansione (id dialogorum_gregorii_pape_orbis_rome) non hanno un OCR leggibile."
+   "verifica_testi_locali": "I Dialoghi di Gregorio non sono in fonti/latino. Il racconto è riferito da T. Hodgkin, Theodoric the Goth, e da E. Hutton, Ravenna, a Study, entrambi aperti: l'eremita di Lipari, il vulcano (Stromboli per i due autori), Simmaco e papa Giovanni."
   },
   {
    "tappa": "3-8",
    "voce": "La profezia sulla morte di Federico II",
-   "latino": "sub flore",
-   "legame": "Gli fu predetto di morire «sub flore»; morì a Fiorentino.",
-   "curiosita": "",
-   "segnalazione": "Fonte non trovata.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cronache"
+   "latino": "augurium",
+   "legame": "Villani racconta che a Federico II, il re di Castel del Monte, fu predetto di morire a «Firenze»: la evitò, ma morì a Firenzuola, in Puglia.",
+   "curiosita": "Le profezie funzionano spesso così: il nome ambiguo si spiega solo dopo.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Villani-s-ChronicleBeing-Selections-from-the-First-Nine-Books-of-the-Croniche-Fiorentine-of-G__33022/master/33022-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Castel del Monte",
     "Frederick II"
    ],
-   "verifica_testi_locali": "Passo non trovato: la profezia «sub flore» è nelle cronache medievali (Salimbene, Cronica), non scaricate."
+   "verifica_testi_locali": "La profezia non è in fonti/latino. È in Giovanni Villani, Cronica, scelta tradotta in inglese, paragrafo «How the Emperor Frederick died at Firenzuola in Apulia», aperto. La formula latina «sub flore», scritta prima in questa scheda, non è stata trovata: tolta."
   },
   {
    "tappa": "3-9",
    "voce": "L'incendio di Efeso",
    "latino": "magi",
-   "legame": "La notte della nascita di Alessandro bruciò il tempio di Efeso.",
-   "curiosita": "",
+   "legame": "La notte in cui nacque Alessandro, nato a Pella, bruciò il tempio di Diana a Efeso: i magi vi lessero una sciagura per l'Asia.",
+   "curiosita": "Il collegamento fu fatto dopo, quando si sapeva già che Alessandro aveva conquistato l'Asia.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cicerone, De divinatione 1.47"
+   "fonti": [
+    "https://thelatinlibrary.com/cicero/divinatione1.shtml",
+    "https://raw.githubusercontent.com/GITenberg/The-Geography-of-Strabo-Volume-III--of-3-Literally-Translated-with-Notes_44886/master/44886-0.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Pella",
     "Artemision"
    ],
    "latino_testo": "Cicerone, De divinatione 1.47: «Qua nocte templum Ephesiae Dianae deflagravit, eadem, constat ex Olympiade natum esse Alexandrum, atque, ubi lucere coepisset, clamitasse magos pestem ac perniciem Asiae proxuma nocte natam»; De natura deorum 2.69: Timeo «qui cum in historia dixisset qua nocte natus Alexander esset eadem Dianae Ephesiae templum deflagravisse».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). Cicerone non nomina Pella: il legame con la città natale di Alessandro non è provato da testi locali."
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). Cicerone non nomina Pella; che fosse la patria di Filippo e Alessandro lo dice Strabone 16.2.10 (traduzione inglese aperta)."
   },
   {
    "tappa": "3-10",
    "voce": "Santa Barbara degli artiglieri",
    "latino": "Sancta Barbara",
-   "legame": "Santa Barbara è patrona degli artiglieri.",
-   "curiosita": "",
-   "segnalazione": "Legame con Alfonso I da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani"
+   "legame": "Santa Barbara protegge dai fulmini ed è patrona di armaioli e fabbricanti di armi da fuoco: il mestiere della fonderia di Alfonso I.",
+   "curiosita": "La sua festa è il 4 dicembre.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Part-1-Slice-3-Banks--to--Bassoon-_27480/master/27480-8.txt",
+    "https://www.treccani.it/enciclopedia/alfonso-i-d-este-duca-di-ferrara_(Dizionario-Biografico)/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Santa Barbara",
     "cannon"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale su santa Barbara e gli artiglieri."
+   "verifica_testi_locali": "Nessun testo locale. Leggenda, fulmini e patronato sono nella Britannica del 1911 (voce Barbara); le artiglierie fuse da Alfonso I nel Dizionario biografico. Non risulta un culto della santa promosso da Alfonso I: il legame è il mestiere."
   },
   {
    "tappa": "3-11",
-   "voce": "Il matrimonio di maggio",
-   "latino": "mense Maio nubere",
-   "legame": "Ovidio: i Romani evitavano le nozze a maggio.",
-   "curiosita": "",
-   "segnalazione": "Legame generico.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Ovidio, Fasti 5.487"
+   "voce": "L'agrifoglio che scaccia i malefici",
+   "latino": "aquifolia arbor",
+   "legame": "Celio Calcagnini, dotto della corte di Alfonso I, discute in una lettera la credenza sull'agrifoglio piantato in casa contro i malefici.",
+   "curiosita": "Si diceva anche che un bastone di agrifoglio lanciato corto rotolasse da solo verso l'animale. Calcagnini cerca una causa naturale: il peso o la forma tonda.",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/bub_gb_HErTCJrgVJ0C",
+    "https://archive.org/details/cplinisecundina01mayhgoog",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Alfonso Lucrezia",
-    "Ovid"
+    "Ilex aquifolium",
+    "agrifoglio"
    ],
-   "latino_testo": "Ovidio, Fasti 5.489-490: «hac quoque de causa, si te proverbia tangunt, / mense malas Maio nubere volgus ait».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library). Il legame con la corte di Ferrara è un'analogia."
+   "latino_testo": "Plinio il Vecchio, NH 24.116: «aquifolia arbor in domo aut villa sata veneficia arcet»; Calcagnini, Opera aliquot (1544), lettera al nipote Tommaso Calcagnini che comincia «Est apud me fragmentum magiae Zoroastris graece scriptum»: «in domo aut villa sata veneficia arceat» (trascrizione normalizzata dall'OCR).",
+   "verifica_testi_locali": "Passi riscontrati nei due file locali (Mayhoff vol. IV e Calcagnini 1544, OCR). Plinio confrontato il 24/12/2026 con il testo Perseus: concorda. Calcagnini ha solo l'OCR del 1544, ma ripete le stesse parole di Plinio.",
+   "sostituita": "«Il matrimonio di maggio»: il proverbio di Ovidio non ha legame con la corte di Ferrara."
   },
   {
    "tappa": "3-12",
@@ -1488,33 +1534,36 @@
    "tappa": "3-13",
    "voce": "Le api di sant'Ambrogio",
    "latino": "apes",
-   "legame": "Un'ape sulla bocca del bambino Ambrogio annunciò l'eloquenza.",
-   "curiosita": "",
+   "legame": "Di Ambrogio, poi vescovo di Milano, si racconta che uno sciame d'api gli si posò sulla bocca in culla: segno di eloquenza.",
+   "curiosita": "La stessa storia era già stata raccontata di Platone.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Paolino, Vita Ambrosii 3"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Sacred-and-Legendary-Art-Volume-I-of-2-Containing-legends-of-the-angels-and-archangels-the-ev__69581/master/69581-0.txt",
+    "https://raw.githubusercontent.com/GITenberg/The-Story-of-Milan_53961/master/53961-0.txt",
+    "https://thelatinlibrary.com/cicero/divinatione1.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Ambrose bees",
     "Milan"
    ],
    "latino_testo": "Cicerone, De divinatione 1.78: «At Platoni cum in cunis parvulo dormienti apes in labellis consedissent, responsum est singolari illum suavitate orationis fore».",
-   "verifica_testi_locali": "Il testo riscontrato è il topos classico dello sciame di api sulla bocca del neonato che prevede l'eloquenza (Platone); la Vita Ambrosii di Paolino (3), che lo applica ad Ambrogio, non è in fonti/latino. Legame con Milano non provato."
+   "verifica_testi_locali": "Il testo latino riscontrato è il modello antico, riferito a Platone. Il racconto su Ambrogio è in A. Jameson, Sacred and Legendary Art, e la scena sull'altare d'oro di Sant'Ambrogio a Milano in E. Noyes, The Story of Milan, entrambi aperti."
   },
   {
    "tappa": "3-14",
    "voce": "La magia astrale di Ficino",
    "latino": "de vita coelitus comparanda",
-   "legame": "Ficino scrisse sulle virtù degli astri.",
+   "legame": "A Firenze Marsilio Ficino, medico e filosofo protetto dai Medici, spiegò come attirare le virtù degli astri.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Ficino, De vita 3"
+   "fonti": [
+    "https://archive.org/details/marsiliificinid00goog",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-10-Slice-3-Fenton-Edward--to--Finistere-_35561/master/35561-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Ficino",
     "Florence"
@@ -1526,33 +1575,38 @@
    "tappa": "3-15",
    "voce": "I Baccanali",
    "latino": "Bacchanalia",
-   "legame": "Livio racconta la repressione dei Baccanali del 186 a.C.; Tiziano dipinse un Baccanale per il Camerino.",
-   "curiosita": "",
+   "legame": "Livio racconta come Roma proibì i Baccanali; secoli dopo Alfonso I volle scene di Bacco nel suo camerino.",
+   "curiosita": "Per la stanza dipinsero Giovanni Bellini e poi Tiziano.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Livio 39.8-19"
+   "fonti": [
+    "https://thelatinlibrary.com/livy/liv.39.shtml",
+    "https://raw.githubusercontent.com/GITenberg/Lives-of-the-Most-Eminent-Painters-Sculptors-and-Architects-Vol.-09--of-10---13-Michelagnolo-__32362/master/32362-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Bacchanal Titian",
     "Camerino d'alabastro"
    ],
    "latino_testo": "Livio 39.14: «quaestionem deinde de Bacchanalibus sacrisque nocturnis extra ordinem consulibus mandant»; per l'inizio dei riti 39.9 («via una corruptelae Bacchanalia erant») e per la deposizione della liberta Hispala 39.12.",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library, libro 39). Il Baccanale di Tiziano nel Camerino d'alabastro non è in testi locali: voce non verificata."
+   "verifica_testi_locali": "Passi di Livio riscontrati (Latin Library, libro 39). Il camerino di Alfonso I, con i Baccanali di Bellini (1514) e il lavoro di Tiziano, è nelle Vite di Vasari (vita di Tiziano), aperte."
   },
   {
    "tappa": "3-16",
    "voce": "L'elenco delle superstizioni di Bonifacio",
    "latino": "Indiculus superstitionum",
-   "legame": "L'Indiculus elenca trenta superstizioni pagane, copiato forse a Fulda o Magonza nella cerchia di Bonifacio.",
+   "legame": "Nell'VIII secolo qualcuno, forse vicino a san Bonifacio, scrisse un elenco di trenta superstizioni pagane. Serviva nelle terre tedesche convertite da poco. Bonifacio fu vescovo di Magonza.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "L'attribuzione a Bonifacio è tradizionale, non sicura. Che la copia venga da Fulda o Magonza viene solo da Wikipedia. Il testo latino non è stato aperto.",
    "fonti": [
+    "https://www.medievalists.net/2023/09/30-medieval-superstitions/",
+    "J. T. McNeill e H. M. Gamer, Medieval Handbooks of Penance (1938), citato nella pagina",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-4-Slice-2-Bohemia--to--Borgia-Francis-_33614/master/33614-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Boniface, Saint»",
     "https://en.wikipedia.org/wiki/Indiculus_superstitionum_et_paganiarum"
    ],
    "fonti_da_controllare": [
-    "https://en.wikipedia.org/wiki/Indiculus_superstitionum_et_paganiarum"
+    "Capitularia regum Francorum I, ed. Boretius, n. 108: https://archive.org/details/capitulariaregum01bore"
    ],
    "verificata": true,
    "termini_immagine": [
@@ -1563,259 +1617,275 @@
   },
   {
    "tappa": "3-17",
-   "voce": "Il diavolo nella musica",
-   "latino": "diabolus in musica",
-   "legame": "Il tritono sarebbe stato proibito: in gran parte un mito.",
-   "curiosita": "",
+   "voce": "David che calma Saul con la musica",
+   "latino": "ab spiritu immundo",
+   "legame": "Per Isidoro la musica di David liberò Saul dallo spirito cattivo; in cappella si cantavano i salmi attribuiti a David.",
+   "curiosita": "Isidoro aggiunge che la musica attira anche serpenti, uccelli e delfini.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Guido d'Arezzo"
+   "fonti": [
+    "https://thelatinlibrary.com/isidore/3.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Tritone",
-    "Josquin"
+    "David plays harp for Saul",
+    "David Saul"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sul tritono e il «diabolus in musica»; non c'è fonte medievale sul divieto."
+   "verifica_testi_locali": "Passo riscontrato (Latin Library, 3.17 e 4.13). Il legame con la cappella è il repertorio, non un fatto accaduto a Ferrara.",
+   "sostituita": "«Il diavolo nella musica»: il divieto del tritono è un mito moderno: nessuna fonte medievale e nessun legame con la cappella di Ferrara.",
+   "latino_testo": "Isidoro, Etymologiae 3.17.3: «sicut de David legitur, qui ab spiritu inmundo Saulem arte modulationis eripuit»."
   },
   {
    "tappa": "3-18",
    "voce": "Ciruelo e le superstizioni",
-   "latino": "Apotelesmata astrologiae",
-   "legame": "Pedro Ciruelo attaccò le superstizioni.",
-   "curiosita": "",
-   "segnalazione": "Da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Ciruelo"
+   "latino": "superstitio",
+   "legame": "Pedro Ciruelo, professore ad Alcalá, scrisse un libro contro superstizioni e stregonerie.",
+   "curiosita": "Accettava però che le stelle influissero sul tempo atmosferico: per lui l'errore era pretendere di leggere il futuro.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/A-History-of-the-Inquisition-of-Spain--vol.-4_44209/master/44209-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Alcalá",
     "Ciruelo"
    ],
-   "verifica_testi_locali": "Passo non trovato: Ciruelo (Apotelesmata astrologiae christianae, 1521) non è in fonti/latino."
+   "verifica_testi_locali": "Ciruelo non è in fonti/latino. Cattedra ad Alcalá, libro contro le superstizioni e giudizio sull'astrologia sono in H. C. Lea, A History of the Inquisition of Spain, vol. IV, aperto. «superstitio» è la parola latina del tema, non un titolo."
   },
   {
    "tappa": "3-19",
    "voce": "Il gallo processato",
    "latino": "basiliscus",
-   "legame": "Nel 1474 a Basilea un gallo fu processato per un uovo.",
-   "curiosita": "",
-   "segnalazione": "Legame col basilisco non confermato.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio, NH 8.78"
+   "legame": "Nel 1474 a Basilea un gallo accusato di aver fatto un uovo fu condannato al rogo.",
+   "curiosita": "Si temeva che da quell'uovo nascesse un basilisco, il serpente che per Plinio uccideva con lo sguardo.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Criminal-Prosecution-and-Capital-Punishment-of-Animals_43286/master/43286-0.txt",
+    "https://archive.org/details/cplinisecundina02mayhgoog",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Basel rooster",
     "basilisk"
    ],
    "latino_testo": "Plinio il Vecchio, NH 8.78: «Eadem et basilisci serpentis est vis. Cyrenaica hunc generat provincia; duodecim non amplius digitorum magnitudine; candida in capite macula ut quodam diademate insignem» (OCR di Mayhoff vol. II).",
-   "verifica_testi_locali": "Il testo riscontrato descrive il basilisco come serpente: il basilisco nato da un uovo di gallo e il processo del gallo di Basilea (1474) sono medievali e non sono in fonti/latino."
+   "verifica_testi_locali": "Plinio descrive il basilisco come serpente (NH 8.78). Il rogo del gallo sul Kohlenberg e la credenza dell'uovo di gallo sono in E. P. Evans, The Criminal Prosecution and Capital Punishment of Animals, aperto. Confrontato il 24/12/2026 con il testo Perseus: concorda."
   },
   {
    "tappa": "3-20",
-   "voce": "La maga Circe",
-   "latino": "carmina",
-   "legame": "Circe trasforma i compagni di Ulisse con i carmi.",
-   "curiosita": "",
-   "segnalazione": "Legame con il Camerino debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Virgilio, Ecl. 8.69"
+   "voce": "Il ramo d'oro di Enea",
+   "latino": "aureus ramus",
+   "legame": "Per scendere tra i morti Enea deve cogliere un ramo d'oro; Dosso dipinse storie di Enea nel camerino di Alfonso I.",
+   "curiosita": "Il ramo si stacca facilmente solo se il destino è d'accordo.",
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/vergil/aen6.shtml",
+    "https://raw.githubusercontent.com/GITenberg/Lives-of-the-Most-Eminent-Painters-Sculptors-and-Architects-Vol.-09--of-10---13-Michelagnolo-__32362/master/32362-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Dosso Dossi Circe",
-    "Circe"
+    "Golden Bough Aeneas",
+    "Enea Sibilla"
    ],
-   "latino_testo": "Virgilio, Eneide 7.19-20: «quos hominum ex facie dea saeva potentibus herbis / induerat Circe in vultus ac terga ferarum»; Eneide 7.189-191: «Picus ... quem capta cupidine coniunx / aurea percussum virga versumque venenis / fecit avem Circe».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library): Virgilio parla di «herbae» e «venena», non di «carmina»; i «carmina» di Circe sono in Ovidio, Metamorfosi 14, non ritrovati con precisione nel testo scaricato. La Circe di Dosso Dossi nel Camerino non è in testi locali."
+   "latino_testo": "Virgilio, Eneide 6.136-137: «latet arbore opaca / aureus et foliis et lento vimine ramus».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library). Le storie di Enea dipinte da Dosso sono in Vasari (vita di Tiziano), aperto. Vasari non dice quali episodi: il ramo d'oro non risulta tra le scene.",
+   "sostituita": "«La maga Circe»: la Circe di Dosso Dossi non risulta nel camerino."
   },
   {
    "tappa": "3-21",
-   "voce": "Apollo Granno",
-   "latino": "Apollo Grannus",
-   "legame": "Granno, dio guaritore delle acque di Aquisgrana.",
-   "curiosita": "",
-   "segnalazione": "Da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cassio Dione 77.15"
+   "voce": "Il diavolo nelle acque di Aquisgrana",
+   "latino": "Gesta Karoli",
+   "legame": "Notker racconta che il re Pipino, padre di Carlo Magno, trovò il diavolo nella sorgente calda di Aquisgrana e lo cacciò con la spada.",
+   "curiosita": "Poi aspettò che l'acqua tornasse pulita e fece il bagno lo stesso.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Early-Lives-of-Charlemagne-by-Eginhard-and-the-Monk-of-St-Gall-edited-by-Prof-A-J-Grant_48870/master/48870-0.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Aachen springs",
-    "Grannus"
+    "Aachen thermal spring",
+    "Pepin the Short"
    ],
-   "verifica_testi_locali": "Passo non trovato: Apollo Granno non compare nei testi locali (cercati Tacito, Svetonio, Gellio, Isidoro e Giraldi)."
+   "verifica_testi_locali": "Notker non è in fonti/latino. Il racconto è nel libro 2, capitolo 15, letto nella traduzione inglese di A. J. Grant.",
+   "sostituita": "«Apollo Granno»: nessuna fonte aperta prova il culto di Granno ad Aquisgrana."
   },
   {
    "tappa": "3-22",
    "voce": "La pietra elitropia",
    "latino": "heliotropium",
-   "legame": "Calandrino cerca la pietra che rende invisibili; Plinio ne parla.",
-   "curiosita": "",
+   "legame": "Nel Decameron di Boccaccio, che visse a Certaldo, Calandrino cerca una pietra che rende invisibili; già Plinio ne rideva.",
+   "curiosita": "Gli amici fingono di non vederlo e lui torna a casa carico di sassi.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio, NH 37.165; Boccaccio, Decameron 8.3"
+   "fonti": [
+    "https://archive.org/details/cplinisecundina03mayhgoog",
+    "https://raw.githubusercontent.com/GITenberg/The-Decameron-of-Giovanni-Boccaccio_23700/master/23700-8.txt",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-5-Slice-7-Cerargyrite--to--Charing-Cross-_33365/master/33365-8.txt",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Certaldo",
     "Calandrino"
    ],
    "latino_testo": "Plinio il Vecchio, NH 37.165: «Heliotropium nascitur in Aethiopia, Africa, Cypro, porraceo colore, sanguineis venis distincta ... Magorum inpudentiae vel manifestissimum in hac quoque exemplum est, quoniam admixta herba heliotropio, quibusdam additis precationibus, gerentem conspici negent».",
-   "verifica_testi_locali": "Passo riscontrato (Mayhoff vol. V, due OCR). Il Decameron (8.3), che mette la pietra in bocca a Calandrino, non è in fonti/latino: legame con Certaldo non provato."
+   "verifica_testi_locali": "Passo riscontrato (Mayhoff vol. V, due OCR). La novella è Decameron 8.3, aperta; la casa e la morte di Boccaccio a Certaldo sono nella Britannica del 1911 (voce Certaldo). Confrontato il 24/12/2026 con il testo Perseus: concorda."
   },
   {
    "tappa": "3-23",
    "voce": "La condanna della Sorbona del 1398",
    "latino": "Determinatio",
-   "legame": "La Facoltà di teologia condannò articoli di magia.",
-   "curiosita": "",
-   "segnalazione": "Da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Chartularium Universitatis Parisiensis"
+   "legame": "Nel 1398 la facoltà di teologia di Parigi condannò la magia in ventotto articoli.",
+   "curiosita": "Secondo i teologi, ogni pratica superstiziosa era un patto nascosto con il diavolo.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/A-History-of-The-Inquisition-of-The-Middle-Ages--volume-III_39580/master/39580-0.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Sorbonne",
     "Paris 1398"
    ],
-   "verifica_testi_locali": "Passo non trovato: la Determinatio della Sorbona (1398) non è in fonti/latino."
+   "verifica_testi_locali": "Il testo latino non è in fonti/latino. Data (19 settembre 1398), luogo e numero degli articoli sono in H. C. Lea, A History of the Inquisition of the Middle Ages, vol. III, aperto."
   },
   {
    "tappa": "3-24",
-   "voce": "Il quadrato magico di Dürer",
-   "latino": "Melencolia I",
-   "legame": "L'incisione ha un quadrato magico, amuleto di Giove.",
-   "curiosita": "",
+   "voce": "I ghiaccioli di san Sebaldo",
+   "latino": "frigidus hospes",
+   "legame": "A Norimberga si raccontava che san Sebaldo, patrono della città, accese il fuoco con un fascio di ghiaccioli.",
+   "curiosita": "Il padrone di casa, avaro, gli aveva negato la legna: dopo il miracolo diventò subito più gentile.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Dürer 1514"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Story-of-Nuremberg_46401/master/46401-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Melencolia I",
-    "Nuremberg"
+    "Saint Sebaldus Nuremberg",
+    "Sebalduskirche"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale su Dürer e il quadrato magico."
+   "verifica_testi_locali": "Nessun testo locale. Racconto e frase latina sono in C. Headlam, The Story of Nuremberg (1899), aperto.",
+   "sostituita": "«Il quadrato magico di Dürer»: del quadrato magico come amuleto di Giove non è stata aperta una fonte.",
+   "latino_testo": "Dalla leggenda latina citata da C. Headlam, The Story of Nuremberg: «frigidus hospes ad ipsum factus est liberalis» (l'ospite freddo diventò generoso con lui)."
   },
   {
    "tappa": "3-25",
    "voce": "San Rocco contro la peste",
-   "latino": "a peste, fame et bello",
-   "legame": "San Rocco, protettore, venerato a Venezia.",
-   "curiosita": "",
+   "latino": "sanctus Rochus",
+   "legame": "A Venezia una confraternita nacque nel 1478 per san Rocco, invocato contro la peste.",
+   "curiosita": "Nel 1485 la confraternita si procurò il corpo del santo: la gente andava a pregare sulla sua tomba durante le epidemie.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Litanie"
+   "fonti": [
+    "https://www.scuolagrandesanrocco.org/home-en/institution/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Scuola San Rocco",
     "plague"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale su san Rocco."
+   "verifica_testi_locali": "Nessun testo locale. Fondazione, corpo del santo e peste sono sul sito della Scuola Grande di San Rocco, aperto. La formula «a peste, fame et bello», scritta prima in questa scheda, è una preghiera generale e non riguarda san Rocco: tolta."
   },
   {
    "tappa": "3-26",
    "voce": "La profezia della Pietra di Scone",
    "latino": "Ni fallat fatum",
-   "legame": "Il verso latino della pietra nel trono di Westminster.",
-   "curiosita": "",
-   "segnalazione": "Verso da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Boece"
+   "legame": "Un verso latino dice che gli Scozzesi regneranno dove si trova la pietra: Edoardo I la portò a Westminster nel 1296.",
+   "curiosita": "Nel 1603 il re di Scozia Giacomo VI diventò anche re d'Inghilterra, e molti dissero che la profezia si era avverata.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.westminster-abbey.org/about-the-abbey/history/the-coronation-chair",
+    "https://raw.githubusercontent.com/GITenberg/The-Story-of-Westminster-Abbey_55373/master/55373-0.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Stone of Scone",
     "Westminster"
    ],
-   "verifica_testi_locali": "Passo non trovato: il verso «Ni fallat fatum» non è in fonti/latino."
+   "verifica_testi_locali": "Il verso non è in fonti/latino. Testo, traduzione e date sono sul sito dell'abbazia di Westminster, aperto. Che fosse inciso sulla pietra è tradizione, non un fatto accertato.",
+   "latino_testo": "«Ni fallat fatum, Scoti, quocunque locatum / Invenient lapidem, regnare tenentur ibidem» (tradizione: verso inciso sulla pietra)."
   },
   {
    "tappa": "3-27",
    "voce": "L'oroscopo di Enrico II",
    "latino": "genitura",
-   "legame": "Gaurico predisse la morte di Enrico II.",
-   "curiosita": "",
+   "legame": "Luca Gaurico fece l'oroscopo di Enrico II di Francia. Dopo la morte del re in un torneo a Parigi si disse che l'aveva previsto.",
+   "curiosita": "Nei testi stampati prima del 1559 Gaurico gli aveva promesso quasi settant'anni: la profezia giusta spuntò dopo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Gaurico, Tractatus astrologicus 1552"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Catherine-de-M-dicis--1519-1589-_36315/master/36315-0.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Henry II",
     "Gauricus"
    ],
-   "verifica_testi_locali": "Passo non trovato: il Tractatus astrologicus di Gaurico (1552) non è in fonti/latino."
+   "verifica_testi_locali": "Gaurico non è in fonti/latino. J.-H. Mariéjol, Catherine de Médicis, aperto: la predizione del duello è affermata solo dagli editori delle opere; gli Oroscopi anteriori al 1559 davano al re 69 anni, 2 mesi e 12 giorni."
   },
   {
    "tappa": "3-28",
    "voce": "La Sindone",
    "latino": "sindon",
-   "legame": "Reliquia a Torino.",
-   "curiosita": "",
-   "segnalazione": "Voce più credenza.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Vulgata, Mc 15,46"
+   "legame": "A Torino si conserva la Sindone, un lenzuolo creduto quello di Gesù. «Sindon» è la parola del Vangelo latino.",
+   "curiosita": "Lo storico Ulysse Chevalier, un sacerdote, mostrò che non se ne ha notizia prima del Trecento.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/scrollmapper/bible_databases/master/formats/txt/Vulgate.txt",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-1-Ch-telet--to--Chicago-_31156/master/31156-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Shroud of Turin",
     "Turin"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sulla Sindone."
+   "verifica_testi_locali": "Passo riscontrato in una copia digitale della Vulgata. Lo studio di Chevalier e la data sono nella Britannica del 1911 (voce Chevalier). La scheda distingue la credenza dalla storia.",
+   "latino_testo": "Vulgata, Marco 15,46: «Ioseph autem mercatus sindonem et deponens eum involvit sindone et posuit eum in monumento»."
   },
   {
    "tappa": "3-29",
    "voce": "La bolla di Sisto V",
    "latino": "Coeli et terrae",
-   "legame": "Sisto V condannò l'astrologia nel 1586.",
-   "curiosita": "",
-   "segnalazione": "Data posteriore ad Alfonso I.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Bolla 1586"
+   "legame": "Papa Sisto V condannò da Roma l'astrologia e ogni altra divinazione.",
+   "curiosita": "Vietò anche di cercare risposte da demoni chiusi in anelli, specchi e ampolle.",
+   "segnalazione": "Le fonti oscillano sulla data: Lea scrive 1585, la scheda di partenza 1586. La data è stata tolta dal legame.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/A-History-of-the-Inquisition-of-Spain--vol.-4_44209/master/44209-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Sixtus V",
     "Curia"
    ],
-   "verifica_testi_locali": "Passo non trovato: la bolla «Coeli et terrae» di Sisto V non è in fonti/latino."
+   "verifica_testi_locali": "La bolla non è in fonti/latino. Contenuto e titolo sono in H. C. Lea, A History of the Inquisition of Spain, vol. IV, aperto."
   },
   {
    "tappa": "3-30",
    "voce": "Virgilio mago",
-   "latino": "Salvatio Romae",
-   "legame": "Nel Medioevo Virgilio era mago.",
-   "curiosita": "",
+   "latino": "Vergilius",
+   "legame": "Nel Medioevo Virgilio, nato presso Mantova, diventò nelle leggende un mago.",
+   "curiosita": "Si raccontava che avesse fatto un cavallo di bronzo: gli animali malati guarivano guardandolo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Gervasio di Tilbury"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Unpublished-Legends-of-Virgil_62335/master/62335-0.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Virgil magician",
     "Mantua"
    ],
    "latino_testo": "Svetonio-Donato, Vita Vergili: «P. VERGILIUS MARO Mantuanus parentibus modicis fuit ... Natus est ... in pago qui Andes dicitur et abest a Mantua non procul».",
-   "verifica_testi_locali": "Il testo riscontrato prova solo il legame di Virgilio con Mantova (Andes presso Mantova); la leggenda medievale di Virgilio mago e il «Salvatio Romae» non sono in fonti/latino: voce non verificata."
+   "verifica_testi_locali": "Il testo riscontrato prova la nascita presso Mantova (Andes). La fama di mago e il cavallo di bronzo sono in C. G. Leland, The Unpublished Legends of Virgil, che rinvia a Comparetti, aperto. «Salvatio Romae», scritto prima in questa scheda, non è stato trovato: tolto."
   },
   {
    "tappa": "4-1",
@@ -1866,10 +1936,11 @@
    "tappa": "4-3",
    "voce": "L'elisir di lunga vita",
    "latino": "elixir vitae",
-   "legame": "A Xianyang regnava il primo imperatore Qin. Invecchiando cercò disperatamente l'elisir di lunga vita e mandò navi piene di giovani a cercarlo oltre il mare. Secondo un'ipotesi morì proprio per un elisir che conteneva mercurio.",
-   "curiosita": "",
+   "legame": "A Xianyang regnava il primo imperatore Qin. Voleva vivere per sempre: ordinò a tutto il paese di cercare l'elisir dell'immortalità e mandò una spedizione oltre il mare. Morì nel 210 a.C., a 49 anni.",
+   "curiosita": "Alcuni governatori gli risposero, imbarazzati, che non avevano trovato niente. Le loro risposte ci sono arrivate.",
    "segnalazione": "«Elixir vitae» è latino medievale, non romano.",
    "fonti": [
+    "https://www.smithsonianmag.com/smart-news/2000-year-old-texts-reveal-first-emperor-chinas-quest-eternal-life-180967671/",
     "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
    ],
    "fonti_da_controllare": [],
@@ -1884,20 +1955,23 @@
    "tappa": "4-4",
    "voce": "Il colosso di Memnone che canta",
    "latino": "Memnon",
-   "legame": "Presso Tebe la statua «cantava» all'alba; Plinio e Giovenale ne parlano.",
+   "legame": "Vicino a Tebe, in Egitto, c'era una statua che si credeva di Memnone, un eroe del mito. Plinio racconta che ogni giorno, toccata dai raggi del sole che sorge, mandava uno scricchiolio. Giovenale lo paragona a corde magiche che risuonano.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio, NH 36.58; Giovenale 15.5"
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi1276/phi001/phi1276.phi001.perseus-lat2.xml",
+    "Giovenale, Saturae 15.5-6",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml",
+    "Plinio il Vecchio, NH 36.58"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Colossi of Memnon",
     "Thebes"
    ],
    "latino_testo": "Giovenale, Saturae 15.5-6: «dimidio magicae resonant ubi Memnone chordae / atque vetus Thebe centum iacet obruta portis»; Plinio il Vecchio, NH 36.58: «Memnonis statuae dicatus, quem cotidiano solis ortu contactum radiis crepare tradunt» (OCR di Mayhoff vol. V).",
-   "verifica_testi_locali": "Passi riscontrati; Giovenale nomina Tebe («vetus Thebe centum ... portis») accanto alla statua di Memnone."
+   "verifica_testi_locali": "Passi riscontrati; Giovenale nomina Tebe («vetus Thebe centum ... portis») accanto alla statua di Memnone. Riscontrato il 24/12/2026 anche nel testo Perseus."
   },
   {
    "tappa": "4-5",
@@ -1964,15 +2038,14 @@
    "tappa": "4-8",
    "voce": "Le feste di sacrificio di Uppsala",
    "latino": "Ubsola",
-   "legame": "Adamo di Brema descrive ogni nove anni sacrifici di nove maschi.",
+   "legame": "A Uppsala, in Svezia, ogni nove anni si teneva una grande festa di sacrifici. Lo racconta Adamo di Brema, nell'XI secolo: di ogni specie si offrivano nove maschi, animali e uomini.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "Adamo scrive per sentito dire ed è un cristiano che parla di pagani. Il tema è crudo: valutare come mostrarlo.",
    "fonti": [
-    "https://en.wikipedia.org/wiki/Temple_at_Uppsala"
+    "https://archive.org/details/gestahammaburgen00adamuoft",
+    "Adamo di Brema, Gesta Hammaburgensis ecclesiae pontificum 4.27"
    ],
-   "fonti_da_controllare": [
-    "https://en.wikipedia.org/wiki/Temple_at_Uppsala"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Gamla Uppsala",
@@ -2028,11 +2101,12 @@
    "tappa": "4-11",
    "voce": "L'Introduttorio di Abu Ma'shar",
    "latino": "Introductorium in astronomiam",
-   "legame": "Abu Ma'shar fu il più celebre astrologo di Baghdad, al tempo dei califfi. Nel XII secolo il suo libro fu tradotto due volte in latino, e l'Europa studiò le stelle, e le superstizioni sulle stelle, anche grazie a lui.",
+   "legame": "Abu Ma'shar fu il più celebre astrologo della corte dei califfi a Baghdad. Nel 1133 e nel 1140 la sua grande introduzione fu tradotta in latino, e l'Europa studiò le stelle, e le superstizioni sulle stelle, anche grazie a lui.",
    "curiosita": "",
    "segnalazione": "",
    "fonti": [
-    "https://en.wikipedia.org/wiki/Abu_Ma%27shar_al-Balkhi"
+    "https://islamsci.mcgill.ca/RASI/BEA/Abu_Mashar_BEA.htm",
+    "The Biographical Encyclopedia of Astronomers, s.v. «Abu Ma'shar»"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -2086,10 +2160,12 @@
    "tappa": "4-14",
    "voce": "I presagi prima di Cortés",
    "latino": "omina",
-   "legame": "Il Codice fiorentino, scritto in Messico nel Cinquecento, racconta otto prodigi che avrebbero annunciato a Tenochtitlán l'arrivo degli spagnoli: una cometa, un tempio in fiamme, una donna fantasma che piangeva nella notte.",
+   "legame": "Gli antichi storici del Messico raccontano prodigi che avrebbero annunciato l'arrivo degli spagnoli a Tenochtitlán: il lago che inonda la città, una torre del grande tempio in fiamme, tre comete, voci che piangono nell'aria.",
    "curiosita": "",
    "segnalazione": "I presagi furono scritti dopo la conquista: può darsi che siano stati immaginati a cose fatte.",
    "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/History-of-the-Conquest-of-Mexico-vol-24_59820/master/59820-0.txt",
+    "W. H. Prescott, History of the Conquest of Mexico, libro II",
     "https://en.wikipedia.org/wiki/Moctezuma_II"
    ],
    "fonti_da_controllare": [],
@@ -2098,26 +2174,27 @@
     "Tenochtitlan",
     "omens"
    ],
-   "verifica_testi_locali": "Nessun testo latino locale sui presagi: la voce si regge sulla pagina aperta, che cita il libro XII del Codice fiorentino."
+   "verifica_testi_locali": "Nessun testo latino locale sui presagi: la voce si regge su Prescott, che cita i cronisti antichi."
   },
   {
    "tappa": "4-15",
    "voce": "La Sibilla Eritrea e l'acrostico",
    "latino": "acrostichis",
-   "legame": "Eritre è di fronte a Chio; Cicerone cita l'acrostico delle Sibille.",
+   "legame": "Una delle Sibille, le profetesse antiche, era di Eritre, città della Ionia di fronte a Chio. Cicerone nota che nelle profezie delle Sibille le lettere iniziali dei versi formano una frase: è un acrostico. Per lui è la prova che chi scriveva era attento, non in preda al delirio.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cicerone, De divinatione 2.111"
+   "segnalazione": "Cicerone parla dell'acrostico per i versi sibillini in generale, non per la Sibilla di Eritre. La posizione di Eritre è una nota di geografia.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0474/phi053/phi0474.phi053.perseus-lat3.xml",
+    "Cicerone, De divinatione 1.34 e 2.112"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Erythrae",
     "Sibyl"
    ],
    "latino_testo": "Cicerone, De divinatione 1.34: «ut Sibylla Erythrea»; 2.112: «Atque in Sibyllinis ex primo versu cuiusque sententiae primis litteris illius sententiae carmen omne praetexitur. Hoc scriptoris est, non furentis, adhibentis diligentiam, non insani».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). La posizione di Eritre di fronte a Chio è nota geografica, non scritta da Cicerone."
+   "verifica_testi_locali": "Passi riscontrati (Latin Library). La posizione di Eritre di fronte a Chio è nota geografica, non scritta da Cicerone. Riscontrato il 24/12/2026 anche nel testo Perseus."
   },
   {
    "tappa": "4-16",
@@ -2170,6 +2247,8 @@
    "curiosita": "",
    "segnalazione": "",
    "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/History-of-the-Decline-and-Fall-of-the-Roman-Empire---Volume-2_732/master/732.txt",
+    "E. Gibbon, Decline and Fall, cap. XVII, nota 46 (aggiunta di Milman da von Hammer)",
     "https://en.wikipedia.org/wiki/Column_of_Constantine"
    ],
    "fonti_da_controllare": [],
@@ -2249,20 +2328,21 @@
    "tappa": "4-22",
    "voce": "I numeri babilonesi di Orazio",
    "latino": "nec Babylonios temptaris numeros",
-   "legame": "Orazio avverte di non consultare i numeri babilonesi.",
-   "curiosita": "",
+   "legame": "Per i Romani i calcoli sulle stelle venivano da Babilonia. Orazio consiglia a Leuconoe di non provare i «numeri babilonesi» per sapere quanto vivrà: è meglio non saperlo.",
+   "curiosita": "È la stessa poesia che finisce con «carpe diem», cogli il giorno.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Orazio, Odi 1.11"
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0893/phi001/phi0893.phi001.perseus-lat2.xml",
+    "Orazio, Carmina 1.11"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Babylon",
     "Horace"
    ],
    "latino_testo": "Orazio, Carmina 1.11.2-3: «Tu ne quaesieris (scire nefas) quem mihi, quem tibi / finem di dederint, Leuconoe, nec Babylonios / temptaris numeros».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): i «Babylonii numeri» sono i calcoli astrologici dei Caldei."
+   "verifica_testi_locali": "Passo riscontrato (Latin Library): i «Babylonii numeri» sono i calcoli astrologici dei Caldei. Riscontrato il 24/12/2026 anche nel testo Perseus."
   },
   {
    "tappa": "4-23",
@@ -2440,88 +2520,88 @@
   {
    "tappa": "5-1",
    "voce": "La capra dei Cubs",
-   "latino": "caper emissarius",
-   "legame": "La maledizione della capra del 1945.",
-   "curiosita": "",
+   "latino": "caper",
+   "legame": "Nel 1945 un tifoso non poté entrare con la sua capra nello stadio dei Cubs, a Chicago, e maledisse la squadra.",
+   "curiosita": "La capra si chiamava Murphy. I Cubs aspettarono fino al 2016 per vincere il campionato, ma i giornali parlarono della maledizione solo dagli anni Sessanta.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica"
+   "fonti": [
+    "https://sabr.org/research/article/the-curse-of-the-billy-goat/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Wrigley Field",
     "Billy goat"
-   ],
-   "verifica_testi_locali": "Passo non trovato: «caper emissarius» è il capro espiatorio della Vulgata (Levitico 16), non in fonti/latino."
+   ]
   },
   {
    "tappa": "5-2",
-   "voce": "Freud e «aliquis»",
-   "latino": "aliquis",
-   "legame": "Freud dimentica la parola di Virgilio.",
-   "curiosita": "",
+   "voce": "Freud e il tabù",
+   "latino": "sacer",
+   "legame": "A Vienna Freud scrisse Totem e tabù: per lui il «sacer» dei Romani voleva dire la stessa cosa del tabù polinesiano.",
+   "curiosita": "La stessa parola indicava due cose opposte: ciò che è consacrato e ciò che è pericoloso da toccare.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Freud 1901"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Totem-and-TabooResemblances-Between-the-Psychic-Lives-of-Savages-and-Neurotics_41214/master/41214-8.txt",
+    "S. Freud, Totem and Taboo (1918), cap. 2"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Freud Vienna",
-    "Aeneid"
+    "Totem und Tabu"
    ],
-   "latino_testo": "Virgilio, Eneide 4.625: «exoriare aliquis nostris ex ossibus ultor».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): è il verso che Freud cita dimenticando «aliquis» (Psicopatologia della vita quotidiana). Il legame con Vienna non è in un testo locale."
+   "sostituita": "Freud e «aliquis»: nessuna fonte aperta la lega a Vienna"
   },
   {
    "tappa": "5-3",
    "voce": "John Dee e l'incoronazione",
    "latino": "Monas hieroglyphica",
-   "legame": "Dee scelse la data.",
-   "curiosita": "",
+   "legame": "John Dee, nato a Londra nel 1527, era matematico e astrologo. Quando Elisabetta I salì al trono gli chiesero di scegliere un giorno fortunato per l'incoronazione. Scrisse in latino la «Monas hieroglyphica».",
+   "curiosita": "Da studente costruì per il teatro uno scarabeo volante così ben fatto che lo sospettarono di magia.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Dee"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-7-Slice-10-David-St--to--Demidov-_38892/master/38892-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Dee, John»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "John Dee",
     "Elizabeth I"
    ],
-   "verifica_testi_locali": "Passo non trovato: la Monas hieroglyphica di John Dee non è in fonti/latino."
+   "verifica_testi_locali": "La Monas hieroglyphica non è in fonti/latino: il titolo latino è confermato dall'Encyclopaedia Britannica 1911."
   },
   {
    "tappa": "5-4",
    "voce": "Il placebo",
    "latino": "placebo",
-   "legame": "Effetto placebo.",
-   "curiosita": "",
+   "legame": "A Bethesda l'NIH studia l'effetto placebo: a volte ci si sente meglio solo perché ci si aspetta che la cura funzioni.",
+   "curiosita": "«Placebo» in latino vuol dire «piacerò»: era la prima parola di una preghiera per i morti. Un placebo può calmare il dolore, ma non guarisce le infezioni.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "NIH"
+   "fonti": [
+    "https://newsinhealth.nih.gov/node/5056",
+    "https://www.jameslindlibrary.org/articles/william-cullen-and-a-missing-mind-body-link-in-the-early-history-of-placebos/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "NIH Bethesda",
     "placebo"
-   ],
-   "verifica_testi_locali": "Passo non trovato: «placebo» viene dalla Vulgata (Salmo 114,9), non in fonti/latino."
+   ]
   },
   {
    "tappa": "5-5",
    "voce": "Il Monte Carlo e l'errore del giocatore",
    "latino": "alea iacta est",
-   "legame": "Monte Carlo nato a Los Alamos.",
-   "curiosita": "",
+   "legame": "Il metodo Monte Carlo, che usa il caso per fare i conti, nacque a Los Alamos nel 1946 e prese il nome da un casinò.",
+   "curiosita": "Il matematico Ulam, malato, giocava a solitario. Invece di calcolare le probabilità di vincere pensò: provo tante partite e conto le vittorie.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Svetonio, Iulius 32"
+   "fonti": [
+    "https://www.lanl.gov/media/publications/actinide-research-quarterly/1123-hitting-the-jackpot-the-birth-of-the-monte-carlo-method"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Los Alamos",
     "Monte Carlo"
@@ -2533,86 +2613,93 @@
    "tappa": "5-6",
    "voce": "Il 666",
    "latino": "numerus bestiae",
-   "legame": "Il 666 e Babilonia.",
+   "legame": "Nell'Apocalisse «Babilonia la grande» è la città nemica di Dio. Lo stesso libro dà un numero alla bestia: 666. Da qui è nata la paura di quel numero.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Apocalisse 13,18"
+   "segnalazione": "Nell'Apocalisse Babilonia è un simbolo, non la città della Mesopotamia; è lo stesso nome.",
+   "fonti": [
+    "fonti/latino/vulgata-apocalypsis.txt",
+    "Vulgata, Apocalisse 13,18 e 16,19"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Babylon",
     "666"
    ],
-   "verifica_testi_locali": "Passo non trovato: «numerus bestiae» è nell'Apocalisse (13,18), non in fonti/latino."
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/vulgata-apocalypsis.txt.",
+   "latino_testo": "Apocalisse 13,18: «computet numerum bestiae. Numerus enim hominis est: et numerus eius sexcenti sexaginta sex»; 16,19: «Et Babylon magna venit in memoriam ante Deum»."
   },
   {
    "tappa": "5-7",
-   "voce": "I corvi della Torre",
-   "latino": "corvus",
-   "legame": "Se i corvi lasciano la Torre cade il regno.",
-   "curiosita": "",
+   "voce": "Il profeta del terremoto",
+   "latino": "vaticinium",
+   "legame": "Nel 1761 due piccole scosse spaventarono Londra, e un soldato annunciò che una terza avrebbe distrutto la città.",
+   "curiosita": "Le scosse erano arrivate a un mese esatto l'una dall'altra, e in migliaia credettero che ne sarebbe venuta un'altra dopo un mese. Il 5 aprile non successe niente.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Historic Royal Palaces"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Memoirs-of-Extraordinary-Popular-Delusions-and-the-Madness-of-Crowds_24518/master/24518-0.txt",
+    "C. Mackay, Popular Delusions (1852), «Modern Prophecies»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Tower ravens",
-    "London"
+    "London earthquake 1761",
+    "William Bell prophecy"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sui corvi della Torre di Londra."
+   "sostituita": "I corvi della Torre: nessuna fonte aperta li conferma"
   },
   {
    "tappa": "5-8",
    "voce": "I riti dei cosmonauti",
-   "latino": "per aspera ad astra",
-   "legame": "Riti a Bajkonur.",
-   "curiosita": "",
+   "latino": "omen",
+   "legame": "A Bajkonur ogni cosmonauta, prima di partire, ripete riti portafortuna che risalgono a Gagarin.",
+   "curiosita": "La sera prima si guarda sempre lo stesso film, e chi vola nello spazio pianta un albero nel viale dell'albergo. Sugli autobus ci sono ferri di cavallo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Space.com"
+   "fonti": [
+    "https://www.esa.int/About_Us/ESA_history/50_years_of_humans_in_space/Gagarin_s_traditions"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Baikonur",
     "cosmonaut"
-   ],
-   "verifica_testi_locali": "Passo non trovato: il motto «per aspera ad astra» non figura in forma letterale nei testi locali (Seneca, Hercules furens 437, «non est ad astra mollis e terris via», non ritrovato nell'OCR del sito)."
+   ]
   },
   {
    "tappa": "5-9",
    "voce": "Il miasma di Broad Street",
-   "latino": "semina morbi",
-   "legame": "Snow smentì il miasma.",
-   "curiosita": "",
+   "latino": "morbidus aer",
+   "legame": "Nel 1854 il colera colpì Broad Street, a Londra. Molti credevano ancora che le malattie venissero dall'aria cattiva, come scriveva già Lucrezio. Il medico John Snow indicò invece l'acqua di una pompa della strada.",
+   "curiosita": "Varrone, più di duemila anni fa, sospettava «animali minuscoli» invisibili che entrano dal naso e dalla bocca.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Lucrezio 6"
+   "fonti": [
+    "https://pubmed.ncbi.nlm.nih.gov/10714917/",
+    "K. S. McLeod, Social Science & Medicine 50 (2000), doi.org/10.1016/s0277-9536(99)00345-7",
+    "fonti/latino/lucrezio-de-rerum-natura.txt",
+    "fonti/latino/varrone-res-rusticae.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Broad Street pump",
     "John Snow"
    ],
-   "verifica_testi_locali": "Passo non trovato: «semina morbi» non compare nel De rerum natura scaricato (cercate le forme «semina morbi», «morbi semina»); la locuzione non è attribuibile con i testi locali."
+   "verifica_testi_locali": "Passi riscontrati. Corretto il latino: «semina morbi» non è in Lucrezio, «morbidus aer» sì.",
+   "latino_testo": "Lucrezio, De rerum natura 6: «fit morbidus aer»; Varrone, Res rusticae 1.12: «crescunt animalia quaedam minuta, quae non possunt oculi consequi»."
   },
   {
    "tappa": "5-10",
    "voce": "La notte di Valpurga",
    "latino": "Walpurgis",
-   "legame": "Falò a Stoccolma.",
-   "curiosita": "",
+   "legame": "In Svezia, il Paese di Stoccolma, la notte di Valpurga si accendono i falò e i ragazzi cantano.",
+   "curiosita": "I fuochi salutano la fine dell'inverno lungo e buio. Il nome viene da una santa, Valpurga.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Little-Erik-of-Sweden_36333/master/36333-8.txt",
+    "Little Erik of Sweden (racconto con note sulle usanze svedesi)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Walpurgis Stockholm",
     "bonfire"
@@ -2621,106 +2708,108 @@
   },
   {
    "tappa": "5-11",
-   "voce": "Il cancello FitzRandolph",
-   "latino": "Dei sub numine viget",
-   "legame": "Chi lo attraversa non si laurea.",
-   "curiosita": "",
+   "voce": "Il cancello che porta sfortuna",
+   "latino": "limen",
+   "legame": "A Princeton gli studenti dicono che chi esce dal cancello FitzRandolph prima della laurea non si laurea più.",
+   "curiosita": "Il cancello è del 1905 e restava quasi sempre chiuso. La leggenda è nata dopo il 1970, quando fu aperto per sempre su richiesta degli studenti.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Princeton"
+   "fonti": [
+    "https://princeton.edu/news/2017/05/30/through-gates-myth-surrounding-fitzrandolph-gate"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "FitzRandolph Gate",
     "Princeton"
    ],
-   "verifica_testi_locali": "Passo non trovato: il motto di Princeton è moderno, non in fonti/latino."
+   "sostituita": "Il cancello FitzRandolph, con il motto «Dei sub numine viget»: stesso luogo, ma il motto non è nella fonte aperta"
   },
   {
    "tappa": "5-12",
    "voce": "Il martedì 13",
    "latino": "dies Martis",
-   "legame": "Il martedì 13.",
-   "curiosita": "",
+   "legame": "In Argentina, e quindi a Buenos Aires, il giorno sfortunato è il martedì 13, non il venerdì.",
+   "curiosita": "Martedì è il giorno di Marte, dio della guerra. Un proverbio spagnolo consiglia di non sposarsi e non mettersi in viaggio quel giorno.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani"
+   "fonti": [
+    "https://www.lanacion.com.ar/lifestyle/cual-es-la-diferencia-entre-el-martes-13-y-el-viernes-13-nid13062025/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Buenos Aires",
     "martes 13"
-   ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sul martedì 13 («dies Martis» non attestato in senso superstizioso)."
+   ]
   },
   {
    "tappa": "5-13",
-   "voce": "Newton alchimista",
-   "latino": "Jeova sanctus unus",
-   "legame": "Newton e l'alchimia.",
-   "curiosita": "",
+   "voce": "Newton contro l'astrologia",
+   "latino": "astrologia iudiciaria",
+   "legame": "Newton cominciò a studiare matematica a Cambridge per scoprire se l'astrologia dicesse il vero.",
+   "curiosita": "Provò a costruire un oroscopo usando la geometria di Euclide, e concluse che era una sciocchezza.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Keynes"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Life-of-Sir-Isaac-Newton_53311/master/53311-0.txt",
+    "D. Brewster, The Life of Sir Isaac Newton (1831)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Newton",
-    "Trinity College"
+    "Newton Cambridge",
+    "horoscope chart"
    ],
-   "verifica_testi_locali": "Passo non trovato: l'anagramma «Jeova sanctus unus» di Newton è moderno, non in fonti/latino."
+   "sostituita": "Newton alchimista: anagramma latino non trovato in una fonte aperta"
   },
   {
    "tappa": "5-14",
-   "voce": "L'ignorabimus smentito",
+   "voce": "L'ignorabimus di Hilbert",
    "latino": "ignorabimus",
-   "legame": "Hilbert contro l'ignorabimus.",
-   "curiosita": "",
+   "legame": "Hilbert diceva che in matematica non esiste «ignorabimus», cioè «non lo sapremo mai». A Princeton, nel 1936, Church trovò invece un limite.",
+   "curiosita": "Church dimostrò in due pagine che nessun procedimento automatico può decidere tutte le questioni di logica.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Hilbert 1930"
+   "fonti": [
+    "https://plato.stanford.edu/ENTRIES/church-turing/decision-problem.html",
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Church"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Hilbert",
     "Princeton IAS"
-   ],
-   "verifica_testi_locali": "Passo non trovato: l'«ignorabimus» di Du Bois-Reymond e Hilbert è moderno, non in fonti/latino."
+   ]
   },
   {
    "tappa": "5-15",
-   "voce": "Il tredicesimo piano",
-   "latino": "tredecim",
-   "legame": "Palazzi senza 13° piano.",
-   "curiosita": "",
+   "voce": "Le indovine di New York",
+   "latino": "ars divinandi",
+   "legame": "A metà Ottocento a New York le indovine mettevano annunci sui giornali e avevano in tutto più di duecento clienti al giorno.",
+   "curiosita": "Un giornalista andò a farsi leggere il futuro da molte di loro. Gli promisero ricchezze, tante mogli e perfino una morte vicina, e lui ci scrisse un libro pieno di ironia.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Articoli"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Witches-of-New-York_31717/master/31717-8.txt",
+    "M. Thomson, The Witches of New York (1858)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Elevator 13",
-    "New York"
+    "fortune teller 1850s New York",
+    "tarot cards"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sul tredicesimo piano."
+   "sostituita": "Il tredicesimo piano: nessuna fonte aperta"
   },
   {
    "tappa": "5-16",
    "voce": "Il primo salmone",
    "latino": "salmo",
-   "legame": "Cerimonia del primo salmone.",
-   "curiosita": "",
+   "legame": "Nella zona di Seattle molti popoli nativi onorano con una festa il primo salmone pescato nella stagione.",
+   "curiosita": "Dopo il banchetto le lische tornano nel fiume, con la testa verso monte: così, secondo la credenza, i salmoni torneranno.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio, NH 9.68"
+   "fonti": [
+    "https://ospi.k12.wa.us/sites/default/files/2023-10/peunit2firstsalmonceremony.pdf",
+    "https://www.uwb.edu/cosee/salmon-people/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "First Salmon",
     "Seattle"
@@ -2732,37 +2821,38 @@
    "tappa": "5-17",
    "voce": "Il tempo da terremoto",
    "latino": "terrae motus",
-   "legame": "Mito USGS.",
-   "curiosita": "",
+   "legame": "In California, terra di terremoti, molti credono che esista un «tempo da terremoto»: caldo e senza vento.",
+   "curiosita": "L'idea viene da Aristotele, che incolpava i venti chiusi nelle grotte. Le statistiche dicono che i terremoti arrivano con qualsiasi tempo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "USGS"
+   "fonti": [
+    "https://www.usgs.gov/faqs/there-earthquake-weather",
+    "fonti/latino/plinio-il-vecchio-naturalis-historia-praef-1-5.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "earthquake",
     "Los Angeles"
    ],
-   "verifica_testi_locali": "Passo non trovato: i segni dei terremoti di Plinio (NH 2.191-196) non sono leggibili nell'OCR; nessun testo locale sul «tempo da terremoto»."
+   "verifica_testi_locali": "Passo riscontrato: anche per Plinio la terra trema solo con mare calmo e cielo tranquillo.",
+   "latino_testo": "Plinio il Vecchio, NH 2.192: «neque enim umquam intremiscunt terrae nisi sopito mari caeloque adeo tranquillo»."
   },
   {
    "tappa": "5-18",
    "voce": "La Winchester House",
-   "latino": "requiescat in pace",
-   "legame": "Spiriti e Winchester.",
-   "curiosita": "",
+   "latino": "manes",
+   "legame": "A San Jose, vicino a Palo Alto, c'è una villa di 160 stanze che si dice costruita per paura dei fantasmi.",
+   "curiosita": "La vedova Winchester aveva sposato il figlio del fabbricante dei fucili. Che la perseguitassero gli spiriti era un pettegolezzo: la storica della casa non può confermarlo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Winchester"
+   "fonti": [
+    "https://news.scu.edu/haunted-or-not-we-ask-the-winchester-historian/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Winchester Mystery House",
     "San Jose"
-   ],
-   "verifica_testi_locali": "Passo non trovato: «requiescat in pace» è liturgico, non in fonti/latino."
+   ]
   },
   {
    "tappa": "5-19",
@@ -2786,207 +2876,225 @@
   },
   {
    "tappa": "5-20",
-   "voce": "L'alloro che respinge il fulmine",
-   "latino": "laurus",
-   "legame": "Plinio; la corona d'alloro dei laureati.",
-   "curiosita": "",
+   "voce": "Il fonte contro il mal caduco",
+   "latino": "morbus comitialis",
+   "legame": "A Ferrara si diceva che chi era battezzato nel fonte di San Francesco non avrebbe mai sofferto di mal caduco.",
+   "curiosita": "Il mal caduco è l'epilessia, che oggi si cura con le medicine. I Romani la chiamavano «morbus comitialis», perché un attacco faceva sciogliere le assemblee.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio 15.134"
+   "fonti": [
+    "https://archive.org/details/compendiohistori00guar",
+    "M. A. Guarini, Compendio historico delle chiese di Ferrara (1621)",
+    "fonti/latino/isidoro-etymologiae.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "laurea",
-    "Ferrara"
+    "San Francesco Ferrara",
+    "fonte battesimale"
    ],
-   "latino_testo": "Plinio il Vecchio, NH 2.146: «ex iis, quae terra gignuntur, lauri fruticem non icit nec umquam quinque altius pedibus descendit in terram» (OCR di Mayhoff vol. I).",
-   "verifica_testi_locali": "Passo riscontrato: il fulmine non colpisce l'alloro. Il testo non parla della corona dei laureati: legame con Ferrara non provato."
+   "sostituita": "L'alloro che respinge il fulmine: nessun legame con Ferrara",
+   "latino_testo": "Isidoro, Etymologiae 4.7.7: «Comitialis autem dictus, quod apud gentiles cum comitiorum die cuiquam accidisset, comitia dimittebantur».",
+   "verifica_testi_locali": "Passo riscontrato."
   },
   {
    "tappa": "5-21",
-   "voce": "Erasmo e le superstizioni",
+   "voce": "San Cristoforo secondo Erasmo",
    "latino": "Moriae encomium",
-   "legame": "Erasmo satirizza le superstizioni.",
+   "legame": "Erasmo da Rotterdam scrisse l'«Elogio della follia». Ci prende in giro chi crede che basti vedere un'immagine di san Cristoforo per non morire quel giorno.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Erasmo 1511"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Praise-of-Folly_9371/master/9371-8.txt",
+    "Erasmo, Elogio della follia (trad. inglese di J. Wilson)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Erasmus Rotterdam",
     "Holbein"
    ],
-   "verifica_testi_locali": "Passo non trovato: l'Elogio della follia di Erasmo non è in fonti/latino."
+   "verifica_testi_locali": "Il testo latino di Erasmo non è in fonti/latino: il passo è letto nella traduzione inglese.",
+   "sostituita": "«Erasmo e le superstizioni»: stesso testo, voce precisata sull'esempio di san Cristoforo."
   },
   {
    "tappa": "5-22",
    "voce": "L'anno del Cavallo di Fuoco",
    "latino": "nomen atque omen",
-   "legame": "Hinoeuma 1966.",
-   "curiosita": "",
+   "legame": "In Giappone l'anno del Cavallo di Fuoco, ogni sessant'anni, è creduto di cattivo augurio per le bambine. Nel 1966 nacquero circa 463.000 bambini in meno del previsto.",
+   "curiosita": "Dopo il 1966 l'anno del Cavallo di Fuoco è tornato nel 2026.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plauto, Persa"
+   "fonti": [
+    "https://pubmed.ncbi.nlm.nih.gov/1052742/",
+    "K. Kaku, Annals of Human Biology 2 (1975), doi.org/10.1080/03014467500000651",
+    "fonti/latino/plauto-persa.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Hinoeuma",
     "Japan"
    ],
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): è la formula latina «nomen omen». Il legame con l'anno del Cavallo di fuoco (1966) non è in testi locali.",
+   "verifica_testi_locali": "Passo riscontrato: Plauto dice che il nome è già un presagio, come nel nome dell'anno giapponese.",
    "latino_testo": "Plauto, Persa 625: «Nomen atque omen quantivis iam est preti»."
   },
   {
    "tappa": "5-23",
-   "voce": "La paura dei buchi neri del CERN",
-   "latino": "dies irae",
-   "legame": "Timori 2008.",
-   "curiosita": "",
+   "voce": "I processi alle streghe di Ginevra",
+   "latino": "crimen magiae",
+   "legame": "A Ginevra si condannava a morte per stregoneria ancora nel 1652: fu l'ultima esecuzione nei cantoni protestanti svizzeri.",
+   "curiosita": "Nel 1701 un professore tedesco, Thomasius, scrisse contro questi processi una tesi in latino: «De crimine magiae», cioè il reato di magia.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Guardian"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Memoirs-of-Extraordinary-Popular-Delusions-and-the-Madness-of-Crowds_24518/master/24518-0.txt",
+    "C. Mackay, Popular Delusions (1852), «The Witch Mania»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "CERN",
-    "LHC"
+    "Geneva witch trials",
+    "Thomasius De crimine magiae"
    ],
-   "verifica_testi_locali": "Passo non trovato: «dies irae» è un inno medievale, non in fonti/latino."
+   "sostituita": "La paura dei buchi neri del CERN: nessuna fonte aperta"
   },
   {
    "tappa": "5-24",
-   "voce": "I portafortuna di Cheltenham",
-   "latino": "fortes fortuna adiuvat",
-   "legame": "Superstizioni corse.",
-   "curiosita": "",
-   "segnalazione": "Debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Terenzio, Phormio 203"
+   "voce": "La credenza delle mungitrici",
+   "latino": "variolae vaccinae",
+   "legame": "Nel Gloucestershire, la contea di Cheltenham, si credeva che chi prendeva il vaiolo delle mucche non prendesse più quello umano.",
+   "curiosita": "Il medico Jenner prese sul serio la diceria dei contadini, la controllò e scoprì che era vera. Da «vacca» viene la parola «vaccino».",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/An-Inquiry-into-the-Causes-and-Effects-of-the-Variolae-VaccinaeA-Disease-Discovered-in-Some-o__29414/master/29414-8.txt",
+    "E. Jenner, An Inquiry into the Causes and Effects of the Variolae Vaccinae (1798)",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-15-Slice-3-Japan---part--to--Jeveros-_41156/master/41156-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Jenner, Edward»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Cheltenham",
-    "horse racing"
+    "Edward Jenner",
+    "cowpox milkmaid"
    ],
-   "latino_testo": "Terenzio, Phormio 203: «tanto mage te advigilare aequomst: fortis fortuna adiuvat»; Livio 8.29.5: «eventus docuit fortes fortunam iuvare».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con Cheltenham non è in testi locali."
+   "sostituita": "I portafortuna di Cheltenham: legame debole, nessuna fonte"
   },
   {
    "tappa": "5-25",
    "voce": "Testa o croce dei Romani",
    "latino": "capita aut navia",
-   "legame": "Il bit e la moneta.",
-   "curiosita": "",
+   "legame": "Con il lancio di una moneta si spiega il bit, l'unità dell'informazione di Shannon, che lavorava ai Bell Labs.",
+   "curiosita": "I ragazzi romani giocavano già a testa o croce, ma gridavano «teste o navi»: sulle monete antiche c'erano un dio e una nave.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Macrobio 1.7.22"
+   "fonti": [
+    "https://www.quantamagazine.org/how-shannon-entropy-imposes-fundamental-limits-on-communication-20220906/",
+    "https://history.computer.org/pioneers/shannon.html",
+    "fonti/latino/macrobio-opera-jan-1848-vol2-saturnalia.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Bell Labs",
     "coin toss"
    ],
-   "verifica_testi_locali": "Passo non trovato: «capita aut navia» è in Macrobio (Saturnalia 1.7.22), non scaricato."
+   "verifica_testi_locali": "Passo riscontrato.",
+   "latino_testo": "Macrobio, Saturnalia 1.7.22: «cum pueri denarios in sublime iactantes capita aut navia lusu teste vetustatis exclamant»."
   },
   {
    "tappa": "5-26",
    "voce": "Il piede di John Harvard",
-   "latino": "Veritas",
-   "legame": "Si strofina il piede.",
-   "curiosita": "",
+   "latino": "fortuna",
+   "legame": "A Harvard, vicino a Boston, si dice che toccare il piede della statua di John Harvard porti fortuna.",
+   "curiosita": "Il piede è lucido come l'oro a forza di toccarlo. Ma la statua non è nemmeno il suo ritratto: per farla posò un ex studente.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Harvard"
+   "fonti": [
+    "https://news.harvard.edu/gazette/story/2019/09/iconic-john-harvard-statue-is-the-star-of-the-yard/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "John Harvard statue",
     "Boston"
-   ],
-   "verifica_testi_locali": "Passo non trovato: il motto «Veritas» di Harvard è moderno."
+   ]
   },
   {
    "tappa": "5-27",
-   "voce": "La fine del mondo del 2012",
-   "latino": "apocalypsis",
-   "legame": "Profezia maya.",
-   "curiosita": "",
-   "segnalazione": "Legame col luogo debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "NASA"
+   "voce": "L'anello di ferro degli ingegneri",
+   "latino": "ferreus anulus",
+   "legame": "In Canada gli ingegneri portano un anello di ferro: i primi li fecero i pazienti di un ospedale di Toronto.",
+   "curiosita": "Molti credono che il ferro venisse da un ponte crollato, come ammonimento. È una leggenda. Oggi quasi tutti sono d'acciaio, perché il ferro anneriva il dito.",
+   "segnalazione": "",
+   "fonti": [
+    "https://thecanadianencyclopedia.ca/en/article/iron-ring",
+    "fonti/latino/plinio-il-vecchio-naturalis-historia-mayhoff-vol5b-libri-33-37.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Maya 2012",
-    "Toronto"
+    "Iron Ring Canada",
+    "engineer iron ring"
    ],
-   "verifica_testi_locali": "Passo non trovato: «apocalypsis» è greco biblico, non in fonti/latino."
+   "verifica_testi_locali": "Passo riscontrato: a Roma si mandava un anello di ferro alla promessa sposa.",
+   "sostituita": "La fine del mondo del 2012: nessun legame con Toronto",
+   "latino_testo": "Plinio il Vecchio, NH 33.12: «etiam nunc sponsae muneris vice ferreus anulus mittitur»."
   },
   {
    "tappa": "5-28",
-   "voce": "L'IA come oracolo",
-   "latino": "deus ex machina",
-   "legame": "Magia dell'IA.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Orazio, Ars 191"
+   "voce": "Il pappagallo che sembra capire",
+   "latino": "psittacus",
+   "legame": "Alla fine del 2020 Timnit Gebru, a cui è dedicata la tappa, e altre studiose scrissero un articolo famoso. Chiama i programmi che scrivono testi «pappagalli stocastici»: imitano le parole senza capirle. Già Plinio raccontava di pappagalli che salutano l'imperatore.",
+   "curiosita": "«Stocastico» vuol dire «a caso»: il programma sceglie la parola più probabile.",
+   "segnalazione": "La superstizione è credere che chi parla bene capisca per forza. L'articolo è una tesi discussa, non un fatto provato.",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Stochastic_parrot",
+    "fonti/latino/plinio-il-vecchio-naturalis-historia-mayhoff-vol2-libri-7-15.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Seattle",
-    "AI"
+    "Psittacula parrot",
+    "Roman mosaic parrot"
    ],
-   "latino_testo": "Cicerone, De natura deorum 1.53: «ut tragici poetae cum explicare argumenti exitum non potestis, confugitis ad deum»; Orazio, Ars poetica 191-192: «nec deus intersit, nisi dignus vindice nodus / inciderit».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library): la formula «deus ex machina» non compare letteralmente nei testi locali; attestano la «soluzione per mezzo di un dio» nel teatro. Il legame con l'IA non è in testi locali."
+   "latino_testo": "Plinio il Vecchio, NH 10.117: «Super omnia humanas voces reddunt, psittaci quidem etiam sermocinantes. […] imperatores salutat et quae accipit verba pronuntiat».",
+   "verifica_testi_locali": "Passo riscontrato in Plinio (OCR di Mayhoff vol. II).",
+   "sostituita": "«L'IA come oracolo»: «deus ex machina» non compare nei testi locali e il legame era solo un'analogia."
   },
   {
    "tappa": "5-29",
-   "voce": "Il 5G e il complotto",
-   "latino": "cui bono",
-   "legame": "Antenne bruciate.",
+   "voce": "L'abracadabra contro la peste",
+   "latino": "abracadabra",
+   "legame": "Nel 2020 Londra ebbe la pandemia; nel 1665 aveva avuto la peste. Defoe racconta che molti portavano addosso amuleti e foglietti con la parola «abracadabra», scritta a triangolo, una lettera in meno per ogni riga.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "BBC"
+   "segnalazione": "Il libro di Defoe è un romanzo storico scritto da chi nel 1665 era un bambino: racconta usanze vere in forma di diario inventato.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/A-Journal-of-the-Plague-Year--13-Written-by-a-Citizen-Who-Continued-All-the-While-in-London_376/master/376.txt",
+    "D. Defoe, A Journal of the Plague Year (1722)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "5G mast",
-    "London"
+    "Abracadabra triangle amulet",
+    "Great Plague of London 1665"
    ],
-   "latino_testo": "Cicerone, Pro Sexto Roscio Amerino 84: «populus Romanus verissimum et sapientissimum iudicem putabat identidem in causis quaerere solebat 'cui bono' fuisset».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library). Il legame con il 5G è un'analogia."
+   "verifica_testi_locali": "La parola non è in fonti/latino; la fonte che la lega a Londra è Defoe.",
+   "sostituita": "«Il 5G e il complotto»: con «cui bono» era solo un'analogia; l'abracadabra a Londra è raccontato da una fonte aperta."
   },
   {
    "tappa": "5-30",
-   "voce": "Venerdì 17 e il VIXI",
-   "latino": "vixi",
-   "legame": "XVII anagramma di VIXI.",
-   "curiosita": "",
+   "voce": "Il terremoto di venerdì 17",
+   "latino": "dies Veneris",
+   "legame": "Il grande terremoto di Ferrara colpì nella notte di venerdì 17 novembre 1570, sotto Alfonso II.",
+   "curiosita": "Allora nessuno diede la colpa al numero 17: uno storico scrisse che era l'ira di Dio, perché il giorno prima era stato chiuso il banco dei prestiti ai poveri.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani"
+   "fonti": [
+    "https://archive.org/details/compendiohistori00guar",
+    "M. A. Guarini, Compendio historico delle chiese di Ferrara (1621)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Friday 17",
-    "Ferrara"
+    "terremoto Ferrara 1570",
+    "Ferrara earthquake 1570"
    ],
-   "latino_testo": "Virgilio, Eneide 4.653: «vixi et quem dederat cursum Fortuna peregi».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): attesta «vixi» come parola di chi muore. L'anagramma XVII = VIXI e l'uso romano di «vixit/vixerunt» come annuncio di morte non sono in testi locali (Cicerone, Philippicae e Plutarco non scaricati): voce non verificata."
+   "sostituita": "Venerdì 17 e il VIXI: l'anagramma non è in una fonte aperta"
   }
  ]
 }

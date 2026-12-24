@@ -93,14 +93,13 @@
       "voce": "i violini di Giuseppe Marconcini",
       "legame": "Il vicolo porta il nome di un mago che la leggenda vuole aiutato dal diavolo; la stessa fama seguì il violinista Paganini. Era suo amico Filippo Zaffarini, che scrisse la vita di Giuseppe Marconcini, il liutaio ferrarese dei violini «alla foggia» di Stradivari.",
       "curiosita": "Marconcini, morto nel 1840 a 67 anni, era figlio e fratello di liutai.",
-      "segnalazione": "Legame per tema (la leggenda del patto col diavolo): Cittadella non colloca la bottega di Marconcini nel vicolo.",
+      "segnalazione": "Legame per tema (le voci sul diavolo): Cittadella non colloca la bottega di Marconcini nel vicolo. Che Zaffarini fosse amico di Paganini viene da Cittadella.",
       "fonti": [
-        "https://archive.org/details/notizieamminist00cittgoog"
+        "https://archive.org/details/notizieamminist00cittgoog",
+        "https://ebsco.com/research-starters/history/niccolo-paganini"
       ],
-      "fonti_da_controllare": [
-        "Una fonte sulla fama diabolica di Paganini (Britannica, Treccani)"
-      ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Giuseppe Marconcini violin",
         "Niccolò Paganini"
@@ -327,17 +326,16 @@
     {
       "tappa": "1-17",
       "voce": "il balletto delle dame",
-      "legame": "Marfisa d'Este viveva a corte negli anni in cui la duchessa Margherita Gonzaga guidava il suo «balletto delle donne»: nel gennaio 1582 danzò con undici dame, alcune in abiti maschili, mentre cantava il Concerto delle dame.",
+      "legame": "Marfisa d'Este ballava a corte nel «balletto delle donne» della duchessa Margherita Gonzaga. Il 24 gennaio 1582 metà delle dame era vestita da uomo, e fra quelle in abiti maschili c'era proprio Marfisa.",
       "curiosita": "Le musiche erano di Luzzaschi e Fiorini, ma il duca teneva così riservati questi spettacoli che non ne resta una nota.",
-      "segnalazione": "Che Marfisa fosse una delle dame che ballavano è da verificare: le pagine aperte non lo dicono.",
+      "segnalazione": "Che le musiche siano perdute viene solo da Wikipedia. Il legame è con Marfisa, non con la palazzina.",
       "fonti": [
-        "https://en.wikipedia.org/wiki/Margherita_Gonzaga,_Duchess_of_Ferrara",
-        "https://en.wikipedia.org/wiki/Marfisa_d%27Este"
+        "https://journals.qucosa.de/troja/article/download/2969/2961/5250",
+        "I. Fenlon, The Claims of Choreography: Women Courtiers and Danced Spectacle in Late Sixteenth-Century Paris and Ferrara, pp. 75-77",
+        "https://en.wikipedia.org/wiki/Margherita_Gonzaga,_Duchess_of_Ferrara"
       ],
-      "fonti_da_controllare": [
-        "Newcomb, The Madrigal at Ferrara"
-      ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Margherita Gonzaga d'Este",
         "Palazzina Marfisa d'Este"
@@ -368,10 +366,12 @@
     {
       "tappa": "1-19",
       "voce": "l'aria di Ruggiero",
-      "legame": "In cima alla colonna sta Ludovico Ariosto. Le ottave del suo Orlando furioso si cantavano su melodie fisse, e una di queste, «Ruggier, qual sempre fui, tal esser voglio», diede probabilmente il nome all'aria di Ruggiero, usata da molti musicisti fra Cinque e Seicento.",
-      "curiosita": "Nessuno sa quale fosse la melodia esatta: si improvvisava ogni volta sopra gli stessi accordi.",
-      "segnalazione": "",
+      "legame": "In cima alla colonna sta Ludovico Ariosto. Le ottave del suo Orlando furioso si cantavano su melodie fisse. Una di queste comincia «Ruggier, qual sempre fui», e per molto tempo si è creduto che avesse dato il nome all'aria di Ruggiero, usata da molti musicisti.",
+      "curiosita": "Uno studio del 2023 non è d'accordo: il Ruggiero sarebbe nato come ballo. Anche gli storici della musica cambiano idea.",
+      "segnalazione": "Corretto il 24/12/2026: l'origine del nome dal verso di Ariosto è discussa (Staiti la nega).",
       "fonti": [
+        "https://artes.unibo.it/article/download/18300/16913/72027",
+        "N. Staiti, Il Ruggiero: storia di una forma di danza, «Artes» II (2023)",
         "https://en.wikipedia.org/wiki/Ruggiero_(music)"
       ],
       "fonti_da_controllare": [
@@ -475,12 +475,13 @@
       "voce": "il Canto degli Italiani",
       "legame": "L'inno di Mameli e Novaro (1847) è il canto simbolo del Risorgimento, raccontato nei musei del Risorgimento.",
       "curiosita": "",
-      "segnalazione": "La pagina di Ferrara Terra e Acqua sul Museo del Risorgimento e della Resistenza (aperta) elenca documenti, uniformi, bandiere della Repubblica Cispadana, i «Bersaglieri del Po» del 1848 e reperti della Fortezza pontificia: nessun inno o canto. Resta un legame generico con il museo; da cercare un canto o un inno documentato a Ferrara nel Risorgimento. Verifica finale 09/12/2026: nessun inno o canto del Risorgimento in Cittadella (1868) o nelle altre fonti locali; voce lasciata aperta. Lockwood (che si ferma al 1505) non tratta il Risorgimento. Il museo e le mura stanno sull'asse dell'Addizione Erculea (pp. 168, 241, 243, 355) ma non vi lega musica; Gesualdo (via degli Angeli) è già in 1-14. Il Palazzo dei Diamanti, vicino al museo, è accostato alla Missa «Hercules» (p. 355), già usata in 1-10: possibile spostarla in 1-13 o 1-26. Ultimo controllo 11/12/2026 su Lockwood (testo cercato per Mameli, inno, Risorgimento, 1848, mura, bastioni, torrione, fortezza, Castello): nessun legame nuovo; voce lasciata aperta.",
+      "segnalazione": "La pagina di Ferrara Terra e Acqua sul Museo del Risorgimento e della Resistenza (aperta) elenca documenti, uniformi, bandiere della Repubblica Cispadana, i «Bersaglieri del Po» del 1848 e reperti della Fortezza pontificia: nessun inno o canto. Resta un legame generico con il museo; da cercare un canto o un inno documentato a Ferrara nel Risorgimento. Verifica finale 09/12/2026: nessun inno o canto del Risorgimento in Cittadella (1868) o nelle altre fonti locali; voce lasciata aperta. Lockwood (che si ferma al 1505) non tratta il Risorgimento. Il museo e le mura stanno sull'asse dell'Addizione Erculea (pp. 168, 241, 243, 355) ma non vi lega musica; Gesualdo (via degli Angeli) è già in 1-14. Il Palazzo dei Diamanti, vicino al museo, è accostato alla Missa «Hercules» (p. 355), già usata in 1-10: possibile spostarla in 1-13 o 1-26. Ultimo controllo 11/12/2026 su Lockwood (testo cercato per Mameli, inno, Risorgimento, 1848, mura, bastioni, torrione, fortezza, Castello): nessun legame nuovo; voce lasciata aperta. Cercato ancora il 24/12/2026: nessun canto del Risorgimento documentato a Ferrara. Una pista: Antonio Mazzolani (1819-1900), compositore del Ferrarese, la cui opera «Gismonda» andò in scena a Ferrara il 17 maggio 1854; il legame con il museo sarebbe solo di epoca.",
       "fonti": [],
       "fonti_da_controllare": [
         "Museo del Risorgimento e della Resistenza di Ferrara: catalogo",
         "Un canto del 1848 dei Bersaglieri del Po",
-        "Lockwood 1987, pp. 168, 241, 243, 355 (solo contesto urbano)"
+        "Lockwood 1987, pp. 168, 241, 243, 355 (solo contesto urbano)",
+        "https://www.italianopera.org/compositori/M/c219499E.htm (Mazzolani)"
       ],
       "verificata": false,
       "termini_immagine": [
@@ -532,42 +533,47 @@
     },
     {
       "tappa": "1-27",
-      "voce": "i canti delle mondine",
-      "legame": "Il monumento ricorda Teodoro Bonati, che studiò come regolare le acque del Ferrarese. Sulle terre bonificate si coltivava il riso, e le mondine cantavano durante il lavoro.",
-      "curiosita": "",
-      "segnalazione": "Cercato ancora il 09/12/2026: nessuna fonte aperta sui canti delle mondine nel Ferrarese (il Quaderno ferrarese 7/2025 di Unife cita il riso a Denore e Parasacco, non i canti). Il riso del Delta e la monda a mano sono confermati; i canti no. Da trovare una fonte sui canti nel Ferrarese o sostituire. Verifica finale 09/12/2026: nei testi locali (Frizzi, Cittadella) non compaiono mondine né canti; voce lasciata aperta. Lockwood non ha nulla su bonifica, riso o mondine. L'unico musicista delle terre del Delta è Robertus de Anglia, cantore di Rinaldo Maria d'Este, commendatario di Pomposa e amministratore di Codigoro nel 1454 (pp. 143-144); Pomposa è però il luogo di 1-2 e il legame con la bonifica non è in Lockwood. Ultimo controllo 11/12/2026 su Lockwood (riso, bonifica, Delta, Po, valli, palude, Codigoro): nessun legame nuovo oltre a Robertus de Anglia (Codigoro e Pomposa, pp. 143-144, già citato); voce lasciata aperta.",
+      "voce": "il canto degli scariolanti",
+      "legame": "Il monumento ricorda Teodoro Bonati, che studiò come regolare le acque del Ferrarese. Per bonificare le paludi servivano gli scariolanti, braccianti che portavano via la terra con la carriola. Un canto popolare racconta la loro corsa di notte per trovare lavoro.",
+      "curiosita": "Il canto comincia «A mezzanotte in punto». A quell'ora suonava un corno: solo i primi arrivati avevano lavoro per la settimana. Una delle loro carriole è al Museo delle Valli di Argenta, a Campotto.",
+      "segnalazione": "ilDeposito lega il canto alla bonifica della Romagna (1880), non a quella ferrarese; la carriola invece è nel Ferrarese. Bonati è di un secolo prima.",
       "fonti": [
-        "https://artsandculture.google.com/exhibit/gQclGGwV"
+        "https://www.ildeposito.org/pdf/canti/ildeposito-gli-scariolanti.pdf",
+        "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/172707",
+        "Patrimonio culturale dell'Emilia-Romagna, scheda «carriola da scarriolante», Argenta (FE)"
       ],
-      "fonti_da_controllare": [
-        "UNESCO / Treccani: «Mondine»"
-      ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Mondine risaia",
-        "Delta del Po riso"
+        "scariolanti bonifica",
+        "Campotto Argenta museo",
+        "wheelbarrow land reclamation Italy"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "",
+      "sostituita": "«i canti delle mondine»: nessuna fonte aperta su canti delle mondine nel Ferrarese, cercata il 09/12, l'11/12 e il 24/12/2026."
     },
     {
       "tappa": "1-28",
-      "voce": "la musica dei Finzi-Contini",
-      "legame": "Nel cimitero ebraico è sepolto Giorgio Bassani, e qui il suo romanzo immagina la tomba dei Finzi-Contini. Il film che ne fu tratto nel 1970 ha la colonna sonora di Manuel De Sica.",
-      "curiosita": "Il film vinse l'Oscar per il film straniero.",
-      "segnalazione": "Britannica conferma il film (1970, ambientato a Ferrara); la colonna sonora di Manuel De Sica è nota solo da Wikipedia (orientamento) e nessun brano preciso è confermato. Per i luoghi della tappa (MEIS, cimitero di via delle Vigne, muretto del Castello) manca un legame con una musica. Verifica finale 09/12/2026: la pagina Britannica del film (https://www.britannica.com/topic/The-Garden-of-the-Finzi-Continis-film) non nomina compositore né musiche, né una scheda IMSLP li riguarda; voce lasciata aperta. Lockwood non lega musica al MEIS, al cimitero di via delle Vigne o al Castello; l'unico musicista con epiteto ebraico, Guglielmo Ebreo, è usato in 1-11. Ultimo controllo 11/12/2026 su Lockwood (ebrei, giudei, ghetto, mura, Castello): l'unico musicista ebreo è Guglielmo Ebreo da Pesaro (p. 87), già in 1-11; nessun legame nuovo con MEIS, cimitero o Castello; voce lasciata aperta.",
+      "voce": "il coro della sinagoga di Ferrara",
+      "legame": "Nel cimitero ebraico riposa la comunità ebraica di Ferrara. All'inizio del Seicento, nella sua sinagoga, sei o otto persone esperte di canto cantavano a più voci nei giorni di festa. Qualcuno protestò. Il rabbino Leone da Modena, che allora era a Ferrara, scrisse nel 1605 una difesa del coro.",
+      "curiosita": "Leone da Modena scrisse che chi guida la preghiera non deve ragliare come un asino, ma cantare bene.",
+      "segnalazione": "Il legame è con la comunità ebraica, non con il cimitero in sé. Con Bassani non c'è più rapporto.",
       "fonti": [
-        "https://www.britannica.com/topic/The-Garden-of-the-Finzi-Continis-film"
+        "https://jhom.com/topics/choir/modena.htm",
+        "https://www.jhiblog.org/2015/11/02/the-jewish-musical-pioneers-salamone-de-rossi-and-rabbi-leon-of-modena/",
+        "E. Uzan, The Jewish Musical Pioneers, blog del Journal of the History of Ideas (2015)"
       ],
       "fonti_da_controllare": [
-        "Archivio del film",
-        "Treccani: «Il giardino dei Finzi-Contini»"
+        "D. Harrán, Dum recordaremur Sion: Music in the Life and Thought of Leon Modena, «AJS Review» 23 (1998)"
       ],
-      "verificata": false,
+      "verificata": true,
       "termini_immagine": [
-        "Il giardino dei Finzi-Contini",
-        "Cimitero ebraico Ferrara"
+        "Leon of Modena",
+        "Cimitero ebraico Ferrara",
+        "Sinagoga Ferrara"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "",
+      "sostituita": "«la musica dei Finzi-Contini»: la colonna sonora di Manuel De Sica era nota solo da Wikipedia, e nessuna musica era legata ai luoghi della tappa (24/12/2026)."
     },
     {
       "tappa": "1-29",
@@ -614,21 +620,22 @@
     },
     {
       "tappa": "2-1",
-      "voce": "lo jodel tirolese",
-      "legame": "Il Tirolo e l'Alto Adige hanno una tradizione di canto alpino con il jodel.",
-      "curiosita": "",
-      "segnalazione": "Nessuna musica documentata per Ötzi o per il museo; il jodel è una tradizione alpina che non ha legame con l'età del Rame. Grove «Yodeling» e Treccani non sono raggiungibili: manca una fonte aperta che attesti il jodel in Alto Adige.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Yodeling»",
-        "Treccani: «Jodel»"
+      "voce": "le canzoni di Oswald von Wolkenstein",
+      "legame": "Oswald von Wolkenstein, poeta, cantore e compositore del Medioevo, nacque nel castello di Schöneck in Pusteria, in Alto Adige, e morì a Merano nel 1445. Fu anche chiamato alla dieta di Bolzano.",
+      "curiosita": "Le sue canzoni si sono salvate in due manoscritti: uno è a Vienna e uno a Innsbruck. Nel 1427 fuggì per non andare alla dieta di Bolzano, e lo misero in prigione.",
+      "segnalazione": "Il legame è con Bolzano e l'Alto Adige, non con l'età del Rame.",
+      "fonti": [
+        "https://www.deutsche-biographie.de/sfz73992.html",
+        "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/wolkenstein-oswald-von"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Jodel Tirolo",
-        "Museo archeologico dell'Alto Adige"
+        "Oswald von Wolkenstein",
+        "Hauenstein castle Seis"
       ],
-      "aggancio_inglese": "«Yodel» è una parola inglese presa dal tedesco «jodeln»."
+      "aggancio_inglese": "«Song» e il tedesco «Sang» («canto») sono parole parenti.",
+      "sostituita": "«lo jodel tirolese»: nessuna fonte aperta attesta il jodel in Alto Adige e non c'è legame con l'età del Rame."
     },
     {
       "tappa": "2-2",
@@ -673,15 +680,15 @@
     {
       "tappa": "2-4",
       "voce": "la musica secondo Cassiodoro",
-      "legame": "Cassiodoro fondò il monastero di Vivarium a Squillace; nelle Institutiones trattò anche di musica.",
-      "curiosita": "",
-      "segnalazione": "Letta Variae II 40 (fonti/latino/cassiodoro-variae.txt: lettera a Boezio per un citarista da mandare ai Franchi), ma scritta a Ravenna per Teodorico, non a Vivarium; Variae XII 15 mostra solo il legame dell'autore con Scyllaceum. Manca il passo delle Institutiones II 5 (De musica), scritte a Vivarium: l'OCR di Garet (archive.org bub_gb_0Ekna_C4NUMC, bub_gb_28iRqVUzFtQC) è illeggibile in quel punto.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Cassiodoro, Institutiones II, 5",
-        "Cassiodoro, Variae II, 40"
+      "legame": "A Vivarium, presso Squillace, Cassiodoro scrisse le Institutiones, una guida allo studio per i suoi monaci: un capitolo è dedicato alla musica.",
+      "curiosita": "Se il libro di un certo Albino è andato perduto, dice ai monaci, qui avete al suo posto quello di Gaudenzio.",
+      "segnalazione": "",
+      "fonti": [
+        "https://faculty.georgetown.edu/jod/texts/cassbook/chap6.html",
+        "J. J. O'Donnell, Cassiodorus (1979), cap. 6; Cassiodoro, Institutiones 2.5"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Vivarium Squillace",
         "Cassiodoro"
@@ -762,20 +769,23 @@
     },
     {
       "tappa": "2-9",
-      "voce": "le trombe dell'esercito romano",
-      "legame": "Roma usava tuba, cornu e buccina per i segnali militari.",
-      "curiosita": "",
-      "segnalazione": "Cercato nei testi locali un legame fra musica e Curia (Livio, Cicerone, Svetonio): nessuno. Candidato non legato alla Curia: Cicerone, De legibus II 38-39 (musica e leggi) e II 62 (neniae cantate «ad tibicinem»). Le trombe dell'esercito non hanno legame con la Curia.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Tuba»"
+      "voce": "il flautista che si ferma",
+      "legame": "In un discorso al Senato Cicerone ricorda una regola: se durante i giochi sacri il flautista tace all'improvviso, o il danzatore si ferma, la festa non vale e va rifatta da capo.",
+      "curiosita": "Era un errore di sintassi: un passo sbagliato e il rito ripartiva dall'inizio.",
+      "segnalazione": "",
+      "fonti": [
+        "Cicerone, De haruspicum responso 23 (fonti/latino/cicerone-de-haruspicum-responso.txt)",
+        "https://thelatinlibrary.com/cicero/haruspicum.shtml"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Cornu romano",
+        "Roman tibicen",
+        "aulos player Roman relief",
         "Curia Iulia"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "",
+      "sostituita": "«le trombe dell'esercito romano»: le trombe dell'esercito non hanno alcun legame con la Curia."
     },
     {
       "tappa": "2-10",
@@ -944,20 +954,22 @@
     },
     {
       "tappa": "2-19",
-      "voce": "il doppio flauto etrusco",
-      "legame": "Gli Etruschi suonavano il doppio flauto, raffigurato nelle tombe.",
-      "curiosita": "",
-      "segnalazione": "Non verificata. Cercato il 14/12/2026: la pagina Commons su bucchero non nomina Chiusi; nessuna fonte aperta su un doppio flauto da Chiusi. Da guardare: Museo archeologico nazionale di Chiusi (Tomba della Scimmia, cippi con suonatori).",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Museo archeologico di Chiusi"
+      "voce": "il flautista della Tomba della Scimmia",
+      "legame": "Nella Tomba della Scimmia, a Chiusi, una pittura etrusca mostra una gara in onore di un defunto: accanto al tavolo dei premi c'è un suonatore di flauto.",
+      "curiosita": "Davanti ai giochi siede una donna in nero, sotto un ombrellino.",
+      "segnalazione": "La fonte dice «flute-player», senza precisare se il flauto sia doppio.",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Etruscan-Tomb-Paintings-Their-Subjects-and-Significance_62431/master/62431-0.txt",
+        "F. Poulsen, Etruscan Tomb Paintings (Oxford 1922)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Etruscan music aulos",
-        "Tomba della Scimmia Chiusi"
+        "Tomba della Scimmia Chiusi",
+        "Etruscan music aulos"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "",
+      "sostituita": "«il doppio flauto etrusco»: voce generica; resa precisa con un dipinto di Chiusi."
     },
     {
       "tappa": "2-20",
@@ -997,20 +1009,23 @@
     },
     {
       "tappa": "2-22",
-      "voce": "le fanciulle della Pietà",
-      "legame": "Vivaldi insegnò all'Ospedale della Pietà di Venezia.",
-      "curiosita": "",
-      "segnalazione": "Non verificata. Le fanciulle della Pietà e Vivaldi (XVIII sec.) sono estranei all'epoca di Marco Polo (ca. 1300); nessuna fonte aperta letta. Nessuna musica veneziana del Trecento verificata. Da cercare: fonte su piffari e trombe del doge o sulla musica veneziana del Tre-Quattrocento.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Antonio Vivaldi»"
+      "voce": "le nacchere del Gran Khan",
+      "legame": "Il veneziano Marco Polo racconta che i soldati mongoli, prima della battaglia, cantavano e suonavano tutti insieme. Nessuno attaccava finché non rimbombava la grande naccara del Khan, un enorme tamburo.",
+      "curiosita": "Certe naccare erano così grandi che le portava un elefante.",
+      "segnalazione": "La musica è dei Mongoli: a Venezia è legato chi la racconta. Le naccare sono tamburi, non le nacchere di oggi.",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/The-Travels-of-Marco-Polo---Volume-1_10636/master/10636-8.txt",
+        "Marco Polo, trad. Yule e Cordier, II, 4-5 e note"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Vivaldi Venezia",
-        "Ospedale della Pietà"
+        "naqqara drum",
+        "Kublai Khan battle",
+        "Marco Polo Livre des merveilles"
       ],
-      "aggancio_inglese": "«The Four Seasons» è il titolo inglese delle Quattro stagioni."
+      "aggancio_inglese": "Nell'inglese medievale questi tamburi si chiamavano «nakers».",
+      "sostituita": "«le fanciulle della Pietà»: Vivaldi e la Pietà sono del Settecento, estranei a Marco Polo."
     },
     {
       "tappa": "2-23",
@@ -1157,15 +1172,15 @@
     {
       "tappa": "3-1",
       "voce": "l'organo idraulico di Ctesibio",
-      "legame": "Ad Alessandria d'Egitto, nel III secolo a.C., l'ingegnere Ctesibio ideò l'hydraulis, antenato dell'organo.",
-      "curiosita": "",
-      "segnalazione": "Attribuzione e data da confermare su Britannica o Grove.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Hydraulis»",
-        "Grove: «Hydraulis»"
+      "legame": "Gli autori antichi attribuiscono a Ctesibio di Alessandria l'invenzione dell'hydraulis, l'organo ad acqua: lo ricordano Ateneo e Plinio il Vecchio.",
+      "curiosita": "L'hydraulis è l'antenato dell'organo: l'acqua serviva a tenere costante la pressione dell'aria nelle canne.",
+      "segnalazione": "",
+      "fonti": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Hydraula.html",
+        "Ateneo, Deipnosofisti IV.75; Plinio, Naturalis historia VII.38 (citati in Smith)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Hydraulis",
         "Ctesibius Alexandria"
@@ -1174,32 +1189,34 @@
     },
     {
       "tappa": "3-2",
-      "voce": "il festival d'organo di Frombork",
-      "legame": "Nella cattedrale di Frombork, dove lavorò Copernico, si tiene un festival internazionale di musica d'organo.",
-      "curiosita": "",
-      "segnalazione": "Da confermare sul sito del festival e sulla sede.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Sito del festival di Frombork"
+      "voce": "l'organo della cattedrale di Frombork",
+      "legame": "Nella cattedrale di Frombork, dove lavorò e fu sepolto Copernico, c'è un organo costruito da Daniel Nitrowski di Danzica con un contratto del 1683. Ogni anno vi si tengono concerti.",
+      "curiosita": "Nel 1945 l'organo fu danneggiato gravemente: per ricostruirlo si lavorò dal 1960 al 1969.",
+      "segnalazione": "",
+      "fonti": [
+        "https://bazhum.muzhp.pl/media/texts/ochrona-zabytkow/1974-tom-27-numer-1-104/ochrona_zabytkow-r1974-t27-n1_104-s72-76.pdf",
+        "https://www.ebilet.pl/muzyka/festiwale/musicus-copernicus-frombork-festival"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Frombork cathedral organ",
-        "Festiwal Muzyki Organowej Frombork"
+        "organy katedra Frombork"
       ],
-      "aggancio_inglese": "«Organ» è la parola inglese per organo."
+      "aggancio_inglese": "«Organ» è la parola inglese per organo.",
+      "sostituita": "«il festival d'organo di Frombork»: nessuna fonte aperta conferma un festival con questo nome; la rivista «Ochrona Zabytków» documenta invece l'organo e i concerti annuali."
     },
     {
       "tappa": "3-3",
       "voce": "la Missa Papae Marcelli",
-      "legame": "A Roma Palestrina fu maestro di cappella (Cappella Giulia, San Pietro) e scrisse qui la messa a sei voci dedicata a papa Marcello II.",
-      "curiosita": "La leggenda della messa che avrebbe salvato la polifonia a Trento è considerata dubbia (da confermare).",
-      "segnalazione": "La leggenda secondo cui questa messa salvò la polifonia al Concilio di Trento è dubbia: non presentarla come fatto.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Giovanni Pierluigi da Palestrina»"
+      "legame": "Palestrina passò a Roma quasi tutta la carriera: fu maestro della Cappella Giulia in Vaticano, al Laterano e a Santa Maria Maggiore. La messa a sei voci, composta verso il 1563, prende il nome da papa Marcello II.",
+      "curiosita": "Si racconta che questa messa convinse la Chiesa a non abbandonare la musica a più voci: gli storici la considerano in gran parte una leggenda.",
+      "segnalazione": "",
+      "fonti": [
+        "https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Palestrina,_Giovanni"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Palestrina",
         "Missa Papae Marcelli"
@@ -1209,14 +1226,15 @@
     {
       "tappa": "3-4",
       "voce": "le gare musicali delle Panatenee",
-      "legame": "Ad Atene Pericle fece costruire l'Odeon e le feste Panatenee comprendevano gare musicali.",
-      "curiosita": "",
-      "segnalazione": "Passo di Plutarco, Pericle 13: da riaprire.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Plutarco, Pericle 13 (Perseus)"
+      "legame": "Plutarco racconta che Pericle fece approvare ad Atene una gara di musica per le feste Panatenee e ne fu il direttore. Le gare si tenevano nell'Odeon, l'edificio per la musica voluto da lui.",
+      "curiosita": "L'Odeon di Pericle aveva dentro molte file di posti e molte colonne.",
+      "segnalazione": "",
+      "fonti": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pericles*.html",
+        "Plutarco, Pericle 13"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Odeon di Pericle",
         "Panatenee"
@@ -1226,14 +1244,15 @@
     {
       "tappa": "3-5",
       "voce": "l'aulo rifiutato da Alcibiade",
-      "legame": "Plutarco racconta che il giovane ateniese Alcibiade rifiutò di imparare l'aulo perché gli deformava il viso.",
+      "legame": "Plutarco racconta che il giovane ateniese Alcibiade rifiutò di imparare l'aulo, uno strumento a fiato: diceva che deforma il viso e toglie la parola, mentre la lira lascia parlare e cantare chi la suona.",
       "curiosita": "",
-      "segnalazione": "Passo di Plutarco, Alcibiade 2: da riaprire.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Plutarco, Alcibiade 2 (Perseus)"
+      "segnalazione": "",
+      "fonti": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Alcibiades*.html",
+        "Plutarco, Alcibiade 2"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Aulos greco",
         "Alcibiade"
@@ -1243,14 +1262,14 @@
     {
       "tappa": "3-6",
       "voce": "gli Inni delfici ad Apollo",
-      "legame": "Gli inni, composti da musicisti ateniesi, furono incisi con la notazione sul Tesoro degli Ateniesi a Delfi (II secolo a.C.).",
-      "curiosita": "",
-      "segnalazione": "Autori e data da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Delphic Hymns»"
+      "legame": "I due inni ad Apollo, uno di Limenio di Atene, l'altro di un ateniese forse chiamato Ateneo, furono eseguiti a Delfi dai musicisti di Atene. Il testo e le note furono incisi sul muro sud del Tesoro degli Ateniesi. L'inno di Limenio è di solito datato al 128 a.C.",
+      "curiosita": "I pezzi furono ritrovati nel 1893 e oggi sono nel museo di Delfi.",
+      "segnalazione": "",
+      "fonti": [
+        "https://classics-at.chs.harvard.edu/the-hellenistic-hymns-to-apollo-with-musical-notation-from-delphi/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Inni delfici",
         "Delfi Tesoro degli Ateniesi"
@@ -1260,14 +1279,14 @@
     {
       "tappa": "3-7",
       "voce": "il Ravenna Festival",
-      "legame": "Il Ravenna Festival, nato nel 1990, porta concerti nei monumenti bizantini e medievali della città.",
-      "curiosita": "",
-      "segnalazione": "Anno di nascita e direzione artistica da confermare sul sito del festival.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Sito del Ravenna Festival"
+      "legame": "Il Ravenna Festival, nato nel 1990, porta la musica anche dentro le basiliche dei mosaici, come San Vitale e Sant'Apollinare in Classe.",
+      "curiosita": "Alla prima edizione dirigeva Riccardo Muti.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.ravennafestival.org/en/the-story/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Ravenna Festival",
         "San Vitale"
@@ -1277,31 +1296,33 @@
     {
       "tappa": "3-8",
       "voce": "le canzoni della Scuola siciliana",
-      "legame": "Alla corte di Federico II, il sovrano di Castel del Monte, nacque la Scuola poetica siciliana, i cui testi erano pensati per essere cantati.",
-      "curiosita": "",
-      "segnalazione": "Legame con Castel del Monte indiretto (è la corte, non il castello). La musica di quella poesia è quasi tutta perduta: da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: «Scuola siciliana»"
+      "legame": "Alla corte di Federico II, il sovrano di Castel del Monte, i poeti della Scuola siciliana scrissero le prime canzoni d'amore in volgare d'Italia.",
+      "curiosita": "A capo della scuola c'era l'imperatore stesso. Qui «canzone» è un tipo di poesia: della musica non sappiamo quasi nulla.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.treccani.it/enciclopedia/scuola-siciliana/",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-14-Slice-8-Isabnormal-Lines--to--Italic-_39700/master/39700-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Federico II",
         "Scuola poetica siciliana"
       ],
-      "aggancio_inglese": "Il «sonnet» nacque con Giacomo da Lentini alla corte di Federico II."
+      "aggancio_inglese": "«Sonnet» viene dall'italiano «sonetto», che nacque proprio a questa corte con Giacomo da Lentini."
     },
     {
       "tappa": "3-9",
       "voce": "il flautista Timoteo e Alessandro",
-      "legame": "Pella fu la capitale macedone di Filippo II e di Alessandro; una storia antica racconta che il flautista Timoteo, con il modo ortio, spingesse Alessandro a impugnare le armi.",
-      "curiosita": "",
-      "segnalazione": "Il racconto è di Dione Crisostomo (Or. 1): da riaprire il passo. Il legame con Pella è per la corte macedone, non per il sito.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Dione Crisostomo, Orazione 1"
+      "legame": "Pella fu la capitale di Alessandro. Dione Crisostomo racconta che il flautista Timoteo suonò per il re un brano così ardito che Alessandro balzò in piedi e corse a prendere le armi.",
+      "curiosita": "Dione aggiunge che il merito non era tutto della musica: contava il carattere focoso del re.",
+      "segnalazione": "",
+      "fonti": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Dio_Chrysostom/Discourses/1*.html",
+        "Dione Crisostomo, Orazione 1, 1-2"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Alessandro Magno",
         "Pella"
@@ -1311,16 +1332,15 @@
     {
       "tappa": "3-10",
       "voce": "la musica di Antoine Brumel",
-      "legame": "Antoine Brumel fu «maestro de cappella» di Alfonso I dal 1506 al 1510, dopo Josquin (1503) e Obrecht (1504-1505); dopo il collasso della cappella nel 1510 il titolo fu abbandonato (Lockwood 1987, p. 198).",
+      "legame": "Antoine Brumel arrivò alla corte di Alfonso I, il duca della fonderia, nell'agosto 1506. Fu il suo «maestro de cappella», dopo Josquin e Obrecht, fino allo scioglimento della cappella nel 1510.",
       "curiosita": "",
-      "segnalazione": "Corretto 11/12/2026: le date «c. 1505-1510» diventano 1506-1510 (Lockwood 1987, p. 198). Legame con la fonderia ancora generico (è la corte di Alfonso I): Lockwood non nomina la fonderia né lega Brumel a un luogo preciso.",
+      "segnalazione": "",
       "fonti": [
-        "Lockwood 1987, p. 198"
+        "Lockwood 1987, p. 198",
+        "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/brumel-antoine"
       ],
-      "fonti_da_controllare": [
-        "Grove: «Antoine Brumel»"
-      ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Antoine Brumel",
         "Alfonso I d'Este"
@@ -1330,16 +1350,16 @@
     {
       "tappa": "3-11",
       "voce": "la musica di Adrian Willaert",
-      "legame": "Willaert, giovane fiammingo, servì il cardinale Ippolito I d'Este a Ferrara prima di diventare maestro a San Marco a Venezia.",
-      "curiosita": "",
-      "segnalazione": "Lockwood 1987 (p. 185) conferma che nel secondo decennio del Cinquecento fra i musicisti del cardinale Ippolito I d'Este c'era un gruppetto di cantori, «tra i quali il giovane Adriano Willaert». L'incarico a San Marco e le date esatte del servizio estense non sono in Lockwood: da confermare su Grove.",
+      "legame": "Il fiammingo Adrian Willaert fu da giovane al servizio del cardinale Ippolito I d'Este. Nel 1520 passò ad Alfonso I: i registri della corte lo chiamano «Adriano Cantore». Nel 1527 partì per dirigere la musica di San Marco a Venezia.",
+      "curiosita": "La corte lo pagava 9 lire al mese, e la paga restò uguale per anni.",
+      "segnalazione": "",
       "fonti": [
-        "Lockwood 1987, p. 185"
+        "Lockwood 1987, p. 185",
+        "https://www.cambridge.org/core/journals/early-music-history/article/abs/adrian-willaert-and-cardinal-ippolito-i-deste-new-light-on-willaerts-early-career-in-italy-151521/670BC5C450F52A7917ED48C7FF972ED8",
+        "https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/adrian-willaert"
       ],
-      "fonti_da_controllare": [
-        "Grove: «Adrian Willaert»"
-      ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Adrian Willaert",
         "Ippolito I d'Este"
@@ -1349,14 +1369,14 @@
     {
       "tappa": "3-12",
       "voce": "il canto gregoriano di Carlo Magno",
-      "legame": "Carlo Magno, che fece di Aquisgrana la sua capitale, favorì la diffusione del canto romano (poi detto gregoriano) nel suo regno.",
+      "legame": "Al sinodo di Aquisgrana dell'803 Carlo Magno ordinò al clero di cantare «come canta la Chiesa di Roma» e di aprire scuole di canto. Così il canto romano, poi detto gregoriano, si diffuse nel suo regno.",
       "curiosita": "",
-      "segnalazione": "Passo preciso (Admonitio generalis, 789) da riaprire.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Gregorian chant»"
+      "segnalazione": "",
+      "fonti": [
+        "https://www.newadvent.org/cathen/03618a.htm"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Carlo Magno",
         "Cappella palatina Aquisgrana"
@@ -1366,14 +1386,14 @@
     {
       "tappa": "3-13",
       "voce": "il coro «Va, pensiero» alla Scala",
-      "legame": "Il Nabucco di Verdi fu rappresentato alla Scala di Milano nel 1842; il coro «Va, pensiero» ne è il brano più noto.",
-      "curiosita": "",
-      "segnalazione": "Solo il titolo del coro, mai il testo.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: «Nabucco»"
+      "legame": "Il Nabucco di Verdi andò in scena per la prima volta alla Scala di Milano il 9 marzo 1842. «Va, pensiero» è il suo coro più noto.",
+      "curiosita": "Al corteo funebre di Verdi, nel 1901, Toscanini lo fece cantare a novecento coristi.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.teatroallascala.org/static/upload/dis/dispensa-nabuccol.pdf"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Teatro alla Scala",
         "Nabucco Verdi"
@@ -1422,14 +1442,14 @@
     {
       "tappa": "3-16",
       "voce": "gli editori musicali Schott",
-      "legame": "A Magonza fu fondata nel 1770 la casa editrice musicale Schott, che pubblicò tra l'altro musica di Beethoven.",
-      "curiosita": "",
-      "segnalazione": "Anno e opere da confermare sul sito della casa editrice.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Sito della Schott"
+      "legame": "A Magonza l'incisore e clarinettista Bernhard Schott fondò nel 1770 una casa editrice di musica che esiste ancora.",
+      "curiosita": "Fu Schott a pubblicare la Nona sinfonia di Beethoven.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.schott-music.com/en/about/history"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Schott Mainz",
         "Beethoven Nona"
@@ -1439,8 +1459,8 @@
     {
       "tappa": "3-17",
       "voce": "la cappella ducale estense",
-      "legame": "La corte estense ebbe una cappella stabile di cantori: già nel 1472, primo anno intero di governo, Ercole I si serviva di 15 cantori, e il gruppo più numeroso era quello degli italiani (Lockwood 1987, p. 190). La cappella di corte, «Santa Maria di Corte», fu eretta da Ercole sul cortile nuovo (p. 165); il titolo di «maestro de cappella» fu dato per primo a Josquin nel 1503, poi a Obrecht e Brumel (p. 198).",
-      "curiosita": "",
+      "legame": "Già nel 1472, nel primo anno intero di governo, Ercole I aveva a Ferrara una cappella di 15 cantori, in gran parte italiani.",
+      "curiosita": "Il titolo di «maestro de cappella» fu dato per primo a Josquin, nel 1503. Poi lo ebbero Obrecht e Brumel.",
       "segnalazione": "",
       "fonti": [
         "https://www.fulcrum.org/concern/monographs/bz60cw54g?locale=en",
@@ -1457,14 +1477,14 @@
     {
       "tappa": "3-18",
       "voce": "il musical «Man of La Mancha»",
-      "legame": "Cervantes nacque ad Alcalá de Henares; dal suo Don Chisciotte è tratto il musical «Man of La Mancha» (1965).",
-      "curiosita": "",
-      "segnalazione": "Solo titoli. Legame con la città tramite la nascita dell'autore.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: «Cervantes»"
+      "legame": "Cervantes nacque ad Alcalá de Henares. Dal suo Don Chisciotte è tratto il musical «Man of La Mancha» (1965), con musica di Mitch Leigh.",
+      "curiosita": "Sul palco lo stesso attore faceva sia Cervantes sia Don Chisciotte.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.playbill.com/article/playbill-archives-man-of-la-mancha-1965-com-110018"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Cervantes Alcalá",
         "Man of La Mancha"
@@ -1491,14 +1511,14 @@
     {
       "tappa": "3-20",
       "voce": "il tamburello di Bacco e Arianna",
-      "legame": "Il «Bacco e Arianna» di Tiziano fu dipinto per il Camerino di Alfonso I e ha figure con cimbali e tamburello.",
+      "legame": "Alfonso I commissionò a Tiziano il «Bacco e Arianna» per il suo Camerino d'alabastro. Nel corteo di Bacco una donna suona i cembali, una il tamburello, e più indietro qualcuno soffia in un corno.",
       "curiosita": "",
-      "segnalazione": "Strumenti da confermare sul dipinto (National Gallery); il tema mitologico del vino va presentato con cautela.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "National Gallery"
+      "segnalazione": "",
+      "fonti": [
+        "https://www.nationalgallery.org.uk/paintings/titian-bacchus-and-ariadne"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Bacchus and Ariadne",
         "Titian"
@@ -1508,14 +1528,14 @@
     {
       "tappa": "3-21",
       "voce": "la giovinezza musicale di Karajan",
-      "legame": "Herbert von Karajan, giovanissimo, fu direttore musicale ad Aquisgrana negli anni Trenta.",
-      "curiosita": "",
-      "segnalazione": "Anni e titolo esatto da confermare su Britannica.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Herbert von Karajan»"
+      "legame": "Herbert von Karajan lavorò al teatro di Aquisgrana dal 1934, a 26 anni, come direttore dell'opera. Nella stagione 1935/36 diventò direttore generale della musica della città.",
+      "curiosita": "La sua carriera ebbe anche un'ombra: nel 1933 si era iscritto al partito nazista, e dopo la guerra diede su questo una versione falsa.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.stadt-salzburg.at/fileadmin/landingpages/stadtgeschichte/nsprojekt/strassennamen/biografien/karajan_herbert_von-v1.pdf"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Karajan",
         "Aachen"
@@ -1525,31 +1545,33 @@
     {
       "tappa": "3-22",
       "voce": "le canzoni del Decameron",
-      "legame": "Boccaccio, nato a Certaldo, chiude ogni giornata del Decameron con una canzone cantata dai giovani.",
-      "curiosita": "",
-      "segnalazione": "Da riaprire un testo di riferimento per il conteggio e la forma delle canzoni.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: «Decameron»"
+      "legame": "Nel Decameron di Boccaccio, che morì a Certaldo, ogni giornata finisce con una ballata cantata da uno dei giovani.",
+      "curiosita": "Le ballate sono dieci, una per giornata, e spesso gli altri ballano.",
+      "segnalazione": "",
+      "fonti": [
+        "https://webhelper.brown.edu/decameron/arts/music/",
+        "https://raw.githubusercontent.com/GITenberg/The-Decameron-of-Giovanni-Boccaccio_23700/master/23700-8.txt",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-5-Slice-7-Cerargyrite--to--Charing-Cross-_33365/master/33365-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Boccaccio Certaldo",
         "Decameron"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "«Ballad» in inglese è una canzone che racconta; ha la stessa origine di «ballata», cioè canto da ballare."
     },
     {
       "tappa": "3-23",
       "voce": "l'organum di Notre-Dame",
-      "legame": "A Notre-Dame di Parigi, con Léonin e Pérotin, nacque nel XII-XIII secolo la polifonia a più voci chiamata organum.",
-      "curiosita": "",
-      "segnalazione": "Date e attribuzioni da confermare su Grove. Lockwood 1987 (p. 23): nel 1414 Niccolò III d'Este fu a Parigi per 16 giorni e ne approfittò per vedere Notre-Dame e frequentare la nobiltà francese; non dice nulla sull'organum. Nel 1503 Josquin fu portato da Parigi a Ferrara (p. 251).",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Notre Dame school»"
+      "legame": "A Notre-Dame di Parigi, la cattedrale cominciata nel 1163, Léonin compose organa a due voci sul canto sacro. Il suo successore Pérotin aggiunse la terza e la quarta voce.",
+      "curiosita": "Di Pérotin non si sa quasi nulla: ne parla un trattato di un autore senza nome, che gli studiosi chiamano «Anonimo IV».",
+      "segnalazione": "",
+      "fonti": [
+        "https://ebsco.com/research-starters/biography/perotin"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Notre-Dame Paris",
         "Pérotin"
@@ -1559,48 +1581,49 @@
     {
       "tappa": "3-24",
       "voce": "il Canone di Pachelbel",
-      "legame": "Johann Pachelbel nacque a Norimberga nel 1653 e vi tornò a lavorare; il suo Canone in re è celebre.",
-      "curiosita": "",
-      "segnalazione": "Da confermare su Grove. Lockwood 1987 (p. 112) non nomina Pachelbel: dice che Norimberga era il centro più importante per la fabbricazione di trombe e tromboni, esportati in tutta l'Europa occidentale.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Johann Pachelbel»"
+      "legame": "Johann Pachelbel nacque a Norimberga nel 1653. Vi tornò nel 1695 come organista della chiesa di San Sebaldo e vi restò fino alla morte, nel 1706.",
+      "curiosita": "Il Canone in re è scritto per tre violini, che suonano la stessa melodia uno dopo l'altro, sopra un basso.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/johann-pachelbel",
+        "https://www.treccani.it/enciclopedia/johann-pachelbel/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Pachelbel",
         "Norimberga"
       ],
-      "aggancio_inglese": "Il «Canon in D» è usato in molti brani pop in lingua inglese (solo titolo)."
+      "aggancio_inglese": "In inglese si chiama «Canon in D»: D è il nome inglese della nota re."
     },
     {
       "tappa": "3-25",
       "voce": "i cori spezzati di San Marco",
-      "legame": "A San Marco, a Venezia, Giovanni Gabrieli scrisse musica per cori e strumenti disposti in luoghi diversi della basilica.",
+      "legame": "Giovanni Gabrieli, primo organista di San Marco a Venezia dal 1585, scrisse musica per gruppi separati di voci e strumenti che si alternano e poi si uniscono.",
       "curiosita": "",
-      "segnalazione": "Da confermare su Grove. Lockwood 1987 non tratta i cori spezzati. Per Venezia ha lo stampatore Ottaviano Petrucci: le messe di Josquin (il libro I e il II) e la Missa «Hercules», stampata nel 1505 (pp. 252-253, 299).",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Giovanni Gabrieli»"
+      "segnalazione": "",
+      "fonti": [
+        "https://www.treccani.it/enciclopedia/giovanni-gabrieli_(Dizionario-Biografico)/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Giovanni Gabrieli",
         "San Marco"
       ],
-      "aggancio_inglese": "I termini «piano» e «forte» per le dinamiche sono italiani; la «Sonata pian' e forte» di Gabrieli è citata come esempio (da confermare)."
+      "aggancio_inglese": "«Piano» e «forte» sono parole italiane usate anche in inglese per il volume della musica: Gabrieli le mise nel titolo di una sonata stampata nel 1597."
     },
     {
       "tappa": "3-26",
       "voce": "l'inno «Zadok the Priest» di Handel",
-      "legame": "Handel scrisse «Zadok the Priest» per l'incoronazione di Giorgio II (1727) nell'abbazia di Westminster.",
-      "curiosita": "Ha ispirato l'inno della Champions League (da confermare).",
-      "segnalazione": "Solo titolo.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Zadok the Priest»"
+      "legame": "Handel scrisse «Zadok the Priest» per l'incoronazione di Giorgio II nell'abbazia di Westminster, nel 1727. Da allora si canta a ogni incoronazione.",
+      "curiosita": "Handel è sepolto nella stessa abbazia: al funerale, nel 1759, andarono circa tremila persone.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.westminster-abbey.org/abbey-commemorations/commemorations/george-frederic-handel"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Zadok the Priest",
         "Westminster Abbey"
@@ -1610,14 +1633,14 @@
     {
       "tappa": "3-27",
       "voce": "La sagra della primavera",
-      "legame": "La sagra della primavera di Stravinsky ebbe la prima a Parigi nel 1913, al Théâtre des Champs-Élysées.",
-      "curiosita": "",
-      "segnalazione": "Da confermare su Britannica.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «The Rite of Spring»"
+      "legame": "La sagra della primavera, musica di Stravinsky e coreografia di Nijinsky, ebbe la prima il 29 maggio 1913 a Parigi, al Théâtre des Champs-Élysées.",
+      "curiosita": "Il pubblico rise, fischiò e litigò così forte che i ballerini non sentivano l'orchestra: Nijinsky, in piedi su una sedia, urlava loro i tempi.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.historytoday.com/archive/months-past/musical-riot"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Rite of Spring",
         "Théâtre des Champs-Élysées"
@@ -1627,14 +1650,14 @@
     {
       "tappa": "3-28",
       "voce": "La bohème di Puccini",
-      "legame": "La bohème di Puccini fu rappresentata la prima volta a Torino, al Teatro Regio, nel 1896.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «La bohème»"
+      "legame": "La bohème di Puccini andò in scena per la prima volta al Teatro Regio di Torino, il 1º febbraio 1896.",
+      "curiosita": "Dirigeva Arturo Toscanini, allora ancora poco conosciuto.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.universalis.fr/encyclopedie/la-boheme/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Teatro Regio Torino",
         "La bohème"
@@ -1644,31 +1667,32 @@
     {
       "tappa": "3-29",
       "voce": "il coro della Cappella Sistina",
-      "legame": "Il coro della Cappella Sistina è il coro del papa, a Roma, nel cuore della Curia.",
-      "curiosita": "Il Miserere di Allegri è uno dei brani che vi si cantavano (da confermare).",
-      "segnalazione": "Il Miserere di Allegri e la trascrizione di Burney a Londra (1771) vanno confermati. Lockwood 1987 conferma il ruolo della cappella pontificia come bacino di cantori per Ferrara (pp. 64, 151) e che Josquin era nella cappella pontificia nel 1492 (p. 249); due messe di Martini, dopo i suoi viaggi a Roma del 1487-88, sono nei primi corali polifonici della Cappella Sistina, i MSS 35 e 51 (p. 213). Non parla né del Miserere di Allegri né di Burney.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Sistine Chapel Choir»"
+      "legame": "È il coro del papa e canta alle celebrazioni in Vaticano. Oggi ha circa venti cantori adulti e una trentina di ragazzi.",
+      "curiosita": "Per questo coro scrissero Palestrina e Allegri, l'autore del celebre Miserere.",
+      "segnalazione": "",
+      "fonti": [
+        "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2015/09/29/0736.pdf",
+        "Lockwood 1987, pp. 64, 151, 249"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Cappella Sistina coro",
         "Allegri Miserere"
       ],
-      "aggancio_inglese": "Charles Burney pubblicò il Miserere a Londra (da confermare)."
+      "aggancio_inglese": "In inglese è il «Sistine Chapel Choir»."
     },
     {
       "tappa": "3-30",
       "voce": "L'Orfeo di Monteverdi",
-      "legame": "L'Orfeo di Monteverdi fu rappresentato nel 1607 alla corte dei Gonzaga a Mantova.",
-      "curiosita": "",
-      "segnalazione": "Da confermare su Britannica. Lockwood 1987 non tratta l'«Orfeo». Su Mantova: già prima del 1505 aveva un gruppo di strumentisti che rivaleggiava con quello ferrarese (p. 182), era il centro della frottola con Cara e Tromboncino (p. 324), e Tromboncino diresse musiche mantovane per le commedie ferraresi del 1502 (p. 341).",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «L'Orfeo»"
+      "legame": "L'Orfeo di Monteverdi andò in scena per la prima volta il 24 febbraio 1607 nel Palazzo Ducale di Mantova, davanti all'Accademia degli Invaghiti.",
+      "curiosita": "Lo spettacolo si tenne negli appartamenti di Margherita Gonzaga, duchessa di Ferrara e sorella del duca di Mantova.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.universalis.fr/encyclopedie/l-orfeo/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Monteverdi Orfeo",
         "Palazzo Ducale Mantova"
@@ -1678,12 +1702,13 @@
     {
       "tappa": "4-1",
       "voce": "la lira sumerica",
-      "legame": "Su un rilievo trovato a Uruk si vede un suonatore di liuto insieme a uno di lira. Le lire sumeriche vere e proprie sono uscite dalle tombe di Ur, un'altra città della stessa regione, e hanno circa 4500 anni.",
-      "curiosita": "",
-      "segnalazione": "",
+      "legame": "Su un rilievo trovato a Uruk si vede un suonatore di liuto insieme a uno di lira. Le lire sumeriche vere e proprie sono uscite dalle tombe di Ur, un'altra città della stessa regione, e hanno circa 4600 anni.",
+      "curiosita": "Una di queste lire, oggi al British Museum, è rivestita d'argento e ha una testa di toro.",
+      "segnalazione": "Il rilievo di Uruk è noto solo da Wikipedia: manca la scheda di un museo.",
       "fonti": [
-        "https://en.wikipedia.org/wiki/Music_of_Mesopotamia",
-        "https://en.wikipedia.org/wiki/Lyres_of_Ur"
+        "https://www.britishmuseum.org/collection/object/W_1929-1017-2",
+        "British Museum, lira d'argento dal Cimitero reale di Ur, n. 1929,1017.2",
+        "https://en.wikipedia.org/wiki/Music_of_Mesopotamia"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
@@ -1714,10 +1739,13 @@
     {
       "tappa": "4-3",
       "voce": "il guzheng dei Qin",
-      "legame": "Xianyang fu la capitale dei Qin. Una delle leggende sulla nascita del guzheng, la grande cetra cinese, ne fa inventore Meng Tian, un generale dei Qin; di certo lo strumento si diffuse in quell'epoca.",
+      "legame": "Xianyang fu la capitale dei Qin. Il guzheng, la grande cetra cinese, era già molto popolare al loro tempo. Una leggenda ne fa inventore Meng Tian, un generale dei Qin.",
       "curiosita": "",
-      "segnalazione": "",
+      "segnalazione": "La leggenda di Meng Tian viene solo da Wikipedia. Lo strumento è più antico dei Qin: ne è stato trovato uno forse del 600 a.C.",
       "fonti": [
+        "https://lcsd.gov.hk/en/mo/aboutus/funzone/intro_music/chinese_eng_zheng.html",
+        "https://omeka-s.grinnell.edu/s/MusicalInstruments/item/1833",
+        "Grinnell College, collezione di strumenti musicali, «zheng»",
         "https://en.wikipedia.org/wiki/Guzheng"
       ],
       "fonti_da_controllare": [],
@@ -1930,10 +1958,12 @@
     {
       "tappa": "4-15",
       "voce": "il modo ionico",
-      "legame": "Il modo ionico prende il nome dai Greci della Ionia. Glielo diede il teorico Glareano nel 1547, al tempo di Ercole II: è la nostra scala maggiore, quella di do.",
+      "legame": "Il modo ionico porta il nome degli Ioni, i Greci della Ionia. Lo descrisse il teorico Glareano in un libro del 1547, al tempo di Ercole II. È l'antenato della nostra scala maggiore, quella di do.",
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
+        "https://musiclib-exhibits.library.yale.edu/exhibits/histories/dodekachordon.html",
+        "Yale University Library, scheda del Dodekachordon di Glareano (Basilea 1547)",
         "https://en.wikipedia.org/wiki/Ionian_mode"
       ],
       "fonti_da_controllare": [],
@@ -1967,10 +1997,11 @@
       "tappa": "4-17",
       "voce": "le voci del playback indiano",
       "legame": "Nei film indiani gli attori spesso non cantano davvero: la voce è di un cantante di playback, registrata prima. Le più famose, Lata Mangeshkar e Asha Bhosle, cantarono soprattutto nei film in hindi, il cinema di Bombay.",
-      "curiosita": "Nel 2011 il Guinness dei primati riconobbe Asha Bhosle come l'artista con più registrazioni della storia.",
+      "curiosita": "Asha Bhosle diceva di aver registrato circa 12.000 canzoni in ottant'anni di carriera. Lata era sua sorella maggiore.",
       "segnalazione": "",
       "fonti": [
-        "https://en.wikipedia.org/wiki/Playback_singer"
+        "https://www.bfi.org.uk/news/lata-mangeshkar-1929-2022",
+        "https://www.npr.org/2026/04/12/834433236/asha-bhosle-voice-of-bollywood-has-died-92"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
@@ -2001,11 +2032,12 @@
     {
       "tappa": "4-19",
       "voce": "la voce di Umm Kulthum",
-      "legame": "Umm Kulthum si trasferì al Cairo nei primi anni Venti e lì diventò la cantante più amata d'Egitto. Per quarant'anni tenne un concerto ogni primo giovedì del mese.",
-      "curiosita": "In Egitto la chiamano «El Sett», la Signora. Al suo funerale, al Cairo nel 1975, si raccolsero milioni di persone.",
+      "legame": "Umm Kulthum si trasferì al Cairo da ragazza, intorno al 1920, e lì diventò la cantante più amata d'Egitto. Dagli anni Trenta ai primi Settanta la radio trasmise dal vivo dal Cairo il suo concerto del primo giovedì del mese.",
+      "curiosita": "In Egitto la chiamavano «la Signora». Ai suoi funerali, nel 1975, la folla portò la bara a braccia per tre ore nelle vie del Cairo.",
       "segnalazione": "",
       "fonti": [
-        "https://en.wikipedia.org/wiki/Umm_Kulthum"
+        "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kulthum-umm",
+        "https://www.npr.org/2010/03/15/124612595/umm-kulthum-the-lady-of-cairo"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
@@ -2018,10 +2050,11 @@
     {
       "tappa": "4-20",
       "voce": "la musica di Cipriano de Rore",
-      "legame": "Il fiammingo Cipriano de Rore fu maestro di cappella di Ercole II a Ferrara dal 1546. Scrisse per lui messe, mottetti, canzoni e madrigali, e lasciò il posto nel 1559.",
+      "legame": "Il fiammingo Cipriano de Rore era maestro di cappella di Ercole II a Ferrara già nel 1546. È famoso soprattutto per i madrigali, ma scrisse anche messe e mottetti. Dal 1561 passò alla corte di Parma.",
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
+        "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rore-cipriano-de",
         "https://en.wikipedia.org/wiki/Cipriano_de_Rore"
       ],
       "fonti_da_controllare": [],
@@ -2053,10 +2086,12 @@
     {
       "tappa": "4-22",
       "voce": "la canzone «Rivers of Babylon»",
-      "legame": "La canzone dei Melodians (1970) riprende il Salmo 137, il canto degli Ebrei esiliati che piangono presso i fiumi di Babilonia.",
-      "curiosita": "",
+      "legame": "La canzone dei Melodians, un gruppo giamaicano, riprende il Salmo 137, il canto degli Ebrei esiliati che piangono presso i fiumi di Babilonia.",
+      "curiosita": "La versione dei Boney M., del 1978, è fra i singoli più venduti di sempre in Gran Bretagna.",
       "segnalazione": "",
       "fonti": [
+        "https://blog.oup.com/?p=120665",
+        "D. W. Stowe, Songs of exile: a playlist for Psalm 137, blog di Oxford University Press (2016)",
         "https://en.wikipedia.org/wiki/Rivers_of_Babylon"
       ],
       "fonti_da_controllare": [],
@@ -2162,12 +2197,14 @@
     {
       "tappa": "4-28",
       "voce": "la filastrocca «Oranges and Lemons»",
-      "legame": "George Orwell nacque a Motihari nel 1903 e poi visse a Londra. Nel suo romanzo «1984» torna più volte «Oranges and Lemons», la filastrocca delle campane di Londra, che i personaggi cercano di ricordare.",
+      "legame": "George Orwell nacque a Motihari, in India, nel 1903 e poi visse a Londra. Nel suo romanzo «1984» torna più volte «Oranges and Lemons», la filastrocca delle campane di Londra, che il protagonista ricorda solo a metà.",
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
-        "https://en.wikipedia.org/wiki/Oranges_and_Lemons",
-        "https://en.wikipedia.org/wiki/George_Orwell"
+        "https://www.orwellfoundation.com/the-orwell-foundation/orwell/biography/",
+        "https://www.abhafoundation.org/assets/books/html/1984/66.html",
+        "G. Orwell, Nineteen Eighty-Four (1949), parte I, cap. 8",
+        "https://www.londonmuseum.org.uk/visit/families/rhymes-in-time/oranges-and-lemons/"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
@@ -2216,14 +2253,15 @@
     {
       "tappa": "5-1",
       "voce": "il blues di Chicago",
-      "legame": "Il blues elettrico di Chicago nacque con musicisti come Muddy Waters.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Chicago blues»"
+      "legame": "Molti musicisti neri del delta del Mississippi si trasferirono nelle città del Nord, come Chicago. Lì il loro blues divenne elettrico: Muddy Waters, dice la PBS, gli diede un ritmo e una forza urbani.",
+      "curiosita": "Una canzone di Muddy Waters del 1950, «Rollin' Stone», ha dato il nome ai Rolling Stones.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.pbs.org/theblues/roadtrip/chi-dethist.html",
+        "https://en.wikipedia.org/wiki/Chicago_blues"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Chicago blues",
         "Muddy Waters"
@@ -2233,14 +2271,14 @@
     {
       "tappa": "5-2",
       "voce": "il valzer viennese",
-      "legame": "Johann Strauss figlio rese Vienna capitale del valzer.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Waltz»"
+      "legame": "Johann Strauss figlio, nato a Vienna, era chiamato «il re del valzer»; Sul bel Danubio blu fu suonato lì la prima volta nel 1867.",
+      "curiosita": "All'inizio il valzer faceva scandalo: era veloce e si ballava abbracciati, cosa mai vista nei balli eleganti.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.ebsco.com/research-starters/history/johann-strausss-blue-danube-premieres-vienna"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Johann Strauss",
         "Vienna"
@@ -2250,31 +2288,33 @@
     {
       "tappa": "5-3",
       "voce": "la Water Music di Handel",
-      "legame": "Handel compose a Londra la Water Music per il re Giorgio I, eseguita sul Tamigi (1717).",
+      "legame": "Handel scrisse la Water Music per una festa di re Giorgio I in barca sul Tamigi, a Londra. Al re piacque tanto che diede al compositore uno stipendio di 400 sterline all'anno.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Water Music»"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-12-Slice-8-Haller-Albrecht--to--Harmonium-_38454/master/38454-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Handel, George Frederick»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Water Music",
         "Handel"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "«Water Music» vuol dire «musica sull'acqua»."
     },
     {
       "tappa": "5-4",
       "voce": "la musicoterapia dell'NIH",
-      "legame": "L'NIH, con sede a Bethesda, ha un programma di ricerca su musica e salute (Sound Health).",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "NIH Sound Health"
+      "legame": "I National Institutes of Health, a Bethesda, hanno avviato con il Kennedy Center il programma di ricerca Sound Health, su musica e cervello.",
+      "curiosita": "Il programma fu presentato nel 2017 su una rivista medica da una coppia insolita: Francis Collins, direttore dell'NIH, e Renée Fleming, cantante d'opera.",
+      "segnalazione": "",
+      "fonti": [
+        "https://pubmed.ncbi.nlm.nih.gov/28586832/",
+        "F. S. Collins e R. Fleming, JAMA 317 (2017), doi.org/10.1001/jama.2017.7423"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "NIH Bethesda",
         "Sound Health"
@@ -2284,14 +2324,14 @@
     {
       "tappa": "5-5",
       "voce": "l'opera «Doctor Atomic» di Adams",
-      "legame": "L'opera «Doctor Atomic» di John Adams racconta il test nucleare del progetto di Los Alamos.",
-      "curiosita": "",
-      "segnalazione": "Solo titolo.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «John Adams»"
+      "legame": "L'opera di John Adams racconta gli ultimi giorni prima della prova della prima bomba atomica, nel luglio 1945. Si svolge a Los Alamos e nel vicino sito di Trinity, con lo scienziato Oppenheimer come protagonista.",
+      "curiosita": "La prima fu a San Francisco nel 2005.",
+      "segnalazione": "",
+      "fonti": [
+        "https://ahf.nuclearmuseum.org/ahf/history/doctor-atomic/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Doctor Atomic",
         "Los Alamos"
@@ -2301,14 +2341,15 @@
     {
       "tappa": "5-6",
       "voce": "l'orchestra di Nabucodonosor",
-      "legame": "Il libro di Daniele elenca gli strumenti dell'orchestra del re Nabucodonosor di Babilonia.",
-      "curiosita": "",
-      "segnalazione": "Passo di Daniele 3 da riaprire.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Daniele 3"
+      "legame": "Nel libro di Daniele (3,5) il re Nabucodonosor ordina ai Babilonesi di inchinarsi davanti a una statua d'oro appena sentono suonare tromba, flauto, cetra, sambuca, salterio e altri strumenti.",
+      "curiosita": "La «sambuca» della Bibbia latina non si beve: è uno strumento a corde.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Latin-Vulgate-Daniel--Prophetia-Danielis_828/master/828.txt",
+        "Vulgata, Daniele 3,5"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Nabucodonosor",
         "Babilonia"
@@ -2318,14 +2359,14 @@
     {
       "tappa": "5-7",
       "voce": "i Beatles ad Abbey Road",
-      "legame": "Gli Abbey Road Studios di Londra furono lo studio dei Beatles.",
-      "curiosita": "",
-      "segnalazione": "Solo titoli.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Abbey Road Studios"
+      "legame": "I Beatles registrarono negli studi di Abbey Road, a Londra, gran parte della loro musica.",
+      "curiosita": "Il primo album, Please Please Me, fu inciso quasi tutto in un solo giorno. Le strisce pedonali davanti allo studio finirono sulla copertina del disco Abbey Road, nel 1969.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.londonmuseum.org.uk/collections/london-stories/history-abbey-road-studios/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Abbey Road",
         "Beatles"
@@ -2354,14 +2395,14 @@
     {
       "tappa": "5-9",
       "voce": "il jazz club Ronnie Scott's",
-      "legame": "Il Ronnie Scott's, storico jazz club, è a Soho, il quartiere di Broad Street.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Sito di Ronnie Scott's"
+      "legame": "Il Ronnie Scott's, club storico del jazz, aprì nel 1959 a Soho, il quartiere di Broad Street.",
+      "curiosita": "All'inizio era in un seminterrato di Gerrard Street. Nel 1965 si spostò in Frith Street, dove si trova ancora.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.english-heritage.org.uk/visit/blue-plaques/ronnie-scott/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Ronnie Scott's",
         "Soho"
@@ -2371,14 +2412,15 @@
     {
       "tappa": "5-10",
       "voce": "gli ABBA",
-      "legame": "Gli ABBA sono un gruppo di Stoccolma.",
-      "curiosita": "",
-      "segnalazione": "Solo titoli.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «ABBA»"
+      "legame": "Gli ABBA sono un gruppo svedese, e a Stoccolma c'è il museo dedicato a loro.",
+      "curiosita": "Il nome è fatto con le iniziali dei quattro cantanti: Agnetha, Björn, Benny e Anni-Frid. Nel 1974 vinsero l'Eurovision con Waterloo.",
+      "segnalazione": "",
+      "fonti": [
+        "https://abbasite.com/story/",
+        "https://www.stromma.com/en-se/stockholm/blog/abba-i-stockholm"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "ABBA",
         "Stoccolma"
@@ -2388,14 +2430,14 @@
     {
       "tappa": "5-11",
       "voce": "il violino di Einstein",
-      "legame": "Einstein visse a Princeton e suonava il violino.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Princeton"
+      "legame": "Einstein visse a Princeton, dove ogni mercoledì suonava il violino in casa con gli amici.",
+      "curiosita": "Chiamava «Lina» tutti i suoi violini. Ad Halloween suonava per i bambini che bussavano alla porta.",
+      "segnalazione": "",
+      "fonti": [
+        "https://princetoninfo.com/?p=317709"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Einstein violin",
         "Princeton"
@@ -2424,14 +2466,14 @@
     {
       "tappa": "5-13",
       "voce": "il King's College Choir",
-      "legame": "Il coro del King's College di Cambridge è celebre per il Festival of Nine Lessons and Carols.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "King's College"
+      "legame": "Il coro del King's College di Cambridge canta ogni vigilia di Natale il Festival of Nine Lessons and Carols, nato nel 1918 e trasmesso alla radio dal 1928.",
+      "curiosita": "Dal 1919 la funzione comincia sempre con «Once in royal David's city».",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.kings.cam.ac.uk/history-festival-nine-lessons-and-carols"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "King's College Choir",
         "Cambridge"
@@ -2441,14 +2483,14 @@
     {
       "tappa": "5-14",
       "voce": "la musica di Milton Babbitt",
-      "legame": "Il compositore Milton Babbitt insegnò a Princeton e lavorò con la musica elettronica.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Milton Babbitt»"
+      "legame": "Il compositore Milton Babbitt insegnò a Princeton per quasi cinquant'anni e fu un pioniere della musica elettronica.",
+      "curiosita": "Lavorava con un sintetizzatore enorme, alto due metri e largo sei. Per lui non doveva spaventare più di un violino, che in fondo è una scatola di legno dalla forma strana.",
+      "segnalazione": "",
+      "fonti": [
+        "https://princeton.edu/news/2011/01/31/famed-composer-music-scholar-milton-babbitt-dies"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Milton Babbitt",
         "Princeton"
@@ -2458,14 +2500,14 @@
     {
       "tappa": "5-15",
       "voce": "l'hip hop",
-      "legame": "L'hip hop nacque nel Bronx, a New York, negli anni Settanta.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Hip-hop»"
+      "legame": "L'hip hop si fa nascere nel Bronx, a New York, durante una festa del 1973.",
+      "curiosita": "Era la festa per il ritorno a scuola organizzata dalla sorella di DJ Kool Herc. Lui allungava i pezzi solo strumentali, perché gli amici potessero ballare di più.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.pbs.org/opb/historydetectives/investigation/birthplace-of-hip-hop/index.html"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Hip hop",
         "Bronx"
@@ -2475,31 +2517,31 @@
     {
       "tappa": "5-16",
       "voce": "il grunge di Seattle",
-      "legame": "Seattle fu la città del grunge, con Nirvana e Pearl Jam.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Grunge»"
+      "legame": "Alla fine degli anni Ottanta la piccola casa discografica Sub Pop fece conoscere al mondo le band di Seattle con l'etichetta «grunge». «Nevermind» dei Nirvana ebbe un successo mondiale nell'inverno 1991-1992.",
+      "curiosita": "Secondo lo storico HistoryLink la fama di una città con un solo stile era falsa: le band di Seattle erano molto diverse fra loro.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.historylink.org/file/2374"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Grunge",
         "Seattle"
       ],
-      "aggancio_inglese": "I testi del grunge sono in inglese."
+      "aggancio_inglese": "«Grunge» è una parola inglese: vuol dire «sporcizia»."
     },
     {
       "tappa": "5-17",
       "voce": "l'Hollywood Bowl",
-      "legame": "L'Hollywood Bowl è l'anfiteatro dei concerti estivi di Los Angeles.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Hollywood Bowl"
+      "legame": "L'Hollywood Bowl è il grande teatro all'aperto di Los Angeles, famoso per i concerti d'estate dal 1922.",
+      "curiosita": "Il palco è coperto da una conchiglia che aiuta il suono. Nel 1964 i biglietti per i Beatles finirono in tre ore.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.hollywoodbowl.com/about/the-bowl/hollywood-bowl-history"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Hollywood Bowl",
         "Los Angeles"
@@ -2510,13 +2552,13 @@
       "tappa": "5-18",
       "voce": "i Grateful Dead",
       "legame": "I Grateful Dead nacquero a Palo Alto, nella baia di San Francisco.",
-      "curiosita": "",
-      "segnalazione": "Luogo proposto per il livello 5-18. Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Grateful Dead»"
+      "curiosita": "Il nome lo trovò Jerry Garcia sfogliando a caso un dizionario, a casa di un amico del gruppo.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.paloaltohistory.org/the-grateful-dead.php"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Grateful Dead",
         "Palo Alto"
@@ -2526,14 +2568,14 @@
     {
       "tappa": "5-19",
       "voce": "il punk londinese",
-      "legame": "Il punk britannico nacque a Londra, con i Sex Pistols.",
-      "curiosita": "",
-      "segnalazione": "Solo titoli.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Punk rock»"
+      "legame": "I Sex Pistols, il gruppo simbolo del punk britannico, nacquero a Londra e nel 1975 suonarono lì il primo concerto.",
+      "curiosita": "Il nome faceva pubblicità a un negozio di vestiti di King's Road, quello di Malcolm McLaren e Vivienne Westwood.",
+      "segnalazione": "",
+      "fonti": [
+        "https://londonmuseum.org.uk/collections/london-stories/sex-pistols-londons-resident-punk-rebels"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Sex Pistols",
         "Londra punk"
@@ -2543,14 +2585,14 @@
     {
       "tappa": "5-20",
       "voce": "il liuto di Alessandro Piccinini",
-      "legame": "Alessandro Piccinini fu liutista alla corte di Alfonso II a Ferrara.",
-      "curiosita": "",
-      "segnalazione": "Servizio a Ferrara da confermare su Grove.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Alessandro Piccinini»"
+      "legame": "Alessandro Piccinini lavorò a Ferrara, con il padre e i fratelli, al servizio di Alfonso II, dal 1582 alla morte del duca nel 1597. Era tra i musicisti meglio pagati della corte.",
+      "curiosita": "Piccinini raccontò di avere avuto parte nell'invenzione dell'arciliuto, un liuto con le corde basse molto lunghe.",
+      "segnalazione": "",
+      "fonti": [
+        "https://people.bu.edu/blues/documents/APiccinini.MGG.Coelho.pdf"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Alessandro Piccinini",
         "Arciliuto"
@@ -2561,13 +2603,13 @@
       "tappa": "5-21",
       "voce": "il North Sea Jazz Festival",
       "legame": "Il North Sea Jazz Festival si tiene a Rotterdam dal 2006.",
-      "curiosita": "",
-      "segnalazione": "Da confermare sul sito del festival.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Sito del festival"
+      "curiosita": "Nacque nel 1976 all'Aia, con circa 9.000 visitatori. Oggi ne arrivano più di 80.000.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.northseajazz.com/en/about-north-sea-jazz"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "North Sea Jazz",
         "Rotterdam"
@@ -2577,14 +2619,14 @@
     {
       "tappa": "5-22",
       "voce": "la cantante virtuale Hatsune Miku",
-      "legame": "Hatsune Miku è la cantante virtuale giapponese, nata nel 2007.",
-      "curiosita": "",
-      "segnalazione": "Luogo proposto (Giappone). Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Crypton"
+      "legame": "Hatsune Miku è una cantante virtuale nata a Sapporo, in Giappone, nel 2007.",
+      "curiosita": "Non è una persona: è un programma. Tu scrivi parole e melodia, e il computer le canta.",
+      "segnalazione": "",
+      "fonti": [
+        "https://ec.crypton.co.jp/download/pdf/info_miku_e.pdf"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Hatsune Miku",
         "Giappone"
@@ -2594,19 +2636,19 @@
     {
       "tappa": "5-23",
       "voce": "l'opera «Le devin du village»",
-      "legame": "Jean-Jacques Rousseau, nato a Ginevra, scrisse l'opera «Le devin du village».",
+      "legame": "Jean-Jacques Rousseau nacque a Ginevra nel 1712. Era anche musicista: la sua opera «Le devin du village», «L'indovino del villaggio», fu rappresentata davanti a Luigi XV nel 1752.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Rousseau»"
+      "segnalazione": "",
+      "fonti": [
+        "https://hls-dhs-dss.ch/it/articles/009547/2012-05-25/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Rousseau",
         "Ginevra"
       ],
-      "aggancio_inglese": "Charles Burney tradusse «Le devin du village» in inglese come «The Cunning Man» (1766, da confermare)."
+      "aggancio_inglese": ""
     },
     {
       "tappa": "5-24",
@@ -2647,14 +2689,14 @@
     {
       "tappa": "5-26",
       "voce": "la Berklee College of Music",
-      "legame": "La Berklee College of Music, a Boston, è una famosa scuola di musica moderna.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Sito Berklee"
+      "legame": "La Berklee, a Boston, insegna jazz e musica moderna dal 1945.",
+      "curiosita": "Il fondatore Lawrence Berk le diede il nome del figlio, Lee Berk, girato al contrario.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.berklee.edu/president/people/lawrence-berk-former-president-1945-1979"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Berklee",
         "Boston"
@@ -2664,14 +2706,14 @@
     {
       "tappa": "5-27",
       "voce": "il pianoforte di Glenn Gould",
-      "legame": "Il pianista Glenn Gould nacque a Toronto.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Glenn Gould»"
+      "legame": "Il pianista Glenn Gould nacque a Toronto nel 1932.",
+      "curiosita": "Suonava sempre su una sedia bassissima, con le gambe accorciate da suo padre. Un suo brano di Bach viaggia nello spazio sulla sonda Voyager.",
+      "segnalazione": "",
+      "fonti": [
+        "https://thecanadianencyclopedia.ca/en/article/glenn-gould"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Glenn Gould",
         "Toronto"
@@ -2681,14 +2723,14 @@
     {
       "tappa": "5-28",
       "voce": "la chitarra di Jimi Hendrix",
-      "legame": "Jimi Hendrix nacque a Seattle nel 1942.",
+      "legame": "Jimi Hendrix nacque a Seattle il 27 novembre 1942. Verso i quindici anni ebbe dal padre una vecchia chitarra da cinque dollari e imparò a suonarla da solo.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Jimi Hendrix»"
+      "segnalazione": "",
+      "fonti": [
+        "https://www.historylink.org/file/2498"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Jimi Hendrix",
         "Seattle"
@@ -2698,14 +2740,14 @@
     {
       "tappa": "5-29",
       "voce": "i Proms",
-      "legame": "I Proms sono la stagione estiva di concerti della BBC alla Royal Albert Hall di Londra.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "BBC Proms"
+      "legame": "I Proms sono i concerti estivi della BBC alla Royal Albert Hall di Londra.",
+      "curiosita": "Cominciarono nel 1895. «Prom» sta per «promenade», passeggiata: il pubblico poteva muoversi mentre ascoltava.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.classical-music.com/features/articles/who-was-sir-henry-wood/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "BBC Proms",
         "Royal Albert Hall"
@@ -2715,14 +2757,14 @@
     {
       "tappa": "5-30",
       "voce": "il Conservatorio Frescobaldi",
-      "legame": "Il Conservatorio di Ferrara porta il nome di Girolamo Frescobaldi.",
-      "curiosita": "",
-      "segnalazione": "Da confermare sul sito.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Sito del conservatorio"
+      "legame": "Il Conservatorio di Ferrara porta il nome di Girolamo Frescobaldi, musicista ferrarese del Seicento.",
+      "curiosita": "Sta dove c'era l'ospedale di Sant'Anna. Accanto all'auditorium si conserva la cella in cui fu rinchiuso il poeta Tasso.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.museoferrara.it/en/view/s/26e08c9b0205404183ace79aad8f658d"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Conservatorio Ferrara",
         "Frescobaldi"
