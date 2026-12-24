@@ -1264,10 +1264,10 @@
    "legame": "Ad Alessandria Vespasiano guarì un cieco e uno storpio.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Tacito, Hist. 4.81-82; Svetonio, Vesp. 7"
+   "fonti": [
+    "https://thelatinlibrary.com/tacitus/tac.hist4.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Serapeum Alexandria",
@@ -1341,10 +1341,10 @@
    "legame": "Nel 415 a.C. le Erme di Atene furono mutilate: sacrilegio.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cornelio Nepote, Alcibiades 3"
+   "fonti": [
+    "https://thelatinlibrary.com/nepos/nepos.alc.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Herm",

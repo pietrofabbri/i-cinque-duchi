@@ -1272,7 +1272,7 @@
       "tappa": "3-10",
       "voce": "la fusione dei cannoni",
       "gesto": "versare il bronzo fuso nello stampo",
-      "legame": "Alfonso I d'Este faceva fondere artiglierie a Ferrara e seguiva il lavoro di persona.",
+      "legame": "Alfonso I d'Este fuse artiglierie famose a Ferrara.",
       "curiosita": "Nel 1511 il bronzo di una statua di papa Giulio II, opera di Michelangelo, diventò un cannone chiamato «la Giulia».",
       "segnalazione": "",
       "fonti": [
@@ -1291,7 +1291,7 @@
       "voce": "le terrecotte di Alfonso I",
       "gesto": "modellare il vaso al tornio e cuocerlo",
       "legame": "Alfonso I faceva con le sue mani vasi e piatti di terracotta e li usava a tavola.",
-      "curiosita": "Un duca che fa il vasaio stupiva i contemporanei.",
+      "curiosita": "",
       "segnalazione": "",
       "fonti": [
         "https://www.treccani.it/enciclopedia/alfonso-i-d-este-duca-di-ferrara_(Dizionario-Biografico)/"
@@ -1520,9 +1520,10 @@
       "gesto": "regolare gli ingranaggi con pinzette",
       "legame": "A Norimberga Peter Henlein, fabbro, costruì orologi portatili all'inizio del Cinquecento.",
       "curiosita": "",
-      "segnalazione": "Data da confermare. Alternativa documentata: Lockwood 1987 (p. 112) dice che Norimberga era il centro più importante per la fabbricazione di trombe e tromboni, esportati in tutta l'Europa occidentale. Henlein non è in Lockwood.",
+      "segnalazione": "",
       "fonti": [
-        "https://britannica.com/biography/Peter-Henlein"
+        "https://britannica.com/biography/Peter-Henlein",
+        "https://raw.githubusercontent.com/GITenberg/The-Story-of-Nuremberg_46401/master/46401-8.txt"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
