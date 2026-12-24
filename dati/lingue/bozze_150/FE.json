@@ -1621,37 +1621,47 @@
     },
     {
       "tappa": "3-3",
-      "voce": "i detti sulle rovine di Roma",
-      "legame": "Roma evoca le rovine antiche: il campo raccoglie i detti sul vecchio che cade.",
+      "voce": "i detti sui muri che cedono",
+      "legame": "Roma è piena di muri antichi: molti sono in piedi, altri sono rovine. A Ferrara, quando un muro si gonfia e sta per crollare, si dice che «fa pancia».",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Foro Romano rovine",
-        "Colosseo"
+        "Roma mura Aureliane",
+        "Foro Romano rovine"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Far panzza",
+        "significato": "Detto di un muro che minaccia rovina: spanciare, gonfiarsi in fuori.",
+        "fonte": "Ferri 1889, s.v. Panzza"
+      },
+      "sostituita": "«i detti sulle rovine di Roma»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "3-4",
-      "voce": "i detti sulla piazza e la discussione",
-      "legame": "Atene è la città dell'agorà, dove si discuteva in pubblico.",
+      "voce": "i detti sui ciarlatani",
+      "legame": "L'agorà di Atene era la piazza del mercato e dei discorsi: chi sapeva parlare poteva convincere, e anche ingannare. A Ferrara il «zzarlatàn» era l'imbonitore di piazza.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Il legame è un'analogia.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Agorà di Atene",
-        "Atene Acropoli"
+        "ciarlatano piazza stampa"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "La bissa s'arvólta al zzarlatàn",
+        "significato": "La biscia si rivolta contro il ciarlatano che la mostra: chi inganna, prima o poi viene ingannato (proverbio).",
+        "fonte": "Ferri 1889, s.v. Zzarlatàn"
+      },
+      "sostituita": "«i detti sulla piazza e la discussione»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "3-5",
@@ -1838,37 +1848,50 @@
     },
     {
       "tappa": "3-12",
-      "voce": "i detti sull'imperatore e la corona",
-      "legame": "Aquisgrana fu la capitale di Carlo Magno.",
+      "voce": "i detti su ciò che non riesce",
+      "legame": "Aquisgrana fu la capitale di Carlo Magno. Il suo biografo Einardo racconta che l'imperatore teneva le tavolette sotto il cuscino per esercitarsi a scrivere di notte, ma aveva cominciato troppo tardi e gli riuscì poco.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://thelatinlibrary.com/ein.html",
+        "Einardo, Vita Karoli 25"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Aquisgrana cattedrale",
-        "Carlo Magno"
+        "Carlo Magno Aquisgrana",
+        "tavolette cerate"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "La n'è mina sèmpar cumpàgna",
+        "significato": "Non sempre le cose riescono come si desidera: non tutte le ciambelle riescono col buco (proverbio).",
+        "fonte": "Ferri 1889, s.v. Cumpàgn"
+      },
+      "sostituita": "«i detti sull'imperatore e la corona»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "3-13",
-      "voce": "i detti sulla fabbrica e il cantiere",
-      "legame": "Milano ha la Fabbrica del Duomo: il campo raccoglie i detti sul cantiere.",
+      "voce": "i detti sul fare di testa propria",
+      "legame": "A Milano Leonardo dipinse l'Ultima Cena (1495-1497) con una tecnica inventata da lui, invece del solito affresco. Fu un esperimento: la pittura cominciò presto a rovinarsi.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://whc.unesco.org/en/list/93"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Duomo di Milano",
-        "Fabbrica del Duomo"
+        "Leonardo Ultima Cena Milano",
+        "Santa Maria delle Grazie"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Far ad so tèsta",
+        "significato": "Fare di testa propria: di proprio arbitrio, senza ordini, oppure di propria invenzione.",
+        "fonte": "Ferri 1889, s.v. Tèsta"
+      },
+      "sostituita": "«i detti sulla fabbrica e il cantiere»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "3-14",
@@ -1912,37 +1935,47 @@
     },
     {
       "tappa": "3-16",
-      "voce": "i detti sulla stampa",
-      "legame": "Magonza è la città di Gutenberg e della stampa a caratteri mobili.",
+      "voce": "i detti sulle somiglianze",
+      "legame": "A Magonza Gutenberg stampò libri con i caratteri mobili: le copie uscite dallo stesso torchio si somigliano tutte.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Il legame è un'analogia scherzosa.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Gutenberg",
-        "Magonza Gutenberg Museum"
+        "Gutenberg Bibel Mainz",
+        "stampa caratteri mobili"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Tutt j àsan i s'assumiglia",
+        "significato": "Tutti gli asini si somigliano: talvolta l'apparenza inganna (proverbio).",
+        "fonte": "Ferri 1889, s.v. Àsan"
+      },
+      "sostituita": "«i detti sulla stampa»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "3-17",
       "voce": "i detti sul cantare",
-      "legame": "La cappella ducale estense aveva cantori di fama.",
+      "legame": "La cappella ducale estense aveva cantori di fama. In ferrarese «cantare l'alleluia» a qualcuno, però, non è un complimento.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile. Lockwood 1987 (pp. 65-66) cita versi in volgare ferrarese della cronaca in rima di Ugo Caleffini (1462) su Leonello che «se metea in canto o sonare» e sulla sua cappella: non sono detti popolari, ma un testo d'epoca sul canto a corte.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "Lockwood 1987, pp. 165, 189-191"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Cappella estense",
         "Josquin Desprez"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Cantar l'alleluia",
+        "significato": "In senso figurato, fare un rimprovero: cantare a uno la solfa.",
+        "fonte": "Ferri 1889, s.v. Aleluia"
+      }
     },
     {
       "tappa": "3-18",
@@ -2027,20 +2060,27 @@
     },
     {
       "tappa": "3-21",
-      "voce": "i detti sulle terme e le acque calde",
-      "legame": "Aquisgrana è nota per le sue terme.",
+      "voce": "i detti sul bagno",
+      "legame": "Carlo Magno costruì la reggia ad Aquisgrana per le sue acque calde naturali. Einardo racconta che era un gran nuotatore e che invitava al bagno figli, amici e guardie: a volte erano in cento.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://thelatinlibrary.com/ein.html",
+        "Einardo, Vita Karoli 22"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Aquisgrana terme",
-        "Aachen Elisenbrunnen"
+        "Aachen Elisenbrunnen",
+        "Carlo Magno terme Aquisgrana"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Andar a bagnòl",
+        "significato": "Andare in guazzo, cioè entrare nell'acqua.",
+        "fonte": "Ferri 1889, s.v. Bagnar"
+      },
+      "sostituita": "«i detti sulle terme e le acque calde»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "3-22",
@@ -2067,37 +2107,60 @@
     },
     {
       "tappa": "3-23",
-      "voce": "i detti sulla Francia",
-      "legame": "Per un ferrarese Parigi evoca la Francia: il campo raccoglie i detti sui francesi, senza offese.",
+      "voce": "le parole venute dalla Francia",
+      "legame": "Parigi dettava la moda anche a Ferrara: nel vocabolario di Ferri (1889) molte parole di casa, di vestiti e di carrozze sono segnate come «francesismo d'uso».",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Sono parole prese dal francese, non proverbi.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Parigi Notre-Dame",
-        "Torre Eiffel"
+        "canapé meuble Paris",
+        "coupé carriage"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Canapè",
+          "significato": "Divano, di solito con la spalliera (francesismo d'uso).",
+          "fonte": "Ferri 1889, s.v. Canapè"
+        },
+        {
+          "detto": "Cupè",
+          "significato": "Tipo di carrozza chiusa (francesismo d'uso).",
+          "fonte": "Ferri 1889, s.v. Cupè"
+        },
+        {
+          "detto": "Carigliòn",
+          "significato": "Carillon (francesismo d'uso).",
+          "fonte": "Ferri 1889, s.v. Carigliòn"
+        }
+      ],
+      "sostituita": "«i detti sulla Francia»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "3-24",
-      "voce": "i detti sull'orologio e le ore",
-      "legame": "Norimberga è nota per i primi orologi portatili.",
+      "voce": "i nomignoli dell'orologio",
+      "legame": "Norimberga è nota per i primi orologi portatili, legati al nome di Peter Henlein. A Ferrara un orologio da tasca grosso e che va male ha un nome buffo.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://britannica.com/biography/Peter-Henlein"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Norimberga orologio",
         "Peter Henlein"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Patacòn",
+        "significato": "Orologio da tasca grande e che va male: chiocciolone.",
+        "fonte": "Ferri 1889, s.v. Patacòn (aggiunte)"
+      },
+      "sostituita": "«i detti sull'orologio e le ore»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "3-25",
@@ -2189,20 +2252,25 @@
     },
     {
       "tappa": "3-28",
-      "voce": "i detti sull'automobile",
-      "legame": "Torino è la città dell'industria automobilistica.",
+      "voce": "i giochi della ruota",
+      "legame": "Torino è la città dell'industria dell'automobile, che cammina sulle ruote. La ruota, in ferrarese «róda», dà il nome a un vecchio gioco di bambini.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Il legame è un'analogia.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Fiat Torino",
-        "Mole Antonelliana"
+        "Torino Museo dell'Automobile",
+        "girotondo bambini"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Zugàr a róda róda rudulìna",
+        "significato": "Giocare a mano rota, un gioco di fanciulli.",
+        "fonte": "Ferri 1889, s.v. Róda"
+      },
+      "sostituita": "«i detti sull'automobile»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "3-29",
