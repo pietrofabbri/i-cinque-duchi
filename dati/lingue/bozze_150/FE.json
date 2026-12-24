@@ -1364,20 +1364,27 @@
     },
     {
       "tappa": "2-19",
-      "voce": "i detti sul re e il suddito",
-      "legame": "Chiusi fu la città del re etrusco Porsenna.",
-      "curiosita": "",
-      "segnalazione": "Ricontrollato il 14/12/2026 in Ferri 1889 e nel glossario e nei proverbi del traduttore: nessun detto utilizzabile su questo tema.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "voce": "i detti sulla mano e il giuramento",
+      "legame": "Davanti a Porsenna, re di Chiusi, il romano Muzio mise la mano destra nel fuoco per mostrare che non temeva nulla. Lo racconta Tito Livio.",
+      "curiosita": "Il re, stupito, lo lasciò andare libero.",
+      "segnalazione": "L'origine del detto da Muzio non è attestata: è solo un accostamento.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://thelatinlibrary.com/livy/liv.2.shtml",
+        "Livio, Ab urbe condita 2.12 (fonti/latino/livio-ab-urbe-condita.txt)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Chiusi Porsenna",
-        "Museo archeologico Chiusi"
+        "Mucius Scaevola Porsenna",
+        "Chiusi Porsenna"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Mètargh su 'na man",
+        "significato": "Metterci su una mano: garantire, giurare, essere sicurissimo.",
+        "fonte": "Ferri 1889, s.v. Man"
+      },
+      "sostituita": "«i detti sul re e il suddito»: nel vocabolario di Ferri nessun detto utilizzabile sul re e il suddito."
     },
     {
       "tappa": "2-20",
@@ -1477,7 +1484,8 @@
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
-        "https://archive.org/details/vocabolarioferr00ferrgoog"
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Alberti/"
       ],
       "fonti_da_controllare": [],
       "verificata": true,

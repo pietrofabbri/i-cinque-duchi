@@ -879,10 +879,10 @@
    "curiosita": "I Greci non bevevano il vino puro: lo allungavano con l'acqua.",
    "segnalazione": "Alcol: solo come usanza antica del simposio.",
    "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0008/tlg001/tlg0008.tlg001.perseus-eng2.xml",
+    "Ateneo, Deipnosofisti 11.462c",
     "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0004/tlg001/tlg0004.tlg001.perseus-eng2.xml",
-    "Diogene Laerzio, Vite dei filosofi 9.20",
-    "https://archive.org/details/deipnosophistsor02atheuoft",
-    "Ateneo, Deipnosofisti 11.462c (fonti/greco/ateneo-deipnosofisti-yonge-vol2.txt)"
+    "Diogene Laerzio, Vite dei filosofi 9.20"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -955,21 +955,24 @@
   },
   {
    "tappa": "2-15",
-   "voce": "l'acqua e zammù",
-   "legame": "L'acqua e zammù è la bevanda rinfrescante di Palermo, acqua gassata all'anice.",
-   "curiosita": "«Zammù» è il nome siciliano dell'anice.",
-   "segnalazione": "Da verificare su una fonte di riferimento (PAT siciliano).",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Mipaaf, prodotti agroalimentari tradizionali, Sicilia"
+   "voce": "l'acqua degli acquaioli di Palermo",
+   "legame": "Nelle strade di Palermo l'acquaiolo vendeva acqua addolcita da una grande anfora rossa, gridando «acqua!» quasi cantando. Un viaggiatore del primo Novecento la dice un'usanza araba antica: Federico II crebbe in quella Palermo mezza araba.",
+   "curiosita": "Nell'acqua si metteva anche una goccia di anice: in siciliano «zammù».",
+   "segnalazione": "Che l'usanza venga dagli Arabi è un'opinione del viaggiatore. «Zammù» è un liquore d'anice: se ne parla solo come nome.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Vistas-in-Sicily_40381/master/40381-0.txt",
+    "A. S. Riggs, Vistas in Sicily (1912)",
+    "https://www.balarm.it/news/acqua-e-zammu-prima-io-e-poi-tu-palermo-e-un-antico-rituale-al-profumo-di-anice-124288"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "acqua e zammù Palermo",
-    "anise drink"
+    "acquaiolo Palermo",
+    "water seller Palermo"
    ],
    "parola_greca": "ἄνισον (ánison)",
-   "legame_greco": "diretto: «anice»"
+   "legame_greco": "diretto: «anice»",
+   "sostituita": "«l'acqua e zammù»: l'acqua e zammù è fatta con un liquore d'anice; resta l'acqua, che l'acquaiolo vendeva per strada."
   },
   {
    "tappa": "2-16",
@@ -1013,17 +1016,17 @@
   {
    "tappa": "2-18",
    "voce": "l'acqua dei nasoni",
-   "legame": "Le fontanelle di Roma, dette nasoni, danno acqua potabile gratuita dal 1874.",
-   "curiosita": "«Polidipsia» significa «molta sete».",
-   "segnalazione": "Il legame con Testaccio e la coda alla vaccinara è generico.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Acea, I nasoni di Roma"
+   "legame": "A Roma le fontanelle di ghisa, dette nasoni, danno acqua potabile gratuita dal 1874: oggi sono quasi 2.500, anche a due passi dal Foro di Cesare.",
+   "curiosita": "Se tappi il nasone con un dito, l'acqua esce da un forellino in alto e si beve meglio.",
+   "segnalazione": "I nasoni sono moderni: il legame con Cesare è solo Roma.",
+   "fonti": [
+    "https://www.turismoroma.it/it/page/i-nasoni-le-fontanelle-di-roma"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "nasone Roma",
-    "Testaccio fontanella"
+    "Roman drinking fountain nasone"
    ],
    "parola_greca": "δίψα (dípsa)",
    "legame_greco": "diretto: «sete», da cui «polidipsia»"
@@ -1090,14 +1093,17 @@
   {
    "tappa": "2-22",
    "voce": "l'acqua dei pozzi di Venezia",
-   "legame": "A Venezia l'acqua dolce si raccoglieva nelle cisterne e si attingeva dalle vere da pozzo.",
-   "curiosita": "Le cisterne filtravano l'acqua piovana attraverso la sabbia.",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «vera da pozzo»"
+   "legame": "A Venezia l'acqua da bere si attingeva dai pozzi. I più belli sono i due di bronzo nel cortile del Palazzo Ducale: la loro acqua era ritenuta la migliore della città.",
+   "curiosita": "I due pozzi di bronzo sono del Cinquecento e hanno i nomi di chi li ha fatti: Alberghetti e Conti.",
+   "segnalazione": "I pozzi di bronzo sono di due secoli e mezzo dopo Marco Polo.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Venice-b-The-Queen-of-the-Adriatic_71915/master/71915-0.txt",
+    "C. E. Clement, Venice, the Queen of the Adriatic",
+    "https://raw.githubusercontent.com/GITenberg/A-Wanderer-in-Venice_16705/master/16705-8.txt",
+    "E. V. Lucas, A Wanderer in Venice"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Venice well cistern",
     "vera da pozzo"
@@ -1129,14 +1135,14 @@
   {
    "tappa": "2-24",
    "voce": "la cioccolata al gelsomino dei Medici",
-   "legame": "Il granduca Cosimo III de' Medici amava la cioccolata profumata al gelsomino, ricetta del medico Francesco Redi.",
+   "legame": "Il granduca Cosimo III de' Medici ricevette dal re del Portogallo una pianta di gelsomino rara. Con i fiori di gelsomino si profumava la cioccolata: la ricetta segreta si legge in un libro del medico Francesco Redi.",
    "curiosita": "Theobroma significa «cibo degli dèi».",
-   "segnalazione": "Da verificare la ricetta di Redi su una fonte di riferimento.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «cioccolato»"
+   "segnalazione": "Cosimo III visse due secoli dopo l'Alberti: il legame è solo con Firenze.",
+   "fonti": [
+    "https://www.uffizi.it/en/artworks/jasminum-sambac"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Cosimo III Medici",
     "chocolate jasmine"

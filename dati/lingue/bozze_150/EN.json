@@ -614,21 +614,21 @@
     },
     {
       "tappa": "2-1",
-      "voce": "lo jodel tirolese",
-      "legame": "Il Tirolo e l'Alto Adige hanno una tradizione di canto alpino con il jodel.",
-      "curiosita": "",
-      "segnalazione": "Nessuna musica documentata per Ötzi o per il museo; il jodel è una tradizione alpina che non ha legame con l'età del Rame. Grove «Yodeling» e Treccani non sono raggiungibili: manca una fonte aperta che attesti il jodel in Alto Adige.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Yodeling»",
-        "Treccani: «Jodel»"
+      "voce": "le canzoni di Oswald von Wolkenstein",
+      "legame": "Oswald von Wolkenstein, poeta, cantore e compositore del Medioevo, nacque a Falzes, in Alto Adige, e morì a Merano nel 1445. Fu anche chiamato alla dieta di Bolzano.",
+      "curiosita": "Fece raccogliere le sue canzoni in due manoscritti. Nei ritratti ha sempre l'occhio destro chiuso.",
+      "segnalazione": "Il legame è con Bolzano e l'Alto Adige, non con l'età del Rame.",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Oswald_von_Wolkenstein"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Jodel Tirolo",
-        "Museo archeologico dell'Alto Adige"
+        "Oswald von Wolkenstein",
+        "Hauenstein castle Seis"
       ],
-      "aggancio_inglese": "«Yodel» è una parola inglese presa dal tedesco «jodeln»."
+      "aggancio_inglese": "«Song» e il tedesco «Sang» («canto») sono parole parenti.",
+      "sostituita": "«lo jodel tirolese»: nessuna fonte aperta attesta il jodel in Alto Adige e non c'è legame con l'età del Rame."
     },
     {
       "tappa": "2-2",
