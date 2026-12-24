@@ -1281,19 +1281,20 @@
     {
       "tappa": "3-8",
       "voce": "le canzoni della Scuola siciliana",
-      "legame": "Alla corte di Federico II, il sovrano di Castel del Monte, nacque la Scuola poetica siciliana, i cui testi erano pensati per essere cantati.",
-      "curiosita": "",
-      "segnalazione": "Legame con Castel del Monte indiretto (è la corte, non il castello). La musica di quella poesia è quasi tutta perduta: da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: «Scuola siciliana»"
+      "legame": "Alla corte di Federico II, il sovrano di Castel del Monte, i poeti della Scuola siciliana scrissero le prime canzoni d'amore in volgare d'Italia.",
+      "curiosita": "A capo della scuola c'era l'imperatore stesso. Qui «canzone» è un tipo di poesia: della musica non sappiamo quasi nulla.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.treccani.it/enciclopedia/scuola-siciliana/",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-14-Slice-8-Isabnormal-Lines--to--Italic-_39700/master/39700-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Federico II",
         "Scuola poetica siciliana"
       ],
-      "aggancio_inglese": "Il «sonnet» nacque con Giacomo da Lentini alla corte di Federico II."
+      "aggancio_inglese": "«Sonnet» viene dall'italiano «sonetto», che nacque proprio a questa corte con Giacomo da Lentini."
     },
     {
       "tappa": "3-9",
@@ -1529,19 +1530,21 @@
     {
       "tappa": "3-22",
       "voce": "le canzoni del Decameron",
-      "legame": "Boccaccio, nato a Certaldo, chiude ogni giornata del Decameron con una canzone cantata dai giovani.",
-      "curiosita": "",
-      "segnalazione": "Da riaprire un testo di riferimento per il conteggio e la forma delle canzoni.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: «Decameron»"
+      "legame": "Nel Decameron di Boccaccio, che morì a Certaldo, ogni giornata finisce con una ballata cantata da uno dei giovani.",
+      "curiosita": "Le ballate sono dieci, una per giornata, e gli altri ballano in cerchio.",
+      "segnalazione": "",
+      "fonti": [
+        "https://webhelper.brown.edu/decameron/arts/music/",
+        "https://raw.githubusercontent.com/GITenberg/The-Decameron-of-Giovanni-Boccaccio_23700/master/23700-8.txt",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-5-Slice-7-Cerargyrite--to--Charing-Cross-_33365/master/33365-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Boccaccio Certaldo",
         "Decameron"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "«Ballad» in inglese è una canzone che racconta; ha la stessa origine di «ballata», cioè canto da ballare."
     },
     {
       "tappa": "3-23",

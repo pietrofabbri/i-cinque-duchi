@@ -1397,7 +1397,7 @@
       "voce": "i libri di musica della cappella",
       "gesto": "tracciare il rigo e scrivere le note con la penna",
       "legame": "I cantori della cappella di Ercole I leggevano le messe su codici copiati a mano, come quello del 1481 con diciotto messe.",
-      "curiosita": "Li preparava una bottega di copisti che lavorava per il duca.",
+      "curiosita": "",
       "segnalazione": "",
       "fonti": [
         "Lockwood 1987, pp. 267-271"
@@ -1584,20 +1584,21 @@
     },
     {
       "tappa": "3-28",
-      "voce": "la carrozzeria torinese",
-      "gesto": "battere la lamiera su una sagoma",
-      "legame": "Torino è la città dell'automobile.",
-      "curiosita": "",
-      "segnalazione": "Voce generica.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Museo dell'Automobile di Torino"
+      "voce": "la macchina da caffè espresso",
+      "gesto": "riempire il filtro, agganciarlo e aprire il vapore",
+      "legame": "A Torino Pier Teresio Arduino costruì una macchina per fare il caffè in fretta, La Victoria Arduino.",
+      "curiosita": "Un libro del 1922 dice che faceva mille tazze all'ora.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/All-About-Coffee_28500/master/28500-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Turin coachbuilding",
-        "carrozzeria Torino"
-      ]
+        "Victoria Arduino espresso machine",
+        "vintage espresso machine"
+      ],
+      "sostituita": "«la carrozzeria torinese»: nessuna fonte aperta descrive il mestiere del carrozziere a Torino."
     },
     {
       "tappa": "3-29",

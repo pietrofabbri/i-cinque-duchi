@@ -1230,40 +1230,42 @@
   },
   {
    "tappa": "3-1",
-   "voce": "il karkadè",
-   "legame": "Il karkadè, infuso rosso di fiori di ibisco, è la bevanda tradizionale dell'Egitto, che si serve calda o fredda.",
-   "curiosita": "",
-   "segnalazione": "Da verificare il legame con Alessandria e l'identificazione dell'ibískos antico con l'ibisco.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «karkadè»",
-    "Dioscoride, De materia medica III,163"
+   "voce": "l'acqua sotterranea di Alessandria",
+   "legame": "Sotto Alessandria correvano canali che portavano l'acqua del Nilo nelle case, dove riposava fino a diventare limpida.",
+   "curiosita": "I più poveri bevevano l'acqua torbida del fiume e si ammalavano: in tutta la città non c'era una sorgente.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0428/phi001/phi0428.phi001.perseus-eng1.xml",
+    "Bellum Alexandrinum 5"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "karkade hibiscus tea",
-    "Alexandria Egypt"
+    "Alexandria ancient cistern",
+    "Nile water"
    ],
-   "parola_greca": "ἰβίσκος (ibískos)",
-   "legame_greco": "diretto: pianta citata da Dioscoride, da cui il genere «Hibiscus»"
+   "parola_greca": "ὑπόνομος (hypónomos)",
+   "legame_greco": "diretto: «passaggio sotterraneo, canale»",
+   "sostituita": "«il karkadè»: nessuna fonte aperta lega il karkadè ad Alessandria."
   },
   {
    "tappa": "3-2",
-   "voce": "il kvas di pane",
-   "legame": "Il kwas chlebowy, fermentato dal pane di segale con pochissimo alcol, è la bevanda tradizionale polacca.",
-   "curiosita": "«Enzima» significa «dentro il lievito».",
-   "segnalazione": "Nessuna fonte che leghi il kvas a Frombork: è una bevanda polacca generale.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «kvas»"
+   "voce": "l'acqua della torre di Frombork",
+   "legame": "A Frombork, la città di Copernico, una torre del 1571 mandava l'acqua sulla collina della cattedrale.",
+   "curiosita": "La corrente del canale girava una ruota e la ruota sollevava i secchi. Poi l'acqua scendeva da sola nelle case dei canonici.",
+   "segnalazione": "",
+   "fonti": [
+    "https://medievalheritage.eu/en/main-page/heritage/poland/frombork-water-tower/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "kvas drink",
-    "Frombork Copernicus"
+    "Frombork water tower",
+    "Wieża Wodna Frombork"
    ],
-   "parola_greca": "ζύμη (zýmē)",
-   "legame_greco": "diretto: «lievito», da cui «enzima»"
+   "parola_greca": "κάδος (kádos)",
+   "legame_greco": "diretto: «secchio, vaso per attingere»; in latino diventa «cadus»",
+   "sostituita": "«il kvas di pane»: nessuna fonte lega il kvas a Frombork."
   },
   {
    "tappa": "3-3",
@@ -1448,14 +1450,16 @@
   {
    "tappa": "3-12",
    "voce": "l'acqua termale di Aquisgrana",
-   "legame": "Aquisgrana, la città di Carlo Magno, nasce attorno a sorgenti calde già usate dai Romani, le Aquae Granni.",
-   "curiosita": "",
+   "legame": "Aquisgrana, la città di Carlo Magno, ha sorgenti calde: ci si curava con i bagni e bevendo l'acqua.",
+   "curiosita": "Nell'Ottocento un medico scrisse che sapeva di uova marce, ma che dopo due mattine ci si abituava.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «Aquisgrana»"
+   "fonti": [
+    "https://www.aachen.de/:translation/en/stadt-aachen/de/in-aachen-leben/kultur/geschichte/aachener-thermalquellen/",
+    "https://raw.githubusercontent.com/GITenberg/Pilgrimages-to-the-Spas-in-Pursuit-of-Health-and-Recreation-With-an-inquiry-into-the-comparat__60104/master/60104-0.txt",
+    "https://thelatinlibrary.com/ein.html"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Aachen thermal spring",
     "Aachen Cathedral"
@@ -1465,73 +1469,77 @@
   },
   {
    "tappa": "3-13",
-   "voce": "l'acqua di San Pellegrino",
-   "legame": "Leonardo da Vinci, nel 1509, sarebbe stato a bere le acque di San Pellegrino, in Lombardia.",
-   "curiosita": "",
-   "segnalazione": "Da verificare la visita di Leonardo; San Pellegrino è in provincia di Bergamo, non a Milano.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «San Pellegrino Terme»"
+   "voce": "il caffè dei fratelli Verri",
+   "legame": "A Milano i fratelli Verri e i loro amici si trovavano in una bottega del caffè: così chiamarono «Il Caffè» la loro rivista del 1764.",
+   "curiosita": "La bottega era di un greco di nome Demetrio.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/All-About-Coffee_28500/master/28500-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "San Pellegrino Terme",
-    "Leonardo Milano"
+    "Il Caffè Verri 1764",
+    "coffee house 18th century Milan"
    ],
-   "parola_greca": "ἴασις (íasis)",
-   "legame_greco": "diretto: «guarigione»"
+   "parola_greca": "Δημήτριος (Dēmḗtrios)",
+   "legame_greco": "diretto: è il nome del padrone, e significa «di Demetra», la dea del grano",
+   "sostituita": "«l'acqua di San Pellegrino»: San Pellegrino non è Milano e la visita di Leonardo non è stata riscontrata."
   },
   {
    "tappa": "3-14",
-   "voce": "l'acqua di Montecatini",
-   "legame": "Le acque di Montecatini, a Pistoia, sono usate da secoli per la cura.",
-   "curiosita": "",
-   "segnalazione": "Montecatini non è Firenze: la vicinanza è l'unico legame. Da sostituire se si trova meglio.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «Montecatini Terme»"
+   "voce": "l'acqua di Capaccia",
+   "legame": "Villani racconta che un acquedotto portava alla Firenze romana l'acqua delle sorgenti sopra Sesto, fino al palazzo detto Capaccia.",
+   "curiosita": "Il nome viene dal latino «caput aquae», «capo dell'acqua».",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Villani-s-ChronicleBeing-Selections-from-the-First-Nine-Books-of-the-Croniche-Fiorentine-of-G__33022/master/33022-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Montecatini Terme Tettuccio",
-    "Firenze lampredotto"
+    "acquedotto romano Firenze",
+    "Roman aqueduct"
    ],
-   "parola_greca": "ὑγίεια (hygíeia)",
-   "legame_greco": "diretto: «salute», da cui «igiene»; Igea è la dea della salute"
+   "parola_greca": "ὑδραγωγεῖον (hydragōgeîon)",
+   "legame_greco": "diretto: «condotto d'acqua», da «hýdōr», acqua, e «ágō», conduco",
+   "sostituita": "«l'acqua di Montecatini»: Montecatini non è Firenze."
   },
   {
    "tappa": "3-15",
-   "voce": "il nettare del Festino degli dèi",
-   "legame": "Il Festino degli dèi di Giovanni Bellini fu dipinto per il Camerino d'alabastro di Alfonso I d'Este.",
-   "curiosita": "Per i Greci il nettare e l'ambrosia davano l'immortalità agli dèi.",
-   "segnalazione": "Da verificare il dipinto e la sua collocazione; il nettare è nel mito, non nella tela.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «Bellini, Giovanni»",
-    "National Gallery of Art, Feast of the Gods"
+   "voce": "il nettare degli dèi",
+   "legame": "Nel camerino di Alfonso I Bellini dipinse dèi e satiri in festa. Nei miti la bevanda degli dèi è il nettare.",
+   "curiosita": "Anche nel poema di Ovidio Giove beve nettare.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Lives-of-the-Most-Eminent-Painters-Sculptors-and-Architects-Vol.-09--of-10---13-Michelagnolo-__32362/master/32362-8.txt",
+    "https://thelatinlibrary.com/ovid/ovid.met3.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Feast of the Gods Bellini",
     "Camerino d'alabastro Ferrara"
    ],
    "parola_greca": "νέκταρ (néktar)",
-   "legame_greco": "diretto: la bevanda degli dèi; forse da *nek «morte» e *tar «vincere»"
+   "legame_greco": "diretto: la bevanda degli dèi; l'origine della parola è discussa",
+   "sostituita": "«il nettare del Festino degli dèi»: il titolo «Festino degli dèi» non è nella fonte aperta: voce resa più semplice."
   },
   {
    "tappa": "3-16",
    "voce": "il succo d'uva del torchio",
-   "legame": "Gutenberg, a Magonza, adattò il torchio a vite dei vinai per la sua macchina da stampa.",
-   "curiosita": "Il torchio da vino diventò il torchio da stampa.",
-   "segnalazione": "Da verificare il legame fra torchio da vino e stampa su una fonte di storia della tecnica.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «Gutenberg»"
+   "legame": "A Magonza Gutenberg stampò con un torchio: secondo un racconto, il falegname gli disse che era solo un torchio da vino.",
+   "curiosita": "Il racconto è leggenda, ma la somiglianza fra le due macchine è vera: una vite che preme.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Gutenberg-and-the-Art-of-Printing_51358/master/51358-0.txt",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-12-Slice-6-Groups-Theory-of--to--Gwyniad-_38304/master/38304-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "wine press Gutenberg",
-    "Mainz Gutenberg Museum"
+    "wine press",
+    "Gutenberg press"
    ],
    "parola_greca": "ληνός (lēnós)",
    "legame_greco": "diretto: «tino, torchio da vino»"
@@ -1660,14 +1668,14 @@
   {
    "tappa": "3-23",
    "voce": "l'acqua delle fontane Wallace",
-   "legame": "Le fontane Wallace, offerte a Parigi da Richard Wallace dal 1872, danno acqua potabile.",
-   "curiosita": "",
-   "segnalazione": "Da verificare la data e il fondatore.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Eau de Paris, storia delle fontane Wallace"
+   "legame": "Nel 1872 Richard Wallace donò a Parigi fontane di acqua potabile, dopo la sete dell'assedio e della Comune.",
+   "curiosita": "All'inizio avevano un bicchiere di stagno legato alla fontana per tutti: fu tolto nel 1952 per igiene.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.paris.fr/pages/le-saviez-vous-les-fontaines-wallace-sont-une-des-richesses-patrimoniales-de-paris-6560"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Wallace fountain Paris",
     "fontaine Wallace"
@@ -1755,14 +1763,14 @@
   {
    "tappa": "3-28",
    "voce": "il bicerin",
-   "legame": "Il bicerin, caffè con cioccolata e crema, nasce a Torino nel 1763 al Caffè al Bicerin.",
-   "curiosita": "Il nome deriva da «bicchierino».",
-   "segnalazione": "Da verificare la data.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Torino Musei, storia del bicerin"
+   "legame": "Il bicerin, caffè con cioccolato e fior di latte, è la bevanda storica di Torino; il suo caffè più famoso aprì nel 1763.",
+   "curiosita": "La ricetta esatta è segreta: i dipendenti non possono raccontarla.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.italia.it/it/piemonte/torino/caffe-al-bicerin"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "bicerin Torino",
     "Caffè al Bicerin"

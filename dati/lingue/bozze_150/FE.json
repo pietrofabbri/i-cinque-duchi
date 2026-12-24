@@ -1718,20 +1718,28 @@
     },
     {
       "tappa": "3-7",
-      "voce": "i detti sulla Romagna",
-      "legame": "Ravenna è in Romagna, vicina di Ferrara: il campo raccoglie come i ferraresi parlano dei romagnoli.",
+      "voce": "i detti su chi è caduto in disgrazia",
+      "legame": "A Ravenna Dante, esule e povero, fu accolto da Guido Novello da Polenta: a lui non si applicò il detto dell'albero caduto.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://archive.org/details/bub_gb_8lNQz_guT7oC"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Ravenna mosaici",
-        "Ravenna San Vitale"
+        "Dante Ravenna",
+        "tomba di Dante"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Quand i dis: e Dai a cal càn, tut' i gh'è drè",
+          "significato": "Quando gridano «dai a quel cane», tutti gli corrono dietro. In italiano: ad albero che cade, dagli dagli.",
+          "fonte": "Ferri 1889, s.v. Càn"
+        }
+      ],
+      "sostituita": "«i detti sulla Romagna»: nessun detto sui romagnoli nei vocabolari di Ferri, Azzi e Nannini."
     },
     {
       "tappa": "3-8",
@@ -1895,20 +1903,28 @@
     },
     {
       "tappa": "3-14",
-      "voce": "i detti sul costruire e la cupola",
-      "legame": "Firenze ha la cupola del Brunelleschi.",
-      "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "voce": "i detti sul prendere in giro",
+      "legame": "A Firenze derisero Brunelleschi quando propose di alzare la cupola senza armatura di legno. Poi gli diedero l'incarico.",
+      "curiosita": "Vasari racconta che lo portarono via di peso dalla sala, credendolo matto.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/Lives-of-the-Most-Eminent-Painters-Sculptors-and-Architects-Vol.-02--of-10---13-Berna-to-Mich__25759/master/25759-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Cupola del Brunelleschi",
         "Firenze Duomo"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Tirar su la patùglia",
+          "significato": "Canzonare, prendere in giro qualcuno.",
+          "fonte": "Ferri 1889, s.v. Patùglia"
+        }
+      ],
+      "sostituita": "«i detti sul costruire e la cupola»: nessun detto sul costruire nei vocabolari di Ferri, Azzi e Nannini."
     },
     {
       "tappa": "3-15",

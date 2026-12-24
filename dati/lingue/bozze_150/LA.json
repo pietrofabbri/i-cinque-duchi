@@ -1731,20 +1731,20 @@
   {
    "tappa": "3-25",
    "voce": "San Rocco contro la peste",
-   "latino": "a peste, fame et bello",
-   "legame": "San Rocco, protettore, venerato a Venezia.",
-   "curiosita": "",
+   "latino": "sanctus Rochus",
+   "legame": "A Venezia una confraternita nacque nel 1478 per san Rocco, invocato contro la peste.",
+   "curiosita": "Nel 1485 la confraternita si procurò il corpo del santo: la gente andava a pregare sulla sua tomba durante le epidemie.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Litanie"
+   "fonti": [
+    "https://www.scuolagrandesanrocco.org/home-en/institution/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Scuola San Rocco",
     "plague"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale su san Rocco."
+   "verifica_testi_locali": "Nessun testo locale. Fondazione, corpo del santo e peste sono sul sito della Scuola Grande di San Rocco, aperto. La formula «a peste, fame et bello», scritta prima in questa scheda, è una preghiera generale e non riguarda san Rocco: tolta."
   },
   {
    "tappa": "3-26",
@@ -1786,19 +1786,21 @@
    "tappa": "3-28",
    "voce": "La Sindone",
    "latino": "sindon",
-   "legame": "Reliquia a Torino.",
-   "curiosita": "",
-   "segnalazione": "Voce più credenza.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Vulgata, Mc 15,46"
+   "legame": "A Torino si conserva la Sindone, un lenzuolo creduto quello di Gesù. «Sindon» è la parola del Vangelo latino.",
+   "curiosita": "Lo storico Ulysse Chevalier, un sacerdote, mostrò che non se ne ha notizia prima del Trecento.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/scrollmapper/bible_databases/master/formats/txt/Vulgate.txt",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-1-Ch-telet--to--Chicago-_31156/master/31156-8.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Shroud of Turin",
     "Turin"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sulla Sindone."
+   "verifica_testi_locali": "Passo riscontrato in una copia digitale della Vulgata. Lo studio di Chevalier e la data sono nella Britannica del 1911 (voce Chevalier). La scheda distingue la credenza dalla storia.",
+   "latino_testo": "Vulgata, Marco 15,46: «Ioseph autem mercatus sindonem et deponens eum involvit sindone et posuit eum in monumento»."
   },
   {
    "tappa": "3-29",
