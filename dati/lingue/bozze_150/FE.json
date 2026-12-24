@@ -1311,7 +1311,7 @@
       "voce": "i detti su chi cade in disgrazia",
       "legame": "A Roma Tiberio Gracco perse l'appoggio dei potenti: durante un'assemblea i senatori e i loro seguaci gli si gettarono contro tutti insieme e lo uccisero.",
       "curiosita": "",
-      "segnalazione": "",
+      "segnalazione": "Cambiato il 24/12/2026: il detto di prima, «Quand i dis: Dai a cal càn, tut i gh'è drè», resta alla tappa 5-16. Il nuovo è un modo di dire, non un proverbio.",
       "fonti": [
         "https://archive.org/details/vocabolarioferr00ferrgoog",
         "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg052/tlg0007.tlg052.perseus-eng1.xml",
@@ -1324,9 +1324,9 @@
         "Acquedotto romano"
       ],
       "esempio_noto": {
-        "detto": "Quand i dis: Dai a cal càn, tut i gh'è drè",
-        "significato": "Quando dicono «dagli a quel cane», tutti gli sono addosso: sopra l'albero caduto ognuno corre a far legna (proverbio).",
-        "fonte": "Ferri 1889, s.v. Can"
+        "detto": "Far la fèsta a un",
+        "significato": "Fare la festa a qualcuno, cioè ammazzarlo (in senso figurato).",
+        "fonte": "Ferri 1889, s.v. Fèsta"
       },
       "sostituita": "«i detti sull'acqua e le fontane»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto utilizzabile su questo campo."
     },
@@ -1780,10 +1780,10 @@
     },
     {
       "tappa": "3-7",
-      "voce": "i detti su chi è caduto in disgrazia",
-      "legame": "A Ravenna Dante, esule e povero, fu accolto da Guido Novello da Polenta: a lui non si applicò il detto dell'albero caduto.",
+      "voce": "i detti sull'esule e il ramingo",
+      "legame": "Dante, bandito da Firenze, andò ramingo di città in città per quasi vent'anni. A Ravenna lo accolse Guido Novello da Polenta, e lì finì la strada.",
       "curiosita": "",
-      "segnalazione": "Lo stesso detto è usato anche alla tappa 5-16: va trovato un altro esempio.",
+      "segnalazione": "È un modo di dire, non un proverbio. Oggi suona anche come un brusco «andare in malora»: da rivedere con chi parla il dialetto.",
       "fonti": [
         "https://archive.org/details/vocabolarioferr00ferrgoog",
         "https://archive.org/details/bub_gb_8lNQz_guT7oC"
@@ -1796,12 +1796,12 @@
       ],
       "esempio_noto": [
         {
-          "detto": "Quand i dis: e Dai a cal càn, tut' i gh'è drè",
-          "significato": "Quando gridano «dai a quel cane», tutti gli corrono dietro. In italiano: ad albero che cade, dagli dagli.",
-          "fonte": "Ferri 1889, s.v. Càn"
+          "detto": "Andar ramèngh",
+          "significato": "Andare ramingo, senza una casa fissa.",
+          "fonte": "Ferri 1889, s.v. Ramèngh"
         }
       ],
-      "sostituita": "«i detti sulla Romagna»: nessun detto sui romagnoli nei vocabolari di Ferri, Azzi e Nannini."
+      "sostituita": "«i detti sulla Romagna»: nessun detto sui romagnoli nei vocabolari di Ferri, Azzi e Nannini. Poi «i detti su chi è caduto in disgrazia», con «Quand i dis: e Dai a cal càn, tut' i gh'è drè»: lo stesso detto era anche alle tappe 2-17 e 5-16, e la voce ripeteva la 2-17 (24/12/2026)."
     },
     {
       "tappa": "3-8",
@@ -2016,7 +2016,7 @@
       "voce": "i detti sulle somiglianze",
       "legame": "A Magonza Gutenberg stampò libri con i caratteri mobili: le copie uscite dallo stesso torchio si somigliano tutte.",
       "curiosita": "",
-      "segnalazione": "Il legame è un'analogia scherzosa. Lo stesso detto è usato anche alla tappa 5-21: va trovato un altro esempio.",
+      "segnalazione": "Il legame è un'analogia scherzosa. È un modo di dire, non un proverbio. Il detto di prima, «Tutt j àsan i s'assumiglia», resta alla tappa 5-21.",
       "fonti": [
         "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
@@ -2027,9 +2027,9 @@
         "stampa caratteri mobili"
       ],
       "esempio_noto": {
-        "detto": "Tutt j àsan i s'assumiglia",
-        "significato": "Tutti gli asini si somigliano: talvolta l'apparenza inganna (proverbio).",
-        "fonte": "Ferri 1889, s.v. Àsan"
+        "detto": "Nat e spudà",
+        "significato": "Nato e sputato, cioè somigliantissimo: si dice di due che sembrano la copia l'uno dell'altro.",
+        "fonte": "Ferri 1889, s.v. Nat e s.v. Spùd"
       },
       "sostituita": "«i detti sulla stampa»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
@@ -2868,7 +2868,7 @@
       "voce": "i detti sul pozzo e l'acqua da bere",
       "legame": "Il Cairo e il Nilo: il campo raccoglie i detti sull'acqua da bere.",
       "curiosita": "",
-      "segnalazione": "Legame con il pozzo diretto: il proverbio nomina il pozzo. Lo stesso detto è usato anche alla tappa 5-17: va trovato un altro esempio.",
+      "segnalazione": "Il detto nomina il pozzo, ma parla di festa: il legame con Il Cairo è solo per tema. Il detto di prima, «Far vedar la luna in tal pozz», resta alla tappa 5-17.",
       "fonti": [
         "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
@@ -2881,9 +2881,9 @@
         "Pozzo Egitto"
       ],
       "esempio_noto": {
-        "detto": "Far vedar la luna in tal pozz",
-        "significato": "Mostrare la luna nel pozzo (proverbio).",
-        "fonte": "Ferri 1889, s.v. Luna"
+        "detto": "Mètar al pozz a mòi",
+        "significato": "Mettere il pozzo a mollo: fare festa e allegria in famiglia per un lieto avvenimento.",
+        "fonte": "Ferri 1889, aggiunte, s.v. Pòzz"
       }
     },
     {
