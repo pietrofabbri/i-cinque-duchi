@@ -2305,8 +2305,8 @@
     },
     {
       "tappa": "4-3",
-      "voce": "i detti sulle spacconate",
-      "legame": "A Xianyang regnò il primo imperatore, sepolto con un esercito di soldati di terracotta: guerrieri dall'aria terribile che non hanno mai combattuto. Vengono in mente gli spacconi dei detti ferraresi.",
+      "voce": "i detti sulle grandi imprese",
+      "legame": "A Xianyang regnò il primo imperatore, che unì la Cina e si fece costruire una tomba grande come una città, con un esercito di guerrieri di terracotta. Più grandi cose di così è difficile farne.",
       "curiosita": "",
       "segnalazione": "Il legame è un'analogia scherzosa.",
       "fonti": [
@@ -2319,18 +2319,11 @@
         "Terracotta Army",
         "Xianyang"
       ],
-      "esempio_noto": [
-        {
-          "detto": "Amazzar set e strupiar quatórdas",
-          "significato": "Ammazzarne sette e storpiarne quattordici: fare lo spaccone, minacciare a parole.",
-          "fonte": "Ferri 1889, s.v. Quatórdas"
-        },
-        {
-          "detto": "Chi ass loda ss imbroda",
-          "significato": "Chi si vanta si rovina con le sue mani: chi si loda s'imbroda.",
-          "fonte": "Ferri 1889, s.v. Ludàr"
-        }
-      ],
+      "esempio_noto": {
+        "detto": "Far cussàzza",
+        "significato": "Fare grandi cose, fare mari e monti: detto di chi si dà un gran da fare o fa le cose in grande.",
+        "fonte": "Ferri 1889, s.v. Cussàzza"
+      },
       "sostituita": "«i detti sulla Cina e la lontananza»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
@@ -2411,13 +2404,11 @@
         "Mongol hunting",
         "Karakorum"
       ],
-      "esempio_noto": [
-        {
-          "detto": "Ciapàr i lièvar senza córar",
-          "significato": "Prendere le lepri senza correre: prendersi la rivincita quando l'avversario meno se l'aspetta.",
-          "fonte": "Ferri 1889, s.v. Lièvar"
-        }
-      ],
+      "esempio_noto": {
+        "detto": "Ciapàr i lièvar senza córar",
+        "significato": "Prendere le lepri senza correre: prendersi la rivincita quando l'avversario meno se l'aspetta.",
+        "fonte": "Ferri 1889, s.v. Lièvar"
+      },
       "sostituita": "«i detti sui viaggiatori e la posta»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
@@ -2460,13 +2451,11 @@
         "Linnaeus Uppsala",
         "lucciola insetto"
       ],
-      "esempio_noto": [
-        {
-          "detto": "Dar d'intèndar lùzzal par lantèran",
-          "significato": "Far credere lucciole per lanterne: dare a intendere una cosa per un'altra.",
-          "fonte": "Ferri 1889, s.v. Lùzzal"
-        }
-      ],
+      "esempio_noto": {
+        "detto": "Dar d'intèndar lùzzal par lantèran",
+        "significato": "Far credere lucciole per lanterne: dare a intendere una cosa per un'altra.",
+        "fonte": "Ferri 1889, s.v. Lùzzal"
+      },
       "sostituita": "«i detti sul nord e il buio»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
@@ -2562,19 +2551,17 @@
         "Qufu",
         "Confucio"
       ],
-      "esempio_noto": [
-        {
-          "detto": "Chi nn' à testa, ha gamb",
-          "significato": "Chi non ha cervello abbia gambe: chi non pensa prima deve poi camminare il doppio.",
-          "fonte": "Ferri 1889, s.v. Gamba"
-        }
-      ],
+      "esempio_noto": {
+        "detto": "Chi nn' à testa, ha gamb",
+        "significato": "Chi non ha cervello abbia gambe: chi non pensa prima deve poi camminare il doppio.",
+        "fonte": "Ferri 1889, s.v. Gamba"
+      },
       "sostituita": "«i detti sul rispetto dei genitori»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "4-13",
-      "voce": "i detti sulla carta scritta",
-      "legame": "Alessandria ebbe le biblioteche più importanti del mondo antico, dove si raccoglievano e si copiavano i libri. Quello che è scritto resta: lo dice anche il detto.",
+      "voce": "i detti sui cavilli",
+      "legame": "Alla biblioteca di Alessandria lavoravano studiosi che discutevano i testi antichi parola per parola. Chi cerca il pelo nell'uovo, a Ferrara, «trova dei rampini».",
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
@@ -2588,13 +2575,11 @@
         "Biblioteca di Alessandria",
         "papiro"
       ],
-      "esempio_noto": [
-        {
-          "detto": "Carta canta e vilàn dorm",
-          "significato": "La carta canta e il contadino dorme: chi ha un accordo scritto può stare tranquillo.",
-          "fonte": "Ferri 1889, s.v. Carta"
-        }
-      ],
+      "esempio_noto": {
+        "detto": "Truvàr dj rampìn",
+        "significato": "Trovare dei rampini, cioè degli uncini: cavillare, cercare pretesti.",
+        "fonte": "Ferri 1889, s.v. Rampìn"
+      },
       "sostituita": "«i detti sulle biblioteche»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
@@ -2614,13 +2599,11 @@
         "fagioli Messico",
         "Tenochtitlán"
       ],
-      "esempio_noto": [
-        {
-          "detto": "Andar a fasòl",
-          "significato": "Andare a fagiolo: detto di una persona o di una cosa che piace, che va a genio.",
-          "fonte": "Ferri 1889, s.v. Fasòl"
-        }
-      ],
+      "esempio_noto": {
+        "detto": "Andar a fasòl",
+        "significato": "Andare a fagiolo: detto di una persona o di una cosa che piace, che va a genio.",
+        "fonte": "Ferri 1889, s.v. Fasòl"
+      },
       "sostituita": "«i detti sul mais e il granoturco»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
@@ -2729,13 +2712,11 @@
         "Costantinopoli 1453",
         "Santa Sofia"
       ],
-      "esempio_noto": [
-        {
-          "detto": "Vultàr bandiera",
-          "significato": "Voltare bandiera: cambiare partito, passare dall'altra parte.",
-          "fonte": "Ferri 1889, s.v. Bandiera"
-        }
-      ],
+      "esempio_noto": {
+        "detto": "Vultàr bandiera",
+        "significato": "Voltare bandiera: cambiare partito, passare dall'altra parte.",
+        "fonte": "Ferri 1889, s.v. Bandiera"
+      },
       "sostituita": "«i detti sull'Oriente e l'ignoto»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
@@ -2889,13 +2870,11 @@
         "Nanchang",
         "Giunca cinese"
       ],
-      "esempio_noto": [
-        {
-          "detto": "Andar in barca",
-          "significato": "Andare in barca: si dice scherzando di chi porta scarpe troppo larghe.",
-          "fonte": "Ferri 1889, s.v. Barca"
-        }
-      ],
+      "esempio_noto": {
+        "detto": "Andar in barca",
+        "significato": "Andare in barca: si dice scherzando di chi porta scarpe troppo larghe.",
+        "fonte": "Ferri 1889, s.v. Barca"
+      },
       "sostituita": "«i detti sul mare e le tempeste»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
