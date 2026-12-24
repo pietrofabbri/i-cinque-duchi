@@ -1084,14 +1084,16 @@
    "latino": "striga",
    "legame": "La porta porta ad Aquisgrana, da Carlo Magno. Per i Sassoni appena conquistati fece una legge sorprendente: a morte chi bruciava una persona credendola una strega. Gli indovini, invece, andavano consegnati alla Chiesa.",
    "curiosita": "La gente credeva che le streghe mangiassero gli uomini. Qualcuno arrivava a mangiare la presunta strega.",
-   "segnalazione": "Le fonti aperte sono in inglese: la parola latina «striga» viene dai lavori precedenti del progetto e non è riscontrata su un'edizione.",
+   "segnalazione": "Contenuto della legge confermato in inglese (Fordham, Lea). La parola «striga» non è ancora riscontrata sull'edizione latina: il volume di Boretius è in linea ma non si è riusciti ad aprire quella pagina (24/12/2026).",
    "fonti": [
     "https://sourcebooks.web.fordham.edu/source/carol-saxony.asp",
     "Capitolare per la Sassonia (775-790), cap. 6 e 23",
     "https://raw.githubusercontent.com/GITenberg/A-History-of-The-Inquisition-of-The-Middle-Ages--volume-III_39580/master/39580-0.txt",
     "H. C. Lea, A History of the Inquisition of the Middle Ages, vol. III"
    ],
-   "fonti_da_controllare": [],
+   "fonti_da_controllare": [
+    "Capitularia regum Francorum I, ed. Boretius, n. 26, cap. 6: https://archive.org/details/capitulariaregum01bore"
+   ],
    "verificata": true,
    "termini_immagine": [
     "Charlemagne Saxons",
@@ -1144,7 +1146,7 @@
    "latino": "adversus astrologiam",
    "legame": "Pico della Mirandola, amico di Lorenzo il Magnifico a Firenze, scrisse un'opera famosa contro gli astrologi. Per lui la vita dipende dalla libertà di ognuno, non dalle stelle.",
    "curiosita": "Per un mese controllò le previsioni del tempo degli astrologi: tre su quattro erano sbagliate.",
-   "segnalazione": "Pico è della generazione dopo l'Alberti. Il testo latino non è stato aperto.",
+   "segnalazione": "Pico è della generazione dopo l'Alberti. Titolo riscontrato: «Disputationes adversus astrologiam», stampate nel 1496, dopo la morte di Pico. Il testo latino non è stato aperto.",
    "fonti": [
     "https://raw.githubusercontent.com/GITenberg/The-Civilisation-of-the-Renaissance-in-Italy_2074/master/2074-0.txt",
     "J. Burckhardt, The Civilisation of the Renaissance in Italy, parte VI, cap. 4",
@@ -1593,14 +1595,18 @@
    "tappa": "3-16",
    "voce": "L'elenco delle superstizioni di Bonifacio",
    "latino": "Indiculus superstitionum",
-   "legame": "L'Indiculus elenca trenta superstizioni pagane, copiato forse a Fulda o Magonza nella cerchia di Bonifacio.",
+   "legame": "Nell'VIII secolo qualcuno, forse vicino a san Bonifacio, scrisse un elenco di trenta superstizioni pagane. Serviva nelle terre tedesche convertite da poco. Bonifacio fu vescovo di Magonza.",
    "curiosita": "",
-   "segnalazione": "",
+   "segnalazione": "L'attribuzione a Bonifacio è tradizionale, non sicura. Che la copia venga da Fulda o Magonza viene solo da Wikipedia. Il testo latino non è stato aperto.",
    "fonti": [
+    "https://www.medievalists.net/2023/09/30-medieval-superstitions/",
+    "J. T. McNeill e H. M. Gamer, Medieval Handbooks of Penance (1938), citato nella pagina",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-4-Slice-2-Bohemia--to--Borgia-Francis-_33614/master/33614-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Boniface, Saint»",
     "https://en.wikipedia.org/wiki/Indiculus_superstitionum_et_paganiarum"
    ],
    "fonti_da_controllare": [
-    "https://en.wikipedia.org/wiki/Indiculus_superstitionum_et_paganiarum"
+    "Capitularia regum Francorum I, ed. Boretius, n. 108: https://archive.org/details/capitulariaregum01bore"
    ],
    "verificata": true,
    "termini_immagine": [

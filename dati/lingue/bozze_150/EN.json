@@ -475,12 +475,13 @@
       "voce": "il Canto degli Italiani",
       "legame": "L'inno di Mameli e Novaro (1847) è il canto simbolo del Risorgimento, raccontato nei musei del Risorgimento.",
       "curiosita": "",
-      "segnalazione": "La pagina di Ferrara Terra e Acqua sul Museo del Risorgimento e della Resistenza (aperta) elenca documenti, uniformi, bandiere della Repubblica Cispadana, i «Bersaglieri del Po» del 1848 e reperti della Fortezza pontificia: nessun inno o canto. Resta un legame generico con il museo; da cercare un canto o un inno documentato a Ferrara nel Risorgimento. Verifica finale 09/12/2026: nessun inno o canto del Risorgimento in Cittadella (1868) o nelle altre fonti locali; voce lasciata aperta. Lockwood (che si ferma al 1505) non tratta il Risorgimento. Il museo e le mura stanno sull'asse dell'Addizione Erculea (pp. 168, 241, 243, 355) ma non vi lega musica; Gesualdo (via degli Angeli) è già in 1-14. Il Palazzo dei Diamanti, vicino al museo, è accostato alla Missa «Hercules» (p. 355), già usata in 1-10: possibile spostarla in 1-13 o 1-26. Ultimo controllo 11/12/2026 su Lockwood (testo cercato per Mameli, inno, Risorgimento, 1848, mura, bastioni, torrione, fortezza, Castello): nessun legame nuovo; voce lasciata aperta.",
+      "segnalazione": "La pagina di Ferrara Terra e Acqua sul Museo del Risorgimento e della Resistenza (aperta) elenca documenti, uniformi, bandiere della Repubblica Cispadana, i «Bersaglieri del Po» del 1848 e reperti della Fortezza pontificia: nessun inno o canto. Resta un legame generico con il museo; da cercare un canto o un inno documentato a Ferrara nel Risorgimento. Verifica finale 09/12/2026: nessun inno o canto del Risorgimento in Cittadella (1868) o nelle altre fonti locali; voce lasciata aperta. Lockwood (che si ferma al 1505) non tratta il Risorgimento. Il museo e le mura stanno sull'asse dell'Addizione Erculea (pp. 168, 241, 243, 355) ma non vi lega musica; Gesualdo (via degli Angeli) è già in 1-14. Il Palazzo dei Diamanti, vicino al museo, è accostato alla Missa «Hercules» (p. 355), già usata in 1-10: possibile spostarla in 1-13 o 1-26. Ultimo controllo 11/12/2026 su Lockwood (testo cercato per Mameli, inno, Risorgimento, 1848, mura, bastioni, torrione, fortezza, Castello): nessun legame nuovo; voce lasciata aperta. Cercato ancora il 24/12/2026: nessun canto del Risorgimento documentato a Ferrara. Una pista: Antonio Mazzolani (1819-1900), compositore del Ferrarese, la cui opera «Gismonda» andò in scena a Ferrara il 17 maggio 1854; il legame con il museo sarebbe solo di epoca.",
       "fonti": [],
       "fonti_da_controllare": [
         "Museo del Risorgimento e della Resistenza di Ferrara: catalogo",
         "Un canto del 1848 dei Bersaglieri del Po",
-        "Lockwood 1987, pp. 168, 241, 243, 355 (solo contesto urbano)"
+        "Lockwood 1987, pp. 168, 241, 243, 355 (solo contesto urbano)",
+        "https://www.italianopera.org/compositori/M/c219499E.htm (Mazzolani)"
       ],
       "verificata": false,
       "termini_immagine": [
@@ -1738,10 +1739,13 @@
     {
       "tappa": "4-3",
       "voce": "il guzheng dei Qin",
-      "legame": "Xianyang fu la capitale dei Qin. Una delle leggende sulla nascita del guzheng, la grande cetra cinese, ne fa inventore Meng Tian, un generale dei Qin; di certo lo strumento si diffuse in quell'epoca.",
+      "legame": "Xianyang fu la capitale dei Qin. Il guzheng, la grande cetra cinese, era già molto popolare al loro tempo. Una leggenda ne fa inventore Meng Tian, un generale dei Qin.",
       "curiosita": "",
-      "segnalazione": "",
+      "segnalazione": "La leggenda di Meng Tian viene solo da Wikipedia. Lo strumento è più antico dei Qin: ne è stato trovato uno forse del 600 a.C.",
       "fonti": [
+        "https://lcsd.gov.hk/en/mo/aboutus/funzone/intro_music/chinese_eng_zheng.html",
+        "https://omeka-s.grinnell.edu/s/MusicalInstruments/item/1833",
+        "Grinnell College, collezione di strumenti musicali, «zheng»",
         "https://en.wikipedia.org/wiki/Guzheng"
       ],
       "fonti_da_controllare": [],
@@ -2193,12 +2197,14 @@
     {
       "tappa": "4-28",
       "voce": "la filastrocca «Oranges and Lemons»",
-      "legame": "George Orwell nacque a Motihari nel 1903 e poi visse a Londra. Nel suo romanzo «1984» torna più volte «Oranges and Lemons», la filastrocca delle campane di Londra, che i personaggi cercano di ricordare.",
+      "legame": "George Orwell nacque a Motihari, in India, nel 1903 e poi visse a Londra. Nel suo romanzo «1984» torna più volte «Oranges and Lemons», la filastrocca delle campane di Londra, che il protagonista ricorda solo a metà.",
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
-        "https://en.wikipedia.org/wiki/Oranges_and_Lemons",
-        "https://en.wikipedia.org/wiki/George_Orwell"
+        "https://www.orwellfoundation.com/the-orwell-foundation/orwell/biography/",
+        "https://www.abhafoundation.org/assets/books/html/1984/66.html",
+        "G. Orwell, Nineteen Eighty-Four (1949), parte I, cap. 8",
+        "https://www.londonmuseum.org.uk/visit/families/rhymes-in-time/oranges-and-lemons/"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
