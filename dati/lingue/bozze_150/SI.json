@@ -1680,7 +1680,7 @@
       "voce": "gli artigiani di Deir el-Medina",
       "gesto": "dipingere i geroglifici sulla parete",
       "legame": "A Deir el-Medina, davanti a Tebe, viveva il villaggio degli artigiani che scavavano e decoravano le tombe dei faraoni. Non erano schiavi: erano liberi, pagati dallo stato con razioni di cibo.",
-      "curiosita": "Una volta le razioni tardarono troppo: gli operai posarono gli attrezzi e se ne andarono. È uno dei primi scioperi della storia.",
+      "curiosita": "Una volta le razioni tardarono troppo: gli operai posarono gli attrezzi e se ne andarono. Un vero sciopero, più di tremila anni fa.",
       "segnalazione": "",
       "fonti": [
         "https://en.wikipedia.org/wiki/Deir_el-Medina"
@@ -1779,7 +1779,8 @@
       "termini_immagine": [
         "Timbuktu mud mosque",
         "moschea Timbuctù"
-      ]
+      ],
+      "sostituita": "«i mattoni di fango di Timbuctù»: la fonte aperta parla di architettura di terra delle moschee, non di mattoni."
     },
     {
       "tappa": "4-10",
@@ -1854,7 +1855,8 @@
       "termini_immagine": [
         "Alexandrian gold glass",
         "vetro dorato alessandrino"
-      ]
+      ],
+      "sostituita": "«il vetro alessandrino»: voce troppo generica, ora è una tecnica precisa."
     },
     {
       "tappa": "4-14",

@@ -1814,21 +1814,23 @@
   },
   {
    "tappa": "4-3",
-   "voce": "il tè Fuzhuan di Jingyang",
-   "legame": "Il tè Fuzhuan è un tè scuro compresso in mattoni, prodotto a Jingyang, nei dintorni di Xianyang.",
+   "voce": "il tè in mattoni di Jingyang",
+   "legame": "Il tè Fu, pressato in forma di mattone, viene da Jingyang, nella zona di Xianyang. Viaggiava lungo la via della seta fino all'Asia centrale.",
    "curiosita": "",
-   "segnalazione": "Da verificare l'origine a Jingyang.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO, tè e tradizioni cinesi"
+   "segnalazione": "Le fonti non concordano sull'età: una parla del Cinquecento, un'altra di quasi mille anni fa.",
+   "fonti": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9818934",
+    "https://en.shaanxi.gov.cn/tourism/aic/xy_2126/201712/t20171208_1595157.html"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Fuzhuan brick tea",
     "Xianyang"
    ],
    "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna dal cinese"
+   "legame_greco": "indiretto: parola greca moderna dal cinese",
+   "sostituita": "«il tè Fuzhuan di Jingyang»: solo nome semplificato, stessa bevanda."
   },
   {
    "tappa": "4-4",
@@ -2051,7 +2053,8 @@
     "Tenochtitlan"
    ],
    "parola_greca": "θεοβρῶμα (theobróma)",
-   "legame_greco": "indiretto: nome scientifico del cacao"
+   "legame_greco": "indiretto: nome scientifico del cacao",
+   "sostituita": "«il xocolatl azteco»: la fonte aperta dà il nome chocolath, non xocolatl."
   },
   {
    "tappa": "4-15",
@@ -2072,7 +2075,8 @@
     "Chios mastic tree"
    ],
    "parola_greca": "ὑποβρύχιον (hypobrýchion)",
-   "legame_greco": "diretto: «sommergibile», cioè sottomarino, nome greco di questo dolce"
+   "legame_greco": "diretto: «sommergibile», cioè sottomarino, nome greco di questo dolce",
+   "sostituita": "«il mastice sciolto in acqua»: il mastice non si scioglie, è una crema su un cucchiaio immerso nell'acqua."
   },
   {
    "tappa": "4-16",
@@ -2098,7 +2102,7 @@
    "tappa": "4-17",
    "voce": "il caffè dei venditori di Bombay",
    "legame": "Nella Bombay di inizio Novecento, di sera, i venditori arabi giravano con la caffettiera e le tazzine senza manico. I clienti si sedevano in gruppo per la strada a bere caffè.",
-   "curiosita": "Cosma Indicopleuste, greco di Alessandria, descrisse il cocco nel VI secolo.",
+   "curiosita": "",
    "segnalazione": "",
    "fonti": [
     "https://raw.githubusercontent.com/GITenberg/By-Ways-of-Bombay_10071/master/10071-8.txt",
@@ -2214,7 +2218,8 @@
     "Babylon"
    ],
    "parola_greca": "φοῖνιξ (phoînix)",
-   "legame_greco": "diretto: «palma» e «dattero»; la stessa parola indica anche la fenice"
+   "legame_greco": "diretto: «palma» e «dattero»; la stessa parola indica anche la fenice",
+   "sostituita": "«lo sciroppo di datteri»: Erodoto parla di vino e miele di palma, non di sciroppo."
   },
   {
    "tappa": "4-23",
