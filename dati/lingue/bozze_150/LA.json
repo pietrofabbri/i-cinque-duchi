@@ -1147,7 +1147,9 @@
    "segnalazione": "Pico è della generazione dopo l'Alberti. Il testo latino non è stato aperto.",
    "fonti": [
     "https://raw.githubusercontent.com/GITenberg/The-Civilisation-of-the-Renaissance-in-Italy_2074/master/2074-0.txt",
-    "J. Burckhardt, The Civilisation of the Renaissance in Italy, parte VI, cap. 4"
+    "J. Burckhardt, The Civilisation of the Renaissance in Italy, parte VI, cap. 4",
+    "https://cyonline.unife.it/article/view/1995/1809",
+    "V. Perrone Compagni, Il cardinale e i caldei. Paolo Cortesi lettore di Giovanni Pico, «I Castelli di Yale» III (1998)"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -1163,11 +1165,15 @@
    "latino": "De Plinii erroribus",
    "legame": "Nel 1492 cominciava l'Addizione Erculea. Lo stesso anno Nicolò Leoniceno, medico e professore a Ferrara, pubblicò un libro sugli errori di Plinio: anche un autore antico e famoso può sbagliare, e non va creduto a occhi chiusi.",
    "curiosita": "Non tutti furono d'accordo: l'anno dopo Pandolfo Collenuccio scrisse una risposta a Leoniceno.",
-   "segnalazione": "Data e titolo vengono da Wikipedia; Borsetti conferma solo che Leoniceno insegnò a Ferrara.",
+   "segnalazione": "Il titolo intero del 1492 è «De Plinii et aliorum in medicina erroribus».",
    "fonti": [
-    "https://en.wikipedia.org/wiki/Niccolo_Leoniceno",
+    "https://wellcomecollection.org/works/awvjsv7a",
+    "N. Leoniceno, De Plinii et aliorum in medicina erroribus, Ferrara 1492 (scheda della Wellcome Collection)",
+    "https://wellcomecollection.org/works/jcwzvjpv",
+    "P. Collenuccio, Pliniana defensio adversus Nicolai Leoniceni accusationem, Ferrara 1493 (scheda della Wellcome Collection)",
+    "https://archive.org/details/bub_gb_HErTCJrgVJ0C",
+    "Calcagnini, Opera aliquot (1544), dialogo a p. 609",
     "https://archive.org/details/historiaalmifer00barugoog",
-    "Borsetti, Historia almi Ferrariae gymnasii (1735)",
     "Lockwood 1987, p. 168 (inizio dell'Addizione, 1492)"
    ],
    "fonti_da_controllare": [],
@@ -1176,8 +1182,9 @@
     "Niccolò Leoniceno",
     "Pliny Naturalis historia incunabulum"
    ],
-   "verifica_testi_locali": "Leoniceno è ricordato fra i maestri dello Studio in fonti/latino/borsetti-historia-almi-ferrariae-gymnasii-1735.txt; il testo sugli errori di Plinio non è fra i file locali.",
-   "sostituita": "«Il morbo gallico e le stelle»: nessuna fonte aperta lega lo scritto di Leoniceno sul morbo gallico alle stelle."
+   "verifica_testi_locali": "Leoniceno è fra i maestri dello Studio in borsetti-historia-almi-ferrariae-gymnasii-1735.txt. In calcagnini-opera-aliquot-1544.txt un dialogo ricorda la sua lotta contro Plinio.",
+   "sostituita": "«Il morbo gallico e le stelle»: nessuna fonte aperta lega lo scritto di Leoniceno sul morbo gallico alle stelle.",
+   "latino_testo": "Calcagnini, Opera aliquot 1544, p. 609 (righe 39103-39104 del file): «apud clarissimum virum Nicolaum Leonicenum acerrimum Plinianae dignitatis oppugnatorem» (trascrizione normalizzata dall'OCR: «apud clarifsimu uirum Nicolaum Lconiccnum accrrimu Plinianae dignitatis oppugnatorem»)."
   },
   {
    "tappa": "2-26",
@@ -1197,20 +1204,21 @@
     "Roman knucklebones astragali",
     "Venus throw dice"
    ],
-   "verifica_testi_locali": "Cicerone riscontrato nel file locale (righe 146 e 660); Calcagnini nel file calcagnini-opera-aliquot-1544.txt. Il legame con la corte è l'autore ferrarese; il trattato non nomina Lucrezia Borgia.",
+   "verifica_testi_locali": "Cicerone riscontrato nel file locale (righe 146 e 660); Calcagnini nel file calcagnini-opera-aliquot-1544.txt. Il legame con la corte è l'autore ferrarese; il trattato non nomina Lucrezia Borgia. Cicerone confrontato il 24/12/2026 anche con il testo Perseus.",
    "latino_testo": "Cicerone, De divinatione 1.23: «Quattuor tali iacti casu Venerium efficiunt; num etiam centum Venerios, si quadringentos talos ieceris, casu futuros putas?»; 2.121: «Quid est tam incertum quam talorum iactus? Tamen nemo est quin saepe iactans Venerium iaciat aliquando ... Num igitur, ut inepti, Veneris id impulsu fieri malumus quam casu dicere?». Calcagnini, De talorum ... ludis (Opera aliquot 1544, righe 18799-18800 del file): «tum felix ille casus, qui Veneris nomine censebatur, affulgebat» (OCR: «tum felix ille cafus, qui Veneris nomine ccfebatur, affulgebat»).",
    "sostituita": "Vecchia voce: «I trionfi dei tarocchi» (triumphi). Era segnata verificata senza alcun passo (nessun testo latino locale sui tarocchi estensi): sostituita con una voce latina riscontrata e legata a Ferrara tramite Calcagnini."
   },
   {
    "tappa": "2-27",
    "voce": "Gli indovini nel Codice di Giustiniano",
-   "latino": "de maleficis et mathematicis",
+   "latino": "de maleficiis et mathematicis",
    "legame": "La porta porta a Costantinopoli, dove l'imperatore Giustiniano fece raccogliere le leggi in un Codice. Un titolo intero vieta maghi e indovini: nessuno può andare a consultarli.",
    "curiosita": "La geometria invece si poteva studiare, perché era utile a tutti. I «mathematici» vietati erano gli astrologi.",
-   "segnalazione": "Il testo aperto è una traduzione inglese. Il titolo latino non è ancora riscontrato su un'edizione.",
+   "segnalazione": "Titolo e leggi riscontrati il 24/12/2026 sul testo latino in linea. Prima la voce diceva «de maleficis»: il testo aperto ha «de maleficiis».",
    "fonti": [
-    "https://droitromain.univ-grenoble-alpes.fr/Anglica/CJ9_Scott.gr.htm",
-    "Codice di Giustiniano 9.18, leggi 2 e 5"
+    "https://droitromain.univ-grenoble-alpes.fr/Corpus/CJ9.htm",
+    "Codex Iustinianus 9.18, leggi 2 e 5 (testo latino)",
+    "https://droitromain.univ-grenoble-alpes.fr/Anglica/CJ9_Scott.gr.htm"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -1218,7 +1226,8 @@
     "Justinian mosaic Ravenna",
     "Codex Justinianus"
    ],
-   "sostituita": "«Cave canem»: «Cave canem» è di Pompei e di Petronio, senza legame con Costantinopoli."
+   "sostituita": "«Cave canem»: «Cave canem» è di Pompei e di Petronio, senza legame con Costantinopoli.",
+   "latino_testo": "Codex Iustinianus 9.18: «De maleficiis et mathematicis et ceteris similibus»; 9.18.2: «Artem geometriae discere atque exerceri publice intersit. Ars autem mathematica damnabilis interdicta est»; 9.18.5: «Nemo haruspicem consulat aut mathematicum, nemo hariolum»."
   },
   {
    "tappa": "2-28",
@@ -1485,7 +1494,8 @@
    "segnalazione": "",
    "fonti": [
     "https://archive.org/details/bub_gb_HErTCJrgVJ0C",
-    "https://archive.org/details/cplinisecundina01mayhgoog"
+    "https://archive.org/details/cplinisecundina01mayhgoog",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -1494,7 +1504,7 @@
     "agrifoglio"
    ],
    "latino_testo": "Plinio il Vecchio, NH 24.116: «aquifolia arbor in domo aut villa sata veneficia arcet»; Calcagnini, Opera aliquot (1544), lettera al nipote Tommaso Calcagnini che comincia «Est apud me fragmentum magiae Zoroastris graece scriptum»: «in domo aut villa sata veneficia arceat» (trascrizione normalizzata dall'OCR).",
-   "verifica_testi_locali": "Passi riscontrati nei due file locali (Mayhoff vol. IV e Calcagnini 1544, OCR).",
+   "verifica_testi_locali": "Passi riscontrati nei due file locali (Mayhoff vol. IV e Calcagnini 1544, OCR). Plinio confrontato il 24/12/2026 con il testo Perseus: concorda. Calcagnini ha solo l'OCR del 1544, ma ripete le stesse parole di Plinio.",
    "sostituita": "«Il matrimonio di maggio»: il proverbio di Ovidio non ha legame con la corte di Ferrara."
   },
   {
@@ -1646,7 +1656,8 @@
    "segnalazione": "",
    "fonti": [
     "https://raw.githubusercontent.com/GITenberg/The-Criminal-Prosecution-and-Capital-Punishment-of-Animals_43286/master/43286-0.txt",
-    "https://archive.org/details/cplinisecundina02mayhgoog"
+    "https://archive.org/details/cplinisecundina02mayhgoog",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -1655,7 +1666,7 @@
     "basilisk"
    ],
    "latino_testo": "Plinio il Vecchio, NH 8.78: «Eadem et basilisci serpentis est vis. Cyrenaica hunc generat provincia; duodecim non amplius digitorum magnitudine; candida in capite macula ut quodam diademate insignem» (OCR di Mayhoff vol. II).",
-   "verifica_testi_locali": "Plinio descrive il basilisco come serpente (NH 8.78). Il rogo del gallo sul Kohlenberg e la credenza dell'uovo di gallo sono in E. P. Evans, The Criminal Prosecution and Capital Punishment of Animals, aperto."
+   "verifica_testi_locali": "Plinio descrive il basilisco come serpente (NH 8.78). Il rogo del gallo sul Kohlenberg e la credenza dell'uovo di gallo sono in E. P. Evans, The Criminal Prosecution and Capital Punishment of Animals, aperto. Confrontato il 24/12/2026 con il testo Perseus: concorda."
   },
   {
    "tappa": "3-20",
@@ -1707,7 +1718,8 @@
    "fonti": [
     "https://archive.org/details/cplinisecundina03mayhgoog",
     "https://raw.githubusercontent.com/GITenberg/The-Decameron-of-Giovanni-Boccaccio_23700/master/23700-8.txt",
-    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-5-Slice-7-Cerargyrite--to--Charing-Cross-_33365/master/33365-8.txt"
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-5-Slice-7-Cerargyrite--to--Charing-Cross-_33365/master/33365-8.txt",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -1716,7 +1728,7 @@
     "Calandrino"
    ],
    "latino_testo": "Plinio il Vecchio, NH 37.165: «Heliotropium nascitur in Aethiopia, Africa, Cypro, porraceo colore, sanguineis venis distincta ... Magorum inpudentiae vel manifestissimum in hac quoque exemplum est, quoniam admixta herba heliotropio, quibusdam additis precationibus, gerentem conspici negent».",
-   "verifica_testi_locali": "Passo riscontrato (Mayhoff vol. V, due OCR). La novella è Decameron 8.3, aperta; la casa e la morte di Boccaccio a Certaldo sono nella Britannica del 1911 (voce Certaldo)."
+   "verifica_testi_locali": "Passo riscontrato (Mayhoff vol. V, due OCR). La novella è Decameron 8.3, aperta; la casa e la morte di Boccaccio a Certaldo sono nella Britannica del 1911 (voce Certaldo). Confrontato il 24/12/2026 con il testo Perseus: concorda."
   },
   {
    "tappa": "3-23",
@@ -1918,10 +1930,11 @@
    "tappa": "4-3",
    "voce": "L'elisir di lunga vita",
    "latino": "elixir vitae",
-   "legame": "A Xianyang regnava il primo imperatore Qin. Invecchiando cercò disperatamente l'elisir di lunga vita e mandò navi piene di giovani a cercarlo oltre il mare. Secondo un'ipotesi morì proprio per un elisir che conteneva mercurio.",
-   "curiosita": "",
+   "legame": "A Xianyang regnava il primo imperatore Qin. Voleva vivere per sempre: ordinò a tutto il paese di cercare l'elisir dell'immortalità e mandò una spedizione oltre il mare. Morì nel 210 a.C., a 49 anni.",
+   "curiosita": "Alcuni governatori gli risposero, imbarazzati, che non avevano trovato niente. Le loro risposte ci sono arrivate.",
    "segnalazione": "«Elixir vitae» è latino medievale, non romano.",
    "fonti": [
+    "https://www.smithsonianmag.com/smart-news/2000-year-old-texts-reveal-first-emperor-chinas-quest-eternal-life-180967671/",
     "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
    ],
    "fonti_da_controllare": [],

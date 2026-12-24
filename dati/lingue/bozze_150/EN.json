@@ -93,14 +93,13 @@
       "voce": "i violini di Giuseppe Marconcini",
       "legame": "Il vicolo porta il nome di un mago che la leggenda vuole aiutato dal diavolo; la stessa fama seguì il violinista Paganini. Era suo amico Filippo Zaffarini, che scrisse la vita di Giuseppe Marconcini, il liutaio ferrarese dei violini «alla foggia» di Stradivari.",
       "curiosita": "Marconcini, morto nel 1840 a 67 anni, era figlio e fratello di liutai.",
-      "segnalazione": "Legame per tema (la leggenda del patto col diavolo): Cittadella non colloca la bottega di Marconcini nel vicolo.",
+      "segnalazione": "Legame per tema (le voci sul diavolo): Cittadella non colloca la bottega di Marconcini nel vicolo. Che Zaffarini fosse amico di Paganini viene da Cittadella.",
       "fonti": [
-        "https://archive.org/details/notizieamminist00cittgoog"
+        "https://archive.org/details/notizieamminist00cittgoog",
+        "https://ebsco.com/research-starters/history/niccolo-paganini"
       ],
-      "fonti_da_controllare": [
-        "Una fonte sulla fama diabolica di Paganini (Britannica, Treccani)"
-      ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Giuseppe Marconcini violin",
         "Niccolò Paganini"
@@ -533,42 +532,47 @@
     },
     {
       "tappa": "1-27",
-      "voce": "i canti delle mondine",
-      "legame": "Il monumento ricorda Teodoro Bonati, che studiò come regolare le acque del Ferrarese. Sulle terre bonificate si coltivava il riso, e le mondine cantavano durante il lavoro.",
-      "curiosita": "",
-      "segnalazione": "Cercato ancora il 09/12/2026: nessuna fonte aperta sui canti delle mondine nel Ferrarese (il Quaderno ferrarese 7/2025 di Unife cita il riso a Denore e Parasacco, non i canti). Il riso del Delta e la monda a mano sono confermati; i canti no. Da trovare una fonte sui canti nel Ferrarese o sostituire. Verifica finale 09/12/2026: nei testi locali (Frizzi, Cittadella) non compaiono mondine né canti; voce lasciata aperta. Lockwood non ha nulla su bonifica, riso o mondine. L'unico musicista delle terre del Delta è Robertus de Anglia, cantore di Rinaldo Maria d'Este, commendatario di Pomposa e amministratore di Codigoro nel 1454 (pp. 143-144); Pomposa è però il luogo di 1-2 e il legame con la bonifica non è in Lockwood. Ultimo controllo 11/12/2026 su Lockwood (riso, bonifica, Delta, Po, valli, palude, Codigoro): nessun legame nuovo oltre a Robertus de Anglia (Codigoro e Pomposa, pp. 143-144, già citato); voce lasciata aperta.",
+      "voce": "il canto degli scariolanti",
+      "legame": "Il monumento ricorda Teodoro Bonati, che studiò come regolare le acque del Ferrarese. Per bonificare le paludi servivano gli scariolanti, braccianti che portavano via la terra con la carriola. Un canto popolare racconta la loro corsa di notte per trovare lavoro.",
+      "curiosita": "Il canto comincia «A mezzanotte in punto». A quell'ora suonava un corno: solo i primi arrivati avevano lavoro per la settimana. Una delle loro carriole è al Museo delle Valli di Argenta, a Campotto.",
+      "segnalazione": "ilDeposito lega il canto alla bonifica della Romagna (1880), non a quella ferrarese; la carriola invece è nel Ferrarese. Bonati è di un secolo prima.",
       "fonti": [
-        "https://artsandculture.google.com/exhibit/gQclGGwV"
+        "https://www.ildeposito.org/pdf/canti/ildeposito-gli-scariolanti.pdf",
+        "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/172707",
+        "Patrimonio culturale dell'Emilia-Romagna, scheda «carriola da scarriolante», Argenta (FE)"
       ],
-      "fonti_da_controllare": [
-        "UNESCO / Treccani: «Mondine»"
-      ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Mondine risaia",
-        "Delta del Po riso"
+        "scariolanti bonifica",
+        "Campotto Argenta museo",
+        "wheelbarrow land reclamation Italy"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "",
+      "sostituita": "«i canti delle mondine»: nessuna fonte aperta su canti delle mondine nel Ferrarese, cercata il 09/12, l'11/12 e il 24/12/2026."
     },
     {
       "tappa": "1-28",
-      "voce": "la musica dei Finzi-Contini",
-      "legame": "Nel cimitero ebraico è sepolto Giorgio Bassani, e qui il suo romanzo immagina la tomba dei Finzi-Contini. Il film che ne fu tratto nel 1970 ha la colonna sonora di Manuel De Sica.",
-      "curiosita": "Il film vinse l'Oscar per il film straniero.",
-      "segnalazione": "Britannica conferma il film (1970, ambientato a Ferrara); la colonna sonora di Manuel De Sica è nota solo da Wikipedia (orientamento) e nessun brano preciso è confermato. Per i luoghi della tappa (MEIS, cimitero di via delle Vigne, muretto del Castello) manca un legame con una musica. Verifica finale 09/12/2026: la pagina Britannica del film (https://www.britannica.com/topic/The-Garden-of-the-Finzi-Continis-film) non nomina compositore né musiche, né una scheda IMSLP li riguarda; voce lasciata aperta. Lockwood non lega musica al MEIS, al cimitero di via delle Vigne o al Castello; l'unico musicista con epiteto ebraico, Guglielmo Ebreo, è usato in 1-11. Ultimo controllo 11/12/2026 su Lockwood (ebrei, giudei, ghetto, mura, Castello): l'unico musicista ebreo è Guglielmo Ebreo da Pesaro (p. 87), già in 1-11; nessun legame nuovo con MEIS, cimitero o Castello; voce lasciata aperta.",
+      "voce": "il coro della sinagoga di Ferrara",
+      "legame": "Nel cimitero ebraico riposa la comunità ebraica di Ferrara. All'inizio del Seicento, nella sua sinagoga, sei o otto persone esperte di canto cantavano a più voci nei giorni di festa. Qualcuno protestò. Il rabbino Leone da Modena, che allora era a Ferrara, scrisse nel 1605 una difesa del coro.",
+      "curiosita": "Leone da Modena scrisse che chi guida la preghiera non deve ragliare come un asino, ma cantare bene.",
+      "segnalazione": "Il legame è con la comunità ebraica, non con il cimitero in sé. Con Bassani non c'è più rapporto.",
       "fonti": [
-        "https://www.britannica.com/topic/The-Garden-of-the-Finzi-Continis-film"
+        "https://jhom.com/topics/choir/modena.htm",
+        "https://www.jhiblog.org/2015/11/02/the-jewish-musical-pioneers-salamone-de-rossi-and-rabbi-leon-of-modena/",
+        "E. Uzan, The Jewish Musical Pioneers, blog del Journal of the History of Ideas (2015)"
       ],
       "fonti_da_controllare": [
-        "Archivio del film",
-        "Treccani: «Il giardino dei Finzi-Contini»"
+        "D. Harrán, Dum recordaremur Sion: Music in the Life and Thought of Leon Modena, «AJS Review» 23 (1998)"
       ],
-      "verificata": false,
+      "verificata": true,
       "termini_immagine": [
-        "Il giardino dei Finzi-Contini",
-        "Cimitero ebraico Ferrara"
+        "Leon of Modena",
+        "Cimitero ebraico Ferrara",
+        "Sinagoga Ferrara"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "",
+      "sostituita": "«la musica dei Finzi-Contini»: la colonna sonora di Manuel De Sica era nota solo da Wikipedia, e nessuna musica era legata ai luoghi della tappa (24/12/2026)."
     },
     {
       "tappa": "1-29",
@@ -616,11 +620,12 @@
     {
       "tappa": "2-1",
       "voce": "le canzoni di Oswald von Wolkenstein",
-      "legame": "Oswald von Wolkenstein, poeta, cantore e compositore del Medioevo, nacque a Falzes, in Alto Adige, e morì a Merano nel 1445. Fu anche chiamato alla dieta di Bolzano.",
-      "curiosita": "Fece raccogliere le sue canzoni in due manoscritti. Nei ritratti ha sempre l'occhio destro chiuso.",
+      "legame": "Oswald von Wolkenstein, poeta, cantore e compositore del Medioevo, nacque nel castello di Schöneck in Pusteria, in Alto Adige, e morì a Merano nel 1445. Fu anche chiamato alla dieta di Bolzano.",
+      "curiosita": "Le sue canzoni si sono salvate in due manoscritti: uno è a Vienna e uno a Innsbruck. Nel 1427 fuggì per non andare alla dieta di Bolzano, e lo misero in prigione.",
       "segnalazione": "Il legame è con Bolzano e l'Alto Adige, non con l'età del Rame.",
       "fonti": [
-        "https://en.wikipedia.org/wiki/Oswald_von_Wolkenstein"
+        "https://www.deutsche-biographie.de/sfz73992.html",
+        "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/wolkenstein-oswald-von"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
@@ -1696,12 +1701,13 @@
     {
       "tappa": "4-1",
       "voce": "la lira sumerica",
-      "legame": "Su un rilievo trovato a Uruk si vede un suonatore di liuto insieme a uno di lira. Le lire sumeriche vere e proprie sono uscite dalle tombe di Ur, un'altra città della stessa regione, e hanno circa 4500 anni.",
-      "curiosita": "",
-      "segnalazione": "",
+      "legame": "Su un rilievo trovato a Uruk si vede un suonatore di liuto insieme a uno di lira. Le lire sumeriche vere e proprie sono uscite dalle tombe di Ur, un'altra città della stessa regione, e hanno circa 4600 anni.",
+      "curiosita": "Una di queste lire, oggi al British Museum, è rivestita d'argento e ha una testa di toro.",
+      "segnalazione": "Il rilievo di Uruk è noto solo da Wikipedia: manca la scheda di un museo.",
       "fonti": [
-        "https://en.wikipedia.org/wiki/Music_of_Mesopotamia",
-        "https://en.wikipedia.org/wiki/Lyres_of_Ur"
+        "https://www.britishmuseum.org/collection/object/W_1929-1017-2",
+        "British Museum, lira d'argento dal Cimitero reale di Ur, n. 1929,1017.2",
+        "https://en.wikipedia.org/wiki/Music_of_Mesopotamia"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
@@ -2076,10 +2082,12 @@
     {
       "tappa": "4-22",
       "voce": "la canzone «Rivers of Babylon»",
-      "legame": "La canzone dei Melodians (1970) riprende il Salmo 137, il canto degli Ebrei esiliati che piangono presso i fiumi di Babilonia.",
-      "curiosita": "",
+      "legame": "La canzone dei Melodians, un gruppo giamaicano, riprende il Salmo 137, il canto degli Ebrei esiliati che piangono presso i fiumi di Babilonia.",
+      "curiosita": "La versione dei Boney M., del 1978, è fra i singoli più venduti di sempre in Gran Bretagna.",
       "segnalazione": "",
       "fonti": [
+        "https://blog.oup.com/?p=120665",
+        "D. W. Stowe, Songs of exile: a playlist for Psalm 137, blog di Oxford University Press (2016)",
         "https://en.wikipedia.org/wiki/Rivers_of_Babylon"
       ],
       "fonti_da_controllare": [],

@@ -244,13 +244,16 @@
       "tappa": "1-13",
       "voce": "il breviario miniato di Caterina Vigri",
       "gesto": "disegnare e colorare le piccole figure con il pennello fine",
-      "legame": "Caterina Vigri, clarissa del Corpus Domini di Ferrara, miniò il proprio breviario.",
-      "curiosita": "Visse nel convento dal 1431 al 1456 (data da Wikipedia).",
-      "segnalazione": "",
+      "legame": "Caterina Vigri, clarissa del Corpus Domini di Ferrara, preparò un breviario miniato con l'aiuto delle altre monache. Vi dipinse anche piccole immagini di Gesù bambino.",
+      "curiosita": "Il breviario oggi è a Bologna, nel monastero dove Caterina si trasferì.",
+      "segnalazione": "La fonte aperta non dice se il breviario fu fatto a Ferrara o a Bologna: da controllare sull'edizione del 2004.",
       "fonti": [
+        "https://teca.unibo.it/article/download/18780/18441/82416",
         "https://en.wikipedia.org/wiki/Corpus_Domini,_Ferrara"
       ],
-      "fonti_da_controllare": [],
+      "fonti_da_controllare": [
+        "Pregare con le immagini. Il breviario di Caterina Vigri, a cura di V. Fortunati e C. Leonardi, SISMEL, Firenze 2004"
+      ],
       "verificata": true,
       "termini_immagine": [
         "Caterina Vigri breviary",
@@ -1714,10 +1717,12 @@
       "tappa": "4-4",
       "voce": "gli artigiani di Deir el-Medina",
       "gesto": "dipingere i geroglifici sulla parete",
-      "legame": "A Deir el-Medina, davanti a Tebe, viveva il villaggio degli artigiani che scavavano e decoravano le tombe dei faraoni. Non erano schiavi: erano liberi, pagati dallo stato con razioni di cibo.",
-      "curiosita": "Una volta le razioni tardarono troppo: gli operai posarono gli attrezzi e se ne andarono. Un vero sciopero, più di tremila anni fa.",
+      "legame": "A Deir el-Medina, davanti a Tebe, viveva il villaggio degli artigiani che scavavano e decoravano le tombe dei faraoni. Erano fra i lavoratori più rispettati e meglio pagati d'Egitto.",
+      "curiosita": "Nel 1159 a.C. la paga tardò quasi un mese: gli operai posarono gli attrezzi e marciarono gridando «Abbiamo fame!». È il primo sciopero di cui si ha notizia.",
       "segnalazione": "",
       "fonti": [
+        "https://www.worldhistory.org/article/1089",
+        "J. J. Mark, The First Labor Strike in History, World History Encyclopedia",
         "https://en.wikipedia.org/wiki/Deir_el-Medina"
       ],
       "fonti_da_controllare": [],
@@ -1750,9 +1755,10 @@
       "voce": "l'albero d'argento di Karakorum",
       "gesto": "fondere e cesellare l'argento",
       "legame": "Nel palazzo del Gran Khan a Karakorum c'era un grande albero d'argento con frutti d'argento, quattro serpenti dorati e un angelo che suonava la tromba. Lo fece Guillaume Boucher, un orafo di Parigi portato lì come prigioniero.",
-      "curiosita": "Quando l'angelo alzava la tromba, dalle bocche dei serpenti uscivano le bevande per gli ospiti. Lo racconta Guglielmo di Rubruck, che lo vide nel 1254.",
-      "segnalazione": "",
+      "curiosita": "Dai tubi nascosti nell'albero uscivano le bevande per gli ospiti. Lo racconta Guglielmo di Rubruck, un frate che era lì mentre lo finivano, nel 1254.",
+      "segnalazione": "I quattro serpenti dorati vengono solo da Wikipedia. Le bevande erano in gran parte alcoliche: non dirlo come attrattiva.",
       "fonti": [
+        "https://publicdomainreview.org/2019/04/04/the-khans-drinking-fountain/",
         "https://en.wikipedia.org/wiki/Karakorum"
       ],
       "fonti_da_controllare": [],
@@ -2103,9 +2109,11 @@
       "voce": "le trapunte di Baltimora",
       "gesto": "cucire i ritagli colorati su ogni riquadro",
       "legame": "A Baltimora, negli anni Quaranta dell'Ottocento, nacquero le trapunte «album»: tanti riquadri di stoffa, ognuno con un disegno diverso cucito sopra.",
-      "curiosita": "Spesso chi le cuciva firmava i riquadri con l'inchiostro e ci scriveva poesie e motti.",
+      "curiosita": "Spesso ogni riquadro era firmato da una persona diversa. In una trapunta del Metropolitan Museum quasi tutti hanno nome e data, dal 1846 al 1852.",
       "segnalazione": "",
       "fonti": [
+        "https://www.metmuseum.org/art/collection/search/13877",
+        "The Metropolitan Museum of Art, Baltimore Album Quilt",
         "https://en.wikipedia.org/wiki/Baltimore_album_quilts"
       ],
       "fonti_da_controllare": [],
