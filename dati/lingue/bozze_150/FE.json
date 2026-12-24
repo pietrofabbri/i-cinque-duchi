@@ -1039,53 +1039,68 @@
     {
       "tappa": "2-6",
       "voce": "i detti sul pensare e il filosofare",
-      "legame": "Elea è la patria dei filosofi eleati, Parmenide e Zenone.",
+      "legame": "Elea è la patria dei filosofi Parmenide e Zenone, che con i loro ragionamenti mettevano alla prova la mente di chi ascoltava.",
       "curiosita": "",
-      "segnalazione": "Ricontrollato il 14/12/2026 in Ferri 1889 e nel glossario e nei proverbi del traduttore: nessun detto utilizzabile su questo tema.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Velia Elea",
         "Porta Rosa Velia"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Dlimarss al zzarvél",
+        "significato": "Assottigliare, aguzzare, distillare l'ingegno o il cervello: pensarci su con grande impegno.",
+        "fonte": "Ferri 1889, s.v. Dlimàrss"
+      }
     },
     {
       "tappa": "2-7",
-      "voce": "i detti sulla campagna e le ville",
-      "legame": "Tuscolo fu luogo di ville romane in collina: il campo copre i detti sulla campagna.",
+      "voce": "i detti sulla villeggiatura",
+      "legame": "Sulle alture di Tuscolo i Romani ricchi avevano le ville dove passare l'estate: anche Cicerone ne aveva una.",
       "curiosita": "",
-      "segnalazione": "Ricontrollato il 14/12/2026 in Ferri 1889 e nel glossario e nei proverbi del traduttore: nessun detto utilizzabile su questo tema.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "Cicerone, Tusculanae disputationes 1.4.7 (fonti/latino/cicerone-tusculanae-disputationes.txt)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Tuscolo",
         "Frascati Tuscolo"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Passar l'istà in t'un sit",
+        "significato": "Passare l'estate in un luogo: in italiano antico si diceva «statare».",
+        "fonte": "Ferri 1889, s.v. Passar"
+      },
+      "sostituita": "«i detti sulla campagna e le ville»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto utilizzabile su questo campo."
     },
     {
       "tappa": "2-8",
-      "voce": "i detti su Milano e il lavoro",
-      "legame": "Milano è la città del lavoro per eccellenza nell'immaginario padano.",
+      "voce": "i detti sul saper fare di tutto",
+      "legame": "A Milano, alla corte di Ludovico il Moro, Leonardo da Vinci fu pittore, ingegnere, musicista e inventore di feste: l'uomo che sapeva fare di tutto.",
       "curiosita": "",
-      "segnalazione": "Ricontrollato il 14/12/2026 in Ferri 1889 e nel glossario e nei proverbi del traduttore: nessun detto utilizzabile su questo tema.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Milano Duomo",
         "Navigli Milano"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Òm bón da tùt",
+        "significato": "Uomo buono a tutto: uomo da bosco e da riviera.",
+        "fonte": "Ferri 1889, s.v. Òm"
+      },
+      "sostituita": "«i detti su Milano e il lavoro»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto utilizzabile su questo campo."
     },
     {
       "tappa": "2-9",
@@ -1172,37 +1187,57 @@
     },
     {
       "tappa": "2-12",
-      "voce": "i detti sulle porte e il dazio",
-      "legame": "La porta di Ferrara è una soglia della cinta muraria: il campo copre i detti sul varcare le porte della città.",
+      "voce": "i detti sul varcare monti e fiumi",
+      "legame": "La porta porta a Cartagine e ad Annibale, che per arrivare in Italia attraversò il Rodano e poi le Alpi con il suo esercito.",
       "curiosita": "",
-      "segnalazione": "Ricontrollato il 14/12/2026 in Ferri 1889 e nel glossario e nei proverbi del traduttore: nessun detto utilizzabile su questo tema.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Sono modi di dire in senso proprio, non proverbi.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "Livio, Ab urbe condita 21.26-37 (fonti/latino/livio-ab-urbe-condita.txt)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Porta di Ferrara",
         "Mura di Ferrara"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Passar un mont",
+          "significato": "Valicare un monte.",
+          "fonte": "Ferri 1889, s.v. Passar"
+        },
+        {
+          "detto": "Passar un fium",
+          "significato": "Traghettare, passare un fiume.",
+          "fonte": "Ferri 1889, s.v. Passar"
+        }
+      ],
+      "sostituita": "«i detti sulle porte e il dazio»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto utilizzabile su questo campo."
     },
     {
       "tappa": "2-13",
-      "voce": "i detti sul ponte e il guado",
-      "legame": "Roma antica fu città di ponti sul Tevere: il campo raccoglie i detti sul passare i fiumi.",
+      "voce": "i detti sul giudicare gli uomini",
+      "legame": "A Roma Catone fu censore: doveva contare i cittadini e giudicarli, e poteva togliere un uomo dal Senato.",
       "curiosita": "",
-      "segnalazione": "Ricontrollato il 14/12/2026 in Ferri 1889 e nel glossario e nei proverbi del traduttore: nessun detto utilizzabile su questo tema.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg025/tlg0007.tlg025.perseus-eng2.xml",
+        "Plutarco, Vita di Catone il Censore 16-17"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Ponte Milvio",
         "Tevere ponti"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "J'òman in s'misura brisa a pèrtagh",
+        "significato": "Gli uomini non si misurano a pertiche: detto contro chi disprezza una persona solo perché è bassa di statura.",
+        "fonte": "Ferri 1889, s.v. Òm"
+      },
+      "sostituita": "«i detti sul ponte e il guado»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto utilizzabile su questo campo."
     },
     {
       "tappa": "2-14",
@@ -1282,20 +1317,27 @@
     },
     {
       "tappa": "2-17",
-      "voce": "i detti sull'acqua e le fontane",
-      "legame": "Roma è la città degli acquedotti e delle fontane.",
+      "voce": "i detti su chi cade in disgrazia",
+      "legame": "A Roma Tiberio Gracco perse l'appoggio dei potenti: durante un'assemblea i senatori e i loro seguaci gli si gettarono contro tutti insieme e lo uccisero.",
       "curiosita": "",
-      "segnalazione": "Ricontrollato il 14/12/2026 in Ferri 1889 e nel glossario e nei proverbi del traduttore: nessun detto utilizzabile su questo tema.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg052/tlg0007.tlg052.perseus-eng1.xml",
+        "Plutarco, Vita di Tiberio Gracco 18-19"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Fontana di Trevi",
         "Acquedotto romano"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Quand i dis: Dai a cal càn, tut i gh'è drè",
+        "significato": "Quando dicono «dagli a quel cane», tutti gli sono addosso: sopra l'albero caduto ognuno corre a far legna (proverbio).",
+        "fonte": "Ferri 1889, s.v. Can"
+      },
+      "sostituita": "«i detti sull'acqua e le fontane»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto utilizzabile su questo campo."
     },
     {
       "tappa": "2-18",
@@ -1385,20 +1427,25 @@
     },
     {
       "tappa": "2-22",
-      "voce": "i detti su Venezia e la laguna",
-      "legame": "Venezia è la vicina e rivale storica di Ferrara; il campo raccoglie i detti ferraresi su Venezia.",
+      "voce": "i detti su Pantalone e le maschere",
+      "legame": "Pantalone, il vecchio mercante, è la maschera di Venezia nella commedia dell'arte.",
       "curiosita": "",
-      "segnalazione": "Ricontrollato il 14/12/2026 in Ferri 1889 e nel glossario e nei proverbi del traduttore: nessun detto utilizzabile su questo tema.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Venezia laguna",
         "Canal Grande"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Far da Zvàna e da Pantalón",
+        "significato": "Fare tutto da sé, essere buono a tutto: far da Marta e da Maddalena.",
+        "fonte": "Ferri 1889, s.v. Pantalón"
+      },
+      "sostituita": "«i detti su Venezia e la laguna»: nel vocabolario di Ferri per Venezia c'è solo un nomignolo, nessun detto."
     },
     {
       "tappa": "2-23",
@@ -1425,37 +1472,54 @@
     },
     {
       "tappa": "2-24",
-      "voce": "i detti sulla bottega e l'apprendista",
-      "legame": "Firenze è la città delle botteghe d'arte.",
+      "voce": "i detti sul capire il parlare coperto",
+      "legame": "Il fiorentino Leon Battista Alberti scrisse un trattato sui cifrari, cioè su come scrivere messaggi che solo chi ha la chiave può capire.",
       "curiosita": "",
-      "segnalazione": "Ricontrollato il 14/12/2026 in Ferri 1889 e nel glossario e nei proverbi del traduttore: nessun detto utilizzabile su questo tema.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Bottega rinascimentale",
         "Firenze Oltrarno"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Magnar la fòia",
+        "significato": "Mangiare la foglia: capire ciò a cui qualcuno allude con parole velate.",
+        "fonte": "Ferri 1889, s.v. Fòia"
+      },
+      "sostituita": "«i detti sulla bottega e l'apprendista»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto utilizzabile su questo campo."
     },
     {
       "tappa": "2-25",
-      "voce": "i detti sui giardini e gli orti",
-      "legame": "L'Addizione Erculea comprendeva giardini e orti dentro le mura.",
+      "voce": "i detti sui muri dritti",
+      "legame": "Per ingrandire Ferrara, Ercole I affidò a Biagio Rossetti il disegno di strade, mura e palazzi nuovi: l'Addizione Erculea.",
       "curiosita": "",
-      "segnalazione": "Ricontrollato il 14/12/2026 in Ferri 1889 e nel glossario e nei proverbi del traduttore: nessun detto utilizzabile su questo tema.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Sono modi di dire del mestiere, in senso proprio.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Addizione Erculea",
         "Ferrara orti"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "A fil a piomb",
+          "significato": "A perpendicolo: dritto come il filo con il piombo dei muratori.",
+          "fonte": "Ferri 1889, s.v. A fil a piomb"
+        },
+        {
+          "detto": "Misurar col cumpàss",
+          "significato": "Misurare con il compasso: compassare.",
+          "fonte": "Ferri 1889, s.v. Cumpàss"
+        }
+      ],
+      "sostituita": "«i detti sui giardini e gli orti»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto utilizzabile su questo campo."
     },
     {
       "tappa": "2-26",
@@ -1528,33 +1592,37 @@
     },
     {
       "tappa": "2-29",
-      "voce": "i detti sul confine e il passaggio",
-      "legame": "La porta di Ferrara è un confine fra città e campagna: campo dei detti di confine.",
+      "voce": "i detti sul nome e la fama",
+      "legame": "La porta porta ad Amerigo Vespucci: dal suo nome viene il nome America.",
       "curiosita": "",
-      "segnalazione": "Ricontrollato il 14/12/2026 in Ferri 1889 e nel glossario e nei proverbi del traduttore: nessun detto utilizzabile su questo tema.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/The-Letters-of-Amerigo-Vespucciand-other-documents-illustrative-of-his-career_36924/master/36924-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Porta di Ferrara",
         "Confini Ferrara"
       ],
-      "esempio_noto": ""
+      "esempio_noto": {
+        "detto": "Brut nom",
+        "significato": "Cattiva fama, cattiva nomea.",
+        "fonte": "Ferri 1889, s.v. Nòm"
+      },
+      "sostituita": "«i detti sul confine e il passaggio»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto utilizzabile su questo campo."
     },
     {
       "tappa": "2-30",
       "voce": "i detti sulla moda e i vestiti",
-      "legame": "La corte estense era nota per i costumi e le vesti.",
+      "legame": "Alla corte di Ferrara chi progetta decide come usare la stoffa, i mattoni e la terra: il campo raccoglie i detti sui vestiti e sul non sprecare.",
       "curiosita": "",
-      "segnalazione": "",
+      "segnalazione": "Tolto il 24/12/2026 il secondo detto, «Quél ch'an va in zzést va in mànagh», perché è già alla tappa 1-16.",
       "fonti": [
         "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
-      ],
+      "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
         "Moda rinascimentale",
@@ -1565,11 +1633,6 @@
           "detto": "D'un tabàr far 'na brèta",
           "significato": "Per ignoranza ridurre quasi al niente una cosa grande, a forza di tagliuzzarla: far d'una lancia un zipolo (proverbio).",
           "fonte": "Ferri 1889, s.v. Tabàr"
-        },
-        {
-          "detto": "Quél ch'an va in zzést va in mànagh",
-          "significato": "Quel che non va nelle maniche va nei gheroni (proverbio).",
-          "fonte": "Ferri 1889, s.v. Zzèst"
         }
       ]
     },
