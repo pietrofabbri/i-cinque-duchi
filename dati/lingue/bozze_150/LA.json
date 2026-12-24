@@ -2026,20 +2026,20 @@
   {
    "tappa": "4-11",
    "voce": "L'Introduttorio di Abu Ma'shar",
-   "latino": "Introductorium",
-   "legame": "Abu Ma'shar, astrologo di Baghdad, fu tradotto in latino.",
+   "latino": "Introductorium in astronomiam",
+   "legame": "Abu Ma'shar fu il più celebre astrologo di Baghdad, al tempo dei califfi. Nel XII secolo il suo libro fu tradotto due volte in latino, e l'Europa studiò le stelle, e le superstizioni sulle stelle, anche grazie a lui.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Abu Ma'shar"
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Abu_Ma%27shar_al-Balkhi"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Abu Ma'shar",
     "Baghdad"
    ],
-   "verifica_testi_locali": "Passo non trovato: l'Introductorium di Abu Ma'shar (traduzione di Ermanno di Dalmazia, 1489) è scaricato, ma l'OCR gotico è troppo scadente per riscontrare un passo."
+   "verifica_testi_locali": "Titolo e stampa del 1489 (Augusta, Ratdolt) concordano con albumasar-introductorium-in-astronomiam-1489.txt; l'OCR gotico è troppo scadente per riscontrare un passo."
   },
   {
    "tappa": "4-12",

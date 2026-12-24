@@ -2064,15 +2064,15 @@
     {
       "tappa": "4-25",
       "voce": "le trapunte di Baltimora",
-      "gesto": "cucire i ritagli di stoffa sul fondo",
-      "legame": "Le Baltimore Album Quilts furono cucite a Baltimora negli anni 1840-50.",
-      "curiosita": "",
-      "segnalazione": "Epoca successiva a quella di Ercole II.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Maryland Center for History"
+      "gesto": "cucire i ritagli colorati su ogni riquadro",
+      "legame": "A Baltimora, negli anni Quaranta dell'Ottocento, nacquero le trapunte «album»: tanti riquadri di stoffa, ognuno con un disegno diverso cucito sopra.",
+      "curiosita": "Spesso chi le cuciva firmava i riquadri con l'inchiostro e ci scriveva poesie e motti.",
+      "segnalazione": "",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Baltimore_album_quilts"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Baltimore album quilt",
         "trapunta Baltimora"
@@ -2100,14 +2100,14 @@
       "tappa": "4-27",
       "voce": "la carta marmorizzata ebru",
       "gesto": "deporre il colore sull'acqua e adagiarvi la carta",
-      "legame": "Nell'impero ottomano l'ebru è l'arte della carta marmorizzata, UNESCO (2014).",
+      "legame": "L'ebru è l'arte turca della carta marmorizzata: si spruzzano i colori su una bacinella d'acqua, si muovono in disegni e si appoggia sopra il foglio. Dal 2014 è nella lista UNESCO del patrimonio immateriale.",
       "curiosita": "",
-      "segnalazione": "Anno UNESCO e legame con Costantinopoli da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "UNESCO: Ebru"
+      "segnalazione": "La fonte parla della Turchia, non di Scutari o Costantinopoli in particolare.",
+      "fonti": [
+        "https://ich.unesco.org/en/RL/ebru-turkish-art-of-marbling-00644"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "ebru marbling",
         "carta marmorizzata"

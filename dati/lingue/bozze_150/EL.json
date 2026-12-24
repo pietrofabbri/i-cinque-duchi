@@ -1775,15 +1775,16 @@
   {
    "tappa": "4-1",
    "voce": "la birra di Ninkasi",
-   "legame": "Un inno sumerico alla dea Ninkasi è una ricetta della birra; Uruk è una delle prime città sumere.",
+   "legame": "Uruk era una città dei Sumeri. Su alcune tavolette d'argilla di quasi quattromila anni fa si legge un inno a Ninkasi, la dea della birra: descrive passo per passo, in poesia, come si preparava la bevanda.",
    "curiosita": "La parola greca sikera si trova nel Nuovo Testamento, per «bevanda forte».",
-   "segnalazione": "Alcol: solo come storia dell'agricoltura e della scrittura; il testo è sumerico.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Enciclopedia Britannica, «Ninkasi»",
-    "ETCSL, Hymn to Ninkasi"
+   "segnalazione": "Alcol: solo come storia dell'agricoltura e della scrittura. Una copia dell'inno viene da Nippur, non da Uruk.",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Ninkasi",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0031/tlg003/tlg0031.tlg003.perseus-grc2.xml",
+    "Vangelo di Luca 1.15"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Ninkasi hymn tablet",
     "Uruk ziggurat"
