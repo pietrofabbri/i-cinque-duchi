@@ -211,6 +211,13 @@
    "natura": "il documento non ha un controllo che confronti i suoi numeri"
   },
   {
+   "chiave": "videogioco-5-duchi-tappa-1-02.md",
+   "elenco": "SENZA",
+   "guardato_da": "sorgenti/verifica_numeri.py, controllo N2",
+   "motivo": "una tappa sola: i suoi numeri sono un esempio, non un conteggio",
+   "natura": "il documento non ha un controllo che confronti i suoi numeri"
+  },
+  {
    "chiave": "videogioco-5-duchi-roadmap-documentazione.md",
    "elenco": "SENZA",
    "guardato_da": "sorgenti/verifica_numeri.py, controllo N2",
