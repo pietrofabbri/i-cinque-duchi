@@ -1624,33 +1624,35 @@
     },
     {
       "tappa": "4-1",
-      "voce": "la tavoletta d'argilla cuneiforme",
-      "gesto": "premere lo stilo sull'argilla fresca",
-      "legame": "Uruk è la città delle prime tavolette di scrittura.",
+      "voce": "i coni di terracotta di Uruk",
+      "gesto": "modellare coni d'argilla e piantarli nel muro uno accanto all'altro",
+      "legame": "A Uruk gli archeologi trovarono un muro lungo circa nove metri fatto tutto di piccoli coni di terracotta gialla, con la testa come quella di un chiodo.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Uruk"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-9-Slice-7-Equation--to--Ethics-_35398/master/35398-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Erech»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "cuneiform tablet Uruk",
-        "tavoletta cuneiforme"
-      ]
+        "Uruk cone mosaic",
+        "coni di terracotta Uruk"
+      ],
+      "sostituita": "«la tavoletta d'argilla cuneiforme»: la fonte aperta su Uruk descrive altro lavoro d'argilla; le prime tavolette restano da confermare."
     },
     {
       "tappa": "4-2",
       "voce": "le tende ricamate khayamiya",
       "gesto": "cucire a mano i pezzi di stoffa colorata",
-      "legame": "Al Cairo la via dei Tendai (Sharia al-Khayamiya) è famosa per le tende cucite a mano.",
+      "legame": "Al Cairo c'è una strada chiamata via dei Tendai. Lì gli artigiani, seduti a gambe incrociate, cuciono a mano pezzi di cotone colorato su un fondo robusto, per farne tende e pannelli.",
       "curiosita": "",
-      "segnalazione": "Legame con le carovane debole.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani/UNESCO: Cairo"
+      "segnalazione": "Il legame è con Il Cairo, non con le carovane.",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Khayamiya"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Khayamiya Cairo",
         "khayamiya tende Cairo"
@@ -1711,15 +1713,15 @@
     {
       "tappa": "4-6",
       "voce": "l'albero d'argento di Karakorum",
-      "gesto": "sbalzare e saldare l'argento",
-      "legame": "Nel palazzo del Khan a Karakorum c'era un albero d'argento.",
-      "curiosita": "",
+      "gesto": "fondere e cesellare l'argento",
+      "legame": "Nel palazzo del Gran Khan a Karakorum c'era un grande albero d'argento con frutti d'argento, quattro serpenti dorati e un angelo che suonava la tromba. Lo fece Guillaume Boucher, un orafo di Parigi portato lì come prigioniero.",
+      "curiosita": "Quando l'angelo alzava la tromba, dalle bocche dei serpenti uscivano le bevande per gli ospiti. Lo racconta Guglielmo di Rubruck, che lo vide nel 1254.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Rubruck: Itinerarium"
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Karakorum"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Karakorum silver tree",
         "albero d'argento Karakorum"
@@ -1745,20 +1747,22 @@
     },
     {
       "tappa": "4-8",
-      "voce": "le ferriere dell'Uppland",
-      "gesto": "battere la barra rovente sotto il maglio",
-      "legame": "L'Uppland, la regione di Uppsala, ebbe grandi ferriere.",
+      "voce": "la miniera di ferro di Dannemora",
+      "gesto": "staccare il minerale dalla roccia e tirarlo su con i secchi",
+      "legame": "Dannemora, non lontano da Uppsala, era una delle miniere di ferro più antiche e ricche di Svezia. Lo scrittore Andersen la visitò: ci si calava in una botte appesa a catene di ferro.",
       "curiosita": "",
-      "segnalazione": "Legame con Uppsala da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Svezia"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Pictures-of-Sweden_12313/master/12313-8.txt",
+        "H. C. Andersen, Pictures of Sweden"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Uppland ironworks",
-        "ferriere Uppland"
-      ]
+        "Dannemora mine",
+        "miniera Dannemora Svezia"
+      ],
+      "sostituita": "«le ferriere dell'Uppland»: la fonte aperta parla della miniera di Dannemora, non delle ferriere della regione in generale."
     },
     {
       "tappa": "4-9",
@@ -1800,14 +1804,15 @@
       "tappa": "4-11",
       "voce": "la carta di Baghdad",
       "gesto": "setacciare la polpa e stendere il foglio",
-      "legame": "La prima fabbrica di carta del mondo islamico fu a Baghdad nel 794.",
+      "legame": "Le prime cartiere di Baghdad furono fondate al tempo del califfo Harun al-Rashid, quello delle Mille e una notte, verso l'anno 800.",
       "curiosita": "",
-      "segnalazione": "Data da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: paper"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-5-Slice-1-Calhoun--to--Camoens-_32975/master/32975-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Caliphate»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Baghdad paper mill",
         "carta di Baghdad"
@@ -1888,37 +1893,41 @@
     },
     {
       "tappa": "4-16",
-      "voce": "la lucidatura della pietra maurya",
-      "gesto": "lisciare la pietra con sabbia fino a specchio",
-      "legame": "I pilastri di Ashoka hanno la superficie lucidata.",
+      "voce": "le mura di legno di Pataliputra",
+      "gesto": "squadrare i tronchi e incastrare le travi",
+      "legame": "Megastene, che ci visse come ambasciatore, descrisse Pataliputra circondata da un muro di legno, con fori da cui gli arcieri potevano tirare le frecce.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Ashoka"
+      "fonti": [
+        "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+        "Strabone, Geografia 15.1.36"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Ashoka pillar polish",
-        "pilastro di Ashoka"
-      ]
+        "Pataliputra wooden palisade",
+        "Pataliputra Kumhrar"
+      ],
+      "sostituita": "«la lucidatura della pietra maurya»: nessuna fonte aperta sulla lucidatura dei pilastri di Ashoka."
     },
     {
       "tappa": "4-17",
-      "voce": "lo zardozi",
-      "gesto": "ricamare fili d'oro su velluto con l'uncinetto",
-      "legame": "Delhi mogul ebbe ricamatori di zardozi.",
+      "voce": "il ricamo d'oro di Delhi",
+      "gesto": "fissare i fili d'oro e d'argento sulla stoffa con l'ago",
+      "legame": "Delhi è famosa per la filigrana e i ricami d'oro e d'argento, insieme a gioielli, mussole e scialli.",
       "curiosita": "",
-      "segnalazione": "Bombay non è considerata.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: zardozi"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-7-Slice-10-David-St--to--Demidov-_38892/master/38892-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Delhi»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "zardozi Delhi",
-        "zardozi ricamo"
-      ]
+        "gold embroidery India"
+      ],
+      "sostituita": "«lo zardozi»: il termine zardozi non è nella fonte aperta, che conferma però il ricamo d'oro e d'argento di Delhi."
     },
     {
       "tappa": "4-18",
@@ -1977,20 +1986,24 @@
     },
     {
       "tappa": "4-21",
-      "voce": "la damaschinatura dell'acciaio",
-      "gesto": "incidere l'acciaio e batterci il filo d'oro",
-      "legame": "Toledo fu celebre per le spade damascate.",
+      "voce": "le lame di spada di Toledo",
+      "gesto": "forgiare la lama e temprarla nell'acqua",
+      "legame": "Toledo, in Spagna, fu celebre per secoli per le lame delle sue spade.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Toledo"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Slice-7-Bible--to--Bisectrix-_34702/master/34702-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Bilbo»",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Part-1-Slice-3-Banks--to--Bassoon-_27480/master/27480-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Basque Provinces»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Toledo damascene",
-        "damaschinatura Toledo"
-      ]
+        "Toledo sword",
+        "spada di Toledo"
+      ],
+      "sostituita": "«la damaschinatura dell'acciaio»: la fonte aperta conferma la fama delle lame, non la damaschinatura."
     },
     {
       "tappa": "4-22",

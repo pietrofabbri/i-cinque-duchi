@@ -2333,21 +2333,23 @@
   },
   {
    "tappa": "4-29",
-   "voce": "il kompot",
-   "legame": "Il kompot di frutta secca è la bevanda della vigilia di Natale polacca.",
+   "voce": "il latte di Chopin",
+   "legame": "Chopin, cresciuto a Varsavia, visse a Parigi. Nel 1839, mentre si riprendeva da una malattia, scrisse a un amico rimasto a Parigi che non beveva più né caffè né vino, ma latte.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «Polonia»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Frederick-Chopin-as-a-Man-and-Musician---Complete_4973/master/4973-8.txt",
+    "F. Niecks, Frederick Chopin as a Man and Musician"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "kompot Poland",
-    "Warsaw"
+    "Chopin portrait",
+    "glass of milk"
    ],
-   "parola_greca": "ξηρός (xērós)",
-   "legame_greco": "diretto: «secco»"
+   "parola_greca": "γαλαξίας (galaxías)",
+   "legame_greco": "diretto: «Via Lattea», da γάλα «latte»",
+   "sostituita": "«il kompot»: nessuna fonte aperta sul kompot di Natale."
   },
   {
    "tappa": "4-30",

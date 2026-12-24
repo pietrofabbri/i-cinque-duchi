@@ -2033,14 +2033,15 @@
     {
       "tappa": "4-21",
       "voce": "il canto mozarabico",
-      "legame": "Il rito mozarabico si celebra ancora nella cattedrale di Toledo, con un canto proprio.",
+      "legame": "A Toledo sopravvive il rito mozarabico, l'antica liturgia dei cristiani di Spagna: un tempo si usava in tutto il paese, poi rimase solo in una cappella della città. È famoso per il numero e la lunghezza dei suoi inni.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Mozarabic chant»"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-4-Part-3-Brescia--to--Bulgaria-_19699/master/19699-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Breviary»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Rito mozarabico",
         "Toledo"
@@ -2120,20 +2121,22 @@
     },
     {
       "tappa": "4-26",
-      "voce": "la ciaccona",
-      "legame": "La ciaccona, danza e forma musicale, arrivò in Spagna dalle Americhe.",
+      "voce": "le chitarre sui canali di Messico",
+      "legame": "La chitarra, lo strumento simbolo della Spagna, è di casa anche in Messico. Nell'Ottocento, sui canali di Città del Messico, che sorge dove c'era Tenochtitlán, gli indigeni scivolavano in canoa cantando e ballando al suono delle chitarre, con ghirlande di fiori.",
       "curiosita": "",
-      "segnalazione": "Da confermare su Grove.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Chaconne»"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Life-in-Mexico_9364/master/9364-8.txt",
+        "F. Calderón de la Barca, Life in Mexico (1843)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Ciaccona",
-        "Tenochtitlán"
+        "Mexico City canal canoe",
+        "Xochimilco guitar"
       ],
-      "aggancio_inglese": "«Chaconne» è la forma usata anche nella musica inglese (da confermare)."
+      "aggancio_inglese": "Lo racconta in inglese Fanny Calderón de la Barca, scrittrice scozzese, nel libro «Life in Mexico» (1843).",
+      "sostituita": "«la ciaccona»: la Britannica 1911 dice che in Spagna la portarono i Mori, non le Americhe: origine contesa."
     },
     {
       "tappa": "4-27",

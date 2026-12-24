@@ -1866,19 +1866,19 @@
    "tappa": "4-3",
    "voce": "L'elisir di lunga vita",
    "latino": "elixir vitae",
-   "legame": "Il primo imperatore Qin cercò l'immortalità con pillole al mercurio.",
+   "legame": "A Xianyang regnava il primo imperatore Qin. Invecchiando cercò disperatamente l'elisir di lunga vita e mandò navi piene di giovani a cercarlo oltre il mare. Secondo un'ipotesi morì proprio per un elisir che conteneva mercurio.",
    "curiosita": "",
-   "segnalazione": "Termine latino medievale, non romano.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Sima Qian; Treccani «elisir»"
+   "segnalazione": "«Elixir vitae» è latino medievale, non romano.",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Qin Shi Huang",
     "Xianyang"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo latino locale sul primo imperatore Qin (Svetonio e Curzio Rufo non ne parlano)."
+   "verifica_testi_locali": "Nessun testo latino locale sul primo imperatore Qin: la voce si regge sulla pagina aperta."
   },
   {
    "tappa": "4-4",
@@ -2288,21 +2288,26 @@
   },
   {
    "tappa": "4-24",
-   "voce": "La geomanzia cinese di Ricci",
-   "latino": "geomantia",
-   "legame": "Ricci visse a Nanchang e descrisse il feng shui.",
-   "curiosita": "",
+   "voce": "I talismani del monte Longhu",
+   "latino": "amuletum",
+   "legame": "Nel Jiangxi, la provincia di Nanchang, c'è il monte Longhu. Lì viveva il capo dei taoisti, che diceva di aver ereditato dal primo maestro libri, talismani, sigillo e spada contro i demoni.",
+   "curiosita": "Anche i Romani avevano i loro amuleti: Plinio racconta che si piantava il ciclamino in casa contro i veleni.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Trigault, De Christiana expeditione"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-16-Slice-2-Lamennais-Robert-de--to--Latini-Brune__41773/master/41773-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Lâo-tsze»",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml",
+    "Plinio il Vecchio, NH 25.115"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Matteo Ricci",
-    "Nanchang"
+    "Mount Longhu",
+    "Taoist talisman"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale su Matteo Ricci e la geomanzia."
+   "latino_testo": "Plinio il Vecchio, NH 25.115 (sul ciclamino): «in omnibus serenda domibus, si verum est, ubi sata sit, nihil nocere mala medicamenta; amuletum vocant».",
+   "verifica_testi_locali": "Passo riscontrato sul testo Perseus di Plinio. Il passo latino riguarda gli amuleti in generale, non la Cina.",
+   "sostituita": "«La geomanzia cinese di Ricci»: nessuna fonte aperta sulla descrizione di Ricci."
   },
   {
    "tappa": "4-25",
@@ -2395,20 +2400,22 @@
   {
    "tappa": "4-29",
    "voce": "Il radio come panacea",
-   "latino": "radium",
-   "legame": "I Curie scoprirono il radio: seguirono prodotti falsi.",
+   "latino": "radius",
+   "legame": "Marie Curie, nata a Varsavia, scoprì il radio a Parigi nel 1898 con il marito Pierre. Qualcuno ne approfittò: si vendevano saponi, creme e perfino acqua «al radio» come se facessero bene. Erano invece pericolosi, e furono vietati.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica"
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Radium",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-7-Slice-8-Cube--to--Daguerre-Louis-_38709/master/38709-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Curie, Pierre»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Radium",
     "Curie"
    ],
-   "verifica_testi_locali": "Passo non trovato: «radium» e i Curie sono moderni, non in testi latini antichi."
+   "verifica_testi_locali": "«Radium» è latino scientifico moderno, da radius «raggio»: nessun testo antico da riscontrare."
   },
   {
    "tappa": "4-30",
