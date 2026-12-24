@@ -2387,7 +2387,7 @@
    "tappa": "5-1",
    "voce": "il Green River",
    "legame": "Il Green River è una bibita verde al limone e lime, prodotta a Chicago dal 1919.",
-   "curiosita": "Oggi si vende soprattutto a San Patrizio, quando Chicago tinge di verde anche il suo fiume.",
+   "curiosita": "Quasi un terzo delle vendite si fa intorno a San Patrizio, quando Chicago tinge di verde anche il suo fiume.",
    "segnalazione": "",
    "fonti": [
     "https://www.atlasobscura.com/foods/green-river-soda"
@@ -2845,8 +2845,8 @@
   {
    "tappa": "5-25",
    "voce": "il seltz",
-   "legame": "Il seltz in bottiglia col sifone si consegna ancora a casa a New York e in parte del New Jersey, lo Stato di Murray Hill.",
-   "curiosita": "È solo acqua del rubinetto con le bollicine. Una fabbrica di Brooklyn riempie le bottiglie con una macchina di più di cent'anni fa.",
+   "legame": "A New York e in parte del New Jersey, lo Stato di Murray Hill, il seltz arrivava a casa in bottiglie di vetro col sifone.",
+   "curiosita": "È solo acqua del rubinetto con le bollicine. Nel 2012 una fabbrica di Brooklyn riempiva ancora le bottiglie con una macchina dei primi del Novecento.",
    "segnalazione": "",
    "fonti": [
     "https://jewishstandard.timesofisrael.com/once-more-with-fizz/"
@@ -2922,7 +2922,7 @@
    "voce": "il caffè di Pasqua Rosée",
    "legame": "La prima bottega del caffè di Londra aprì nel 1652 in St. Michael's Alley. La gestiva Pasqua Rosée, che un mercante aveva portato con sé dall'Oriente: secondo una fonte era greco.",
    "curiosita": "",
-   "segnalazione": "Le fonti non concordano: c'è chi lo dice greco e chi armeno.",
+   "segnalazione": "",
    "fonti": [
     "https://raw.githubusercontent.com/GITenberg/All-About-Coffee_28500/master/28500-8.txt",
     "W. H. Ukers, All About Coffee (1922)"
@@ -2933,8 +2933,8 @@
     "Pasqua Rosée handbill",
     "Jamaica Wine House St Michael's Alley"
    ],
-   "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna",
+   "parola_greca": "καφενείο (kafenío)",
+   "legame_greco": "indiretto: parola greca moderna, «bottega del caffè»",
    "sostituita": "«il tè English Breakfast»: nessuna fonte aperta sul legame con Londra."
   },
   {
