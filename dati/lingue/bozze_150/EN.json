@@ -2286,14 +2286,14 @@
     {
       "tappa": "5-5",
       "voce": "l'opera «Doctor Atomic» di Adams",
-      "legame": "L'opera «Doctor Atomic» di John Adams racconta il test nucleare del progetto di Los Alamos.",
-      "curiosita": "",
-      "segnalazione": "Solo titolo.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «John Adams»"
+      "legame": "L'opera di John Adams racconta gli ultimi giorni prima della prova della prima bomba atomica, nel luglio 1945. Si svolge a Los Alamos e nel vicino sito di Trinity, con lo scienziato Oppenheimer come protagonista.",
+      "curiosita": "La prima fu a San Francisco nel 2005.",
+      "segnalazione": "",
+      "fonti": [
+        "https://ahf.nuclearmuseum.org/ahf/history/doctor-atomic/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Doctor Atomic",
         "Los Alamos"
@@ -2478,19 +2478,19 @@
     {
       "tappa": "5-16",
       "voce": "il grunge di Seattle",
-      "legame": "Seattle fu la città del grunge, con Nirvana e Pearl Jam.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Grunge»"
+      "legame": "Alla fine degli anni Ottanta la piccola casa discografica Sub Pop fece conoscere al mondo le band di Seattle con l'etichetta «grunge». «Nevermind» dei Nirvana ebbe un successo mondiale nell'inverno 1991-1992.",
+      "curiosita": "Secondo lo storico HistoryLink la fama di una città con un solo stile era falsa: le band di Seattle erano molto diverse fra loro.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.historylink.org/file/2374"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Grunge",
         "Seattle"
       ],
-      "aggancio_inglese": "I testi del grunge sono in inglese."
+      "aggancio_inglese": "«Grunge» è una parola inglese: vuol dire «sporcizia»."
     },
     {
       "tappa": "5-17",
@@ -2684,14 +2684,14 @@
     {
       "tappa": "5-28",
       "voce": "la chitarra di Jimi Hendrix",
-      "legame": "Jimi Hendrix nacque a Seattle nel 1942.",
+      "legame": "Jimi Hendrix nacque a Seattle il 27 novembre 1942. Verso i quindici anni ebbe dal padre una vecchia chitarra da cinque dollari e imparò a suonarla da solo.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Jimi Hendrix»"
+      "segnalazione": "",
+      "fonti": [
+        "https://www.historylink.org/file/2498"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Jimi Hendrix",
         "Seattle"

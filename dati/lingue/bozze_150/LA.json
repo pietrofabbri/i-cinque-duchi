@@ -2478,19 +2478,20 @@
    "tappa": "5-3",
    "voce": "John Dee e l'incoronazione",
    "latino": "Monas hieroglyphica",
-   "legame": "Dee scelse la data.",
-   "curiosita": "",
+   "legame": "John Dee, nato a Londra nel 1527, era matematico e astrologo. Quando Elisabetta I salì al trono gli chiesero di scegliere un giorno fortunato per l'incoronazione. Scrisse in latino la «Monas hieroglyphica».",
+   "curiosita": "Da studente costruì per il teatro uno scarabeo volante così ben fatto che lo sospettarono di magia.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Dee"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-7-Slice-10-David-St--to--Demidov-_38892/master/38892-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Dee, John»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "John Dee",
     "Elizabeth I"
    ],
-   "verifica_testi_locali": "Passo non trovato: la Monas hieroglyphica di John Dee non è in fonti/latino."
+   "verifica_testi_locali": "La Monas hieroglyphica non è in fonti/latino: il titolo latino è confermato dall'Encyclopaedia Britannica 1911."
   },
   {
    "tappa": "5-4",
@@ -2533,19 +2534,21 @@
    "tappa": "5-6",
    "voce": "Il 666",
    "latino": "numerus bestiae",
-   "legame": "Il 666 e Babilonia.",
+   "legame": "Nell'Apocalisse «Babilonia la grande» è la città nemica di Dio. Lo stesso libro dà un numero alla bestia: 666. Da qui è nata la paura di quel numero.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Apocalisse 13,18"
+   "segnalazione": "Nell'Apocalisse Babilonia è un simbolo, non la città della Mesopotamia; è lo stesso nome.",
+   "fonti": [
+    "fonti/latino/vulgata-apocalypsis.txt",
+    "Vulgata, Apocalisse 13,18 e 16,19"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Babylon",
     "666"
    ],
-   "verifica_testi_locali": "Passo non trovato: «numerus bestiae» è nell'Apocalisse (13,18), non in fonti/latino."
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/vulgata-apocalypsis.txt.",
+   "latino_testo": "Apocalisse 13,18: «computet numerum bestiae. Numerus enim hominis est: et numerus eius sexcenti sexaginta sex»; 16,19: «Et Babylon magna venit in memoriam ante Deum»."
   },
   {
    "tappa": "5-7",
@@ -2586,20 +2589,24 @@
   {
    "tappa": "5-9",
    "voce": "Il miasma di Broad Street",
-   "latino": "semina morbi",
-   "legame": "Snow smentì il miasma.",
-   "curiosita": "",
+   "latino": "morbidus aer",
+   "legame": "Nel 1854 il colera colpì Broad Street, a Londra. Molti credevano ancora che le malattie venissero dall'aria cattiva, come scriveva già Lucrezio. Il medico John Snow indicò invece l'acqua di una pompa della strada.",
+   "curiosita": "Varrone, più di duemila anni fa, sospettava «animali minuscoli» invisibili che entrano dal naso e dalla bocca.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Lucrezio 6"
+   "fonti": [
+    "https://pubmed.ncbi.nlm.nih.gov/10714917/",
+    "K. S. McLeod, Social Science & Medicine 50 (2000), doi.org/10.1016/s0277-9536(99)00345-7",
+    "fonti/latino/lucrezio-de-rerum-natura.txt",
+    "fonti/latino/varrone-res-rusticae.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Broad Street pump",
     "John Snow"
    ],
-   "verifica_testi_locali": "Passo non trovato: «semina morbi» non compare nel De rerum natura scaricato (cercate le forme «semina morbi», «morbi semina»); la locuzione non è attribuibile con i testi locali."
+   "verifica_testi_locali": "Passi riscontrati. Corretto il latino: «semina morbi» non è in Lucrezio, «morbidus aer» sì.",
+   "latino_testo": "Lucrezio, De rerum natura 6: «fit morbidus aer»; Varrone, Res rusticae 1.12: «crescunt animalia quaedam minuta, quae non possunt oculi consequi»."
   },
   {
    "tappa": "5-10",
@@ -2805,39 +2812,43 @@
   },
   {
    "tappa": "5-21",
-   "voce": "Erasmo e le superstizioni",
+   "voce": "San Cristoforo secondo Erasmo",
    "latino": "Moriae encomium",
-   "legame": "Erasmo satirizza le superstizioni.",
+   "legame": "Erasmo da Rotterdam scrisse l'«Elogio della follia». Ci prende in giro chi crede che basti vedere un'immagine di san Cristoforo per non morire quel giorno.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Erasmo 1511"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Praise-of-Folly_9371/master/9371-8.txt",
+    "Erasmo, Elogio della follia (trad. inglese di J. Wilson)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Erasmus Rotterdam",
     "Holbein"
    ],
-   "verifica_testi_locali": "Passo non trovato: l'Elogio della follia di Erasmo non è in fonti/latino."
+   "verifica_testi_locali": "Il testo latino di Erasmo non è in fonti/latino: il passo è letto nella traduzione inglese.",
+   "sostituita": "«Erasmo e le superstizioni»: stesso testo, voce precisata sull'esempio di san Cristoforo."
   },
   {
    "tappa": "5-22",
    "voce": "L'anno del Cavallo di Fuoco",
    "latino": "nomen atque omen",
-   "legame": "Hinoeuma 1966.",
-   "curiosita": "",
+   "legame": "In Giappone l'anno del Cavallo di Fuoco, ogni sessant'anni, è creduto di cattivo augurio per le bambine. Nel 1966 nacquero circa 463.000 bambini in meno del previsto.",
+   "curiosita": "Dopo il 1966 l'anno del Cavallo di Fuoco è tornato nel 2026.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plauto, Persa"
+   "fonti": [
+    "https://pubmed.ncbi.nlm.nih.gov/1052742/",
+    "K. Kaku, Annals of Human Biology 2 (1975), doi.org/10.1080/03014467500000651",
+    "fonti/latino/plauto-persa.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Hinoeuma",
     "Japan"
    ],
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): è la formula latina «nomen omen». Il legame con l'anno del Cavallo di fuoco (1966) non è in testi locali.",
+   "verifica_testi_locali": "Passo riscontrato: Plauto dice che il nome è già un presagio, come nel nome dell'anno giapponese.",
    "latino_testo": "Plauto, Persa 625: «Nomen atque omen quantivis iam est preti»."
   },
   {
@@ -2952,22 +2963,23 @@
   },
   {
    "tappa": "5-29",
-   "voce": "Il 5G e il complotto",
-   "latino": "cui bono",
-   "legame": "Antenne bruciate.",
+   "voce": "L'abracadabra contro la peste",
+   "latino": "abracadabra",
+   "legame": "Nel 2020 Londra ebbe la pandemia; nel 1665 aveva avuto la peste. Defoe racconta che molti portavano addosso amuleti e foglietti con la parola «abracadabra», scritta a triangolo, una lettera in meno per ogni riga.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "BBC"
+   "segnalazione": "Il libro di Defoe è un romanzo storico scritto da chi nel 1665 era un bambino: racconta usanze vere in forma di diario inventato.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/A-Journal-of-the-Plague-Year--13-Written-by-a-Citizen-Who-Continued-All-the-While-in-London_376/master/376.txt",
+    "D. Defoe, A Journal of the Plague Year (1722)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "5G mast",
-    "London"
+    "Abracadabra triangle amulet",
+    "Great Plague of London 1665"
    ],
-   "latino_testo": "Cicerone, Pro Sexto Roscio Amerino 84: «populus Romanus verissimum et sapientissimum iudicem putabat identidem in causis quaerere solebat 'cui bono' fuisset».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library). Il legame con il 5G è un'analogia."
+   "verifica_testi_locali": "La parola non è in fonti/latino; la fonte che la lega a Londra è Defoe.",
+   "sostituita": "«Il 5G e il complotto»: con «cui bono» era solo un'analogia; l'abracadabra a Londra è raccontato da una fonte aperta."
   },
   {
    "tappa": "5-30",

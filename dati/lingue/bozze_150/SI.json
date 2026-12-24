@@ -2208,20 +2208,22 @@
     },
     {
       "tappa": "5-3",
-      "voce": "la molatura dei telescopi",
-      "gesto": "levigare lo specchio con polvere abrasiva",
-      "legame": "Newton presentò il suo telescopio alla Royal Society di Londra.",
-      "curiosita": "",
-      "segnalazione": "Newton lo costruì a Cambridge.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Royal Society"
+      "voce": "le lenti di Dollond",
+      "gesto": "levigare una lente di vetro",
+      "legame": "John Dollond era figlio di un tessitore di seta di Spitalfields, a Londra, e tesseva anche lui. Poi passò a costruire strumenti ottici con il figlio Peter, e nel 1761 divenne ottico del re.",
+      "curiosita": "Newton pensava che le lenti facessero sempre un bordo colorato. Dollond trovò come evitarlo: unì due vetri diversi.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-8-Slice-6-Dodwell--to--Drama-_32758/master/32758-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Dollond, John»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Newton telescope",
-        "telescopio di Newton"
-      ]
+        "John Dollond",
+        "Dollond telescope"
+      ],
+      "sostituita": "«la molatura dei telescopi»: Newton costruì il suo telescopio a Cambridge, non a Londra; Dollond e la sua bottega sono londinesi."
     },
     {
       "tappa": "5-4",
@@ -2261,14 +2263,17 @@
       "tappa": "5-6",
       "voce": "il sigillo cilindrico babilonese",
       "gesto": "far rotolare il sigillo sull'argilla fresca",
-      "legame": "A Babilonia si usavano sigilli cilindrici.",
-      "curiosita": "",
+      "legame": "In Babilonia la pietra era rara e ogni sassolino era prezioso: gli incisori fecero così piccoli sigilli a forma di cilindro, tra i più belli dell'antichità. Le tavolette d'argilla dei conti portano spesso la loro impronta.",
+      "curiosita": "Al posto del sigillo si trova anche il segno di un'unghia: valeva come firma.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "British Museum: cylinder seals"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Part-1-Slice-1-Austria-Lower--to--Bacon-_27478/master/27478-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Babylonia and Assyria»",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-4-Slice-2-Bohemia--to--Borgia-Francis-_33614/master/33614-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Book-keeping»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "cylinder seal Babylon",
         "sigillo cilindrico"
@@ -2278,14 +2283,15 @@
       "tappa": "5-7",
       "voce": "la seta di Spitalfields",
       "gesto": "tessere al telaio",
-      "legame": "Spitalfields a Londra ebbe tessitori ugonotti.",
+      "legame": "All'inizio del Settecento il quartiere londinese di Spitalfields gareggiava con Lione nel tessere broccati di seta. I disegni di quelle stoffe sono conservati al Victoria and Albert Museum.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "V&A: Spitalfields silk"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-4-Part-3-Brescia--to--Bulgaria-_19699/master/19699-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Brocade»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Spitalfields silk",
         "seta Spitalfields"
@@ -2310,20 +2316,22 @@
     },
     {
       "tappa": "5-9",
-      "voce": "la sartoria su misura di Soho",
-      "gesto": "tagliare il tessuto con grandi forbici",
-      "legame": "Soho, il quartiere di Broad Street dove John Snow studiò il colera, ospitava molte sartorie.",
-      "curiosita": "",
-      "segnalazione": "Presenza di sarti a Soho non letta in una fonte.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Survey of London: Soho"
+      "voce": "le incisioni di William Blake",
+      "gesto": "incidere una lastra di rame",
+      "legame": "Il poeta e pittore William Blake era figlio di un commerciante di calze di Broad Street. Imparò il mestiere di incisore e aprì una bottega di stampe accanto alla casa del padre.",
+      "curiosita": "Incideva sul rame, sulla stessa lastra, le parole delle sue poesie e i disegni. Poi le pagine stampate si coloravano a mano.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-4-Slice-1-Bisharin--to--Bohea-_33550/master/33550-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Blake, William»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Soho tailor",
-        "sartoria Soho"
-      ]
+        "William Blake Songs of Innocence",
+        "William Blake engraving"
+      ],
+      "sostituita": "«la sartoria su misura di Soho»: nessuna fonte aperta legava i sarti a Broad Street; Blake visse e lavorò proprio lì."
     },
     {
       "tappa": "5-10",
@@ -2482,14 +2490,15 @@
       "tappa": "5-19",
       "voce": "gli orologiai di Clerkenwell",
       "gesto": "regolare il bilanciere",
-      "legame": "Clerkenwell, a Londra, fu per secoli il quartiere degli orologiai.",
+      "legame": "Clerkenwell, a Londra, è stato a lungo un quartiere di orologiai e gioiellieri. All'inizio del Novecento una scuola del quartiere insegnava ancora questi mestieri.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Clockmakers' Company"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-4-Cincinnatus--to--Cleruchy-_31641/master/31641-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Clerkenwell»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Clerkenwell clockmaker",
         "orologiaio Clerkenwell"
@@ -2536,33 +2545,36 @@
     },
     {
       "tappa": "5-22",
-      "voce": "la forgiatura della katana",
-      "gesto": "ripiegare e battere l'acciaio",
-      "legame": "In Giappone la katana è forgiata a mano da fabbri specializzati.",
-      "curiosita": "",
+      "voce": "la lama della katana",
+      "gesto": "levigare la lama sulla pietra",
+      "legame": "La spada giapponese ha un filo durissimo sostenuto da un metallo più morbido, così taglia ma non si spezza. Dopo il fabbro lavora il lucidatore, che leviga la lama fino alla forma finale.",
+      "curiosita": "Un solo libro elenca più di undicimila nomi di fabbri di spade.",
       "segnalazione": "Il luogo è vago («un documento del 2008»): voce nazionale.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: katana"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Japanese-Swords_41321/master/41321-8.txt",
+        "Japanese Swords (catalogo, Project Gutenberg n. 41321)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "katana forging",
         "katana forgiatura"
-      ]
+      ],
+      "sostituita": "«la forgiatura della katana»: stesso oggetto; la fonte aperta descrive soprattutto la lama e la lucidatura."
     },
     {
       "tappa": "5-23",
       "voce": "l'orologeria ginevrina",
       "gesto": "assemblare il movimento con pinzette e lente",
-      "legame": "Ginevra è la capitale svizzera dell'orologeria.",
+      "legame": "L'orologeria fu portata a Ginevra nel 1587 da Charles Cusin di Autun. Nel 1685 c'erano già cento maestri orologiai, che con trecento operai facevano cinquemila orologi all'anno.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Geneva"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-11-Slice-5-Gassendi-Pierre--to--Geocentric-_37282/master/37282-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Geneva»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Geneva watchmaking",
         "orologeria Ginevra"
@@ -2657,14 +2669,15 @@
       "tappa": "5-29",
       "voce": "il punzone di garanzia dell'argento",
       "gesto": "battere il punzone sull'oggetto",
-      "legame": "Il Goldsmiths' Hall di Londra ha dato il nome a «hallmark».",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Goldsmiths' Company"
+      "legame": "Da secoli a Londra l'argento si porta alla Goldsmiths' Hall, la sede degli orafi. Lì lo si controlla e si batte il marchio con la testa di leopardo: è la garanzia che il metallo è buono.",
+      "curiosita": "Il controllo di qualità dell'argento ebbe una legge già sotto re Edoardo I, più di settecento anni fa.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Chats-on-Old-Silver_58757/master/58757-0.txt",
+        "A. Hayden, Chats on Old Silver"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "hallmark Goldsmiths' Hall",
         "punzone argento"

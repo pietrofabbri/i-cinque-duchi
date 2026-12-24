@@ -2403,33 +2403,36 @@
   },
   {
    "tappa": "5-2",
-   "voce": "il Wiener Melange",
-   "legame": "La cultura dei caffè viennesi è patrimonio immateriale dell'UNESCO.",
-   "curiosita": "",
-   "segnalazione": "Da verificare sul registro UNESCO.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO, Viennese coffee house culture"
+   "voce": "il caffè dei sacchi turchi",
+   "legame": "Nel 1683 i Turchi assediarono Vienna e, quando fuggirono, lasciarono molti sacchi di caffè. Secondo la leggenda li prese Kolschitzky, che aveva portato i messaggi attraverso le linee nemiche, e insegnò ai Viennesi a berlo.",
+   "curiosita": "I caffettieri di Vienna gli dedicarono una statua, sulla facciata di una casa.",
+   "segnalazione": "La storia di Kolschitzky è una leggenda: va presentata così.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/All-About-Coffee_28500/master/28500-8.txt",
+    "W. H. Ukers, All About Coffee (1922)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Viennese coffee house",
-    "Wien Café"
+    "Kolschitzky Vienna",
+    "Wiener Kaffeehaus"
    ],
-   "parola_greca": "καφές (kafés)",
-   "legame_greco": "indiretto: parola greca moderna"
+   "parola_greca": "θρῦλος (thrŷlos)",
+   "legame_greco": "indiretto: in greco moderno vuol dire «leggenda»",
+   "sostituita": "«il Wiener Melange»: la fonte aperta racconta la nascita dei caffè di Vienna, non quella bevanda."
   },
   {
    "tappa": "5-3",
    "voce": "la ginger beer",
-   "legame": "La ginger beer è la bibita dello zenzero, nata in Inghilterra nel Settecento.",
-   "curiosita": "Zenzero viene da una parola sanscrita che significa «radice a corno».",
+   "legame": "Verso il 1822, in un'estate caldissima, un venditore fece fortuna con la ginger beer fredda vicino alla Borsa di Londra. A metà Ottocento la vendevano per strada circa millecinquecento persone.",
+   "curiosita": "C'erano fontane di mogano e ottone su ruote, per servirla alla spina.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Oxford English Dictionary, «ginger beer»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/London-Labour-and-the-London-Poor-Vol-1-of-4_55998/master/55998-0.txt",
+    "H. Mayhew, London Labour and the London Poor, vol. 1 (1851)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "ginger beer",
     "London"
@@ -2440,14 +2443,15 @@
   {
    "tappa": "5-4",
    "voce": "l'acqua della piscina di Betesda",
-   "legame": "Bethesda prende il nome dalla piscina di Betesda del Vangelo di Giovanni.",
+   "legame": "Bethesda porta il nome della piscina di Gerusalemme del Vangelo di Giovanni (5,2), dove si credeva che l'acqua guarisse i malati. Il nome vuol dire «casa della misericordia».",
    "curiosita": "",
    "segnalazione": "Il legame è il nome, non un'acqua del Maryland.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Vangelo di Giovanni 5,2"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Slice-6-Bent-James--to--Bibirine-_34612/master/34612-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Bethesda»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Pool of Bethesda",
     "Bethesda Maryland NIH"
@@ -2473,51 +2477,56 @@
   },
   {
    "tappa": "5-6",
-   "voce": "il laban",
-   "legame": "Il laban è lo yogurt liquido iracheno.",
-   "curiosita": "",
+   "voce": "l'acqua bollita di Ciro",
+   "legame": "Erodoto racconta che il re persiano, quando Ciro marciò contro Babilonia, beveva solo l'acqua del fiume Coaspe. La faceva bollire e la portava con sé in vasi d'argento, su carri tirati da muli.",
+   "curiosita": "Bollire l'acqua uccide i microbi: i Persiani non lo sapevano, ma era una buona idea.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «yogurt»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-History-of-Herodotus---Volume-1_2707/master/2707-8.txt",
+    "Erodoto, Storie 1.188 (trad. G. C. Macaulay)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "laban drink",
-    "Babylon Iraq"
+    "Cyrus the Great",
+    "Karkheh River"
    ],
-   "parola_greca": "ὀξύγαλα (oxýgala)",
-   "legame_greco": "indiretto: «latte acido»"
+   "parola_greca": "ὕδωρ (hýdōr)",
+   "legame_greco": "diretto: «acqua», da cui «idraulico»",
+   "sostituita": "«il laban»: nessuna fonte aperta lo legava a Babilonia; Erodoto racconta l'acqua dei re in marcia verso la città."
   },
   {
    "tappa": "5-7",
-   "voce": "il cordiale di sambuco",
-   "legame": "Il cordiale di fiori di sambuco è una bevanda estiva inglese.",
-   "curiosita": "",
+   "voce": "il latte di St James's Park",
+   "legame": "Nell'Ottocento, nel parco di St James a Londra, si beveva il latte appena munto. D'estate c'erano otto banchi, ognuno con la sua mucca.",
+   "curiosita": "Alcuni bambini si portavano da casa la tazza di porcellana.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Oxford English Dictionary, «elderflower cordial»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/London-Labour-and-the-London-Poor-Vol-1-of-4_55998/master/55998-0.txt",
+    "H. Mayhew, London Labour and the London Poor, vol. 1 (1851)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "elderflower cordial",
-    "London"
+    "St James's Park milk sellers",
+    "Milk Fair St James's Park"
    ],
-   "parola_greca": "ἀκτῆ (aktḗ)",
-   "legame_greco": "diretto: «sambuco»"
+   "parola_greca": "γάλα (gála)",
+   "legame_greco": "diretto: «latte», da cui «galassia», la Via Lattea",
+   "sostituita": "«il cordiale di sambuco»: bevanda inglese generica, senza una fonte che la leghi a Londra."
   },
   {
    "tappa": "5-8",
    "voce": "lo shubat",
-   "legame": "Lo shubat è il latte di cammella fermentato del Kazakistan.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica, «Kazakhstan»"
+   "legame": "Lo shubat è latte di cammella fermentato, una bevanda importante nella cultura dei Kazaki. Bajkonur è in Kazakistan.",
+   "curiosita": "Con la fermentazione il lattosio, lo zucchero del latte, sparisce del tutto.",
+   "segnalazione": "Legame con il Paese, non con la città.",
+   "fonti": [
+    "https://pubmed.ncbi.nlm.nih.gov/38998490/",
+    "Z. Bilal e altri, Foods 13 (2024), doi.org/10.3390/foods13131985"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "shubat camel milk",
     "Baikonur"
@@ -2528,14 +2537,15 @@
   {
    "tappa": "5-9",
    "voce": "l'acqua della pompa di Broad Street",
-   "legame": "Nel 1854, John Snow individuò nella pompa di Broad Street la fonte del colera di Londra.",
-   "curiosita": "Cholera viene da cholḗ, «bile».",
+   "legame": "Nel 1854 il medico John Snow indicò la pompa di Broad Street, a Londra, come fonte di un'epidemia di colera: la gente ne beveva l'acqua.",
+   "curiosita": "Si dice che, tolta la maniglia della pompa, l'epidemia finì. In realtà i morti stavano già calando prima.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Wellcome Collection, John Snow"
+   "fonti": [
+    "https://pubmed.ncbi.nlm.nih.gov/10714917/",
+    "K. S. McLeod, Social Science & Medicine 50 (2000), doi.org/10.1016/s0277-9536(99)00345-7"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Broad Street pump",
     "John Snow"
@@ -2685,37 +2695,43 @@
   },
   {
    "tappa": "5-18",
-   "voce": "la kombucha",
-   "legame": "La kombucha è il tè fermentato, diffusa a San Francisco.",
+   "voce": "il caffè sottovuoto di San Francisco",
+   "legame": "Nel 1900 i fratelli Hills, di San Francisco, furono i primi a vendere il caffè in lattine senza aria. Così l'aroma si conservava più a lungo.",
    "curiosita": "",
-   "segnalazione": "Nessun legame verificato con Palo Alto: da sostituire.",
-   "fonti": [],
-   "fonti_da_controllare": [],
-   "verificata": false,
-   "termini_immagine": [
-    "kombucha",
-    "San Francisco"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/All-About-Coffee_28500/master/28500-8.txt",
+    "W. H. Ukers, All About Coffee (1922)"
    ],
-   "parola_greca": "ζύμη (zýmē)",
-   "legame_greco": "diretto: «lievito»"
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Hills Bros Coffee San Francisco",
+    "Hills Bros coffee can"
+   ],
+   "parola_greca": "κενός (kenós)",
+   "legame_greco": "diretto: «vuoto», da cui «cenotafio», tomba vuota",
+   "sostituita": "«la kombucha»: nessun legame verificato con la baia di San Francisco."
   },
   {
    "tappa": "5-19",
-   "voce": "il Ribena",
-   "legame": "Il Ribena è lo sciroppo di ribes nero britannico, creato nel 1938.",
-   "curiosita": "",
+   "voce": "il saloop degli spazzacamini",
+   "legame": "Prima dell'alba, nella Londra di un tempo, i piccoli spazzacamini si scaldavano ai banchetti del saloop. Era una bevanda calda fatta con la radice in polvere di un'orchidea.",
+   "curiosita": "Poi i banchetti del caffè presero il suo posto.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica, «blackcurrant»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/London-Labour-and-the-London-Poor-Vol-1-of-4_55998/master/55998-0.txt",
+    "H. Mayhew, London Labour and the London Poor, vol. 1 (1851)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Ribena",
-    "London"
+    "Saloop seller London",
+    "Orchis mascula"
    ],
-   "parola_greca": "μέλας (mélās)",
-   "legame_greco": "diretto: «nero», da cui «melanina»"
+   "parola_greca": "ὄρχις (órchis)",
+   "legame_greco": "diretto: «orchidea»",
+   "sostituita": "«il Ribena»: marchio commerciale, senza una fonte di riferimento aperta."
   },
   {
    "tappa": "5-20",
@@ -2792,14 +2808,15 @@
   {
    "tappa": "5-24",
    "voce": "l'acqua termale di Cheltenham",
-   "legame": "Cheltenham è una città termale dal 1716.",
+   "legame": "A Cheltenham si scoprirono per caso, nel 1716, sorgenti di acqua minerale. La città diventò una stazione di cura, con sale eleganti dove andare a bere l'acqua.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica, «Cheltenham»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-1-Ch-telet--to--Chicago-_31156/master/31156-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Cheltenham»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Cheltenham Pittville Pump Room",
     "Cheltenham"
@@ -2825,19 +2842,23 @@
   },
   {
    "tappa": "5-26",
-   "voce": "il frappè",
-   "legame": "Il frappè è un frullato del New England.",
+   "voce": "il tè gettato nel porto",
+   "legame": "Il 16 dicembre 1773 un gruppo di cittadini di Boston, travestiti da indiani, gettò in mare il carico di tre navi di tè. Protestavano contro una tassa inglese. È il «Boston Tea Party».",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [],
-   "verificata": false,
-   "termini_immagine": [
-    "frappe milkshake",
-    "Boston"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-4-Slice-3-Borgia-Lucrezia--to--Bradford-John-_33698/master/33698-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Boston»"
    ],
-   "parola_greca": "ἀφρός (aphrós)",
-   "legame_greco": "diretto: «schiuma»; Afrodite"
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Boston Tea Party",
+    "Boston Tea Party engraving"
+   ],
+   "parola_greca": "θάλασσα (thálassa)",
+   "legame_greco": "diretto: «mare», da cui «talassoterapia»",
+   "sostituita": "«il frappè»: nessuna fonte aperta; il tè del 1773 è legato davvero al porto di Boston."
   },
   {
    "tappa": "5-27",
@@ -2875,21 +2896,23 @@
   },
   {
    "tappa": "5-29",
-   "voce": "il tè English Breakfast",
-   "legame": "L'English Breakfast è la miscela di tè per la colazione inglese.",
+   "voce": "il caffè di Pasqua Rosée",
+   "legame": "La prima bottega del caffè di Londra aprì nel 1652 in St. Michael's Alley. La gestiva Pasqua Rosée, che un mercante aveva portato con sé dall'Oriente: secondo una fonte era greco.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Oxford English Dictionary, «English breakfast»"
+   "segnalazione": "Le fonti non concordano: c'è chi lo dice greco e chi armeno.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/All-About-Coffee_28500/master/28500-8.txt",
+    "W. H. Ukers, All About Coffee (1922)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "English breakfast tea",
-    "London"
+    "Pasqua Rosée handbill",
+    "Jamaica Wine House St Michael's Alley"
    ],
    "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna"
+   "legame_greco": "indiretto: parola greca moderna",
+   "sostituita": "«il tè English Breakfast»: nessuna fonte aperta sul legame con Londra."
   },
   {
    "tappa": "5-30",
