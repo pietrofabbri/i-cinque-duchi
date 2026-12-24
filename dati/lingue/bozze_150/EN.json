@@ -1982,14 +1982,14 @@
     {
       "tappa": "4-18",
       "voce": "il canto bizantino di Santa Sofia",
-      "legame": "Il canto bizantino accompagnava la liturgia nella cattedrale di Santa Sofia a Costantinopoli.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Byzantine chant»"
+      "legame": "Nella cattedrale di Santa Sofia, a Costantinopoli, si celebrava con un rito cantato tutto suo, il «rito della cattedrale». Il canto bizantino è il fratello orientale del canto gregoriano.",
+      "curiosita": "All'università di Stanford studiosi e cantori lavorano insieme per far rivivere questo canto.",
+      "segnalazione": "",
+      "fonti": [
+        "https://ccrma.stanford.edu/groups/iconsofsound/cappellaromana"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Santa Sofia",
         "Canto bizantino"
@@ -2160,14 +2160,15 @@
     {
       "tappa": "4-28",
       "voce": "la filastrocca «Oranges and Lemons»",
-      "legame": "Orwell, nato a Motihari, cita nel romanzo «1984» la filastrocca londinese delle chiese.",
+      "legame": "George Orwell nacque a Motihari nel 1903 e poi visse a Londra. Nel suo romanzo «1984» torna più volte «Oranges and Lemons», la filastrocca delle campane di Londra, che i personaggi cercano di ricordare.",
       "curiosita": "",
-      "segnalazione": "Solo titolo.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Orwell, Nineteen Eighty-Four"
+      "segnalazione": "",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Oranges_and_Lemons",
+        "https://en.wikipedia.org/wiki/George_Orwell"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Oranges and Lemons",
         "Orwell Motihari"

@@ -2055,21 +2055,24 @@
   },
   {
    "tappa": "4-15",
-   "voce": "il mastice sciolto in acqua",
-   "legame": "In Grecia il mastice di Chio si serve come dolcetto in un bicchiere d'acqua fredda, detto ipovrichio.",
+   "voce": "il «sottomarino» di Chio",
+   "legame": "A Chio cresce l'albero del mastice, una resina profumata. In Grecia la si offre come crema dolce su un cucchiaio, immerso in un bicchiere alto d'acqua gelata: per questo si chiama «sottomarino». Si lecca il dolce e si beve l'acqua.",
    "curiosita": "«Masticare» viene da μαστιχάω.",
-   "segnalazione": "Da verificare l'ipovrichio con il mastice.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Associazione dei produttori di mastice di Chio"
+   "segnalazione": "",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Spoon_sweets",
+    "https://en.wikipedia.org/wiki/Mastic_(plant_resin)",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-2-Chicago-University-of--to--Chiton-_31329/master/31329-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Chios»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "mastic Chios",
     "Chios mastic tree"
    ],
    "parola_greca": "ὑποβρύχιον (hypobrýchion)",
-   "legame_greco": "diretto: «sommergibile»; nome greco dell'ipovrichio"
+   "legame_greco": "diretto: «sommergibile», cioè sottomarino, nome greco di questo dolce"
   },
   {
    "tappa": "4-16",
