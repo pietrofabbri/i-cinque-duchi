@@ -2216,14 +2216,15 @@
     {
       "tappa": "5-1",
       "voce": "il blues di Chicago",
-      "legame": "Il blues elettrico di Chicago nacque con musicisti come Muddy Waters.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Chicago blues»"
+      "legame": "Molti musicisti neri del delta del Mississippi si trasferirono nelle città del Nord, come Chicago. Lì il loro blues divenne elettrico: Muddy Waters, dice la PBS, gli diede un ritmo e una forza urbani.",
+      "curiosita": "Una canzone di Muddy Waters del 1950, «Rollin' Stone», ha dato il nome ai Rolling Stones.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.pbs.org/theblues/roadtrip/chi-dethist.html",
+        "https://en.wikipedia.org/wiki/Chicago_blues"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Chicago blues",
         "Muddy Waters"
@@ -2250,19 +2251,20 @@
     {
       "tappa": "5-3",
       "voce": "la Water Music di Handel",
-      "legame": "Handel compose a Londra la Water Music per il re Giorgio I, eseguita sul Tamigi (1717).",
+      "legame": "Handel scrisse la Water Music per una festa di re Giorgio I in barca sul Tamigi, a Londra. Al re piacque tanto che diede al compositore uno stipendio di 400 sterline all'anno.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Water Music»"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-12-Slice-8-Haller-Albrecht--to--Harmonium-_38454/master/38454-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Handel, George Frederick»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Water Music",
         "Handel"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "«Water Music» vuol dire «musica sull'acqua»."
     },
     {
       "tappa": "5-4",
@@ -2301,14 +2303,15 @@
     {
       "tappa": "5-6",
       "voce": "l'orchestra di Nabucodonosor",
-      "legame": "Il libro di Daniele elenca gli strumenti dell'orchestra del re Nabucodonosor di Babilonia.",
-      "curiosita": "",
-      "segnalazione": "Passo di Daniele 3 da riaprire.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Daniele 3"
+      "legame": "Nel libro di Daniele (3,5) il re Nabucodonosor ordina ai Babilonesi di inchinarsi davanti a una statua d'oro appena sentono suonare tromba, flauto, cetra, sambuca, salterio e altri strumenti.",
+      "curiosita": "La «sambuca» della Bibbia latina non si beve: è uno strumento a corde.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Latin-Vulgate-Daniel--Prophetia-Danielis_828/master/828.txt",
+        "Vulgata, Daniele 3,5"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Nabucodonosor",
         "Babilonia"
@@ -2424,14 +2427,14 @@
     {
       "tappa": "5-13",
       "voce": "il King's College Choir",
-      "legame": "Il coro del King's College di Cambridge è celebre per il Festival of Nine Lessons and Carols.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "King's College"
+      "legame": "Il coro del King's College di Cambridge canta ogni vigilia di Natale il Festival of Nine Lessons and Carols, nato nel 1918 e trasmesso alla radio dal 1928.",
+      "curiosita": "Dal 1919 la funzione comincia sempre con «Once in royal David's city».",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.kings.cam.ac.uk/history-festival-nine-lessons-and-carols"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "King's College Choir",
         "Cambridge"
@@ -2543,14 +2546,14 @@
     {
       "tappa": "5-20",
       "voce": "il liuto di Alessandro Piccinini",
-      "legame": "Alessandro Piccinini fu liutista alla corte di Alfonso II a Ferrara.",
-      "curiosita": "",
-      "segnalazione": "Servizio a Ferrara da confermare su Grove.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Alessandro Piccinini»"
+      "legame": "Alessandro Piccinini lavorò a Ferrara, con il padre e i fratelli, al servizio di Alfonso II, dal 1582 alla morte del duca nel 1597. Era tra i musicisti meglio pagati della corte.",
+      "curiosita": "Piccinini raccontò di avere avuto parte nell'invenzione dell'arciliuto, un liuto con le corde basse molto lunghe.",
+      "segnalazione": "",
+      "fonti": [
+        "https://people.bu.edu/blues/documents/APiccinini.MGG.Coelho.pdf"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Alessandro Piccinini",
         "Arciliuto"
@@ -2594,19 +2597,19 @@
     {
       "tappa": "5-23",
       "voce": "l'opera «Le devin du village»",
-      "legame": "Jean-Jacques Rousseau, nato a Ginevra, scrisse l'opera «Le devin du village».",
+      "legame": "Jean-Jacques Rousseau nacque a Ginevra nel 1712. Era anche musicista: la sua opera «Le devin du village», «L'indovino del villaggio», fu rappresentata davanti a Luigi XV nel 1752.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Rousseau»"
+      "segnalazione": "",
+      "fonti": [
+        "https://hls-dhs-dss.ch/it/articles/009547/2012-05-25/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Rousseau",
         "Ginevra"
       ],
-      "aggancio_inglese": "Charles Burney tradusse «Le devin du village» in inglese come «The Cunning Man» (1766, da confermare)."
+      "aggancio_inglese": ""
     },
     {
       "tappa": "5-24",
