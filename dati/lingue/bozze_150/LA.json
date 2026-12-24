@@ -669,21 +669,24 @@
   },
   {
    "tappa": "2-1",
-   "voce": "La «maledizione» di Ötzi",
-   "latino": "post hoc ergo propter hoc",
-   "legame": "Dopo il ritrovamento della mummia di Ötzi (1991) si parlò di una maledizione per alcune morti di chi l'aveva studiata: l'errore logico si chiama «post hoc ergo propter hoc».",
-   "curiosita": "Ötzi visse circa 5300 anni fa e fu trovato sul Similaun.",
-   "segnalazione": "Manca un testo latino su una superstizione legata a Bolzano/Alto Adige o all'epoca di Ötzi (non esiste per il Calcolitico). Da cercare: fonti tirolesi latine (non scaricate).",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Museo archeologico dell'Alto Adige; Britannica, «Iceman»"
+   "voce": "Il ghiaccio che diventa cristallo",
+   "latino": "crystallus",
+   "legame": "Ötzi rimase nel ghiaccio delle Alpi per più di cinquemila anni. Gli antichi credevano che lassù la neve e il ghiaccio, dopo tanti anni, diventassero pietra: il cristallo di rocca.",
+   "curiosita": "Il nome viene dal greco krýstallos, che vuol dire «ghiaccio».",
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/isidore/16.shtml",
+    "Plinio il Vecchio, Naturalis historia 37.23 (fonti/latino, Mayhoff vol. V)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Ötzi Museo archeologico Bolzano",
-    "Iceman Similaun"
+    "rock crystal Alps",
+    "Ötzi Similaun glacier"
    ],
-   "verifica_testi_locali": "Cercato 11/12/2026 nei testi latini locali (Raeti in Plinio, Giustino, Orazio, Cassiodoro): nessuna superstizione legata a Bolzano o ai Reti; «post hoc ergo propter hoc» è formula scolastica medievale, non attestata nei file."
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/isidoro-etymologiae.txt (16.13.1). Plinio, NH 37.23 (OCR), dice lo stesso: «glaciem esse certum est; unde nomen Graeci dedere», e loda il cristallo delle Alpi.",
+   "latino_testo": "Isidoro, Etymologiae 16.13.1: «Traditur quod nix sit glacie durata per annos; unde et nomen ei Graeci dederunt. Gignitur autem in Asia et Cypro, maxime in septentrionum Alpibus».",
+   "sostituita": "«La «maledizione» di Ötzi»: non è una superstizione e la formula «post hoc ergo propter hoc» non è attestata per Ötzi né per il luogo."
   },
   {
    "tappa": "2-2",
@@ -715,10 +718,11 @@
    "legame": "Sul Campidoglio, quando si costruì il tempio di Giove, il dio Termine non volle lasciare il suo posto: fu preso come segno di stabilità.",
    "curiosita": "Il tempio ebbe un'apertura nel tetto perché Termine stesse all'aperto (Ovidio, Fasti 2.667-670).",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Livio 1.55; Ovidio, Fasti 2.667-670"
+   "fonti": [
+    "https://thelatinlibrary.com/livy/liv.1.shtml",
+    "https://thelatinlibrary.com/ovid/ovid.fasti2.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Capitoline Hill",
@@ -755,10 +759,10 @@
    "legame": "Romolo e Remo si affidarono all'auspicio: Remo vide sei avvoltoi, Romolo dodici.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Livio 1.6-7; Cicerone, De re publica 2.10"
+   "fonti": [
+    "https://thelatinlibrary.com/livy/liv.1.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Romulus Remus vultures",
@@ -774,10 +778,10 @@
    "legame": "Presso Elea cade Palinuro: nell'Eneide l'insepolto non attraversa lo Stige.",
    "curiosita": "Le anime insepolte vagano cent'anni (Aen. 6.327-329).",
    "segnalazione": "Legame: Capo Palinuro è nel Cilento, vicino a Velia.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Virgilio, Eneide 6.325-383"
+   "fonti": [
+    "https://thelatinlibrary.com/vergil/aen6.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Velia Elea",
@@ -790,13 +794,14 @@
    "tappa": "2-7",
    "voce": "Cicerone contro gli indovini",
    "latino": "divinatio",
-   "legame": "Cicerone scrisse il De divinatione vicino al Tuscolo, dove aveva una villa.",
+   "legame": "Nella sua villa di Tuscolo Cicerone immagina la conversazione con il fratello Quinto sugli indovini: è il De divinatione, dove spiega perché non crede a loro.",
    "curiosita": "Fa difendere la divinazione al fratello Quinto e la smonta lui.",
-   "segnalazione": "Luogo di composizione da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cicerone, De divinatione 1-2"
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/cicero/divinatione1.shtml",
+    "https://thelatinlibrary.com/cicero/divinatione2.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Tusculum",
@@ -808,15 +813,16 @@
   {
    "tappa": "2-8",
    "voce": "L'astrologo di Ludovico il Moro",
-   "latino": "horoscopus",
-   "legame": "Ludovico il Moro, sposo di Beatrice d'Este, consultava l'astrologo Ambrogio da Rosate.",
-   "curiosita": "",
-   "segnalazione": "Ruolo di Ambrogio da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "DBI, «Varesi, Ambrogio»"
+   "latino": "astrologus",
+   "legame": "Ludovico il Moro, signore di Milano e sposo di Beatrice d'Este, non decideva nulla senza l'astrologo Ambrogio da Rosate. Fu lui a scegliere anche il giorno delle nozze: un martedì, il giorno di Marte.",
+   "curiosita": "Leonardo da Vinci, che lavorava alla stessa corte, scrisse frasi pungenti contro di lui.",
+   "segnalazione": "La fonte è una biografia moderna; nessun testo latino locale.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Beatrice-d-Este-Duchess-of-Milan-1475-1497_25622/master/25622-8.txt",
+    "J. Cartwright, Beatrice d'Este, Duchess of Milan"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Ludovico Sforza",
     "Milan astrologer"
@@ -913,10 +919,10 @@
    "legame": "Le oche sacre a Giunone svegliarono i Romani contro i Galli.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Livio 5.47"
+   "fonti": [
+    "https://thelatinlibrary.com/livy/liv.5.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Capitoline geese",
@@ -929,14 +935,17 @@
    "tappa": "2-14",
    "voce": "Il fulmine sulla cupola nel 1492",
    "latino": "praesagium",
-   "legame": "Si disse che un fulmine colpì il Duomo prima della morte di Lorenzo il Magnifico.",
-   "curiosita": "",
-   "segnalazione": "Fonte latina da cercare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Machiavelli, Istorie fiorentine 8"
+   "legame": "Nel 1492, poco prima che morisse Lorenzo il Magnifico, un fulmine colpì la cupola del Duomo di Firenze. Molti ci videro un segno del cielo, e lo storico Machiavelli lo racconta fra gli annunci di grandi disgrazie.",
+   "curiosita": "Il fulmine cadde sul lato verso il palazzo dei Medici: a molti sembrò un avviso.",
+   "segnalazione": "È di quasi due secoli dopo Dante: il legame è con Firenze. Manca un testo latino dell'epoca.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/History-of-Florence-and-of-the-Affairs-of-Italy--13-From-the-Earliest-Times-to-the-Death-of-Lo__2464/master/2464-8.txt",
+    "Machiavelli, Istorie fiorentine 8 (trad. inglese)",
+    "https://raw.githubusercontent.com/GITenberg/The-Story-of-Florence_37793/master/37793-8.txt",
+    "E. G. Gardner, The Story of Florence"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Duomo Firenze",
     "Lorenzo de' Medici"
@@ -980,7 +989,7 @@
     "Fabius Maximus Cunctator"
    ],
    "verifica_testi_locali": "Passo riscontrato in fonti/latino/livio-ab-urbe-condita.txt (libro 27, ortografia con «u» per «v»).",
-   "latino_testo": "Livio 27.16.7-8: «sed maiore animo generis eius praeda abstinuit Fabius quam Marcellus; qui interroganti scribae quid fieri signis uellet ingentis magnitudinis—di sunt, suo quisque habitu in modum pugnantium formati—deos iratos Tarentinis relinqui iussit».",
+   "latino_testo": "Livio 27.16.7-8: «sed maiore animo generis eius praeda abstinuit Fabius quam Marcellus; qui interroganti scribae quid fieri signis uellet ingentis magnitudinis (di sunt, suo quisque habitu in modum pugnantium formati) deos iratos Tarentinis relinqui iussit».",
    "sostituita": "Vecchia voce: «Il tarantismo» (tarantula). Sostituita perché tarantismo e «tarantula» non compaiono in nessun testo latino disponibile."
   },
   {
@@ -1011,10 +1020,11 @@
    "legame": "I Romani traevano auspici dal modo in cui mangiavano i polli.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cicerone, De divinatione 2.71-72"
+   "fonti": [
+    "https://thelatinlibrary.com/cicero/divinatione1.shtml",
+    "https://thelatinlibrary.com/livy/liv.10.shtml"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "sacred chickens",
@@ -1070,35 +1080,39 @@
   },
   {
    "tappa": "2-21",
-   "voce": "Le porte di Giano",
-   "latino": "Ianus geminus",
-   "legame": "Le porte del tempio di Giano si aprivano in guerra.",
-   "curiosita": "",
-   "segnalazione": "Voce romana (Giano) fuori epoca per Carlo Magno e legata alla porta solo per analogia. Candidata: Capitulatio de partibus Saxoniae, c. 6 (pena per chi crede alle «strigae»), non scaricata; Einhard, già locale, è usato alla 3-12.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Virgilio, Eneide 7.607-615"
+   "voce": "Carlo Magno e la caccia alle streghe",
+   "latino": "striga",
+   "legame": "La porta porta ad Aquisgrana, da Carlo Magno. Per i Sassoni appena conquistati fece una legge sorprendente: a morte chi bruciava una persona credendola una strega. Gli indovini, invece, andavano consegnati alla Chiesa.",
+   "curiosita": "La gente credeva che le streghe mangiassero gli uomini. Qualcuno arrivava a mangiare la presunta strega.",
+   "segnalazione": "Le fonti aperte sono in inglese: la parola latina «striga» viene dai lavori precedenti del progetto e non è riscontrata su un'edizione.",
+   "fonti": [
+    "https://sourcebooks.web.fordham.edu/source/carol-saxony.asp",
+    "Capitolare per la Sassonia (775-790), cap. 6 e 23",
+    "https://raw.githubusercontent.com/GITenberg/A-History-of-The-Inquisition-of-The-Middle-Ages--volume-III_39580/master/39580-0.txt",
+    "H. C. Lea, A History of the Inquisition of the Middle Ages, vol. III"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Janus temple",
-    "Ferrara gate"
+    "Charlemagne Saxons",
+    "Charlemagne Aachen"
    ],
-   "latino_testo": "Livio 1.19.2: «Ianum ad infimum Argiletum indicem pacis bellique fecit, apertus ut in armis esse civitatem, clausus pacatos circa omnes populos significaret»; Virgilio, Eneide 1.293-294: «dirae ferro et compagibus artis / claudentur Belli portae».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con la porta ferrarese è un'analogia."
+   "sostituita": "«Le porte di Giano»: Giano è un dio romano, fuori epoca per Carlo Magno e legato alla porta solo per analogia."
   },
   {
    "tappa": "2-22",
    "voce": "Il leone di San Marco",
-   "latino": "Pax tibi Marce evangelista meus",
-   "legame": "Il motto sul libro del leone ricorda la profezia dell'angelo a san Marco.",
-   "curiosita": "",
-   "segnalazione": "Leggenda, da citare con fonte.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Scheda sulla leggenda"
+   "latino": "Pax tibi, Marce, evangelista meus",
+   "legame": "Il leone di Venezia tiene un libro con le parole «Pace a te, Marco, mio evangelista». Secondo la leggenda le disse Cristo a san Marco, apparendogli in prigione.",
+   "curiosita": "Quando arrivò Napoleone, le parole sul libro del leone furono cambiate con «Diritti dell'uomo e del cittadino».",
+   "segnalazione": "È una leggenda. Altre versioni parlano di un angelo.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/A-Wanderer-in-Venice_16705/master/16705-8.txt",
+    "E. V. Lucas, A Wanderer in Venice",
+    "https://raw.githubusercontent.com/GITenberg/Venice-b-The-Queen-of-the-Adriatic_71915/master/71915-0.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Lion of St Mark",
     "Venice"
@@ -1112,10 +1126,10 @@
    "legame": "Spurinna avvisò Cesare di guardarsi dagli Idi di marzo.",
    "curiosita": "",
    "segnalazione": "Cesare morì nella Curia di Pompeo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Svetonio, Iulius 81"
+   "fonti": [
+    "https://thelatinlibrary.com/suetonius/suet.caesar.html"
    ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
     "Ides of March",
@@ -1128,14 +1142,15 @@
    "tappa": "2-24",
    "voce": "Pico contro gli astrologi",
    "latino": "adversus astrologiam",
-   "legame": "Pico scrisse a Firenze le Disputationes contro l'astrologia.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Pico, Disputationes adversus astrologiam divinatricem"
+   "legame": "Pico della Mirandola, amico di Lorenzo il Magnifico a Firenze, scrisse un'opera famosa contro gli astrologi. Per lui la vita dipende dalla libertà di ognuno, non dalle stelle.",
+   "curiosita": "Per un mese controllò le previsioni del tempo degli astrologi: tre su quattro erano sbagliate.",
+   "segnalazione": "Pico è della generazione dopo l'Alberti. Il testo latino non è stato aperto.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Civilisation-of-the-Renaissance-in-Italy_2074/master/2074-0.txt",
+    "J. Burckhardt, The Civilisation of the Renaissance in Italy, parte VI, cap. 4"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Pico della Mirandola",
     "Florence"
@@ -1144,21 +1159,25 @@
   },
   {
    "tappa": "2-25",
-   "voce": "Il morbo gallico e le stelle",
-   "latino": "morbus Gallicus",
-   "legame": "Leoniceno scrisse a Ferrara sul morbo gallico (1497).",
-   "curiosita": "",
-   "segnalazione": "Nessun testo latino locale su una superstizione legata all'Addizione Erculea; Prisciani e Leoniceno non sono scaricati.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Leoniceno, De epidemia quam vulgo morbum Gallicum vocant (1497)"
+   "voce": "Leoniceno e gli errori di Plinio",
+   "latino": "De Plinii erroribus",
+   "legame": "Nel 1492 cominciava l'Addizione Erculea. Lo stesso anno Nicolò Leoniceno, medico e professore a Ferrara, pubblicò un libro sugli errori di Plinio: anche un autore antico e famoso può sbagliare, e non va creduto a occhi chiusi.",
+   "curiosita": "Non tutti furono d'accordo: l'anno dopo Pandolfo Collenuccio scrisse una risposta a Leoniceno.",
+   "segnalazione": "Data e titolo vengono da Wikipedia; Borsetti conferma solo che Leoniceno insegnò a Ferrara.",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Niccolo_Leoniceno",
+    "https://archive.org/details/historiaalmifer00barugoog",
+    "Borsetti, Historia almi Ferrariae gymnasii (1735)",
+    "Lockwood 1987, p. 168 (inizio dell'Addizione, 1492)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Leoniceno",
-    "syphilis"
+    "Niccolò Leoniceno",
+    "Pliny Naturalis historia incunabulum"
    ],
-   "verifica_testi_locali": "Passo non trovato: lo scritto di Leoniceno sul morbo gallico non è in fonti/latino."
+   "verifica_testi_locali": "Leoniceno è ricordato fra i maestri dello Studio in fonti/latino/borsetti-historia-almi-ferrariae-gymnasii-1735.txt; il testo sugli errori di Plinio non è fra i file locali.",
+   "sostituita": "«Il morbo gallico e le stelle»: nessuna fonte aperta lega lo scritto di Leoniceno sul morbo gallico alle stelle."
   },
   {
    "tappa": "2-26",
@@ -1184,78 +1203,85 @@
   },
   {
    "tappa": "2-27",
-   "voce": "Cave canem",
-   "latino": "cave canem",
-   "legame": "Alla porta dei Romani si metteva un cane dipinto con la scritta.",
-   "curiosita": "",
-   "segnalazione": "Cave canem è di Pompei/Petronio, legato alla porta solo per analogia. Candidato: Codex Iustinianus 9.18 (mathematici), non scaricato.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Petronio 29.1"
+   "voce": "Gli indovini nel Codice di Giustiniano",
+   "latino": "de maleficis et mathematicis",
+   "legame": "La porta porta a Costantinopoli, dove l'imperatore Giustiniano fece raccogliere le leggi in un Codice. Un titolo intero vieta maghi e indovini: nessuno può andare a consultarli.",
+   "curiosita": "La geometria invece si poteva studiare, perché era utile a tutti. I «mathematici» vietati erano gli astrologi.",
+   "segnalazione": "Il testo aperto è una traduzione inglese. Il titolo latino non è ancora riscontrato su un'edizione.",
+   "fonti": [
+    "https://droitromain.univ-grenoble-alpes.fr/Anglica/CJ9_Scott.gr.htm",
+    "Codice di Giustiniano 9.18, leggi 2 e 5"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Cave canem Pompeii",
-    "Ferrara gate"
+    "Justinian mosaic Ravenna",
+    "Codex Justinianus"
    ],
-   "latino_testo": "Petronio, Satyricon 29.1: «canis ingens, catena vinctus, in pariete erat pictus superque quadrata littera scriptum CAVE CANEM».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library). Il legame con la porta ferrarese è un'analogia."
+   "sostituita": "«Cave canem»: «Cave canem» è di Pompei e di Petronio, senza legame con Costantinopoli."
   },
   {
    "tappa": "2-28",
-   "voce": "Savonarola contro gli astrologi",
-   "latino": "contra astrologos",
-   "legame": "Girolamo Savonarola, nato a Ferrara, scrisse contro gli astrologi.",
-   "curiosita": "",
-   "segnalazione": "Titolo latino da verificare. Lockwood 1987 non tratta l'astrologia di Savonarola. Su Girolamo Savonarola dice che Ercole I ne ebbe simpatia (p. 242), che negli anni Ottanta denunciò la polifonia elaborata delle cappelle di corte (p. 314) e che la sua meditazione sul salmo 50 fu stampata a Ferrara prima che altrove (p. 322); il medico Michele Savonarola insegnava allo Studio (p. 47) ed era nel ruolo dei salariati di corte del 1456 (p. 222).",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Savonarola, Tractato contra li astrologi"
+   "voce": "I due cavalieri che portano la notizia",
+   "latino": "Castor et Pollux",
+   "legame": "I corrieri portano notizie. Cicerone racconta di due misteriosi: di notte due giovani su cavalli bianchi dissero a Vatinio che il re Perseo era stato preso quel giorno. Per i Romani erano gli dèi Castore e Polluce.",
+   "curiosita": "Il Senato all'inizio non credette a Vatinio e lo mise in prigione. Quando arrivò la lettera vera, con lo stesso giorno, gli regalò un campo.",
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/cicero/nd2.shtml",
+    "Cicerone, De natura deorum 2.6"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Girolamo Savonarola",
-    "Ferrara"
+    "Castor and Pollux horses",
+    "Dioscuri Rome statue"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo di Girolamo Savonarola in fonti/latino."
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/cicerone-de-natura-deorum.txt (2.6).",
+   "latino_testo": "Cicerone, De natura deorum 2.6: «P. enim Vatinius ... cum e praefectura Reatina Romam venienti noctu duo iuvenes cum equis albis dixissent regem Persem illo die captum».",
+   "sostituita": "«Savonarola contro gli astrologi»: titolo e tesi di Savonarola non riscontrati su una fonte aperta; nessun legame con i corrieri."
   },
   {
    "tappa": "2-29",
-   "voce": "Il corallo dei bambini",
-   "latino": "corallium",
-   "legame": "Plinio dice il corallo amuleto per i bambini.",
-   "curiosita": "",
-   "segnalazione": "Legame con Ferrara generico.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio, NH 32.24"
+   "voce": "La profezia di Seneca sui nuovi mondi",
+   "latino": "ultima Thule",
+   "legame": "La porta porta al Nuovo Mondo di Vespucci. Più di mille e quattrocento anni prima, il poeta Seneca aveva scritto che un giorno l'Oceano avrebbe mostrato nuovi mondi: dopo il viaggio di Colombo sembrò una profezia.",
+   "curiosita": "Per gli antichi Thule era l'ultima terra del mondo, lontana nel Nord.",
+   "segnalazione": "Seneca scriveva una tragedia, non una previsione.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi1017/phi004/phi1017.phi004.perseus-lat2.xml",
+    "Seneca, Medea 375-379"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "coral amulet",
-    "Renaissance child coral"
+    "Amerigo Vespucci",
+    "Thule Carta Marina"
    ],
-   "latino_testo": "Plinio il Vecchio, NH 32.23: «auctoritas bacarum eius non minus Indorum viris quoque pretiosa est quam feminis nostris uniones Indici, haruspices eorum vatesque inprimis religiosum id gestamen amoliendis periculis arbitrantur» (OCR di Mayhoff vol. V).",
-   "verifica_testi_locali": "Il passo ritrovato riguarda il corallo come amuleto degli Indiani contro i pericoli; la parte sui bambini (NH 32.24) non è leggibile nell'OCR. Altro: NH 37.44 attesta l'ambra come amuleto per i bambini. Legame con la porta ferrarese: analogia."
+   "latino_testo": "Seneca, Medea 376-379: «quibus Oceanus vincula rerum / laxet et ingens pateat tellus / Tethysque novos detegat orbes / nec sit terris ultima Thule».",
+   "sostituita": "«Il corallo dei bambini»: il corallo non ha legame con Vespucci né con la porta, e il passo sui bambini non è leggibile."
   },
   {
    "tappa": "2-30",
-   "voce": "Le Robigalia",
-   "latino": "Robigalia",
-   "legame": "Si sacrificava un cane rosso contro la ruggine del grano.",
-   "curiosita": "",
-   "segnalazione": "Legame generico.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Ovidio, Fasti 4.905-942"
+   "voce": "Robigo, il dio della ruggine del grano",
+   "latino": "Robigus",
+   "legame": "Al consiglio ci sono anche i contadini. Il ferrarese Giraldi, nel suo grande libro sugli dèi (1548), spiega che i Romani ad aprile facevano sacrifici a Robigo, perché la ruggine non rovinasse il grano.",
+   "curiosita": "La ruggine del grano non è metallo: è una malattia delle piante causata da funghi.",
+   "segnalazione": "I sacrifici erano di un cane e di una pecora.",
+   "fonti": [
+    "https://archive.org/details/dedeisgentivmvar01gira",
+    "L. G. Giraldi, De deis gentium (1548), voce «Rubigus»",
+    "https://thelatinlibrary.com/ovid/ovid.fasti4.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Robigalia",
     "wheat rust"
    ],
-   "latino_testo": "Ovidio, Fasti 4.907-908: «flamen in antiquae lucum Robiginis ibat, / exta canis flammis, exta daturus ovis»; 4.911: «aspera Robigo, parcas Cerialibus herbis».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library): il sacrificio del cane e della pecora alla Robigine contro la ruggine del grano. Ovidio non dice «rosso» (l'aggettivo viene da Plinio 18.14 e da Festo, non ritrovati). Legame con la corte di Ferrara: analogia."
+   "latino_testo": "Giraldi, De deis gentium: «Huic deo res diuina fiebat, ne rubigo occuparet segetes»; Ovidio, Fasti 4.907-908: «flamen in antiquae lucum Robiginis ibat, / exta canis flammis, exta daturus ovis».",
+   "verifica_testi_locali": "Passi riscontrati in fonti/latino/giraldi-de-deis-gentium-1548.txt (righe 3453-3455, OCR ripulito) e ovidio-fasti.txt.",
+   "sostituita": "«Le Robigalia»: voce precisata: ora parte dal libro del ferrarese Giraldi, che lega il rito a Ferrara."
   },
   {
    "tappa": "3-1",

@@ -614,21 +614,21 @@
     },
     {
       "tappa": "2-1",
-      "voce": "lo jodel tirolese",
-      "legame": "Il Tirolo e l'Alto Adige hanno una tradizione di canto alpino con il jodel.",
-      "curiosita": "",
-      "segnalazione": "Nessuna musica documentata per Ötzi o per il museo; il jodel è una tradizione alpina che non ha legame con l'età del Rame. Grove «Yodeling» e Treccani non sono raggiungibili: manca una fonte aperta che attesti il jodel in Alto Adige.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Yodeling»",
-        "Treccani: «Jodel»"
+      "voce": "le canzoni di Oswald von Wolkenstein",
+      "legame": "Oswald von Wolkenstein, poeta, cantore e compositore del Medioevo, nacque a Falzes, in Alto Adige, e morì a Merano nel 1445. Fu anche chiamato alla dieta di Bolzano.",
+      "curiosita": "Fece raccogliere le sue canzoni in due manoscritti. Nei ritratti ha sempre l'occhio destro chiuso.",
+      "segnalazione": "Il legame è con Bolzano e l'Alto Adige, non con l'età del Rame.",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Oswald_von_Wolkenstein"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Jodel Tirolo",
-        "Museo archeologico dell'Alto Adige"
+        "Oswald von Wolkenstein",
+        "Hauenstein castle Seis"
       ],
-      "aggancio_inglese": "«Yodel» è una parola inglese presa dal tedesco «jodeln»."
+      "aggancio_inglese": "«Song» e il tedesco «Sang» («canto») sono parole parenti.",
+      "sostituita": "«lo jodel tirolese»: nessuna fonte aperta attesta il jodel in Alto Adige e non c'è legame con l'età del Rame."
     },
     {
       "tappa": "2-2",
@@ -673,15 +673,15 @@
     {
       "tappa": "2-4",
       "voce": "la musica secondo Cassiodoro",
-      "legame": "Cassiodoro fondò il monastero di Vivarium a Squillace; nelle Institutiones trattò anche di musica.",
-      "curiosita": "",
-      "segnalazione": "Letta Variae II 40 (fonti/latino/cassiodoro-variae.txt: lettera a Boezio per un citarista da mandare ai Franchi), ma scritta a Ravenna per Teodorico, non a Vivarium; Variae XII 15 mostra solo il legame dell'autore con Scyllaceum. Manca il passo delle Institutiones II 5 (De musica), scritte a Vivarium: l'OCR di Garet (archive.org bub_gb_0Ekna_C4NUMC, bub_gb_28iRqVUzFtQC) è illeggibile in quel punto.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Cassiodoro, Institutiones II, 5",
-        "Cassiodoro, Variae II, 40"
+      "legame": "A Vivarium, presso Squillace, Cassiodoro scrisse le Institutiones, una guida allo studio per i suoi monaci: un capitolo è dedicato alla musica.",
+      "curiosita": "Se il libro di un certo Albino è andato perduto, dice ai monaci, qui avete al suo posto quello di Gaudenzio.",
+      "segnalazione": "",
+      "fonti": [
+        "https://faculty.georgetown.edu/jod/texts/cassbook/chap6.html",
+        "J. J. O'Donnell, Cassiodorus (1979), cap. 6; Cassiodoro, Institutiones 2.5"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Vivarium Squillace",
         "Cassiodoro"
@@ -762,20 +762,23 @@
     },
     {
       "tappa": "2-9",
-      "voce": "le trombe dell'esercito romano",
-      "legame": "Roma usava tuba, cornu e buccina per i segnali militari.",
-      "curiosita": "",
-      "segnalazione": "Cercato nei testi locali un legame fra musica e Curia (Livio, Cicerone, Svetonio): nessuno. Candidato non legato alla Curia: Cicerone, De legibus II 38-39 (musica e leggi) e II 62 (neniae cantate «ad tibicinem»). Le trombe dell'esercito non hanno legame con la Curia.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Tuba»"
+      "voce": "il flautista che si ferma",
+      "legame": "In un discorso al Senato Cicerone ricorda una regola: se durante i giochi sacri il flautista tace all'improvviso, o il danzatore si ferma, la festa non vale e va rifatta da capo.",
+      "curiosita": "Era un errore di sintassi: un passo sbagliato e il rito ripartiva dall'inizio.",
+      "segnalazione": "",
+      "fonti": [
+        "Cicerone, De haruspicum responso 23 (fonti/latino/cicerone-de-haruspicum-responso.txt)",
+        "https://thelatinlibrary.com/cicero/haruspicum.shtml"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Cornu romano",
+        "Roman tibicen",
+        "aulos player Roman relief",
         "Curia Iulia"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "",
+      "sostituita": "«le trombe dell'esercito romano»: le trombe dell'esercito non hanno alcun legame con la Curia."
     },
     {
       "tappa": "2-10",
@@ -944,20 +947,22 @@
     },
     {
       "tappa": "2-19",
-      "voce": "il doppio flauto etrusco",
-      "legame": "Gli Etruschi suonavano il doppio flauto, raffigurato nelle tombe.",
-      "curiosita": "",
-      "segnalazione": "Non verificata. Cercato il 14/12/2026: la pagina Commons su bucchero non nomina Chiusi; nessuna fonte aperta su un doppio flauto da Chiusi. Da guardare: Museo archeologico nazionale di Chiusi (Tomba della Scimmia, cippi con suonatori).",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Museo archeologico di Chiusi"
+      "voce": "il flautista della Tomba della Scimmia",
+      "legame": "Nella Tomba della Scimmia, a Chiusi, una pittura etrusca mostra una gara in onore di un defunto: accanto al tavolo dei premi c'è un suonatore di flauto.",
+      "curiosita": "Davanti ai giochi siede una donna in nero, sotto un ombrellino.",
+      "segnalazione": "La fonte dice «flute-player», senza precisare se il flauto sia doppio.",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Etruscan-Tomb-Paintings-Their-Subjects-and-Significance_62431/master/62431-0.txt",
+        "F. Poulsen, Etruscan Tomb Paintings (Oxford 1922)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Etruscan music aulos",
-        "Tomba della Scimmia Chiusi"
+        "Tomba della Scimmia Chiusi",
+        "Etruscan music aulos"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "",
+      "sostituita": "«il doppio flauto etrusco»: voce generica; resa precisa con un dipinto di Chiusi."
     },
     {
       "tappa": "2-20",
@@ -997,20 +1002,23 @@
     },
     {
       "tappa": "2-22",
-      "voce": "le fanciulle della Pietà",
-      "legame": "Vivaldi insegnò all'Ospedale della Pietà di Venezia.",
-      "curiosita": "",
-      "segnalazione": "Non verificata. Le fanciulle della Pietà e Vivaldi (XVIII sec.) sono estranei all'epoca di Marco Polo (ca. 1300); nessuna fonte aperta letta. Nessuna musica veneziana del Trecento verificata. Da cercare: fonte su piffari e trombe del doge o sulla musica veneziana del Tre-Quattrocento.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Antonio Vivaldi»"
+      "voce": "le nacchere del Gran Khan",
+      "legame": "Il veneziano Marco Polo racconta che i soldati mongoli, prima della battaglia, cantavano e suonavano tutti insieme. Nessuno attaccava finché non rimbombava la grande naccara del Khan, un enorme tamburo.",
+      "curiosita": "Certe naccare erano così grandi che le portava un elefante.",
+      "segnalazione": "La musica è dei Mongoli: a Venezia è legato chi la racconta. Le naccare sono tamburi, non le nacchere di oggi.",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/The-Travels-of-Marco-Polo---Volume-1_10636/master/10636-8.txt",
+        "Marco Polo, trad. Yule e Cordier, II, 4-5 e note"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Vivaldi Venezia",
-        "Ospedale della Pietà"
+        "naqqara drum",
+        "Kublai Khan battle",
+        "Marco Polo Livre des merveilles"
       ],
-      "aggancio_inglese": "«The Four Seasons» è il titolo inglese delle Quattro stagioni."
+      "aggancio_inglese": "Nell'inglese medievale questi tamburi si chiamavano «nakers».",
+      "sostituita": "«le fanciulle della Pietà»: Vivaldi e la Pietà sono del Settecento, estranei a Marco Polo."
     },
     {
       "tappa": "2-23",

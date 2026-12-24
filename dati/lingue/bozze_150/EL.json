@@ -698,53 +698,57 @@
   },
   {
    "tappa": "2-2",
-   "voce": "l'acqua e il miele dei pitagorici",
-   "legame": "A Crotone Pitagora fondò la sua scuola; secondo le Vite antiche i pitagorici mangiavano pane e miele e bevevano acqua.",
-   "curiosita": "",
-   "segnalazione": "Da verificare il passo preciso (Porfirio, Vita di Pitagora; Diogene Laerzio VIII).",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Porfirio, Vita di Pitagora 34",
-    "Diogene Laerzio VIII,19"
+   "voce": "il miele e l'acqua di Pitagora",
+   "legame": "A Crotone Pitagora fondò la sua scuola. Diogene Laerzio racconta che gli bastavano un po' di miele, un favo o del pane, e che di giorno non beveva mai vino.",
+   "curiosita": "Da «acqua» e «miele» i Greci fecero la parola hydrómeli, da cui viene «idromele».",
+   "segnalazione": "L'acqua è dedotta: la fonte dice che di giorno non toccava vino.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0004/tlg001/tlg0004.tlg001.perseus-eng2.xml",
+    "Diogene Laerzio, Vite dei filosofi 8.19"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Pythagoras Croton",
     "honey and water"
    ],
    "parola_greca": "ὑδρόμελι (hydrómeli)",
-   "legame_greco": "diretto: «acqua e miele», da cui «idromele»"
+   "legame_greco": "diretto: «acqua e miele», da cui «idromele»",
+   "sostituita": "«l'acqua e il miele dei pitagorici»: corretta secondo la fonte: Diogene Laerzio parla di miele, pane e niente vino di giorno, non di una bevanda chiamata «acqua e miele»."
   },
   {
    "tappa": "2-3",
-   "voce": "la posca dei legionari",
-   "legame": "La posca (acqua, aceto ed erbe) era la bevanda quotidiana dei soldati romani; il Campidoglio è il cuore di Roma.",
-   "curiosita": "Un soldato romano offrì posca a Gesù sulla croce, secondo i Vangeli.",
-   "segnalazione": "La posca è romana in generale, non specifica del Campidoglio.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «posca»",
-    "Elio Sparziano, Vita di Adriano 10"
+   "voce": "l'acqua di Tarpea",
+   "legame": "Tito Livio racconta che Tarpea, figlia del comandante della rocca del Campidoglio, era uscita dalle mura a prendere l'acqua per i riti sacri quando incontrò il re dei Sabini e gli aprì la porta.",
+   "curiosita": "Tarpea chiese in cambio ciò che i Sabini portavano al braccio sinistro: pensava ai bracciali d'oro, ma loro le gettarono addosso gli scudi.",
+   "segnalazione": "Livio presenta il racconto come leggenda. È acqua per i riti, non detta da bere.",
+   "fonti": [
+    "Livio, Ab urbe condita 1.11 (fonti/latino/livio-ab-urbe-condita.txt)",
+    "https://thelatinlibrary.com/livy/liv.1.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "posca Roman soldier",
-    "Campidoglio Roma"
+    "Tarpeia Rome",
+    "Tarpeian Rock",
+    "hydria"
    ],
-   "parola_greca": "ὄξος (óxos)",
-   "legame_greco": "diretto: «aceto»; ὀξύς «acuto»"
+   "parola_greca": "ὑδρία (hydría)",
+   "legame_greco": "diretto: il vaso per portare l'acqua, da hýdōr «acqua»",
+   "sostituita": "«la posca dei legionari»: la posca è romana in generale, senza legame con il Campidoglio."
   },
   {
    "tappa": "2-4",
    "voce": "l'acqua del fiume Pellena",
-   "legame": "Cassiodoro, nelle Institutiones, descrive il monastero di Vivarium irrigato dal fiume Pellena, con le sue peschiere.",
+   "legame": "Cassiodoro descrive il suo monastero di Vivarium: gli orti irrigati, il fiume Pellena pieno di pesci, le vasche per tenerli vivi e i bagni alimentati da acque limpide.",
    "curiosita": "Ippopotamo significa «cavallo di fiume».",
-   "segnalazione": "Da verificare il passo preciso delle Institutiones I,29.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cassiodoro, Institutiones I,29"
+   "segnalazione": "",
+   "fonti": [
+    "https://faculty.georgetown.edu/jod/inst-trans.html",
+    "Cassiodoro, Institutiones 1.29"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Vivarium Squillace",
     "Squillace Cassiodorus"
@@ -754,22 +758,24 @@
   },
   {
    "tappa": "2-5",
-   "voce": "l'acqua Vergine",
-   "legame": "L'acqua Vergine, acquedotto romano del 19 a.C., alimenta ancora oggi la Fontana di Trevi.",
-   "curiosita": "Secondo Frontino il nome ricorda una fanciulla che indicò la sorgente ai soldati assetati.",
+   "voce": "l'acqua Appia",
+   "legame": "Appio Claudio Cieco portò a Roma il primo acquedotto, l'acqua Appia, nel 312 a.C.: lo stesso anno della via Appia.",
+   "curiosita": "Prima di allora, dice Frontino, per 441 anni i Romani si accontentarono dell'acqua del Tevere, dei pozzi e delle sorgenti.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Frontino, De aquaeductu urbis Romae 10",
-    "Treccani, voce «Acqua Vergine»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-arch0xe6ology-of-Rome-Part-VIII-b-The-aqueducts_73752/master/73752-0.txt",
+    "Frontino, De aquis, passi tradotti in J. H. Parker, The Archaeology of Rome, VIII, The Aqueducts (1876), cap. 4-5",
+    "Livio, Ab urbe condita 9.29 (fonti/latino/livio-ab-urbe-condita.txt)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Aqua Virgo Trevi",
-    "Fontana di Trevi"
+    "Aqua Appia",
+    "Appius Claudius Caecus"
    ],
-   "parola_greca": "παρθένος (parthénos)",
-   "legame_greco": "diretto: «vergine»; Partenone e partenogenesi"
+   "parola_greca": "τυφλός (typhlós)",
+   "legame_greco": "indiretto: «cieco», come il soprannome di Appio Claudio; da qui «tiflologia»",
+   "sostituita": "«l'acqua Vergine»: l'acqua Vergine è di Agrippa, due secoli e mezzo dopo Appio Claudio; spostata alla 2-20 (Augusto)."
   },
   {
    "tappa": "2-6",
@@ -793,15 +799,16 @@
   {
    "tappa": "2-7",
    "voce": "l'acqua Crabra di Tuscolo",
-   "legame": "L'acqua Crabra scorreva presso Tuscolo, dove Cicerone ebbe la sua villa.",
+   "legame": "L'acqua Crabra è un ruscello che scorreva presso Tuscolo. Cicerone, che lì aveva una villa, racconta di pagare una tassa per usarla.",
    "curiosita": "Cicerone scrisse a Tuscolo le Tusculanae disputationes.",
-   "segnalazione": "Da verificare in Cicerone (De lege agraria III,2) e Frontino.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Frontino, De aquaeductu 9",
-    "Cicerone, De lege agraria III,2,9"
+   "segnalazione": "Il ruscello serviva soprattutto a irrigare. Nel XIX secolo si chiamava Marrana.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0474/phi011/phi0474.phi011.perseus-lat2.xml",
+    "Cicerone, De lege agraria 3.9",
+    "https://raw.githubusercontent.com/GITenberg/The-arch0xe6ology-of-Rome-Part-VIII-b-The-aqueducts_73752/master/73752-0.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Tusculum ruins",
     "Villa Cicero Tuscolo"
@@ -812,14 +819,15 @@
   {
    "tappa": "2-8",
    "voce": "l'acqua dei fontanili",
-   "legame": "I fontanili sono le risorgive della pianura lombarda, che alimentano le risaie da cui viene il riso del risotto.",
-   "curiosita": "Pegaso significa «quello delle sorgenti».",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «fontanile»"
+   "legame": "I fontanili sono sorgenti della pianura intorno a Milano: l'uomo le ha scavate per far uscire l'acqua di falda e portarla nei campi. Dal Quattrocento, il secolo di Leonardo, bagnano anche le risaie.",
+   "curiosita": "L'acqua del fontanile è tiepida d'inverno e fresca d'estate: così i prati restavano verdi anche con il gelo.",
+   "segnalazione": "L'acqua serve soprattutto a irrigare. Un legame diretto con Leonardo non è nella fonte.",
+   "fonti": [
+    "https://opencms10.cittametropolitana.mi.it/export/sites/default/parco_agricolo_sud_milano/pubblicazioni/.content/allegati/volumi/Indagine_conoscitiva_fontanili.pdf",
+    "Parco Agricolo Sud Milano, Indagine conoscitiva sui fontanili"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "fontanile Lombardia",
     "Milano Naviglio"
@@ -829,34 +837,38 @@
   },
   {
    "tappa": "2-9",
-   "voce": "l'acqua mulsa",
-   "legame": "L'acqua mulsa era acqua con il miele, bevanda romana senza alcol, a differenza del mulsum; la Curia ospitava il Senato.",
-   "curiosita": "«Marmellata» viene da meli-mēlon, «mela di miele», cotogna.",
-   "segnalazione": "Da verificare in fonti antiche l'aqua mulsa come bevanda.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Columella, De re rustica XII,12",
-    "Plinio, Naturalis Historia XXII,108"
+   "voce": "l'acqua di Giuturna",
+   "legame": "Nel Foro, vicino al tempio dei Castori e non lontano dalla Curia, c'era la fonte di Giuturna. Varrone dice che molti malati andavano a chiederne l'acqua, perché il nome faceva pensare a «giovare».",
+   "curiosita": "In latino l'acqua limpida si diceva «lympha»: da qui viene la nostra parola «linfa».",
+   "segnalazione": "La fonte è nel Foro, non dentro la Curia. Il rapporto fra il latino «lympha» e il greco «nýmphē» è probabile, non sicuro.",
+   "fonti": [
+    "Varrone, De lingua Latina 5.71 (fonti/latino/varrone-de-lingua-latina.txt)",
+    "Ovidio, Fasti 1.705-708 (fonti/latino/ovidio-fasti.txt)",
+    "https://thelatinlibrary.com/varro.ll5.html",
+    "https://thelatinlibrary.com/ovid/ovid.fasti1.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "honey water",
-    "Curia Iulia Roma"
+    "Lacus Juturnae",
+    "Fountain of Juturna Roman Forum"
    ],
-   "parola_greca": "μέλι (méli)",
-   "legame_greco": "diretto: «miele»; marmellata viene da melimelon"
+   "parola_greca": "νύμφη (nýmphē)",
+   "legame_greco": "diretto: «ninfa», la dea delle sorgenti; Giuturna era una di loro",
+   "sostituita": "«l'acqua mulsa»: voce generica, senza una fonte che la leghi al luogo o al personaggio della tappa."
   },
   {
    "tappa": "2-10",
    "voce": "l'acqua del Tevere",
-   "legame": "I Romani delle origini bevevano l'acqua del Tevere; la villa dei Gracchi sorgeva presso il fiume.",
+   "legame": "Frontino ricorda che per 441 anni i Romani bevvero l'acqua del Tevere, dei pozzi e delle sorgenti. Ai tempi di Cornelia, madre dei Gracchi, gli acquedotti erano ancora pochi.",
    "curiosita": "",
-   "segnalazione": "Nessuna bevanda documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera. Il legame con la villa dei Gracchi è generico.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio, Naturalis Historia III,54"
+   "segnalazione": "Il legame con la casa dei Gracchi è solo di città e di epoca.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-arch0xe6ology-of-Rome-Part-VIII-b-The-aqueducts_73752/master/73752-0.txt",
+    "Frontino, De aquis, passi tradotti in J. H. Parker, The Archaeology of Rome, VIII, The Aqueducts (1876), cap. 4"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Tiber river Rome",
     "Villa dei Gracchi"
@@ -867,14 +879,17 @@
   {
    "tappa": "2-11",
    "voce": "il vino del cratere di Senofane",
-   "legame": "Il filosofo Senofane di Colofone insegnò a Elea; un suo frammento descrive il simposio con il cratere e le coppe.",
-   "curiosita": "I Greci diluivano il vino con acqua, in genere tre parti d'acqua e una di vino.",
-   "segnalazione": "Passo di Senofane riscontrato in Ateneo, ma nei testi letti non c'è un passo che lo ponga a Elea. Alcol: solo come usanza del simposio.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Passo in Ateneo riscontrato in fonti/greco/ateneo-deipnosophistae-meineke-1858.txt; manca un passo letto che dica Senofane a Elea (Diogene Laerzio I 15 lo mette fra Pitagora e Parmenide nella successione «italica»)"
+   "legame": "Senofane, che cantò in versi la fondazione di Elea, descrive un banchetto: al centro sta il cratere, il grande vaso in cui si mescolavano acqua e vino, e accanto c'è l'acqua fresca e pura.",
+   "curiosita": "I Greci non bevevano il vino puro: lo allungavano con l'acqua.",
+   "segnalazione": "Alcol: solo come usanza antica del simposio.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0008/tlg001/tlg0008.tlg001.perseus-eng2.xml",
+    "Ateneo, Deipnosofisti 11.462c",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0004/tlg001/tlg0004.tlg001.perseus-eng2.xml",
+    "Diogene Laerzio, Vite dei filosofi 9.20"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "krater Greek vase",
     "Xenophanes"
@@ -885,88 +900,99 @@
   },
   {
    "tappa": "2-12",
-   "voce": "l'infuso di melissa",
-   "legame": "La melissa è l'erba amata dalle api; nei giardini di corte era una pianta comune.",
-   "curiosita": "Mélissa in greco significa «ape».",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Dioscoride, De materia medica III"
+   "voce": "la bevanda misurata di Annibale",
+   "legame": "La porta porta ad Annibale. Livio, che pure era romano, scrive che il generale cartaginese mangiava e beveva solo quanto chiedeva la natura, non per piacere.",
+   "curiosita": "Da métron vengono «metro», «termometro» e «simmetria».",
+   "segnalazione": "Livio non nomina una bevanda precisa.",
+   "fonti": [
+    "Livio, Ab urbe condita 21.4 (fonti/latino/livio-ab-urbe-condita.txt)",
+    "https://thelatinlibrary.com/livy/liv.21.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "lemon balm tea",
-    "Porta Ferrara"
+    "Hannibal bust",
+    "Hannibal crossing the Alps"
    ],
-   "parola_greca": "μέλισσα (mélissa)",
-   "legame_greco": "diretto: «ape», da cui «melissa»"
+   "parola_greca": "μέτρον (métron)",
+   "legame_greco": "diretto: «misura»",
+   "sostituita": "«l'infuso di melissa»: voce generica, senza una fonte che la leghi al luogo o al personaggio della tappa."
   },
   {
    "tappa": "2-13",
-   "voce": "la grattachecca",
-   "legame": "La grattachecca è il ghiaccio grattato con lo sciroppo, bevanda estiva romana.",
-   "curiosita": "Per i Greci il cristallo di rocca era ghiaccio pietrificato.",
-   "segnalazione": "Da verificare l'origine romana su una fonte di riferimento.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «grattachecca»"
+   "voce": "l'acqua e l'aceto di Catone",
+   "legame": "Plutarco racconta che Catone in guerra beveva acqua, e che solo quando la sete bruciava chiedeva dell'aceto.",
+   "curiosita": "Da oxýs, «acuto, acido», viene «ossigeno»: vuol dire «che genera acidi».",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg025/tlg0007.tlg025.perseus-eng2.xml",
+    "Plutarco, Vita di Catone il Censore 1"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "grattachecca Roma",
-    "ice syrup"
+    "Cato the Elder",
+    "Roman soldiers posca"
    ],
-   "parola_greca": "κρύσταλλος (krýstallos)",
-   "legame_greco": "diretto: «ghiaccio», da cui «cristallo»"
+   "parola_greca": "ὄξος (óxos)",
+   "legame_greco": "diretto: è la parola di Plutarco per «aceto», parente di oxýs «acuto»",
+   "sostituita": "«la grattachecca»: la grattachecca è una bibita moderna, senza legame con l'epoca di Catone."
   },
   {
    "tappa": "2-14",
-   "voce": "l'alchermes dei Medici",
-   "legame": "L'alchermes è un liquore dolce e rosso di Firenze, aromatizzato con spezie e un tempo colorato con la cocciniglia.",
-   "curiosita": "",
-   "segnalazione": "Alcol: solo come ingrediente tradizionale; da verificare l'origine medicea.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «alchermes»"
+   "voce": "l'acqua sognata da mastro Adamo",
+   "legame": "Nell'Inferno Dante incontra mastro Adamo, che aveva falsificato il fiorino di Firenze. È malato di idropisia e ha una sete terribile: sogna i ruscelli freddi che dal Casentino scendono in Arno.",
+   "curiosita": "«Un gocciol d'acqua bramo», dice a Dante: in vita ebbe tutto quello che voleva, ora vorrebbe solo una goccia.",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/bub_gb_8lNQz_guT7oC",
+    "Dante, Inferno 30.49-75 (fonti/italiano/dante-divina-commedia-borghi-1837.txt)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "alchermes liqueur",
-    "Firenze Santa Maria Novella"
+    "Inferno canto 30 Maestro Adamo",
+    "Casentino Arno"
    ],
-   "parola_greca": "κόκκος (kókkos)",
-   "legame_greco": "diretto: kókkos è il «chicco»; il kermes, da cui il rosso, era detto kókkos baphikḗ"
+   "parola_greca": "ὕδρωψ (hýdrōps)",
+   "legame_greco": "diretto: «idropisia», la malattia di mastro Adamo, da hýdōr «acqua»",
+   "sostituita": "«l'alchermes dei Medici»: liquore; origine medicea non verificata su una fonte aperta."
   },
   {
    "tappa": "2-15",
-   "voce": "l'acqua e zammù",
-   "legame": "L'acqua e zammù è la bevanda rinfrescante di Palermo, acqua gassata all'anice.",
-   "curiosita": "«Zammù» è il nome siciliano dell'anice.",
-   "segnalazione": "Da verificare su una fonte di riferimento (PAT siciliano).",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Mipaaf, prodotti agroalimentari tradizionali, Sicilia"
+   "voce": "l'acqua degli acquaioli di Palermo",
+   "legame": "Nelle strade di Palermo l'acquaiolo vendeva acqua addolcita da una grande anfora rossa, gridando «acqua!» quasi cantando. Un viaggiatore del primo Novecento la dice un'usanza araba antica: Federico II crebbe in quella Palermo mezza araba.",
+   "curiosita": "Nell'acqua si metteva anche una goccia di anice: in siciliano «zammù».",
+   "segnalazione": "Che l'usanza venga dagli Arabi è un'opinione del viaggiatore. «Zammù» è un liquore d'anice: se ne parla solo come nome.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Vistas-in-Sicily_40381/master/40381-0.txt",
+    "A. S. Riggs, Vistas in Sicily (1912)",
+    "https://www.balarm.it/news/acqua-e-zammu-prima-io-e-poi-tu-palermo-e-un-antico-rituale-al-profumo-di-anice-124288"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "acqua e zammù Palermo",
-    "anise drink"
+    "acquaiolo Palermo",
+    "water seller Palermo"
    ],
    "parola_greca": "ἄνισον (ánison)",
-   "legame_greco": "diretto: «anice»"
+   "legame_greco": "diretto: «anice»",
+   "sostituita": "«l'acqua e zammù»: l'acqua e zammù è fatta con un liquore d'anice; resta l'acqua, che l'acquaiolo vendeva per strada."
   },
   {
    "tappa": "2-16",
    "voce": "l'acqua del Galeso",
-   "legame": "Il fiume Galeso presso Taranto è lodato da Virgilio e Orazio.",
+   "legame": "Il Galeso è un piccolo fiume di Taranto. Orazio lo chiama dolce per le pecore coperte di pelli; Virgilio lo ricorda scuro fra i campi biondi, vicino all'orto di un vecchio contadino felice.",
    "curiosita": "Orazio lo chiama «dolce fiume».",
-   "segnalazione": "Da verificare il passo di Orazio (Odi II,6) e Virgilio (Georgiche IV,126).",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Orazio, Odi II,6,10",
-    "Virgilio, Georgiche IV,126"
+   "segnalazione": "",
+   "fonti": [
+    "Orazio, Carmina 2.6.10-12 (fonti/latino/orazio-carmina.txt)",
+    "Virgilio, Georgica 4.125-133 (fonti/latino/virgilio-georgica.txt)",
+    "https://thelatinlibrary.com/horace/carm2.shtml",
+    "https://thelatinlibrary.com/vergil/geo4.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Galeso Taranto",
     "Mar Piccolo sorgenti Citro"
@@ -976,106 +1002,117 @@
   },
   {
    "tappa": "2-17",
-   "voce": "il caffè dell'Antico Caffè Greco",
-   "legame": "Il Caffè Greco di Roma, in via dei Condotti, è aperto dal 1760 ed è frequentato da artisti e scrittori.",
+   "voce": "l'acqua Tepula",
+   "legame": "Negli anni dei Gracchi, nel 126 a.C., due censori portarono a Roma e sul Campidoglio un nuovo acquedotto: l'acqua Tepula, cioè «tiepida».",
    "curiosita": "",
-   "segnalazione": "Da verificare la data di apertura e il nome del fondatore.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «Caffè Greco»"
+   "segnalazione": "Tiberio Gracco era morto da pochi anni: il legame è di epoca.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-arch0xe6ology-of-Rome-Part-VIII-b-The-aqueducts_73752/master/73752-0.txt",
+    "Frontino, De aquis, passi tradotti in J. H. Parker, The Archaeology of Rome, VIII, The Aqueducts (1876), cap. 8"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Antico Caffè Greco Roma",
-    "Via Condotti"
+    "Aqua Tepula",
+    "Porta Maggiore aqueducts"
    ],
-   "parola_greca": "καφές (kafés)",
-   "legame_greco": "indiretto: parola greca moderna presa dal turco; il nome del locale ricorda un greco"
+   "parola_greca": "χλιαρός (chliarós)",
+   "legame_greco": "diretto: «tiepido», come il nome dell'acquedotto",
+   "sostituita": "«il caffè dell'Antico Caffè Greco»: il Caffè Greco è del Settecento, estraneo ai Gracchi, e la data di apertura non è verificata."
   },
   {
    "tappa": "2-18",
    "voce": "l'acqua dei nasoni",
-   "legame": "Le fontanelle di Roma, dette nasoni, danno acqua potabile gratuita dal 1874.",
-   "curiosita": "«Polidipsia» significa «molta sete».",
-   "segnalazione": "Il legame con Testaccio e la coda alla vaccinara è generico.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Acea, I nasoni di Roma"
+   "legame": "A Roma le fontanelle di ghisa, dette nasoni, danno acqua potabile gratuita dal 1874: oggi sono quasi 2.500, più di 200 nel centro storico.",
+   "curiosita": "Se tappi il nasone con un dito, l'acqua esce da un forellino in alto e si beve meglio.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.turismoroma.it/it/page/i-nasoni-le-fontanelle-di-roma"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "nasone Roma",
-    "Testaccio fontanella"
+    "Roman drinking fountain nasone"
    ],
    "parola_greca": "δίψα (dípsa)",
    "legame_greco": "diretto: «sete», da cui «polidipsia»"
   },
   {
    "tappa": "2-19",
-   "voce": "l'acqua di Chianciano",
-   "legame": "Chianciano è a pochi chilometri da Chiusi; le sue acque sono note fin dall'antichità e usate per le terme.",
-   "curiosita": "",
-   "segnalazione": "Chianciano non è Chiusi: la vicinanza è l'unico legame. Da verificare.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «Chianciano Terme»"
+   "voce": "le fonti fredde di Chiusi",
+   "legame": "Orazio prende in giro chi, per curarsi, va a mettere la testa e lo stomaco sotto le fonti fredde di Chiusi invece di andare alle terme calde.",
+   "curiosita": "Il medico di Orazio gli aveva ordinato bagni di acqua gelata in pieno inverno.",
+   "segnalazione": "Orazio parla di bagni, non di bere.",
+   "fonti": [
+    "Orazio, Epistulae 1.15.2-9 (fonti/latino/orazio-epistulae.txt)",
+    "https://thelatinlibrary.com/horace/epist1.shtml"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Chianciano Terme acqua",
-    "Museo Chiusi Etruscan"
+    "Chiusi Etruscan",
+    "Chianciano Terme spring"
    ],
-   "parola_greca": "κύλιξ (kýlix)",
-   "legame_greco": "indiretto: la coppa da bere, di cui gli Etruschi di Chiusi importavano molti esemplari greci"
+   "parola_greca": "στόμαχος (stómachos)",
+   "legame_greco": "diretto: è la parola usata da Orazio, da cui «stomaco»",
+   "sostituita": "«l'acqua di Chianciano»: Chianciano non è Chiusi e la vicinanza era l'unico legame."
   },
   {
    "tappa": "2-20",
-   "voce": "il tè delle Babington's",
-   "legame": "Le Babington's Tea Rooms, a piazza di Spagna, sono aperte dal 1893.",
-   "curiosita": "",
-   "segnalazione": "Da verificare data e luogo; epoca più recente delle altre tappe romane.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Babington's Tea Rooms (storia)"
+   "voce": "l'acqua Vergine di Agrippa",
+   "legame": "Quando il popolo si lamentò perché il vino costava troppo, Augusto rispose che suo genero Agrippa aveva portato a Roma abbastanza acqua: nessuno poteva avere sete. Fra quegli acquedotti c'era l'acqua Vergine.",
+   "curiosita": "L'acqua Vergine alimenta ancora la Fontana di Trevi.",
+   "segnalazione": "",
+   "fonti": [
+    "Svetonio, Vita di Augusto 42 (fonti/latino/svetonio-de-vita-caesarum.txt)",
+    "https://raw.githubusercontent.com/GITenberg/The-arch0xe6ology-of-Rome-Part-VIII-b-The-aqueducts_73752/master/73752-0.txt",
+    "Frontino, De aquis, passi tradotti in J. H. Parker, The Archaeology of Rome, VIII, The Aqueducts (1876), cap. 10"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Babington's tea rooms",
-    "Piazza di Spagna"
+    "Aqua Virgo",
+    "Fontana di Trevi"
    ],
-   "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna presa dal cinese"
+   "parola_greca": "παρθένος (parthénos)",
+   "legame_greco": "diretto: «vergine»; Partenone e partenogenesi",
+   "sostituita": "«il tè delle Babington's»: sala da tè del 1893, estranea ad Augusto, data non verificata."
   },
   {
    "tappa": "2-21",
-   "voce": "l'infuso di menta",
-   "legame": "La menta è una pianta d'orto comune; l'infuso è dissetante.",
-   "curiosita": "Nel mito Minta fu trasformata in menta da Persefone.",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Ovidio, Metamorfosi X (accenni)",
-    "Strabone VIII,3,14"
+   "voce": "i tre sorsi di Carlo Magno",
+   "legame": "La porta porta ad Aquisgrana, da Carlo Magno. Eginardo racconta che beveva pochissimo: a cena di rado più di tre volte, e d'estate a pranzo un frutto e un solo bicchiere.",
+   "curiosita": "Eginardo aggiunge che Carlo Magno non sopportava gli ubriachi.",
+   "segnalazione": "",
+   "fonti": [
+    "Eginardo, Vita Karoli Magni 24 (fonti/latino/einardo-vita-karoli.txt)",
+    "https://thelatinlibrary.com/ein.html"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "mint tea",
-    "Porta Ferrara"
+    "Charlemagne",
+    "Einhard Vita Karoli Magni"
    ],
-   "parola_greca": "μίνθη (mínthē)",
-   "legame_greco": "diretto: «menta»; Minta è una ninfa trasformata in menta"
+   "parola_greca": "τρίς (trís)",
+   "legame_greco": "diretto: «tre volte», parente di «triade» e «tripode»",
+   "sostituita": "«l'infuso di menta»: voce generica, senza una fonte che la leghi al luogo o al personaggio della tappa."
   },
   {
    "tappa": "2-22",
    "voce": "l'acqua dei pozzi di Venezia",
-   "legame": "A Venezia l'acqua dolce si raccoglieva nelle cisterne e si attingeva dalle vere da pozzo.",
-   "curiosita": "Le cisterne filtravano l'acqua piovana attraverso la sabbia.",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «vera da pozzo»"
+   "legame": "A Venezia l'acqua da bere si attingeva dai pozzi. I più belli sono i due di bronzo nel cortile del Palazzo Ducale: la loro acqua era ritenuta la migliore della città.",
+   "curiosita": "I due pozzi di bronzo sono del Cinquecento e hanno i nomi di chi li ha fatti: Alberghetti e Conti.",
+   "segnalazione": "I pozzi di bronzo sono di due secoli e mezzo dopo Marco Polo.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Venice-b-The-Queen-of-the-Adriatic_71915/master/71915-0.txt",
+    "C. E. Clement, Venice, the Queen of the Adriatic",
+    "https://raw.githubusercontent.com/GITenberg/A-Wanderer-in-Venice_16705/master/16705-8.txt",
+    "E. V. Lucas, A Wanderer in Venice"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Venice well cistern",
     "vera da pozzo"
@@ -1085,34 +1122,38 @@
   },
   {
    "tappa": "2-23",
-   "voce": "il defrutum",
-   "legame": "Il defrutum era mosto cotto e ridotto, usato come dolcificante e bevanda diluita dai Romani; la Curia era la sede del Senato.",
-   "curiosita": "",
-   "segnalazione": "Il legame con la Curia è generico. Da verificare in Columella e Plinio.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Columella, De re rustica XII,19",
-    "Plinio, Naturalis Historia XIV,80"
+   "voce": "la fonte delle Camene",
+   "legame": "Fuori dalle mura della Roma più antica c'era un bosco con una fonte sempre viva. Il re Numa lo dedicò alle Camene, le dee del canto che i Romani unirono alle Muse: chi copiava poesie le conosceva bene.",
+   "curiosita": "Da «Musa» vengono «museo» e «musica».",
+   "segnalazione": "La fonte era presso porta Capena, non nella Curia. Il legame con i copisti passa dalle Muse.",
+   "fonti": [
+    "Livio, Ab urbe condita 1.21 (fonti/latino/livio-ab-urbe-condita.txt)",
+    "Varrone, De lingua Latina 7.26-27 (fonti/latino/varrone-de-lingua-latina.txt)",
+    "https://thelatinlibrary.com/livy/liv.1.shtml",
+    "https://thelatinlibrary.com/varro.ll7.html"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "defrutum",
-    "Curia Roma"
+    "Egeria nymphaeum",
+    "Numa Pompilius Egeria",
+    "Muses"
    ],
-   "parola_greca": "ἕψημα (hépsēma)",
-   "legame_greco": "diretto: «mosto cotto»"
+   "parola_greca": "Μοῦσα (Moûsa)",
+   "legame_greco": "diretto: «Musa», il nome greco che i Romani diedero anche alle Camene",
+   "sostituita": "«il defrutum»: voce generica, senza una fonte che la leghi al luogo o al personaggio della tappa. In più è una voce di vino cotto, come la sapa della 1-25."
   },
   {
    "tappa": "2-24",
    "voce": "la cioccolata al gelsomino dei Medici",
-   "legame": "Il granduca Cosimo III de' Medici amava la cioccolata profumata al gelsomino, ricetta del medico Francesco Redi.",
+   "legame": "Il granduca Cosimo III de' Medici ricevette dal re del Portogallo una pianta di gelsomino rara. Con i fiori di gelsomino si profumava la cioccolata: la ricetta segreta si legge in un libro del medico Francesco Redi.",
    "curiosita": "Theobroma significa «cibo degli dèi».",
-   "segnalazione": "Da verificare la ricetta di Redi su una fonte di riferimento.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «cioccolato»"
+   "segnalazione": "Cosimo III visse due secoli dopo l'Alberti: il legame è solo con Firenze.",
+   "fonti": [
+    "https://www.uffizi.it/en/artworks/jasminum-sambac"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Cosimo III Medici",
     "chocolate jasmine"
@@ -1122,111 +1163,123 @@
   },
   {
    "tappa": "2-25",
-   "voce": "lo sciroppo di sambuco",
-   "legame": "Il sambuco cresce lungo i fossi; lo sciroppo dei fiori è una bevanda estiva.",
-   "curiosita": "",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Dioscoride, De materia medica IV"
+   "voce": "lo sciroppo di viole",
+   "legame": "Negli anni in cui Ferrara cresceva con l'Addizione Erculea nacque il medico Antonio Musa Brasavola. Nel suo libro sugli sciroppi spiega come si fa quello di viole: si versa più volte acqua calda su fiori freschi.",
+   "curiosita": "Lo iodio si chiama così perché il suo vapore è viola: in greco iṓdēs vuol dire «di colore violetto».",
+   "segnalazione": "Il libro è del 1540, alcuni decenni dopo l'inizio dell'Addizione.",
+   "fonti": [
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "Brasavola, Examen omnium syruporum (1540), sciroppo «violatus» per infusione"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "elderflower syrup",
-    "Addizione Erculea"
+    "Viola odorata",
+    "sirop de violette"
    ],
-   "parola_greca": "ἀκτῆ (aktḗ)",
-   "legame_greco": "diretto: «sambuco» in Dioscoride"
+   "parola_greca": "ἴον (íon)",
+   "legame_greco": "diretto: «viola»; da qui «iodio»",
+   "sostituita": "«lo sciroppo di sambuco»: voce generica, senza una fonte che la leghi al luogo o al personaggio della tappa."
   },
   {
    "tappa": "2-26",
-   "voce": "il decotto d'orzo",
-   "legame": "L'orzo è un cereale antico dei campi padani; il decotto d'orzo era una bevanda semplice e salutare.",
-   "curiosita": "",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Savonarola, Libreto (capitolo sui cereali)"
+   "voce": "lo sciroppo di liquirizia",
+   "legame": "Fra gli sciroppi degli speziali descritti dal ferrarese Brasavola, medico della corte estense, c'è quello di liquirizia, usato per il petto e la tosse.",
+   "curiosita": "«Liquirizia» viene dal greco: glykýs «dolce» e rhíza «radice».",
+   "segnalazione": "Il libro è del 1540; Lucrezia Borgia morì nel 1519: il legame è con la corte.",
+   "fonti": [
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "Brasavola, Examen omnium syruporum (1540), sciroppo «de liquiritia»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "barley water",
-    "Castello Estense"
+    "Glycyrrhiza glabra",
+    "liquorice root"
    ],
-   "parola_greca": "κριθή (krithḗ)",
-   "legame_greco": "diretto: «orzo»"
+   "parola_greca": "γλυκύρριζα (glykýrrhiza)",
+   "legame_greco": "diretto: «dolce radice», da cui «liquirizia»",
+   "sostituita": "«il decotto d'orzo»: voce generica, senza una fonte che la leghi al luogo o al personaggio della tappa."
   },
   {
    "tappa": "2-27",
-   "voce": "l'infuso di timo",
-   "legame": "Il timo è un'erba odorosa comune; l'infuso è un digestivo.",
-   "curiosita": "Thýmos in greco è anche l'anima e il coraggio.",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Dioscoride, De materia medica III"
+   "voce": "lo sciroppo bizantino",
+   "legame": "La porta porta a Costantinopoli, l'antica Bisanzio. Nelle spezierie si faceva lo «sciroppo bizantino» e il medico ferrarese Brasavola si chiede da dove venga il nome: da un medico di Costantinopoli o da una moneta, il bisante?",
+   "curiosita": "Un traduttore lo aveva chiamato «sciroppo del denaro», proprio per colpa della moneta.",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "Brasavola, Examen omnium syruporum (1540), sciroppo «bizantinus»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "thyme tea",
-    "Porta Ferrara"
+    "Byzantium Constantinople map",
+    "solidus Justinian"
    ],
-   "parola_greca": "θύμος (thýmos)",
-   "legame_greco": "diretto: «timo», e anche «anima, ardore»"
+   "parola_greca": "Βυζάντιον (Byzántion)",
+   "legame_greco": "diretto: il nome greco antico di Costantinopoli",
+   "sostituita": "«l'infuso di timo»: voce generica, senza una fonte che la leghi al luogo o al personaggio della tappa."
   },
   {
    "tappa": "2-28",
-   "voce": "il decotto di fichi secchi",
-   "legame": "I fichi secchi erano alimento e rimedio; il decotto era una bevanda della dispensa invernale.",
-   "curiosita": "«Sicofante» significava «mostratore di fichi».",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «sicofante»"
+   "voce": "lo sciroppo di capelvenere",
+   "legame": "Il ferrarese Brasavola, medico della corte estense, consiglia per i mali di petto lo sciroppo di capelvenere. Nel suo libro il vecchio speziale dice di non averlo mai visto, e il medico risponde: lo faccio preparare io. Poteva servire anche a un corriere raffreddato.",
+   "curiosita": "Il capelvenere è una felce su cui le gocce d'acqua scivolano via: per questo i Greci la chiamarono «quella che non si bagna».",
+   "segnalazione": "Il legame con i corrieri è solo narrativo.",
+   "fonti": [
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "Brasavola, Examen omnium syruporum (1540), sciroppo «de capillis Veneris»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "dried figs decoction",
-    "Castello Estense"
+    "Adiantum capillus-veneris",
+    "maidenhair fern"
    ],
-   "parola_greca": "σῦκον (sŷkon)",
-   "legame_greco": "diretto: «fico»; «sicofante» viene da qui"
+   "parola_greca": "ἀδίαντον (adíanton)",
+   "legame_greco": "diretto: «che non si bagna», il nome greco del capelvenere",
+   "sostituita": "«il decotto di fichi secchi»: voce generica, senza una fonte che la leghi al luogo o al personaggio della tappa."
   },
   {
    "tappa": "2-29",
-   "voce": "l'acqua zuccherata",
-   "legame": "L'acqua e zucchero è una bevanda semplice di corte e di campagna; il gnocco con lo zucchero è un piatto dolce.",
-   "curiosita": "",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «glucosio»"
+   "voce": "la rugiada di Vespucci",
+   "legame": "Nella lettera sui suoi viaggi Amerigo Vespucci racconta di un'isola senza sorgenti: la gente beveva l'acqua caduta di notte su certe foglie grandi, a forma di orecchio d'asino.",
+   "curiosita": "Vespucci dice che quell'acqua era ottima.",
+   "segnalazione": "L'autenticità di alcune lettere di Vespucci è discussa dagli storici. La lettera dice «acqua caduta di notte»: «rugiada» è la nostra lettura.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Letters-of-Amerigo-Vespucciand-other-documents-illustrative-of-his-career_36924/master/36924-8.txt",
+    "Vespucci, lettera sui quattro viaggi, secondo viaggio (trad. Markham, 1894)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "sugar water",
-    "Porta Ferrara"
+    "dew on leaf",
+    "Amerigo Vespucci"
    ],
-   "parola_greca": "γλυκύς (glykýs)",
-   "legame_greco": "diretto: «dolce», da cui «glucosio»"
+   "parola_greca": "δρόσος (drósos)",
+   "legame_greco": "diretto: «rugiada»; la drosera è la pianta con le goccioline",
+   "sostituita": "«l'acqua zuccherata»: voce generica, senza una fonte che la leghi al luogo o al personaggio della tappa."
   },
   {
    "tappa": "2-30",
-   "voce": "il decotto di cicoria",
-   "legame": "La cicoria cresce nei prati ferraresi; il decotto della radice tostata è una bevanda tradizionale.",
+   "voce": "lo sciroppo di cicoria",
+   "legame": "La cicoria cresceva nei campi del Ferrarese. Brasavola, medico della corte, ne discute lo sciroppo con un vecchio speziale: in altre città si usava una ricetta di Guglielmo da Piacenza, ma a lui non piaceva, perché metteva insieme troppi ingredienti.",
    "curiosita": "",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Dioscoride, De materia medica II"
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "Brasavola, Examen omnium syruporum (1540), sciroppo «de cichorea»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "chicory coffee",
     "Castello Estense"
    ],
    "parola_greca": "κιχώριον (kichórion)",
-   "legame_greco": "diretto: «cicoria»"
+   "legame_greco": "diretto: «cicoria»",
+   "sostituita": "«il decotto di cicoria»: il decotto di radice tostata non è documentato; Brasavola descrive invece lo sciroppo."
   },
   {
    "tappa": "3-1",
