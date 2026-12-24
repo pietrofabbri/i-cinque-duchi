@@ -2209,16 +2209,16 @@
     },
     {
       "tappa": "5-1",
-      "voce": "le vetrate Tiffany",
-      "gesto": "avvolgere i bordi del vetro con nastro di rame e saldare",
-      "legame": "A Chicago, il Cultural Center ha una cupola Tiffany.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Chicago Cultural Center"
+      "voce": "la cupola di vetro Tiffany",
+      "gesto": "unire i pezzi di vetro con strisce di piombo",
+      "legame": "Al Cultural Center di Chicago c'è una cupola Tiffany larga più di 11 metri.",
+      "curiosita": "È fatta con circa 30.000 pezzi di vetro. Per restaurarla li hanno smontati, puliti a mano e rimontati.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.chicago.gov/city/en/depts/dca/supp_info/pbh.html"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Tiffany dome Chicago",
         "vetrata Tiffany"
@@ -2228,14 +2228,14 @@
       "tappa": "5-2",
       "voce": "il legno curvato Thonet",
       "gesto": "piegare il legno a vapore su una forma",
-      "legame": "Michael Thonet iniziò la sua produzione a Vienna.",
-      "curiosita": "",
+      "legame": "Michael Thonet si trasferì a Vienna e lì aprì con i figli la fabbrica di sedie in legno curvato.",
+      "curiosita": "Le sue sedie viaggiavano smontate, in pacchi piatti, e si montavano all'arrivo. Della famosa numero 14 se ne sono vendute più di 50 milioni.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Thonet"
+      "fonti": [
+        "https://www.vam.ac.uk/articles/thonet-and-the-invention-of-bentwood-furniture"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Thonet bentwood chair",
         "sedia Thonet"
@@ -2243,33 +2243,36 @@
     },
     {
       "tappa": "5-3",
-      "voce": "la molatura dei telescopi",
-      "gesto": "levigare lo specchio con polvere abrasiva",
-      "legame": "Newton presentò il suo telescopio alla Royal Society di Londra.",
-      "curiosita": "",
-      "segnalazione": "Newton lo costruì a Cambridge.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Royal Society"
+      "voce": "le lenti di Dollond",
+      "gesto": "levigare una lente di vetro",
+      "legame": "John Dollond era figlio di un tessitore di seta di Spitalfields, a Londra, e tesseva anche lui. Poi passò a costruire strumenti ottici con il figlio Peter, e nel 1761 divenne ottico del re.",
+      "curiosita": "Newton pensava che le lenti facessero sempre un bordo colorato. Dollond trovò come evitarlo: unì due vetri diversi.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-8-Slice-6-Dodwell--to--Drama-_32758/master/32758-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Dollond, John»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Newton telescope",
-        "telescopio di Newton"
-      ]
+        "John Dollond",
+        "Dollond telescope"
+      ],
+      "sostituita": "«la molatura dei telescopi»: Newton costruì il suo telescopio a Cambridge, non a Londra; Dollond e la sua bottega sono londinesi."
     },
     {
       "tappa": "5-4",
       "voce": "le protesi su misura",
-      "gesto": "modellare il calco di gesso",
-      "legame": "A Bethesda sorge il Walter Reed National Military Medical Center, dove si costruiscono protesi su misura.",
-      "curiosita": "",
-      "segnalazione": "Legame plausibile ma non letto in una fonte; voce debole.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Walter Reed"
+      "gesto": "prendere il calco con il mastice e adattare il pezzo",
+      "legame": "A Bethesda, nell'ospedale militare Walter Reed, si costruiscono protesi su misura per ogni paziente.",
+      "curiosita": "Un paziente voleva tornare a pattinare: per lui hanno costruito protesi che si agganciano alle lame dei pattini da ghiaccio.",
+      "segnalazione": "",
+      "fonti": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5954798/",
+        "P. Liacouras e altri, 3D Printing in Medicine 3 (2017), doi.org/10.1186/s41205-017-0016-1 (PubMed 29782612)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "prosthetic making",
         "protesi artigianale"
@@ -2279,14 +2282,15 @@
       "tappa": "5-5",
       "voce": "la ceramica nera di San Ildefonso",
       "gesto": "lucidare il vaso con una pietra liscia",
-      "legame": "Il pueblo di San Ildefonso è vicino a Los Alamos.",
-      "curiosita": "",
+      "legame": "San Ildefonso, villaggio dei nativi Pueblo famoso per la ceramica nera, è vicino a Los Alamos.",
+      "curiosita": "Il nero non è vernice: a fine cottura si soffoca il fuoco con letame in polvere. Le pietre per lucidare passavano spesso di madre in figlia.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Smithsonian: Maria Martinez"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Pueblo-pottery-making-a-study-at-the-village-of-San-Ildefonso_67221/master/67221-0.txt",
+        "C. E. Guthe, Pueblo Pottery Making (1925)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "San Ildefonso black pottery",
         "Maria Martinez"
@@ -2296,14 +2300,17 @@
       "tappa": "5-6",
       "voce": "il sigillo cilindrico babilonese",
       "gesto": "far rotolare il sigillo sull'argilla fresca",
-      "legame": "A Babilonia si usavano sigilli cilindrici.",
-      "curiosita": "",
+      "legame": "In Babilonia la pietra era rara e ogni sassolino era prezioso: gli incisori fecero così piccoli sigilli a forma di cilindro, tra i più belli dell'antichità. Le tavolette d'argilla dei conti portano spesso la loro impronta.",
+      "curiosita": "Al posto del sigillo si trova anche il segno di un'unghia: valeva come firma.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "British Museum: cylinder seals"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Part-1-Slice-1-Austria-Lower--to--Bacon-_27478/master/27478-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Babylonia and Assyria»",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-4-Slice-2-Bohemia--to--Borgia-Francis-_33614/master/33614-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Book-keeping»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "cylinder seal Babylon",
         "sigillo cilindrico"
@@ -2313,14 +2320,15 @@
       "tappa": "5-7",
       "voce": "la seta di Spitalfields",
       "gesto": "tessere al telaio",
-      "legame": "Spitalfields a Londra ebbe tessitori ugonotti.",
+      "legame": "All'inizio del Settecento il quartiere londinese di Spitalfields gareggiava con Lione nel tessere broccati di seta. I disegni di quelle stoffe sono conservati al Victoria and Albert Museum.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "V&A: Spitalfields silk"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-4-Part-3-Brescia--to--Bulgaria-_19699/master/19699-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Brocade»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Spitalfields silk",
         "seta Spitalfields"
@@ -2330,14 +2338,14 @@
       "tappa": "5-8",
       "voce": "il feltro kazako",
       "gesto": "arrotolare e pressare la lana inumidita",
-      "legame": "In Kazakistan, il paese di Bajkonur, il feltro (kyiz) è la base di tende e tappeti tradizionali.",
-      "curiosita": "",
-      "segnalazione": "Legame con Bajkonur solo nazionale: nessun mestiere locale della città.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "UNESCO: Kazakh felt"
+      "legame": "In Kazakistan, il Paese di Bajkonur, con il feltro si copre la yurta, la tenda dei nomadi.",
+      "curiosita": "Di solito gli uomini fanno lo scheletro di legno, e le donne lavorano in gruppo per coperture e decorazioni. Quest'arte è patrimonio immateriale UNESCO.",
+      "segnalazione": "",
+      "fonti": [
+        "https://ich.unesco.org/en/RL/traditional-knowledge-and-skills-in-making-kyrgyz-kazakh-and-karakalpak-yurts-turkic-nomadic-dwellings-02284"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Kazakh felt",
         "kyiz"
@@ -2345,33 +2353,35 @@
     },
     {
       "tappa": "5-9",
-      "voce": "la sartoria su misura di Soho",
-      "gesto": "tagliare il tessuto con grandi forbici",
-      "legame": "Soho, il quartiere di Broad Street dove John Snow studiò il colera, ospitava molte sartorie.",
-      "curiosita": "",
-      "segnalazione": "Presenza di sarti a Soho non letta in una fonte.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Survey of London: Soho"
+      "voce": "le incisioni di William Blake",
+      "gesto": "incidere una lastra di rame",
+      "legame": "Il poeta e pittore William Blake era figlio di un commerciante di calze di Broad Street. Imparò il mestiere di incisore e aprì una bottega di stampe accanto alla casa del padre.",
+      "curiosita": "Incideva sul rame, sulla stessa lastra, le parole delle sue poesie e i disegni. Poi le pagine stampate si coloravano a mano.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-4-Slice-1-Bisharin--to--Bohea-_33550/master/33550-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Blake, William»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Soho tailor",
-        "sartoria Soho"
-      ]
+        "William Blake Songs of Innocence",
+        "William Blake engraving"
+      ],
+      "sostituita": "«la sartoria su misura di Soho»: nessuna fonte aperta legava i sarti a Broad Street; Blake visse e lavorò proprio lì."
     },
     {
       "tappa": "5-10",
       "voce": "le sculture lignee del Vasa",
       "gesto": "intagliare il legno con la sgorbia",
-      "legame": "La nave Vasa ha sculture in legno.",
-      "curiosita": "",
+      "legame": "La nave Vasa, oggi in un museo di Stoccolma, era coperta di oltre 700 sculture e decorazioni.",
+      "curiosita": "Oggi le vediamo scure, ma allora erano di colori forti e con molta foglia d'oro. Lo scultore più importante, Mårten Redtmer, era tedesco.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Vasamuseet"
+      "fonti": [
+        "https://www.vasamuseet.se/en/vasa-history/art"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Vasa ship carvings",
         "Vasa sculture"
@@ -2379,20 +2389,22 @@
     },
     {
       "tappa": "5-11",
-      "voce": "la porcellana di Trenton",
-      "gesto": "colare la barbottina nello stampo",
-      "legame": "Trenton, a pochi chilometri da Princeton, fu un centro americano della porcellana.",
-      "curiosita": "",
-      "segnalazione": "Trenton non è Princeton: legame solo di vicinanza; da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Trenton"
+      "voce": "la ceramica di Trenton",
+      "gesto": "colare l'argilla liquida nello stampo",
+      "legame": "Trenton, la capitale del New Jersey, è vicina a Princeton ed era un grande centro americano della ceramica.",
+      "curiosita": "Intorno al 1920 aveva 48 fabbriche di ceramica, nate perché lì vicino c'era l'argilla giusta.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/The-Geography-of-New-Jersey_66218/master/66218-0.txt",
+        "The Geography of New Jersey (1921)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Lenox Trenton porcelain",
-        "porcellana Trenton"
-      ]
+        "Trenton pottery New Jersey",
+        "ceramica Trenton"
+      ],
+      "sostituita": "la porcellana di Trenton: la fonte aperta parla di ceramica"
     },
     {
       "tappa": "5-12",
@@ -2415,14 +2427,14 @@
       "tappa": "5-13",
       "voce": "gli strumenti scientifici di Cambridge",
       "gesto": "limare e tornire pezzi di precisione",
-      "legame": "Cambridge ebbe la Cambridge Scientific Instrument Company.",
-      "curiosita": "",
+      "legame": "La Cambridge Scientific Instrument Company costruiva strumenti di precisione per gli scienziati di Cambridge.",
+      "curiosita": "La fondò nel 1881 Horace Darwin, ingegnere. Il suo microtomo tagliava fettine sottilissime da guardare al microscopio, e rimase quasi uguale per novant'anni.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Whipple Museum"
+      "fonti": [
+        "https://cudl.lib.cam.ac.uk/collections/csic"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Cambridge Scientific Instrument Company",
         "strumenti scientifici Cambridge"
@@ -2430,33 +2442,34 @@
     },
     {
       "tappa": "5-14",
-      "voce": "il vetro soffiato del New Jersey",
-      "gesto": "soffiare nella canna",
-      "legame": "Il New Jersey, lo stato di Princeton, ha una lunga tradizione vetraria (Millville, Wheaton).",
-      "curiosita": "",
-      "segnalazione": "Voce debole: nessun vetraio di Princeton noto; legame solo regionale.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Wheaton Arts"
+      "voce": "i mostri scolpiti di Princeton",
+      "gesto": "scolpire la pietra con mazzuolo e scalpello",
+      "legame": "Sugli edifici dell'università di Princeton ci sono decine di doccioni e figure scolpite.",
+      "curiosita": "Non fanno solo paura: tra loro ci sono una scimmia con la macchina fotografica e una scimmia che legge.",
+      "segnalazione": "",
+      "fonti": [
+        "https://princeton.edu/news/2010/10/28/creatures-abound-princetons-campus"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "New Jersey glass",
-        "vetro New Jersey"
-      ]
+        "Princeton gargoyles",
+        "gargoyle carving"
+      ],
+      "sostituita": "il vetro soffiato del New Jersey: nessun legame con Princeton"
     },
     {
       "tappa": "5-15",
       "voce": "gli operai del ferro dei grattacieli",
       "gesto": "ribattere i rivetti rossi",
-      "legame": "Gli operai mohawk lavorarono sulle strutture d'acciaio dei grattacieli di New York.",
-      "curiosita": "",
-      "segnalazione": "Da confermare su una fonte (Smithsonian).",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Smithsonian"
+      "legame": "Gli operai mohawk montarono l'acciaio di grandi grattacieli di New York, come l'Empire State Building.",
+      "curiosita": "Lavoravano in quattro: uno scaldava il rivetto, uno lo prendeva al volo, uno lo teneva fermo e uno lo ribatteva.",
+      "segnalazione": "",
+      "fonti": [
+        "https://history.com/news/mohawk-skywalkers-ironworkers-new-york-skyscrapers"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Mohawk ironworkers",
         "operai grattacieli"
@@ -2464,33 +2477,35 @@
     },
     {
       "tappa": "5-16",
-      "voce": "i totem della costa nord-ovest",
-      "gesto": "intagliare il cedro con l'ascia",
-      "legame": "Seattle prende il nome da Si'ahl, capo dei Duwamish e Suquamish; i totem sono la scultura dei popoli della costa nord-ovest.",
-      "curiosita": "",
-      "segnalazione": "I Coast Salish di Seattle scolpivano pali e case; i totem alti sono di Tlingit e Haida: da precisare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Burke Museum"
+      "voce": "la canoa di cedro",
+      "gesto": "scavare il tronco e montare la prua intagliata",
+      "legame": "I Duwamish, il popolo della zona di Seattle, scavavano le canoe in tronchi di cedro.",
+      "curiosita": "Prua e poppa erano pezzi a parte, fissati con pioli e rametti di cedro ritorti. L'incastro era così preciso che non entrava acqua, anche senza pece.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Types-of-canoes-on-Puget-Sound_49144/master/49144-0.txt",
+        "T. T. Waterman e G. Coffin, Types of Canoes on Puget Sound (1920)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Salish totem",
-        "totem Seattle"
-      ]
+        "Salish cedar canoe",
+        "canoa Duwamish"
+      ],
+      "sostituita": "i totem della costa nord-ovest: i pali alti sono di altri popoli, non di quelli di Seattle"
     },
     {
       "tappa": "5-17",
       "voce": "i murales di Los Angeles",
       "gesto": "dipingere su grande parete",
-      "legame": "Los Angeles è la città dei grandi murales, come la Great Wall of Los Angeles.",
-      "curiosita": "",
+      "legame": "A Los Angeles il Great Wall è un murale lungo circa 800 metri, dipinto sull'argine di un canale.",
+      "curiosita": "Lo guidò l'artista Judy Baca con più di 400 persone, tra cui molti ragazzi. Ci vollero cinque estati.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "SPARC"
+      "fonti": [
+        "https://www.npr.org/2024/07/04/nx-s1-4914135/a-half-mile-long-mural-in-los-angeles-celebrates-the-history-of-california"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Great Wall of Los Angeles",
         "murales Los Angeles"
@@ -2500,14 +2515,14 @@
       "tappa": "5-18",
       "voce": "i jeans con i rivetti",
       "gesto": "cucire e fissare i rivetti",
-      "legame": "Levi Strauss fondò a San Francisco la sua azienda.",
-      "curiosita": "",
+      "legame": "Il mercante Levi Strauss, di San Francisco, brevettò nel 1873 con il sarto Jacob Davis i pantaloni con i rivetti.",
+      "curiosita": "L'idea nacque dalla moglie di un operaio, che chiese a Davis dei pantaloni che non si strappassero sempre.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Levi Strauss"
+      "fonti": [
+        "https://www.levistrauss.com/our-story/the-history-of-denim/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Levi Strauss rivets",
         "jeans rivetti"
@@ -2517,14 +2532,15 @@
       "tappa": "5-19",
       "voce": "gli orologiai di Clerkenwell",
       "gesto": "regolare il bilanciere",
-      "legame": "Clerkenwell, a Londra, fu per secoli il quartiere degli orologiai.",
+      "legame": "Clerkenwell, a Londra, è stato a lungo un quartiere di orologiai e gioiellieri. All'inizio del Novecento una scuola del quartiere insegnava ancora questi mestieri.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Clockmakers' Company"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-4-Cincinnatus--to--Cleruchy-_31641/master/31641-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Clerkenwell»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Clerkenwell clockmaker",
         "orologiaio Clerkenwell"
@@ -2532,72 +2548,77 @@
     },
     {
       "tappa": "5-20",
-      "voce": "l'innesto delle mele antiche",
-      "gesto": "inserire la marza nel portainnesto",
-      "legame": "Le mele antiche ferraresi si propagano per innesto, fatto a mano.",
-      "curiosita": "",
-      "segnalazione": "Agricoltura più che artigianato: voce debole come «artigianato».",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: innesto"
+      "voce": "le carte da gioco ferraresi",
+      "gesto": "stampare le figure sul cartoncino e colorarle",
+      "legame": "A Ferrara, sotto Alfonso II, mastro Alfonso Villani fabbricava carte da gioco e tarocchi.",
+      "curiosita": "Nel 1573 aveva comprato a credito stoffa bianca, un braccialetto d'oro e un diamante. Promise di pagare in carte: 25 dozzine a settimana.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/notizieamminist01cittgoog",
+        "L. N. Cittadella, Notizie relative a Ferrara, vol. 2, p. 159"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "grafting apple tree",
-        "innesto melo"
-      ]
+        "tarocchi Ferrara",
+        "Renaissance playing cards"
+      ],
+      "sostituita": "l'innesto delle mele antiche: agricoltura, non artigianato, e nessuna fonte ferrarese"
     },
     {
       "tappa": "5-21",
       "voce": "il mugnaio dei mulini a vento",
       "gesto": "regolare le pale del mulino al vento",
-      "legame": "I mulini di Kinderdijk, nella zona di Rotterdam, sono patrimonio UNESCO; il mestiere del mugnaio è patrimonio immateriale (2017).",
-      "curiosita": "",
-      "segnalazione": "UNESCO letta (mestiere 2017 e sito Kinderdijk), ma vicinanza di Kinderdijk a Rotterdam non letta.",
+      "legame": "I mulini di Kinderdijk si incontrano risalendo il fiume da Rotterdam; il mestiere del mugnaio è patrimonio UNESCO dal 2017.",
+      "curiosita": "Molti mulini olandesi non macinano il grano: pompano via l'acqua, perché i campi non finiscano sommersi.",
+      "segnalazione": "",
       "fonti": [
-        "https://ich.unesco.org/en/RL/craft-of-the-miller-operating-windmills-and-watermills-01265?RL=01265"
+        "https://ich.unesco.org/en/RL/craft-of-the-miller-operating-windmills-and-watermills-01265",
+        "https://whc.unesco.org/en/list/818",
+        "https://raw.githubusercontent.com/GITenberg/A-Wanderer-in-Holland_14951/master/14951-8.txt",
+        "E. V. Lucas, A Wanderer in Holland (1905)",
+        "https://raw.githubusercontent.com/GITenberg/Holland-v.-1--of-2-_27799/master/27799-8.txt",
+        "E. De Amicis, Holland, vol. 1 (trad. inglese, 1894)"
       ],
-      "fonti_da_controllare": [
-        "UNESCO: Kinderdijk"
-      ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Kinderdijk windmill",
         "mugnaio mulino"
-      ],
-      "f": [
-        "Comune di Rotterdam: Kinderdijk"
       ]
     },
     {
       "tappa": "5-22",
-      "voce": "la forgiatura della katana",
-      "gesto": "ripiegare e battere l'acciaio",
-      "legame": "In Giappone la katana è forgiata a mano da fabbri specializzati.",
-      "curiosita": "",
+      "voce": "la lama della katana",
+      "gesto": "levigare la lama sulla pietra",
+      "legame": "La spada giapponese ha un filo durissimo sostenuto da un metallo più morbido, così taglia ma non si spezza. Dopo il fabbro lavora il lucidatore, che leviga la lama fino alla forma finale.",
+      "curiosita": "Un solo libro elenca più di undicimila nomi di fabbri di spade.",
       "segnalazione": "Il luogo è vago («un documento del 2008»): voce nazionale.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: katana"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Japanese-Swords_41321/master/41321-8.txt",
+        "Japanese Swords (catalogo, Project Gutenberg n. 41321)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "katana forging",
         "katana forgiatura"
-      ]
+      ],
+      "sostituita": "«la forgiatura della katana»: stesso oggetto; la fonte aperta descrive soprattutto la lama e la lucidatura."
     },
     {
       "tappa": "5-23",
       "voce": "l'orologeria ginevrina",
       "gesto": "assemblare il movimento con pinzette e lente",
-      "legame": "Ginevra è la capitale svizzera dell'orologeria.",
+      "legame": "L'orologeria fu portata a Ginevra nel 1587 da Charles Cusin di Autun. Nel 1685 c'erano già cento maestri orologiai, che con trecento operai facevano cinquemila orologi all'anno.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Geneva"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-11-Slice-5-Gassendi-Pierre--to--Geocentric-_37282/master/37282-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Geneva»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Geneva watchmaking",
         "orologeria Ginevra"
@@ -2607,14 +2628,14 @@
       "tappa": "5-24",
       "voce": "i balconi in ghisa di Cheltenham",
       "gesto": "colare la ghisa negli stampi",
-      "legame": "Cheltenham è una città Regency, nota per i balconi in ferro e ghisa.",
-      "curiosita": "",
-      "segnalazione": "Legame con l'ufficio riservato del 1970 solo per la città (GCHQ).",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Cheltenham Civic Society"
+      "legame": "Cheltenham è famosa per i balconi e le verande in ferro e ghisa del primo Ottocento.",
+      "curiosita": "Uno dei disegni più amati era «cuore e caprifoglio». La ghisa colata negli stampi permetteva di fare pezzi tutti uguali.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.cheltenham.gov.uk/download/downloads/id/1344/the_conservation_and_renewal_of_historic_ironwork.pdf"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Cheltenham ironwork",
         "balcone Cheltenham"
@@ -2622,33 +2643,35 @@
     },
     {
       "tappa": "5-25",
-      "voce": "la saldatura a stagno dei circuiti",
-      "gesto": "appoggiare il saldatore",
-      "legame": "Nel 1948 ai Bell Labs di Murray Hill il transistor era ancora un oggetto fatto a mano.",
-      "curiosita": "",
-      "segnalazione": "Voce generica: saldatura non legata a un testo letto.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Bell Labs"
+      "voce": "il primo transistor fatto a mano",
+      "gesto": "fissare una striscia d'oro e aprirvi una fessura sottile",
+      "legame": "Ai Bell Labs, nel dicembre 1947, Walter Brattain montò a mano il primo transistor.",
+      "curiosita": "Era un triangolo di plastica con una striscia d'oro, spinto da una molla su un pezzetto di germanio. La fessura nell'oro doveva essere sottilissima.",
+      "segnalazione": "",
+      "fonti": [
+        "https://spectrum.ieee.org/transistor-history"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "soldering circuit",
-        "saldatura stagno"
-      ]
+        "first transistor 1947",
+        "point-contact transistor replica"
+      ],
+      "sostituita": "la saldatura a stagno dei circuiti: voce generica"
     },
     {
       "tappa": "5-26",
       "voce": "l'argenteria di Paul Revere",
       "gesto": "battere l'argento con il martello",
-      "legame": "Paul Revere, bostoniano, fu argentiere prima che patriota.",
-      "curiosita": "",
-      "segnalazione": "Boston 2018: la voce è storica, non dell'epoca.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Paul Revere"
+      "legame": "Paul Revere, l'eroe patriota di Boston, era di mestiere argentiere.",
+      "curiosita": "Sapeva fare di tutto: incideva vignette politiche, stampava banconote e fondeva campane.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/The-Silversmith-in-Eighteenth-Century-Williamsburg-An-Account-of-his-Life-Times-of-his-Craft_58066/master/58066-8.txt",
+        "The Silversmith in Eighteenth-Century Williamsburg (Colonial Williamsburg)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Paul Revere silver",
         "argenteria Revere"
@@ -2658,14 +2681,17 @@
       "tappa": "5-27",
       "voce": "la canoa di corteccia di betulla",
       "gesto": "cucire la corteccia sulle centine",
-      "legame": "Toronto sorge sul Toronto Carrying Place, portage usato dalle canoe indigene.",
-      "curiosita": "",
-      "segnalazione": "Voce debole: canoe di corteccia non attestate a Toronto in una fonte letta.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Toronto Carrying-Place"
+      "legame": "Nella Toronto dell'Ottocento canoe di tronco e di betulla approdavano sulla spiaggia del porto, cariche di pesce.",
+      "curiosita": "I fogli di corteccia si cucivano con le radici dell'abete nero, lunghe, sottili e robuste.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Toronto-of-Old_35225/master/35225-8.txt",
+        "H. Scadding, Toronto of Old (1873)",
+        "https://raw.githubusercontent.com/GITenberg/The-Bark-Canoes-and-Skin-Boats-of-North-America_50828/master/50828-0.txt",
+        "E. T. Adney e H. I. Chapelle, The Bark Canoes and Skin Boats of North America (1964)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "birchbark canoe",
         "canoa di betulla"
@@ -2675,14 +2701,14 @@
       "tappa": "5-28",
       "voce": "il vetro soffiato di Chihuly",
       "gesto": "soffiare e girare la canna",
-      "legame": "Chihuly Garden and Glass a Seattle.",
-      "curiosita": "",
+      "legame": "Dale Chihuly, maestro del vetro soffiato, studiò a Seattle e fondò lì vicino una scuola di vetro.",
+      "curiosita": "Dopo un incidente perse la vista da un occhio. Da allora disegna le opere e altri maestri le soffiano per lui.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Chihuly Garden and Glass"
+      "fonti": [
+        "https://www.historylink.org/file/7754"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Chihuly glass",
         "Chihuly Seattle"
@@ -2692,14 +2718,15 @@
       "tappa": "5-29",
       "voce": "il punzone di garanzia dell'argento",
       "gesto": "battere il punzone sull'oggetto",
-      "legame": "Il Goldsmiths' Hall di Londra ha dato il nome a «hallmark».",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Goldsmiths' Company"
+      "legame": "Da secoli a Londra l'argento si porta alla Goldsmiths' Hall, la sede degli orafi. Lì lo si controlla e si batte il marchio con la testa di leopardo: è la garanzia che il metallo è buono.",
+      "curiosita": "Il controllo di qualità dell'argento ebbe una legge già sotto re Edoardo I, più di settecento anni fa.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Chats-on-Old-Silver_58757/master/58757-0.txt",
+        "A. Hayden, Chats on Old Silver"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "hallmark Goldsmiths' Hall",
         "punzone argento"
@@ -2707,20 +2734,22 @@
     },
     {
       "tappa": "5-30",
-      "voce": "il plastico in legno",
-      "gesto": "segare e incollare",
-      "legame": "Per progettare un edificio si costruisce un plastico in legno.",
-      "curiosita": "",
-      "segnalazione": "Nessun legame con Ferrara documentato: tappa da rivedere.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "-"
+      "voce": "il modello in legno del campanile",
+      "gesto": "segare e incollare il legno in scala",
+      "legame": "Nel 1492 a Ferrara un maestro costruì un modello in legno del campanile del Duomo, prima di finire quello vero.",
+      "curiosita": "Tre anni dopo gli chiesero di cambiarlo in vari modi, così il duca poteva scegliere il più bello. Lui protestò: voleva prima essere pagato.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/notizieamminist00cittgoog",
+        "L. N. Cittadella, Notizie amministrative, storiche, artistiche relative a Ferrara (1868), p. 101"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "architectural model",
-        "plastico"
-      ]
+        "campanile Duomo Ferrara",
+        "wooden architectural model Renaissance"
+      ],
+      "sostituita": "il plastico in legno: nessun legame con Ferrara"
     }
   ]
 }

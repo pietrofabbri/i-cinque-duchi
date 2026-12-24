@@ -2485,14 +2485,14 @@
   {
    "tappa": "5-1",
    "voce": "il Green River",
-   "legame": "Il Green River è una bibita verde nata a Chicago nel 1919.",
-   "curiosita": "",
+   "legame": "Il Green River è una bibita verde al limone e lime, prodotta a Chicago dal 1919.",
+   "curiosita": "Quasi un terzo delle vendite si fa intorno a San Patrizio, quando Chicago tinge di verde anche il suo fiume.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Chicago Tribune, storia del Green River"
+   "fonti": [
+    "https://www.atlasobscura.com/foods/green-river-soda"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Green River soda",
     "Chicago"
@@ -2502,33 +2502,36 @@
   },
   {
    "tappa": "5-2",
-   "voce": "il Wiener Melange",
-   "legame": "La cultura dei caffè viennesi è patrimonio immateriale dell'UNESCO.",
-   "curiosita": "",
-   "segnalazione": "Da verificare sul registro UNESCO.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO, Viennese coffee house culture"
+   "voce": "il caffè dei sacchi turchi",
+   "legame": "Nel 1683 i Turchi assediarono Vienna e, quando fuggirono, lasciarono molti sacchi di caffè. Secondo la leggenda li prese Kolschitzky, che aveva portato i messaggi attraverso le linee nemiche, e insegnò ai Viennesi a berlo.",
+   "curiosita": "I caffettieri di Vienna gli dedicarono una statua, sulla facciata di una casa.",
+   "segnalazione": "La storia di Kolschitzky è una leggenda: va presentata così.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/All-About-Coffee_28500/master/28500-8.txt",
+    "W. H. Ukers, All About Coffee (1922)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Viennese coffee house",
-    "Wien Café"
+    "Kolschitzky Vienna",
+    "Wiener Kaffeehaus"
    ],
-   "parola_greca": "καφές (kafés)",
-   "legame_greco": "indiretto: parola greca moderna"
+   "parola_greca": "θρῦλος (thrŷlos)",
+   "legame_greco": "indiretto: in greco moderno vuol dire «leggenda»",
+   "sostituita": "«il Wiener Melange»: la fonte aperta racconta la nascita dei caffè di Vienna, non quella bevanda."
   },
   {
    "tappa": "5-3",
    "voce": "la ginger beer",
-   "legame": "La ginger beer è la bibita dello zenzero, nata in Inghilterra nel Settecento.",
-   "curiosita": "Zenzero viene da una parola sanscrita che significa «radice a corno».",
+   "legame": "Verso il 1822, in un'estate caldissima, un venditore fece fortuna con la ginger beer fredda vicino alla Borsa di Londra. A metà Ottocento la vendevano per strada circa millecinquecento persone.",
+   "curiosita": "C'erano fontane di mogano e ottone su ruote, per servirla alla spina.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Oxford English Dictionary, «ginger beer»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/London-Labour-and-the-London-Poor-Vol-1-of-4_55998/master/55998-0.txt",
+    "H. Mayhew, London Labour and the London Poor, vol. 1 (1851)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "ginger beer",
     "London"
@@ -2539,14 +2542,15 @@
   {
    "tappa": "5-4",
    "voce": "l'acqua della piscina di Betesda",
-   "legame": "Bethesda prende il nome dalla piscina di Betesda del Vangelo di Giovanni.",
+   "legame": "Bethesda porta il nome della piscina di Gerusalemme del Vangelo di Giovanni (5,2), dove si credeva che l'acqua guarisse i malati. Il nome vuol dire «casa della misericordia».",
    "curiosita": "",
    "segnalazione": "Il legame è il nome, non un'acqua del Maryland.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Vangelo di Giovanni 5,2"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Slice-6-Bent-James--to--Bibirine-_34612/master/34612-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Bethesda»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Pool of Bethesda",
     "Bethesda Maryland NIH"
@@ -2556,67 +2560,75 @@
   },
   {
    "tappa": "5-5",
-   "voce": "il tè freddo",
-   "legame": "Il tè freddo è la bevanda estiva americana.",
-   "curiosita": "",
-   "segnalazione": "Nessun legame verificato con Los Alamos: da sostituire.",
-   "fonti": [],
-   "fonti_da_controllare": [],
-   "verificata": false,
-   "termini_immagine": [
-    "iced tea",
-    "Los Alamos"
+   "voce": "il tè al ponte di Otowi",
+   "legame": "Vicino a Los Alamos, al ponte di Otowi, Edith Warner serviva tè e torta agli scienziati del progetto segreto.",
+   "curiosita": "La sua torta al cioccolato era famosa. Per andare da lei non serviva il permesso speciale richiesto per uscire fino a Santa Fe.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.nps.gov/places/otowi-bridge-edith-warner-s-house.htm"
    ],
-   "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna"
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Edith Warner tea room",
+    "Otowi Bridge"
+   ],
+   "parola_greca": "γέφυρα (géphyra)",
+   "legame_greco": "diretto: «ponte»",
+   "sostituita": "il tè freddo: nessun legame con Los Alamos"
   },
   {
    "tappa": "5-6",
-   "voce": "il laban",
-   "legame": "Il laban è lo yogurt liquido iracheno.",
-   "curiosita": "",
+   "voce": "l'acqua bollita di Ciro",
+   "legame": "Erodoto racconta che il re persiano, quando Ciro marciò contro Babilonia, beveva solo l'acqua del fiume Coaspe. La faceva bollire e la portava con sé in vasi d'argento, su carri tirati da muli.",
+   "curiosita": "Bollire l'acqua uccide i microbi: i Persiani non lo sapevano, ma era una buona idea.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «yogurt»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-History-of-Herodotus---Volume-1_2707/master/2707-8.txt",
+    "Erodoto, Storie 1.188 (trad. G. C. Macaulay)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "laban drink",
-    "Babylon Iraq"
+    "Cyrus the Great",
+    "Karkheh River"
    ],
-   "parola_greca": "ὀξύγαλα (oxýgala)",
-   "legame_greco": "indiretto: «latte acido»"
+   "parola_greca": "ὕδωρ (hýdōr)",
+   "legame_greco": "diretto: «acqua», da cui «idraulico»",
+   "sostituita": "«il laban»: nessuna fonte aperta lo legava a Babilonia; Erodoto racconta l'acqua dei re in marcia verso la città."
   },
   {
    "tappa": "5-7",
-   "voce": "il cordiale di sambuco",
-   "legame": "Il cordiale di fiori di sambuco è una bevanda estiva inglese.",
-   "curiosita": "",
+   "voce": "il latte di St James's Park",
+   "legame": "Nell'Ottocento, nel parco di St James a Londra, si beveva il latte appena munto. D'estate c'erano otto banchi, ognuno con la sua mucca.",
+   "curiosita": "Alcuni bambini si portavano da casa la tazza di porcellana.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Oxford English Dictionary, «elderflower cordial»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/London-Labour-and-the-London-Poor-Vol-1-of-4_55998/master/55998-0.txt",
+    "H. Mayhew, London Labour and the London Poor, vol. 1 (1851)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "elderflower cordial",
-    "London"
+    "St James's Park milk sellers",
+    "Milk Fair St James's Park"
    ],
-   "parola_greca": "ἀκτῆ (aktḗ)",
-   "legame_greco": "diretto: «sambuco»"
+   "parola_greca": "γάλα (gála)",
+   "legame_greco": "diretto: «latte», da cui «galassia», la Via Lattea",
+   "sostituita": "«il cordiale di sambuco»: bevanda inglese generica, senza una fonte che la leghi a Londra."
   },
   {
    "tappa": "5-8",
    "voce": "lo shubat",
-   "legame": "Lo shubat è il latte di cammella fermentato del Kazakistan.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica, «Kazakhstan»"
+   "legame": "Lo shubat è latte di cammella fermentato, una bevanda importante nella cultura dei Kazaki. Bajkonur è in Kazakistan.",
+   "curiosita": "Con la fermentazione il lattosio, lo zucchero del latte, sparisce del tutto.",
+   "segnalazione": "Legame con il Paese, non con la città.",
+   "fonti": [
+    "https://pubmed.ncbi.nlm.nih.gov/38998490/",
+    "Z. Bilal e altri, Foods 13 (2024), doi.org/10.3390/foods13131985"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "shubat camel milk",
     "Baikonur"
@@ -2627,14 +2639,15 @@
   {
    "tappa": "5-9",
    "voce": "l'acqua della pompa di Broad Street",
-   "legame": "Nel 1854, John Snow individuò nella pompa di Broad Street la fonte del colera di Londra.",
-   "curiosita": "Cholera viene da cholḗ, «bile».",
+   "legame": "Nel 1854 il medico John Snow indicò la pompa di Broad Street, a Londra, come fonte di un'epidemia di colera: la gente ne beveva l'acqua.",
+   "curiosita": "Si dice che, tolta la maniglia della pompa, l'epidemia finì. In realtà i morti stavano già calando prima.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Wellcome Collection, John Snow"
+   "fonti": [
+    "https://pubmed.ncbi.nlm.nih.gov/10714917/",
+    "K. S. McLeod, Social Science & Medicine 50 (2000), doi.org/10.1016/s0277-9536(99)00345-7"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Broad Street pump",
     "John Snow"
@@ -2645,14 +2658,14 @@
   {
    "tappa": "5-10",
    "voce": "il lingonsaft",
-   "legame": "Il lingonsaft è lo sciroppo di mirtillo rosso svedese.",
-   "curiosita": "",
+   "legame": "Il lingonsaft è la bevanda svedese fatta con i mirtilli rossi, che a fine estate si raccolgono anche nei boschi intorno a Stoccolma.",
+   "curiosita": "Una volta si conservavano le bacche semplicemente nell'acqua, e quell'acqua si beveva. In Svezia chiunque può raccogliere bacche nei boschi.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Nordiska museet, saft"
+   "fonti": [
+    "https://stockholmmuseum.com/stockholm-unveiled/food-drink/lingon.htm"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "lingonberry saft",
     "Stockholm"
@@ -2662,31 +2675,37 @@
   },
   {
    "tappa": "5-11",
-   "voce": "il sidro dolce del New Jersey",
-   "legame": "Il sidro dolce è la bevanda autunnale americana.",
-   "curiosita": "",
-   "segnalazione": "Nessun legame verificato con Princeton: da sostituire.",
-   "fonti": [],
-   "fonti_da_controllare": [],
-   "verificata": false,
-   "termini_immagine": [
-    "sweet cider",
-    "Princeton"
+   "voce": "il tè dei matematici",
+   "legame": "A Princeton, dagli anni Trenta, matematici e studenti si trovano ogni pomeriggio per bere il tè.",
+   "curiosita": "L'idea fu del professor Veblen: davanti a una tazza e a un biscotto ci si scambiano idee più facilmente che in aula.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.dailyprincetonian.com/article/2003/04/tea-for-two-and-two-plus-two-for-tea"
    ],
-   "parola_greca": "μῆλον (mêlon)",
-   "legame_greco": "diretto: «mela»"
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Fine Hall tea Princeton",
+    "math department tea"
+   ],
+   "parola_greca": "σχολή (scholḗ)",
+   "legame_greco": "diretto: «tempo libero», da cui «scuola»",
+   "sostituita": "il sidro dolce del New Jersey: nessun legame con Princeton"
   },
   {
    "tappa": "5-12",
    "voce": "il mate",
-   "legame": "Il mate è la bevanda nazionale argentina, bevuta con la bombilla.",
-   "curiosita": "",
+   "legame": "Il mate è l'infuso che gli argentini bevono ogni giorno; Buenos Aires è la capitale.",
+   "curiosita": "In origine «mate» era il nome della zucca che fa da tazza. Si beve con la bombilla, una cannuccia che ha il filtro in fondo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «mate»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Argentina-and-Uruguay_56186/master/56186-0.txt",
+    "G. Ross, Argentina and Uruguay (1917)",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-17-Slice-7-Mars--to--Matteawan-_42552/master/42552-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Maté»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "mate Argentina",
     "Buenos Aires"
@@ -2697,14 +2716,14 @@
   {
    "tappa": "5-13",
    "voce": "il caffè della Trojan Room",
-   "legame": "Alla Trojan Room del laboratorio di informatica di Cambridge nel 1991 fu messa la prima webcam, puntata su una caffettiera.",
-   "curiosita": "",
+   "legame": "Nel 1991, al laboratorio di informatica di Cambridge, una telecamera fu puntata sulla caffettiera della Trojan Room.",
+   "curiosita": "Serviva a sapere se c'era ancora caffè senza alzarsi. Nel 1993 finì in rete e diventò la prima webcam.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cambridge Computer Laboratory, Trojan Room coffee pot"
+   "fonti": [
+    "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Trojan Room coffee pot",
     "Cambridge Computer Laboratory"
@@ -2715,14 +2734,14 @@
   {
    "tappa": "5-14",
    "voce": "il succo di mirtillo",
-   "legame": "Il New Jersey è terra di mirtilli americani.",
-   "curiosita": "",
+   "legame": "Il New Jersey, lo Stato di Princeton, è la patria del mirtillo coltivato.",
+   "curiosita": "Prima i mirtilli si raccoglievano solo nei boschi. Nel 1916 Elizabeth White, figlia di agricoltori, e il botanico Coville ottennero il primo raccolto coltivato.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "USDA, blueberry history"
+   "fonti": [
+    "https://nj.gov/state/historical/assets/pdf/it-happened-here/ihhnj-er-blueberries.pdf"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "blueberry juice",
     "Princeton"
@@ -2733,14 +2752,14 @@
   {
    "tappa": "5-15",
    "voce": "l'egg cream",
-   "legame": "L'egg cream è la bibita di New York, senza uova né crema.",
-   "curiosita": "",
+   "legame": "L'egg cream è la bibita dei vecchi bar di New York: seltz, latte e sciroppo di cioccolato.",
+   "curiosita": "«Egg» vuol dire uovo e «cream» crema, ma dentro non c'è né l'uno né l'altra. Nessuno sa con certezza da dove venga il nome.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Oxford Companion to American Food"
+   "fonti": [
+    "https://www.atlasobscura.com/foods/egg-cream"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "egg cream",
     "New York"
@@ -2751,14 +2770,14 @@
   {
    "tappa": "5-16",
    "voce": "il succo di ciliegia",
-   "legame": "Lo stato di Washington è un grande produttore di ciliegie.",
-   "curiosita": "Il nome viene da Κερασοῦς, città del Mar Nero.",
+   "legame": "Lo Stato di Washington, quello di Seattle, è il primo produttore americano di ciliegie dolci.",
+   "curiosita": "La varietà più famosa, la Bing, porta il nome di Ah Bing, il cinese che guidava gli operai del frutteto.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Washington Tree Fruit Research Commission"
+   "fonti": [
+    "https://magazine.wsu.edu/2019/08/02/rainier-cherries/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "cherry juice",
     "Seattle"
@@ -2768,119 +2787,134 @@
   },
   {
    "tappa": "5-17",
-   "voce": "l'agua fresca",
-   "legame": "L'agua fresca, a Los Angeles, è la bevanda dei venditori ambulanti messicani.",
-   "curiosita": "",
+   "voce": "il succo d'arancia di Los Angeles",
+   "legame": "Nel 1926 Julius Freed aprì in centro a Los Angeles un chiosco di succo d'arancia.",
+   "curiosita": "Tre anni dopo il suo agente immobiliare lo cambiò con ghiaccio tritato e una polvere segreta. Nacque così la bibita Orange Julius, e gli incassi quintuplicarono.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [],
-   "verificata": false,
-   "termini_immagine": [
-    "agua fresca",
-    "Los Angeles"
+   "fonti": [
+    "https://www.sjpl.org/blogs/post/looking-back-a-devilish-good-drink-remembering-orange-julius/"
    ],
-   "parola_greca": "ὕδωρ (hýdōr)",
-   "legame_greco": "diretto: «acqua»"
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Orange Julius 1926",
+    "orange juice stand Los Angeles"
+   ],
+   "parola_greca": "πορτοκάλι (portokáli)",
+   "legame_greco": "indiretto: parola greca moderna",
+   "sostituita": "l'agua fresca: nessuna fonte aperta la lega a Los Angeles"
   },
   {
    "tappa": "5-18",
-   "voce": "la kombucha",
-   "legame": "La kombucha è il tè fermentato, diffusa a San Francisco.",
+   "voce": "il caffè sottovuoto di San Francisco",
+   "legame": "Nel 1900 i fratelli Hills, di San Francisco, furono i primi a vendere il caffè in lattine senza aria. Così l'aroma si conservava più a lungo.",
    "curiosita": "",
-   "segnalazione": "Nessun legame verificato con Palo Alto: da sostituire.",
-   "fonti": [],
-   "fonti_da_controllare": [],
-   "verificata": false,
-   "termini_immagine": [
-    "kombucha",
-    "San Francisco"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/All-About-Coffee_28500/master/28500-8.txt",
+    "W. H. Ukers, All About Coffee (1922)"
    ],
-   "parola_greca": "ζύμη (zýmē)",
-   "legame_greco": "diretto: «lievito»"
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Hills Bros Coffee San Francisco",
+    "Hills Bros coffee can"
+   ],
+   "parola_greca": "κενός (kenós)",
+   "legame_greco": "diretto: «vuoto», da cui «cenotafio», tomba vuota",
+   "sostituita": "«la kombucha»: nessun legame verificato con la baia di San Francisco."
   },
   {
    "tappa": "5-19",
-   "voce": "il Ribena",
-   "legame": "Il Ribena è lo sciroppo di ribes nero britannico, creato nel 1938.",
-   "curiosita": "",
+   "voce": "il saloop degli spazzacamini",
+   "legame": "Prima dell'alba, nella Londra di un tempo, i piccoli spazzacamini si scaldavano ai banchetti del saloop. Era una bevanda calda fatta con la radice in polvere di un'orchidea.",
+   "curiosita": "Poi i banchetti del caffè presero il suo posto.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica, «blackcurrant»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/London-Labour-and-the-London-Poor-Vol-1-of-4_55998/master/55998-0.txt",
+    "H. Mayhew, London Labour and the London Poor, vol. 1 (1851)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Ribena",
-    "London"
+    "Saloop seller London",
+    "Orchis mascula"
    ],
-   "parola_greca": "μέλας (mélās)",
-   "legame_greco": "diretto: «nero», da cui «melanina»"
+   "parola_greca": "ὄρχις (órchis)",
+   "legame_greco": "diretto: «orchidea»",
+   "sostituita": "«il Ribena»: marchio commerciale, senza una fonte di riferimento aperta."
   },
   {
    "tappa": "5-20",
-   "voce": "il succo di mela antica",
-   "legame": "Le mele antiche ferraresi sono varietà tradizionali recuperate.",
-   "curiosita": "Nel mito la mela di Eris causò la guerra di Troia.",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «mela»"
+   "voce": "lo sciroppo di mele",
+   "legame": "Michele Savonarola, medico degli Este a Ferrara, scriveva che lo sciroppo di mele tira su chi è triste.",
+   "curiosita": "Diffidava invece delle mele crude, soprattutto acerbe. Le voleva cotte, sbucciate e con un po' di zucchero.",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/librodellanatur00savogoog",
+    "M. Savonarola, Libro della natura et virtù delle cose che nutriscono, cap. «Dei pomi»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "apple juice",
-    "Ferrara"
+    "apple syrup",
+    "mele antiche"
    ],
-   "parola_greca": "ἔρις (éris)",
-   "legame_greco": "diretto: «contesa»; la mela d'oro della discordia"
+   "parola_greca": "μῆλον (mêlon)",
+   "legame_greco": "diretto: «mela»",
+   "sostituita": "il succo di mela antica: nessuna fonte ferrarese"
   },
   {
    "tappa": "5-21",
-   "voce": "la karnemelk",
-   "legame": "La karnemelk è il latticello olandese.",
-   "curiosita": "",
+   "voce": "il tè e il caffè della Van Nelle",
+   "legame": "A Rotterdam la fabbrica Van Nelle, oggi patrimonio UNESCO, lavorava caffè e tè.",
+   "curiosita": "Fu costruita negli anni Venti con pareti di vetro, perché gli operai lavorassero alla luce del giorno.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «latticello»"
+   "fonti": [
+    "https://whc.unesco.org/en/list/1441"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "karnemelk",
-    "Rotterdam"
+    "Van Nelle fabriek",
+    "Van Nelle factory Rotterdam"
    ],
-   "parola_greca": "ὀρρός (orrhós)",
-   "legame_greco": "indiretto: «siero»"
+   "parola_greca": "φῶς (phôs)",
+   "legame_greco": "diretto: «luce», da cui «fotografia»",
+   "sostituita": "la karnemelk: nessun legame proprio con Rotterdam"
   },
   {
    "tappa": "5-22",
-   "voce": "il tè verde",
-   "legame": "Il tè verde è la bevanda giapponese per eccellenza.",
-   "curiosita": "",
+   "voce": "il tè in polvere di Uji",
+   "legame": "Il tè di Uji, vicino a Kyoto, è da secoli uno dei più famosi del Giappone.",
+   "curiosita": "Nel 1191 il monaco Yeisai portò i semi dalla Cina insieme a un modo nuovo di bere il tè: foglie in polvere, sbattute nell'acqua calda con un frullino di bambù.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO, tè giapponese"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Book-of-Tea_769/master/769.txt",
+    "Okakura Kakuzō, The Book of Tea (1906)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "green tea Japan",
-    "sushi"
+    "Uji matcha",
+    "tè Uji Kyoto"
    ],
    "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna"
+   "legame_greco": "indiretto: parola greca moderna",
+   "sostituita": "il tè verde: troppo generico"
   },
   {
    "tappa": "5-23",
    "voce": "l'acqua del lago di Ginevra",
-   "legame": "Ginevra prende l'acqua potabile dal lago; Forel fondò la limnologia sul Lemano.",
-   "curiosita": "",
+   "legame": "Sul lago di Ginevra lo svizzero Forel studiò le onde e fondò la limnologia, la scienza dei laghi.",
+   "curiosita": "Il lago ha onde lente e nascoste, le sesse: tutta l'acqua dondola da una riva all'altra, come in una bacinella.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «limnologia»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-16-Slice-1-L--to--Lamellibranchia-_41902/master/41902-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Lake»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Lake Geneva",
     "Geneva Jet d'eau"
@@ -2891,14 +2925,15 @@
   {
    "tappa": "5-24",
    "voce": "l'acqua termale di Cheltenham",
-   "legame": "Cheltenham è una città termale dal 1716.",
+   "legame": "A Cheltenham si scoprirono per caso, nel 1716, sorgenti di acqua minerale. La città diventò una stazione di cura, con sale eleganti dove andare a bere l'acqua.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica, «Cheltenham»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-1-Ch-telet--to--Chicago-_31156/master/31156-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Cheltenham»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Cheltenham Pittville Pump Room",
     "Cheltenham"
@@ -2909,12 +2944,14 @@
   {
    "tappa": "5-25",
    "voce": "il seltz",
-   "legame": "Il seltz è la bevanda di New York e del New Jersey.",
-   "curiosita": "",
+   "legame": "A New York e in parte del New Jersey, lo Stato di Murray Hill, il seltz arrivava a casa in bottiglie di vetro col sifone.",
+   "curiosita": "È solo acqua del rubinetto con le bollicine. Nel 2012 una fabbrica di Brooklyn riempiva ancora le bottiglie con una macchina dei primi del Novecento.",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://jewishstandard.timesofisrael.com/once-more-with-fizz/"
+   ],
    "fonti_da_controllare": [],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "seltzer siphon",
     "Murray Hill"
@@ -2924,47 +2961,54 @@
   },
   {
    "tappa": "5-26",
-   "voce": "il frappè",
-   "legame": "Il frappè è un frullato del New England.",
+   "voce": "il tè gettato nel porto",
+   "legame": "Il 16 dicembre 1773 un gruppo di cittadini di Boston, travestiti da indiani, gettò in mare il carico di tre navi di tè. Protestavano contro una tassa inglese. È il «Boston Tea Party».",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [],
-   "verificata": false,
-   "termini_immagine": [
-    "frappe milkshake",
-    "Boston"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-4-Slice-3-Borgia-Lucrezia--to--Bradford-John-_33698/master/33698-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Boston»"
    ],
-   "parola_greca": "ἀφρός (aphrós)",
-   "legame_greco": "diretto: «schiuma»; Afrodite"
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Boston Tea Party",
+    "Boston Tea Party engraving"
+   ],
+   "parola_greca": "θάλασσα (thálassa)",
+   "legame_greco": "diretto: «mare», da cui «talassoterapia»",
+   "sostituita": "«il frappè»: nessuna fonte aperta; il tè del 1773 è legato davvero al porto di Boston."
   },
   {
    "tappa": "5-27",
-   "voce": "l'acqua d'acero",
-   "legame": "L'acqua d'acero è la linfa dell'acero canadese.",
-   "curiosita": "",
+   "voce": "il ginger ale di Toronto",
+   "legame": "A Toronto il farmacista John McLaughlin creò nel 1904 il ginger ale Canada Dry.",
+   "curiosita": "Aveva cominciato con acque minerali e prodotti per i banchi delle bibite. È una bibita allo zenzero, senza alcol.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [],
-   "verificata": false,
-   "termini_immagine": [
-    "maple water",
-    "Toronto"
+   "fonti": [
+    "https://www.thecanadianencyclopedia.ca/en/article/john-j-mclaughlin"
    ],
-   "parola_greca": "σφένδαμνος (sphéndamnos)",
-   "legame_greco": "diretto: «acero»"
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Canada Dry 1904",
+    "J. J. McLaughlin Toronto"
+   ],
+   "parola_greca": "ξηρός (xērós)",
+   "legame_greco": "diretto: «secco», come l'inglese «dry» del nome",
+   "sostituita": "l'acqua d'acero: legame con il Canada, non con Toronto"
   },
   {
    "tappa": "5-28",
    "voce": "il caffè di Seattle",
-   "legame": "Starbucks nacque a Pike Place Market nel 1971.",
-   "curiosita": "",
+   "legame": "Il primo negozio Starbucks aprì a Seattle nel 1971, vicino al mercato di Pike Place.",
+   "curiosita": "All'inizio non vendeva tazze di caffè, ma solo chicchi, tè e spezie. Il nome viene da un marinaio del romanzo Moby Dick.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Starbucks Company, storia"
+   "fonti": [
+    "https://historylink.org/file/20292"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Pike Place Starbucks",
     "Seattle"
@@ -2974,21 +3018,23 @@
   },
   {
    "tappa": "5-29",
-   "voce": "il tè English Breakfast",
-   "legame": "L'English Breakfast è la miscela di tè per la colazione inglese.",
+   "voce": "il caffè di Pasqua Rosée",
+   "legame": "La prima bottega del caffè di Londra aprì nel 1652 in St. Michael's Alley. La gestiva Pasqua Rosée, che un mercante aveva portato con sé dall'Oriente: secondo una fonte era greco.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Oxford English Dictionary, «English breakfast»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/All-About-Coffee_28500/master/28500-8.txt",
+    "W. H. Ukers, All About Coffee (1922)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "English breakfast tea",
-    "London"
+    "Pasqua Rosée handbill",
+    "Jamaica Wine House St Michael's Alley"
    ],
-   "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna"
+   "parola_greca": "καφενείο (kafenío)",
+   "legame_greco": "indiretto: parola greca moderna, «bottega del caffè»",
+   "sostituita": "«il tè English Breakfast»: nessuna fonte aperta sul legame con Londra."
   },
   {
    "tappa": "5-30",

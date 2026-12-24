@@ -3187,20 +3187,29 @@
     },
     {
       "tappa": "5-1",
-      "voce": "i detti sul grattacielo e l'altezza",
-      "legame": "Chicago è la città dei primi grattacieli.",
-      "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "voce": "i detti sull'alto e il basso",
+      "legame": "Chicago è considerata la patria del grattacielo con lo scheletro d'acciaio.",
+      "curiosita": "Sotto Chicago il terreno è molle: per tenere su i palazzi le fondamenta scendono anche fino alla roccia, a decine di metri.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-1-Ch-telet--to--Chicago-_31156/master/31156-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Chicago»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Chicago skyline",
         "Home Insurance Building"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Far alt e bass d'na cosa",
+          "significato": "Malmenare, guastare, rovinare una cosa.",
+          "fonte": "Ferri 1889, s.v. Alt"
+        }
+      ],
+      "sostituita": "i detti sul grattacielo e l'altezza: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "5-2",
@@ -3350,20 +3359,29 @@
     },
     {
       "tappa": "5-7",
-      "voce": "i detti sulle macchine",
-      "legame": "Londra è legata a Turing e alle macchine calcolatrici.",
+      "voce": "i detti sul rischio",
+      "legame": "Nel Seicento, nella bottega del caffè di Edward Lloyd a Londra, i mercanti assicuravano le navi contro i naufragi. Da lì sono nati i Lloyd's, le grandi assicurazioni. Chi mandava una nave per mare rischiava, ma poteva guadagnare molto.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Legame per tema: il detto è ferrarese, non londinese.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/All-About-Coffee_28500/master/28500-8.txt",
+        "W. H. Ukers, All About Coffee (1922)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Alan Turing",
-        "Londra"
+        "Lloyd's coffee house London",
+        "Lloyd's of London"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Chi a'n risga a'n rósga",
+          "significato": "Chi non tenta non ha fortuna: chi non risica non rosica.",
+          "fonte": "Ferri 1889, s.v. Risgàr"
+        }
+      ],
+      "sostituita": "«i detti sulle macchine»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "5-8",
@@ -3397,20 +3415,29 @@
     },
     {
       "tappa": "5-9",
-      "voce": "i detti sul colera e le epidemie",
-      "legame": "Broad Street è la strada del colera di John Snow nel 1854.",
+      "voce": "i detti sulla sete",
+      "legame": "In Broad Street, a Londra, nel 1854 la gente andava a togliersi la sete alla pompa della strada. Il medico John Snow indicò proprio quell'acqua come causa del colera.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Legame per tema.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://pubmed.ncbi.nlm.nih.gov/10714917/",
+        "K. S. McLeod, Social Science & Medicine 50 (2000), doi.org/10.1016/s0277-9536(99)00345-7"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Broad Street pump",
-        "John Snow"
+        "John Snow cholera map"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Cavàrss la sé con la brasòla",
+          "significato": "Cavarsi la sete col prosciutto: usare un rimedio che peggiora le cose, perché il salato fa venire ancora più sete.",
+          "fonte": "Ferri 1889, s.v. Brasòla"
+        }
+      ],
+      "sostituita": "«i detti sul colera e le epidemie»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "5-10",
@@ -3472,20 +3499,29 @@
     },
     {
       "tappa": "5-12",
-      "voce": "i detti sull'Argentina e gli emigranti",
-      "legame": "Buenos Aires è la città dove approdarono molti emigranti italiani.",
+      "voce": "i detti sulla minestra e la scelta",
+      "legame": "Tra il 1857 e l'inizio del Novecento arrivarono in Argentina più di un milione e trecentomila italiani, e molti sbarcarono a Buenos Aires. Spesso partire era una scelta obbligata, come nel detto della minestra e della finestra.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Legame per tema: il detto non parla di emigranti.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-2-Slice-5-Arculf--to--Armour-Philip-_34116/master/34116-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Argentina»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Buenos Aires",
-        "Emigrazione italiana Argentina"
+        "Hotel de Inmigrantes Buenos Aires",
+        "emigranti italiani Argentina"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "O magnar sta mnéstra o saltar sta fnéstra",
+          "significato": "O mangiare questa minestra o saltare questa finestra: non c'è altra scelta.",
+          "fonte": "Ferri 1889, s.v. Mnéstra"
+        }
+      ],
+      "sostituita": "«i detti sull'Argentina e gli emigranti»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "5-13",
@@ -3512,20 +3548,29 @@
     },
     {
       "tappa": "5-14",
-      "voce": "i detti sul fermarsi e il ricominciare",
-      "legame": "Princeton e il problema della fermata: il campo gioca sul fermarsi.",
-      "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "voce": "i detti sul fermarsi",
+      "legame": "A Princeton, nel 1936, Church dimostrò che certi problemi nessun procedimento li può risolvere: bisogna sapersi fermare.",
+      "curiosita": "Nello stesso anno arrivò a Princeton un giovane studente, Alan Turing, che aveva trovato da solo lo stesso risultato.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Church",
+        "https://plato.stanford.edu/ENTRIES/church-turing/decision-problem.html"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Princeton",
         "Halting problem"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Far alt",
+          "significato": "Fermarsi, sostare.",
+          "fonte": "Ferri 1889, s.v. Alt"
+        }
+      ],
+      "sostituita": "i detti sul fermarsi e il ricominciare: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "5-15",
@@ -3552,37 +3597,53 @@
     },
     {
       "tappa": "5-16",
-      "voce": "i detti sul caffè",
-      "legame": "Seattle è la città del caffè.",
-      "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "voce": "i detti sull'albero caduto",
+      "legame": "Seattle crebbe intorno alla segheria di Henry Yesler, che trasformava in assi gli alberi dei boschi vicini.",
+      "curiosita": "I tronchi scivolavano giù per la collina fino al mare. La strada si chiamava Skid Road, la via dello scivolo.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://www.historylink.org/file/22715"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Seattle Pike Place",
-        "Caffè"
+        "Yesler mill Seattle",
+        "Skid Road"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Quand i dis: e Dai a cal càn, tut' i ghè drè",
+          "significato": "Sopra albero caduto ognuno corre a far legna (proverbio).",
+          "fonte": "Ferri 1889, s.v. Càn"
+        }
+      ],
+      "sostituita": "i detti sul caffè: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "5-17",
-      "voce": "i detti sul cinema e gli attori",
-      "legame": "Los Angeles è la città di Hollywood.",
-      "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "voce": "i detti sull'illusione",
+      "legame": "A Los Angeles gli studi di Hollywood creano illusioni: sullo schermo si vede ciò che non c'è.",
+      "curiosita": "Per anni bastò un fondale dipinto alle spalle degli attori. Era così la Città di Smeraldo del Mago di Oz.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://content.time.com/time/photogallery/0,29307,2055255_2247296,00.html"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Hollywood",
         "Los Angeles"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Far vedar la luna in tal pozz",
+          "significato": "Mostrare la luna nel pozzo, cioè far credere una cosa che non c'è.",
+          "fonte": "Ferri 1889, s.v. Luna"
+        }
+      ],
+      "sostituita": "i detti sul cinema e gli attori: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "5-18",
@@ -3616,71 +3677,120 @@
     },
     {
       "tappa": "5-19",
-      "voce": "i detti sulla posta e le lettere",
-      "legame": "Londra è la città della posta Penny Post.",
+      "voce": "i detti sul fuoco",
+      "legame": "Il 2 settembre 1666 a Londra scoppiò un incendio in una casa di Pudding Lane. In pochi giorni il Grande Incendio distrusse più di tredicimila case.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Legame per tema.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-10-Slice-4-Finland--to--Fleury-Andre-_35606/master/35606-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Fire»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Penny Black",
-        "Londra posta"
+        "Great Fire of London",
+        "Pudding Lane"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Ad fògh",
+          "significato": "Si dice di un uomo che si lascia trascinare facilmente dall'ira: «di fuoco».",
+          "fonte": "Ferri 1889, s.v. Fògh"
+        }
+      ],
+      "sostituita": "«i detti sulla posta e le lettere»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "5-20",
-      "voce": "i detti sulla bicicletta",
-      "legame": "Ferrara è nota come la città delle biciclette.",
+      "voce": "i nomi delle mele",
+      "legame": "Alla tappa il cibo sono le mele antiche ferraresi. Il vocabolario ferrarese del 1889 ne elenca molte con il loro nome: la mela rosa, la duràcine, l'appia, la verdina.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Sono nomi e un modo di dire, non un detto.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Biciclette Ferrara",
-        "Ferrara strade"
+        "mele antiche",
+        "mela rosa romana"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Póm rusìn",
+          "significato": "Mela rosa.",
+          "fonte": "Ferri 1889, s.v. Póm"
+        },
+        {
+          "detto": "Póm durél",
+          "significato": "Mela duràcine, cioè dalla polpa dura.",
+          "fonte": "Ferri 1889, s.v. Póm"
+        },
+        {
+          "detto": "Póm d'Adam",
+          "significato": "Il nodo della gola: «mela d'Adamo».",
+          "fonte": "Ferri 1889, s.v. Póm"
+        }
+      ],
+      "sostituita": "«i detti sulla bicicletta»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo. La bicicletta era troppo nuova per quei vocabolari."
     },
     {
       "tappa": "5-21",
-      "voce": "i detti sui canali e le chiuse",
-      "legame": "Rotterdam è la città dei canali.",
+      "voce": "i proverbi e Erasmo",
+      "legame": "Erasmo da Rotterdam raccolse centinaia di proverbi antichi negli «Adagia». La prima edizione, del 1500, ne aveva ottocento. A Ferrara un proverbio dice che tutti gli asini si somigliano.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Erasmo raccolse proverbi greci e latini, non ferraresi.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-9-Slice-7-Equation--to--Ethics-_35398/master/35398-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Erasmus»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Rotterdam canali",
-        "Rotterdam porto"
+        "Erasmo da Rotterdam",
+        "Adagia Erasmus"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Tutt j'àsan i s'assumiglia",
+          "significato": "Tutti gli asini si somigliano: a volte l'apparenza inganna.",
+          "fonte": "Ferri 1889, s.v. Àsan"
+        }
+      ],
+      "sostituita": "«i detti sui canali e le chiuse»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "5-22",
-      "voce": "i detti sul riso e la risaia",
-      "legame": "Il Giappone è paese del riso; il Ferrarese ha risaie.",
+      "voce": "i detti sul ridere e il riso",
+      "legame": "Il riso è l'alimento principale del Giappone. In italiano «riso» è sia il cereale sia la risata; in ferrarese no: il cereale è «ris», la risata è «ridar».",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Legame per gioco di parole: i modi di dire sono sulla risata.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-15-Slice-2-Jacobites--to--Japan---part-_41264/master/41264-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Japan»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Risaia Giappone",
         "Risaia Ferrara"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Sbudlàrss dal ridar",
+          "significato": "Sbellicarsi dalle risa.",
+          "fonte": "Ferri 1889, s.v. Ridar"
+        },
+        {
+          "detto": "Ridar sóta i bafi",
+          "significato": "Ridere di nascosto, perché gli altri non se ne accorgano.",
+          "fonte": "Ferri 1889, s.v. Ridar"
+        }
+      ],
+      "sostituita": "«i detti sul riso e la risaia»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "5-23",

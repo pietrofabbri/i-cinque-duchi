@@ -2233,14 +2233,15 @@
     {
       "tappa": "5-1",
       "voce": "il blues di Chicago",
-      "legame": "Il blues elettrico di Chicago nacque con musicisti come Muddy Waters.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Chicago blues»"
+      "legame": "Molti musicisti neri del delta del Mississippi si trasferirono nelle città del Nord, come Chicago. Lì il loro blues divenne elettrico: Muddy Waters, dice la PBS, gli diede un ritmo e una forza urbani.",
+      "curiosita": "Una canzone di Muddy Waters del 1950, «Rollin' Stone», ha dato il nome ai Rolling Stones.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.pbs.org/theblues/roadtrip/chi-dethist.html",
+        "https://en.wikipedia.org/wiki/Chicago_blues"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Chicago blues",
         "Muddy Waters"
@@ -2250,14 +2251,14 @@
     {
       "tappa": "5-2",
       "voce": "il valzer viennese",
-      "legame": "Johann Strauss figlio rese Vienna capitale del valzer.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Waltz»"
+      "legame": "Johann Strauss figlio, nato a Vienna, era chiamato «il re del valzer»; Sul bel Danubio blu fu suonato lì la prima volta nel 1867.",
+      "curiosita": "All'inizio il valzer faceva scandalo: era veloce e si ballava abbracciati, cosa mai vista nei balli eleganti.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.ebsco.com/research-starters/history/johann-strausss-blue-danube-premieres-vienna"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Johann Strauss",
         "Vienna"
@@ -2267,31 +2268,33 @@
     {
       "tappa": "5-3",
       "voce": "la Water Music di Handel",
-      "legame": "Handel compose a Londra la Water Music per il re Giorgio I, eseguita sul Tamigi (1717).",
+      "legame": "Handel scrisse la Water Music per una festa di re Giorgio I in barca sul Tamigi, a Londra. Al re piacque tanto che diede al compositore uno stipendio di 400 sterline all'anno.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Water Music»"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-12-Slice-8-Haller-Albrecht--to--Harmonium-_38454/master/38454-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Handel, George Frederick»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Water Music",
         "Handel"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "«Water Music» vuol dire «musica sull'acqua»."
     },
     {
       "tappa": "5-4",
       "voce": "la musicoterapia dell'NIH",
-      "legame": "L'NIH, con sede a Bethesda, ha un programma di ricerca su musica e salute (Sound Health).",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "NIH Sound Health"
+      "legame": "I National Institutes of Health, a Bethesda, hanno avviato con il Kennedy Center il programma di ricerca Sound Health, su musica e cervello.",
+      "curiosita": "Il programma fu presentato nel 2017 su una rivista medica da una coppia insolita: Francis Collins, direttore dell'NIH, e Renée Fleming, cantante d'opera.",
+      "segnalazione": "",
+      "fonti": [
+        "https://pubmed.ncbi.nlm.nih.gov/28586832/",
+        "F. S. Collins e R. Fleming, JAMA 317 (2017), doi.org/10.1001/jama.2017.7423"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "NIH Bethesda",
         "Sound Health"
@@ -2301,14 +2304,14 @@
     {
       "tappa": "5-5",
       "voce": "l'opera «Doctor Atomic» di Adams",
-      "legame": "L'opera «Doctor Atomic» di John Adams racconta il test nucleare del progetto di Los Alamos.",
-      "curiosita": "",
-      "segnalazione": "Solo titolo.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «John Adams»"
+      "legame": "L'opera di John Adams racconta gli ultimi giorni prima della prova della prima bomba atomica, nel luglio 1945. Si svolge a Los Alamos e nel vicino sito di Trinity, con lo scienziato Oppenheimer come protagonista.",
+      "curiosita": "La prima fu a San Francisco nel 2005.",
+      "segnalazione": "",
+      "fonti": [
+        "https://ahf.nuclearmuseum.org/ahf/history/doctor-atomic/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Doctor Atomic",
         "Los Alamos"
@@ -2318,14 +2321,15 @@
     {
       "tappa": "5-6",
       "voce": "l'orchestra di Nabucodonosor",
-      "legame": "Il libro di Daniele elenca gli strumenti dell'orchestra del re Nabucodonosor di Babilonia.",
-      "curiosita": "",
-      "segnalazione": "Passo di Daniele 3 da riaprire.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Daniele 3"
+      "legame": "Nel libro di Daniele (3,5) il re Nabucodonosor ordina ai Babilonesi di inchinarsi davanti a una statua d'oro appena sentono suonare tromba, flauto, cetra, sambuca, salterio e altri strumenti.",
+      "curiosita": "La «sambuca» della Bibbia latina non si beve: è uno strumento a corde.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Latin-Vulgate-Daniel--Prophetia-Danielis_828/master/828.txt",
+        "Vulgata, Daniele 3,5"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Nabucodonosor",
         "Babilonia"
@@ -2335,14 +2339,14 @@
     {
       "tappa": "5-7",
       "voce": "i Beatles ad Abbey Road",
-      "legame": "Gli Abbey Road Studios di Londra furono lo studio dei Beatles.",
-      "curiosita": "",
-      "segnalazione": "Solo titoli.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Abbey Road Studios"
+      "legame": "I Beatles registrarono negli studi di Abbey Road, a Londra, gran parte della loro musica.",
+      "curiosita": "Il primo album, Please Please Me, fu inciso quasi tutto in un solo giorno. Le strisce pedonali davanti allo studio finirono sulla copertina del disco Abbey Road, nel 1969.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.londonmuseum.org.uk/collections/london-stories/history-abbey-road-studios/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Abbey Road",
         "Beatles"
@@ -2371,14 +2375,14 @@
     {
       "tappa": "5-9",
       "voce": "il jazz club Ronnie Scott's",
-      "legame": "Il Ronnie Scott's, storico jazz club, è a Soho, il quartiere di Broad Street.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Sito di Ronnie Scott's"
+      "legame": "Il Ronnie Scott's, club storico del jazz, aprì nel 1959 a Soho, il quartiere di Broad Street.",
+      "curiosita": "All'inizio era in un seminterrato di Gerrard Street. Nel 1965 si spostò in Frith Street, dove si trova ancora.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.english-heritage.org.uk/visit/blue-plaques/ronnie-scott/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Ronnie Scott's",
         "Soho"
@@ -2388,14 +2392,15 @@
     {
       "tappa": "5-10",
       "voce": "gli ABBA",
-      "legame": "Gli ABBA sono un gruppo di Stoccolma.",
-      "curiosita": "",
-      "segnalazione": "Solo titoli.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «ABBA»"
+      "legame": "Gli ABBA sono un gruppo svedese, e a Stoccolma c'è il museo dedicato a loro.",
+      "curiosita": "Il nome è fatto con le iniziali dei quattro cantanti: Agnetha, Björn, Benny e Anni-Frid. Nel 1974 vinsero l'Eurovision con Waterloo.",
+      "segnalazione": "",
+      "fonti": [
+        "https://abbasite.com/story/",
+        "https://www.stromma.com/en-se/stockholm/blog/abba-i-stockholm"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "ABBA",
         "Stoccolma"
@@ -2405,14 +2410,14 @@
     {
       "tappa": "5-11",
       "voce": "il violino di Einstein",
-      "legame": "Einstein visse a Princeton e suonava il violino.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Princeton"
+      "legame": "Einstein visse a Princeton, dove ogni mercoledì suonava il violino in casa con gli amici.",
+      "curiosita": "Chiamava «Lina» tutti i suoi violini. Ad Halloween suonava per i bambini che bussavano alla porta.",
+      "segnalazione": "",
+      "fonti": [
+        "https://princetoninfo.com/?p=317709"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Einstein violin",
         "Princeton"
@@ -2441,14 +2446,14 @@
     {
       "tappa": "5-13",
       "voce": "il King's College Choir",
-      "legame": "Il coro del King's College di Cambridge è celebre per il Festival of Nine Lessons and Carols.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "King's College"
+      "legame": "Il coro del King's College di Cambridge canta ogni vigilia di Natale il Festival of Nine Lessons and Carols, nato nel 1918 e trasmesso alla radio dal 1928.",
+      "curiosita": "Dal 1919 la funzione comincia sempre con «Once in royal David's city».",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.kings.cam.ac.uk/history-festival-nine-lessons-and-carols"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "King's College Choir",
         "Cambridge"
@@ -2458,14 +2463,14 @@
     {
       "tappa": "5-14",
       "voce": "la musica di Milton Babbitt",
-      "legame": "Il compositore Milton Babbitt insegnò a Princeton e lavorò con la musica elettronica.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Milton Babbitt»"
+      "legame": "Il compositore Milton Babbitt insegnò a Princeton per quasi cinquant'anni e fu un pioniere della musica elettronica.",
+      "curiosita": "Lavorava con un sintetizzatore enorme, alto due metri e largo sei. Per lui non doveva spaventare più di un violino, che in fondo è una scatola di legno dalla forma strana.",
+      "segnalazione": "",
+      "fonti": [
+        "https://princeton.edu/news/2011/01/31/famed-composer-music-scholar-milton-babbitt-dies"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Milton Babbitt",
         "Princeton"
@@ -2475,14 +2480,14 @@
     {
       "tappa": "5-15",
       "voce": "l'hip hop",
-      "legame": "L'hip hop nacque nel Bronx, a New York, negli anni Settanta.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Hip-hop»"
+      "legame": "L'hip hop si fa nascere nel Bronx, a New York, durante una festa del 1973.",
+      "curiosita": "Era la festa per il ritorno a scuola organizzata dalla sorella di DJ Kool Herc. Lui allungava i pezzi solo strumentali, perché gli amici potessero ballare di più.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.pbs.org/opb/historydetectives/investigation/birthplace-of-hip-hop/index.html"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Hip hop",
         "Bronx"
@@ -2492,31 +2497,31 @@
     {
       "tappa": "5-16",
       "voce": "il grunge di Seattle",
-      "legame": "Seattle fu la città del grunge, con Nirvana e Pearl Jam.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Grunge»"
+      "legame": "Alla fine degli anni Ottanta la piccola casa discografica Sub Pop fece conoscere al mondo le band di Seattle con l'etichetta «grunge». «Nevermind» dei Nirvana ebbe un successo mondiale nell'inverno 1991-1992.",
+      "curiosita": "Secondo lo storico HistoryLink la fama di una città con un solo stile era falsa: le band di Seattle erano molto diverse fra loro.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.historylink.org/file/2374"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Grunge",
         "Seattle"
       ],
-      "aggancio_inglese": "I testi del grunge sono in inglese."
+      "aggancio_inglese": "«Grunge» è una parola inglese: vuol dire «sporcizia»."
     },
     {
       "tappa": "5-17",
       "voce": "l'Hollywood Bowl",
-      "legame": "L'Hollywood Bowl è l'anfiteatro dei concerti estivi di Los Angeles.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Hollywood Bowl"
+      "legame": "L'Hollywood Bowl è il grande teatro all'aperto di Los Angeles, famoso per i concerti d'estate dal 1922.",
+      "curiosita": "Il palco è coperto da una conchiglia che aiuta il suono. Nel 1964 i biglietti per i Beatles finirono in tre ore.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.hollywoodbowl.com/about/the-bowl/hollywood-bowl-history"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Hollywood Bowl",
         "Los Angeles"
@@ -2527,13 +2532,13 @@
       "tappa": "5-18",
       "voce": "i Grateful Dead",
       "legame": "I Grateful Dead nacquero a Palo Alto, nella baia di San Francisco.",
-      "curiosita": "",
-      "segnalazione": "Luogo proposto per il livello 5-18. Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Grateful Dead»"
+      "curiosita": "Il nome lo trovò Jerry Garcia sfogliando a caso un dizionario, a casa di un amico del gruppo.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.paloaltohistory.org/the-grateful-dead.php"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Grateful Dead",
         "Palo Alto"
@@ -2543,14 +2548,14 @@
     {
       "tappa": "5-19",
       "voce": "il punk londinese",
-      "legame": "Il punk britannico nacque a Londra, con i Sex Pistols.",
-      "curiosita": "",
-      "segnalazione": "Solo titoli.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Punk rock»"
+      "legame": "I Sex Pistols, il gruppo simbolo del punk britannico, nacquero a Londra e nel 1975 suonarono lì il primo concerto.",
+      "curiosita": "Il nome faceva pubblicità a un negozio di vestiti di King's Road, quello di Malcolm McLaren e Vivienne Westwood.",
+      "segnalazione": "",
+      "fonti": [
+        "https://londonmuseum.org.uk/collections/london-stories/sex-pistols-londons-resident-punk-rebels"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Sex Pistols",
         "Londra punk"
@@ -2560,14 +2565,14 @@
     {
       "tappa": "5-20",
       "voce": "il liuto di Alessandro Piccinini",
-      "legame": "Alessandro Piccinini fu liutista alla corte di Alfonso II a Ferrara.",
-      "curiosita": "",
-      "segnalazione": "Servizio a Ferrara da confermare su Grove.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Alessandro Piccinini»"
+      "legame": "Alessandro Piccinini lavorò a Ferrara, con il padre e i fratelli, al servizio di Alfonso II, dal 1582 alla morte del duca nel 1597. Era tra i musicisti meglio pagati della corte.",
+      "curiosita": "Piccinini raccontò di avere avuto parte nell'invenzione dell'arciliuto, un liuto con le corde basse molto lunghe.",
+      "segnalazione": "",
+      "fonti": [
+        "https://people.bu.edu/blues/documents/APiccinini.MGG.Coelho.pdf"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Alessandro Piccinini",
         "Arciliuto"
@@ -2578,13 +2583,13 @@
       "tappa": "5-21",
       "voce": "il North Sea Jazz Festival",
       "legame": "Il North Sea Jazz Festival si tiene a Rotterdam dal 2006.",
-      "curiosita": "",
-      "segnalazione": "Da confermare sul sito del festival.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Sito del festival"
+      "curiosita": "Nacque nel 1976 all'Aia, con circa 9.000 visitatori. Oggi ne arrivano più di 80.000.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.northseajazz.com/en/about-north-sea-jazz"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "North Sea Jazz",
         "Rotterdam"
@@ -2594,14 +2599,14 @@
     {
       "tappa": "5-22",
       "voce": "la cantante virtuale Hatsune Miku",
-      "legame": "Hatsune Miku è la cantante virtuale giapponese, nata nel 2007.",
-      "curiosita": "",
-      "segnalazione": "Luogo proposto (Giappone). Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Crypton"
+      "legame": "Hatsune Miku è una cantante virtuale nata a Sapporo, in Giappone, nel 2007.",
+      "curiosita": "Non è una persona: è un programma. Tu scrivi parole e melodia, e il computer le canta.",
+      "segnalazione": "",
+      "fonti": [
+        "https://ec.crypton.co.jp/download/pdf/info_miku_e.pdf"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Hatsune Miku",
         "Giappone"
@@ -2611,19 +2616,19 @@
     {
       "tappa": "5-23",
       "voce": "l'opera «Le devin du village»",
-      "legame": "Jean-Jacques Rousseau, nato a Ginevra, scrisse l'opera «Le devin du village».",
+      "legame": "Jean-Jacques Rousseau nacque a Ginevra nel 1712. Era anche musicista: la sua opera «Le devin du village», «L'indovino del villaggio», fu rappresentata davanti a Luigi XV nel 1752.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Rousseau»"
+      "segnalazione": "",
+      "fonti": [
+        "https://hls-dhs-dss.ch/it/articles/009547/2012-05-25/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Rousseau",
         "Ginevra"
       ],
-      "aggancio_inglese": "Charles Burney tradusse «Le devin du village» in inglese come «The Cunning Man» (1766, da confermare)."
+      "aggancio_inglese": ""
     },
     {
       "tappa": "5-24",
@@ -2664,14 +2669,14 @@
     {
       "tappa": "5-26",
       "voce": "la Berklee College of Music",
-      "legame": "La Berklee College of Music, a Boston, è una famosa scuola di musica moderna.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Sito Berklee"
+      "legame": "La Berklee, a Boston, insegna jazz e musica moderna dal 1945.",
+      "curiosita": "Il fondatore Lawrence Berk le diede il nome del figlio, Lee Berk, girato al contrario.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.berklee.edu/president/people/lawrence-berk-former-president-1945-1979"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Berklee",
         "Boston"
@@ -2681,14 +2686,14 @@
     {
       "tappa": "5-27",
       "voce": "il pianoforte di Glenn Gould",
-      "legame": "Il pianista Glenn Gould nacque a Toronto.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Glenn Gould»"
+      "legame": "Il pianista Glenn Gould nacque a Toronto nel 1932.",
+      "curiosita": "Suonava sempre su una sedia bassissima, con le gambe accorciate da suo padre. Un suo brano di Bach viaggia nello spazio sulla sonda Voyager.",
+      "segnalazione": "",
+      "fonti": [
+        "https://thecanadianencyclopedia.ca/en/article/glenn-gould"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Glenn Gould",
         "Toronto"
@@ -2698,14 +2703,14 @@
     {
       "tappa": "5-28",
       "voce": "la chitarra di Jimi Hendrix",
-      "legame": "Jimi Hendrix nacque a Seattle nel 1942.",
+      "legame": "Jimi Hendrix nacque a Seattle il 27 novembre 1942. Verso i quindici anni ebbe dal padre una vecchia chitarra da cinque dollari e imparò a suonarla da solo.",
       "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Jimi Hendrix»"
+      "segnalazione": "",
+      "fonti": [
+        "https://www.historylink.org/file/2498"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Jimi Hendrix",
         "Seattle"
@@ -2715,14 +2720,14 @@
     {
       "tappa": "5-29",
       "voce": "i Proms",
-      "legame": "I Proms sono la stagione estiva di concerti della BBC alla Royal Albert Hall di Londra.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "BBC Proms"
+      "legame": "I Proms sono i concerti estivi della BBC alla Royal Albert Hall di Londra.",
+      "curiosita": "Cominciarono nel 1895. «Prom» sta per «promenade», passeggiata: il pubblico poteva muoversi mentre ascoltava.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.classical-music.com/features/articles/who-was-sir-henry-wood/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "BBC Proms",
         "Royal Albert Hall"
@@ -2732,14 +2737,14 @@
     {
       "tappa": "5-30",
       "voce": "il Conservatorio Frescobaldi",
-      "legame": "Il Conservatorio di Ferrara porta il nome di Girolamo Frescobaldi.",
-      "curiosita": "",
-      "segnalazione": "Da confermare sul sito.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Sito del conservatorio"
+      "legame": "Il Conservatorio di Ferrara porta il nome di Girolamo Frescobaldi, musicista ferrarese del Seicento.",
+      "curiosita": "Sta dove c'era l'ospedale di Sant'Anna. Accanto all'auditorium si conserva la cella in cui fu rinchiuso il poeta Tasso.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.museoferrara.it/en/view/s/26e08c9b0205404183ace79aad8f658d"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Conservatorio Ferrara",
         "Frescobaldi"

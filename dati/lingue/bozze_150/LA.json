@@ -2492,88 +2492,88 @@
   {
    "tappa": "5-1",
    "voce": "La capra dei Cubs",
-   "latino": "caper emissarius",
-   "legame": "La maledizione della capra del 1945.",
-   "curiosita": "",
+   "latino": "caper",
+   "legame": "Nel 1945 un tifoso non poté entrare con la sua capra nello stadio dei Cubs, a Chicago, e maledisse la squadra.",
+   "curiosita": "La capra si chiamava Murphy. I Cubs aspettarono fino al 2016 per vincere il campionato, ma i giornali parlarono della maledizione solo dagli anni Sessanta.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica"
+   "fonti": [
+    "https://sabr.org/research/article/the-curse-of-the-billy-goat/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Wrigley Field",
     "Billy goat"
-   ],
-   "verifica_testi_locali": "Passo non trovato: «caper emissarius» è il capro espiatorio della Vulgata (Levitico 16), non in fonti/latino."
+   ]
   },
   {
    "tappa": "5-2",
-   "voce": "Freud e «aliquis»",
-   "latino": "aliquis",
-   "legame": "Freud dimentica la parola di Virgilio.",
-   "curiosita": "",
+   "voce": "Freud e il tabù",
+   "latino": "sacer",
+   "legame": "A Vienna Freud scrisse Totem e tabù: per lui il «sacer» dei Romani voleva dire la stessa cosa del tabù polinesiano.",
+   "curiosita": "La stessa parola indicava due cose opposte: ciò che è consacrato e ciò che è pericoloso da toccare.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Freud 1901"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Totem-and-TabooResemblances-Between-the-Psychic-Lives-of-Savages-and-Neurotics_41214/master/41214-8.txt",
+    "S. Freud, Totem and Taboo (1918), cap. 2"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Freud Vienna",
-    "Aeneid"
+    "Totem und Tabu"
    ],
-   "latino_testo": "Virgilio, Eneide 4.625: «exoriare aliquis nostris ex ossibus ultor».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): è il verso che Freud cita dimenticando «aliquis» (Psicopatologia della vita quotidiana). Il legame con Vienna non è in un testo locale."
+   "sostituita": "Freud e «aliquis»: nessuna fonte aperta la lega a Vienna"
   },
   {
    "tappa": "5-3",
    "voce": "John Dee e l'incoronazione",
    "latino": "Monas hieroglyphica",
-   "legame": "Dee scelse la data.",
-   "curiosita": "",
+   "legame": "John Dee, nato a Londra nel 1527, era matematico e astrologo. Quando Elisabetta I salì al trono gli chiesero di scegliere un giorno fortunato per l'incoronazione. Scrisse in latino la «Monas hieroglyphica».",
+   "curiosita": "Da studente costruì per il teatro uno scarabeo volante così ben fatto che lo sospettarono di magia.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Dee"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-7-Slice-10-David-St--to--Demidov-_38892/master/38892-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Dee, John»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "John Dee",
     "Elizabeth I"
    ],
-   "verifica_testi_locali": "Passo non trovato: la Monas hieroglyphica di John Dee non è in fonti/latino."
+   "verifica_testi_locali": "La Monas hieroglyphica non è in fonti/latino: il titolo latino è confermato dall'Encyclopaedia Britannica 1911."
   },
   {
    "tappa": "5-4",
    "voce": "Il placebo",
    "latino": "placebo",
-   "legame": "Effetto placebo.",
-   "curiosita": "",
+   "legame": "A Bethesda l'NIH studia l'effetto placebo: a volte ci si sente meglio solo perché ci si aspetta che la cura funzioni.",
+   "curiosita": "«Placebo» in latino vuol dire «piacerò»: era la prima parola di una preghiera per i morti. Un placebo può calmare il dolore, ma non guarisce le infezioni.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "NIH"
+   "fonti": [
+    "https://newsinhealth.nih.gov/node/5056",
+    "https://www.jameslindlibrary.org/articles/william-cullen-and-a-missing-mind-body-link-in-the-early-history-of-placebos/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "NIH Bethesda",
     "placebo"
-   ],
-   "verifica_testi_locali": "Passo non trovato: «placebo» viene dalla Vulgata (Salmo 114,9), non in fonti/latino."
+   ]
   },
   {
    "tappa": "5-5",
    "voce": "Il Monte Carlo e l'errore del giocatore",
    "latino": "alea iacta est",
-   "legame": "Monte Carlo nato a Los Alamos.",
-   "curiosita": "",
+   "legame": "Il metodo Monte Carlo, che usa il caso per fare i conti, nacque a Los Alamos nel 1946 e prese il nome da un casinò.",
+   "curiosita": "Il matematico Ulam, malato, giocava a solitario. Invece di calcolare le probabilità di vincere pensò: provo tante partite e conto le vittorie.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Svetonio, Iulius 32"
+   "fonti": [
+    "https://www.lanl.gov/media/publications/actinide-research-quarterly/1123-hitting-the-jackpot-the-birth-of-the-monte-carlo-method"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Los Alamos",
     "Monte Carlo"
@@ -2585,86 +2585,93 @@
    "tappa": "5-6",
    "voce": "Il 666",
    "latino": "numerus bestiae",
-   "legame": "Il 666 e Babilonia.",
+   "legame": "Nell'Apocalisse «Babilonia la grande» è la città nemica di Dio. Lo stesso libro dà un numero alla bestia: 666. Da qui è nata la paura di quel numero.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Apocalisse 13,18"
+   "segnalazione": "Nell'Apocalisse Babilonia è un simbolo, non la città della Mesopotamia; è lo stesso nome.",
+   "fonti": [
+    "fonti/latino/vulgata-apocalypsis.txt",
+    "Vulgata, Apocalisse 13,18 e 16,19"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Babylon",
     "666"
    ],
-   "verifica_testi_locali": "Passo non trovato: «numerus bestiae» è nell'Apocalisse (13,18), non in fonti/latino."
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/vulgata-apocalypsis.txt.",
+   "latino_testo": "Apocalisse 13,18: «computet numerum bestiae. Numerus enim hominis est: et numerus eius sexcenti sexaginta sex»; 16,19: «Et Babylon magna venit in memoriam ante Deum»."
   },
   {
    "tappa": "5-7",
-   "voce": "I corvi della Torre",
-   "latino": "corvus",
-   "legame": "Se i corvi lasciano la Torre cade il regno.",
-   "curiosita": "",
+   "voce": "Il profeta del terremoto",
+   "latino": "vaticinium",
+   "legame": "Nel 1761 due piccole scosse spaventarono Londra, e un soldato annunciò che una terza avrebbe distrutto la città.",
+   "curiosita": "Le scosse erano arrivate a un mese esatto l'una dall'altra, e in migliaia credettero che ne sarebbe venuta un'altra dopo un mese. Il 5 aprile non successe niente.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Historic Royal Palaces"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Memoirs-of-Extraordinary-Popular-Delusions-and-the-Madness-of-Crowds_24518/master/24518-0.txt",
+    "C. Mackay, Popular Delusions (1852), «Modern Prophecies»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Tower ravens",
-    "London"
+    "London earthquake 1761",
+    "William Bell prophecy"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sui corvi della Torre di Londra."
+   "sostituita": "I corvi della Torre: nessuna fonte aperta li conferma"
   },
   {
    "tappa": "5-8",
    "voce": "I riti dei cosmonauti",
-   "latino": "per aspera ad astra",
-   "legame": "Riti a Bajkonur.",
-   "curiosita": "",
+   "latino": "omen",
+   "legame": "A Bajkonur ogni cosmonauta, prima di partire, ripete riti portafortuna che risalgono a Gagarin.",
+   "curiosita": "La sera prima si guarda sempre lo stesso film, e chi vola nello spazio pianta un albero nel viale dell'albergo. Sugli autobus ci sono ferri di cavallo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Space.com"
+   "fonti": [
+    "https://www.esa.int/About_Us/ESA_history/50_years_of_humans_in_space/Gagarin_s_traditions"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Baikonur",
     "cosmonaut"
-   ],
-   "verifica_testi_locali": "Passo non trovato: il motto «per aspera ad astra» non figura in forma letterale nei testi locali (Seneca, Hercules furens 437, «non est ad astra mollis e terris via», non ritrovato nell'OCR del sito)."
+   ]
   },
   {
    "tappa": "5-9",
    "voce": "Il miasma di Broad Street",
-   "latino": "semina morbi",
-   "legame": "Snow smentì il miasma.",
-   "curiosita": "",
+   "latino": "morbidus aer",
+   "legame": "Nel 1854 il colera colpì Broad Street, a Londra. Molti credevano ancora che le malattie venissero dall'aria cattiva, come scriveva già Lucrezio. Il medico John Snow indicò invece l'acqua di una pompa della strada.",
+   "curiosita": "Varrone, più di duemila anni fa, sospettava «animali minuscoli» invisibili che entrano dal naso e dalla bocca.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Lucrezio 6"
+   "fonti": [
+    "https://pubmed.ncbi.nlm.nih.gov/10714917/",
+    "K. S. McLeod, Social Science & Medicine 50 (2000), doi.org/10.1016/s0277-9536(99)00345-7",
+    "fonti/latino/lucrezio-de-rerum-natura.txt",
+    "fonti/latino/varrone-res-rusticae.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Broad Street pump",
     "John Snow"
    ],
-   "verifica_testi_locali": "Passo non trovato: «semina morbi» non compare nel De rerum natura scaricato (cercate le forme «semina morbi», «morbi semina»); la locuzione non è attribuibile con i testi locali."
+   "verifica_testi_locali": "Passi riscontrati. Corretto il latino: «semina morbi» non è in Lucrezio, «morbidus aer» sì.",
+   "latino_testo": "Lucrezio, De rerum natura 6: «fit morbidus aer»; Varrone, Res rusticae 1.12: «crescunt animalia quaedam minuta, quae non possunt oculi consequi»."
   },
   {
    "tappa": "5-10",
    "voce": "La notte di Valpurga",
    "latino": "Walpurgis",
-   "legame": "Falò a Stoccolma.",
-   "curiosita": "",
+   "legame": "In Svezia, il Paese di Stoccolma, la notte di Valpurga si accendono i falò e i ragazzi cantano.",
+   "curiosita": "I fuochi salutano la fine dell'inverno lungo e buio. Il nome viene da una santa, Valpurga.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Little-Erik-of-Sweden_36333/master/36333-8.txt",
+    "Little Erik of Sweden (racconto con note sulle usanze svedesi)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Walpurgis Stockholm",
     "bonfire"
@@ -2673,106 +2680,108 @@
   },
   {
    "tappa": "5-11",
-   "voce": "Il cancello FitzRandolph",
-   "latino": "Dei sub numine viget",
-   "legame": "Chi lo attraversa non si laurea.",
-   "curiosita": "",
+   "voce": "Il cancello che porta sfortuna",
+   "latino": "limen",
+   "legame": "A Princeton gli studenti dicono che chi esce dal cancello FitzRandolph prima della laurea non si laurea più.",
+   "curiosita": "Il cancello è del 1905 e restava quasi sempre chiuso. La leggenda è nata dopo il 1970, quando fu aperto per sempre su richiesta degli studenti.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Princeton"
+   "fonti": [
+    "https://princeton.edu/news/2017/05/30/through-gates-myth-surrounding-fitzrandolph-gate"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "FitzRandolph Gate",
     "Princeton"
    ],
-   "verifica_testi_locali": "Passo non trovato: il motto di Princeton è moderno, non in fonti/latino."
+   "sostituita": "Il cancello FitzRandolph, con il motto «Dei sub numine viget»: stesso luogo, ma il motto non è nella fonte aperta"
   },
   {
    "tappa": "5-12",
    "voce": "Il martedì 13",
    "latino": "dies Martis",
-   "legame": "Il martedì 13.",
-   "curiosita": "",
+   "legame": "In Argentina, e quindi a Buenos Aires, il giorno sfortunato è il martedì 13, non il venerdì.",
+   "curiosita": "Martedì è il giorno di Marte, dio della guerra. Un proverbio spagnolo consiglia di non sposarsi e non mettersi in viaggio quel giorno.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani"
+   "fonti": [
+    "https://www.lanacion.com.ar/lifestyle/cual-es-la-diferencia-entre-el-martes-13-y-el-viernes-13-nid13062025/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Buenos Aires",
     "martes 13"
-   ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sul martedì 13 («dies Martis» non attestato in senso superstizioso)."
+   ]
   },
   {
    "tappa": "5-13",
-   "voce": "Newton alchimista",
-   "latino": "Jeova sanctus unus",
-   "legame": "Newton e l'alchimia.",
-   "curiosita": "",
+   "voce": "Newton contro l'astrologia",
+   "latino": "astrologia iudiciaria",
+   "legame": "Newton cominciò a studiare matematica a Cambridge per scoprire se l'astrologia dicesse il vero.",
+   "curiosita": "Provò a costruire un oroscopo usando la geometria di Euclide, e concluse che era una sciocchezza.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Keynes"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Life-of-Sir-Isaac-Newton_53311/master/53311-0.txt",
+    "D. Brewster, The Life of Sir Isaac Newton (1831)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Newton",
-    "Trinity College"
+    "Newton Cambridge",
+    "horoscope chart"
    ],
-   "verifica_testi_locali": "Passo non trovato: l'anagramma «Jeova sanctus unus» di Newton è moderno, non in fonti/latino."
+   "sostituita": "Newton alchimista: anagramma latino non trovato in una fonte aperta"
   },
   {
    "tappa": "5-14",
-   "voce": "L'ignorabimus smentito",
+   "voce": "L'ignorabimus di Hilbert",
    "latino": "ignorabimus",
-   "legame": "Hilbert contro l'ignorabimus.",
-   "curiosita": "",
+   "legame": "Hilbert diceva che in matematica non esiste «ignorabimus», cioè «non lo sapremo mai». A Princeton, nel 1936, Church trovò invece un limite.",
+   "curiosita": "Church dimostrò in due pagine che nessun procedimento automatico può decidere tutte le questioni di logica.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Hilbert 1930"
+   "fonti": [
+    "https://plato.stanford.edu/ENTRIES/church-turing/decision-problem.html",
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Church"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Hilbert",
     "Princeton IAS"
-   ],
-   "verifica_testi_locali": "Passo non trovato: l'«ignorabimus» di Du Bois-Reymond e Hilbert è moderno, non in fonti/latino."
+   ]
   },
   {
    "tappa": "5-15",
-   "voce": "Il tredicesimo piano",
-   "latino": "tredecim",
-   "legame": "Palazzi senza 13° piano.",
-   "curiosita": "",
+   "voce": "Le indovine di New York",
+   "latino": "ars divinandi",
+   "legame": "A metà Ottocento a New York le indovine mettevano annunci sui giornali e avevano in tutto più di duecento clienti al giorno.",
+   "curiosita": "Un giornalista andò a farsi leggere il futuro da molte di loro. Gli promisero ricchezze, tante mogli e perfino una morte vicina, e lui ci scrisse un libro pieno di ironia.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Articoli"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Witches-of-New-York_31717/master/31717-8.txt",
+    "M. Thomson, The Witches of New York (1858)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Elevator 13",
-    "New York"
+    "fortune teller 1850s New York",
+    "tarot cards"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sul tredicesimo piano."
+   "sostituita": "Il tredicesimo piano: nessuna fonte aperta"
   },
   {
    "tappa": "5-16",
    "voce": "Il primo salmone",
    "latino": "salmo",
-   "legame": "Cerimonia del primo salmone.",
-   "curiosita": "",
+   "legame": "Nella zona di Seattle molti popoli nativi onorano con una festa il primo salmone pescato nella stagione.",
+   "curiosita": "Dopo il banchetto le lische tornano nel fiume, con la testa verso monte: così, secondo la credenza, i salmoni torneranno.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio, NH 9.68"
+   "fonti": [
+    "https://ospi.k12.wa.us/sites/default/files/2023-10/peunit2firstsalmonceremony.pdf",
+    "https://www.uwb.edu/cosee/salmon-people/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "First Salmon",
     "Seattle"
@@ -2784,37 +2793,38 @@
    "tappa": "5-17",
    "voce": "Il tempo da terremoto",
    "latino": "terrae motus",
-   "legame": "Mito USGS.",
-   "curiosita": "",
+   "legame": "In California, terra di terremoti, molti credono che esista un «tempo da terremoto»: caldo e senza vento.",
+   "curiosita": "L'idea viene da Aristotele, che incolpava i venti chiusi nelle grotte. Le statistiche dicono che i terremoti arrivano con qualsiasi tempo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "USGS"
+   "fonti": [
+    "https://www.usgs.gov/faqs/there-earthquake-weather",
+    "fonti/latino/plinio-il-vecchio-naturalis-historia-praef-1-5.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "earthquake",
     "Los Angeles"
    ],
-   "verifica_testi_locali": "Passo non trovato: i segni dei terremoti di Plinio (NH 2.191-196) non sono leggibili nell'OCR; nessun testo locale sul «tempo da terremoto»."
+   "verifica_testi_locali": "Passo riscontrato: anche per Plinio la terra trema solo con mare calmo e cielo tranquillo.",
+   "latino_testo": "Plinio il Vecchio, NH 2.192: «neque enim umquam intremiscunt terrae nisi sopito mari caeloque adeo tranquillo»."
   },
   {
    "tappa": "5-18",
    "voce": "La Winchester House",
-   "latino": "requiescat in pace",
-   "legame": "Spiriti e Winchester.",
-   "curiosita": "",
+   "latino": "manes",
+   "legame": "A San Jose, vicino a Palo Alto, c'è una villa di 160 stanze che si dice costruita per paura dei fantasmi.",
+   "curiosita": "La vedova Winchester aveva sposato il figlio del fabbricante dei fucili. Che la perseguitassero gli spiriti era un pettegolezzo: la storica della casa non può confermarlo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Winchester"
+   "fonti": [
+    "https://news.scu.edu/haunted-or-not-we-ask-the-winchester-historian/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Winchester Mystery House",
     "San Jose"
-   ],
-   "verifica_testi_locali": "Passo non trovato: «requiescat in pace» è liturgico, non in fonti/latino."
+   ]
   },
   {
    "tappa": "5-19",
@@ -2838,207 +2848,225 @@
   },
   {
    "tappa": "5-20",
-   "voce": "L'alloro che respinge il fulmine",
-   "latino": "laurus",
-   "legame": "Plinio; la corona d'alloro dei laureati.",
-   "curiosita": "",
+   "voce": "Il fonte contro il mal caduco",
+   "latino": "morbus comitialis",
+   "legame": "A Ferrara si diceva che chi era battezzato nel fonte di San Francesco non avrebbe mai sofferto di mal caduco.",
+   "curiosita": "Il mal caduco è l'epilessia, che oggi si cura con le medicine. I Romani la chiamavano «morbus comitialis», perché un attacco faceva sciogliere le assemblee.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio 15.134"
+   "fonti": [
+    "https://archive.org/details/compendiohistori00guar",
+    "M. A. Guarini, Compendio historico delle chiese di Ferrara (1621)",
+    "fonti/latino/isidoro-etymologiae.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "laurea",
-    "Ferrara"
+    "San Francesco Ferrara",
+    "fonte battesimale"
    ],
-   "latino_testo": "Plinio il Vecchio, NH 2.146: «ex iis, quae terra gignuntur, lauri fruticem non icit nec umquam quinque altius pedibus descendit in terram» (OCR di Mayhoff vol. I).",
-   "verifica_testi_locali": "Passo riscontrato: il fulmine non colpisce l'alloro. Il testo non parla della corona dei laureati: legame con Ferrara non provato."
+   "sostituita": "L'alloro che respinge il fulmine: nessun legame con Ferrara",
+   "latino_testo": "Isidoro, Etymologiae 4.7.7: «Comitialis autem dictus, quod apud gentiles cum comitiorum die cuiquam accidisset, comitia dimittebantur».",
+   "verifica_testi_locali": "Passo riscontrato."
   },
   {
    "tappa": "5-21",
-   "voce": "Erasmo e le superstizioni",
+   "voce": "San Cristoforo secondo Erasmo",
    "latino": "Moriae encomium",
-   "legame": "Erasmo satirizza le superstizioni.",
+   "legame": "Erasmo da Rotterdam scrisse l'«Elogio della follia». Ci prende in giro chi crede che basti vedere un'immagine di san Cristoforo per non morire quel giorno.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Erasmo 1511"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Praise-of-Folly_9371/master/9371-8.txt",
+    "Erasmo, Elogio della follia (trad. inglese di J. Wilson)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Erasmus Rotterdam",
     "Holbein"
    ],
-   "verifica_testi_locali": "Passo non trovato: l'Elogio della follia di Erasmo non è in fonti/latino."
+   "verifica_testi_locali": "Il testo latino di Erasmo non è in fonti/latino: il passo è letto nella traduzione inglese.",
+   "sostituita": "«Erasmo e le superstizioni»: stesso testo, voce precisata sull'esempio di san Cristoforo."
   },
   {
    "tappa": "5-22",
    "voce": "L'anno del Cavallo di Fuoco",
    "latino": "nomen atque omen",
-   "legame": "Hinoeuma 1966.",
-   "curiosita": "",
+   "legame": "In Giappone l'anno del Cavallo di Fuoco, ogni sessant'anni, è creduto di cattivo augurio per le bambine. Nel 1966 nacquero circa 463.000 bambini in meno del previsto.",
+   "curiosita": "Dopo il 1966 l'anno del Cavallo di Fuoco è tornato nel 2026.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plauto, Persa"
+   "fonti": [
+    "https://pubmed.ncbi.nlm.nih.gov/1052742/",
+    "K. Kaku, Annals of Human Biology 2 (1975), doi.org/10.1080/03014467500000651",
+    "fonti/latino/plauto-persa.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Hinoeuma",
     "Japan"
    ],
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): è la formula latina «nomen omen». Il legame con l'anno del Cavallo di fuoco (1966) non è in testi locali.",
+   "verifica_testi_locali": "Passo riscontrato: Plauto dice che il nome è già un presagio, come nel nome dell'anno giapponese.",
    "latino_testo": "Plauto, Persa 625: «Nomen atque omen quantivis iam est preti»."
   },
   {
    "tappa": "5-23",
-   "voce": "La paura dei buchi neri del CERN",
-   "latino": "dies irae",
-   "legame": "Timori 2008.",
-   "curiosita": "",
+   "voce": "I processi alle streghe di Ginevra",
+   "latino": "crimen magiae",
+   "legame": "A Ginevra si condannava a morte per stregoneria ancora nel 1652: fu l'ultima esecuzione nei cantoni protestanti svizzeri.",
+   "curiosita": "Nel 1701 un professore tedesco, Thomasius, scrisse contro questi processi una tesi in latino: «De crimine magiae», cioè il reato di magia.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Guardian"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Memoirs-of-Extraordinary-Popular-Delusions-and-the-Madness-of-Crowds_24518/master/24518-0.txt",
+    "C. Mackay, Popular Delusions (1852), «The Witch Mania»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "CERN",
-    "LHC"
+    "Geneva witch trials",
+    "Thomasius De crimine magiae"
    ],
-   "verifica_testi_locali": "Passo non trovato: «dies irae» è un inno medievale, non in fonti/latino."
+   "sostituita": "La paura dei buchi neri del CERN: nessuna fonte aperta"
   },
   {
    "tappa": "5-24",
-   "voce": "I portafortuna di Cheltenham",
-   "latino": "fortes fortuna adiuvat",
-   "legame": "Superstizioni corse.",
-   "curiosita": "",
-   "segnalazione": "Debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Terenzio, Phormio 203"
+   "voce": "La credenza delle mungitrici",
+   "latino": "variolae vaccinae",
+   "legame": "Nel Gloucestershire, la contea di Cheltenham, si credeva che chi prendeva il vaiolo delle mucche non prendesse più quello umano.",
+   "curiosita": "Il medico Jenner prese sul serio la diceria dei contadini, la controllò e scoprì che era vera. Da «vacca» viene la parola «vaccino».",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/An-Inquiry-into-the-Causes-and-Effects-of-the-Variolae-VaccinaeA-Disease-Discovered-in-Some-o__29414/master/29414-8.txt",
+    "E. Jenner, An Inquiry into the Causes and Effects of the Variolae Vaccinae (1798)",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-15-Slice-3-Japan---part--to--Jeveros-_41156/master/41156-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Jenner, Edward»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Cheltenham",
-    "horse racing"
+    "Edward Jenner",
+    "cowpox milkmaid"
    ],
-   "latino_testo": "Terenzio, Phormio 203: «tanto mage te advigilare aequomst: fortis fortuna adiuvat»; Livio 8.29.5: «eventus docuit fortes fortunam iuvare».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con Cheltenham non è in testi locali."
+   "sostituita": "I portafortuna di Cheltenham: legame debole, nessuna fonte"
   },
   {
    "tappa": "5-25",
    "voce": "Testa o croce dei Romani",
    "latino": "capita aut navia",
-   "legame": "Il bit e la moneta.",
-   "curiosita": "",
+   "legame": "Con il lancio di una moneta si spiega il bit, l'unità dell'informazione di Shannon, che lavorava ai Bell Labs.",
+   "curiosita": "I ragazzi romani giocavano già a testa o croce, ma gridavano «teste o navi»: sulle monete antiche c'erano un dio e una nave.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Macrobio 1.7.22"
+   "fonti": [
+    "https://www.quantamagazine.org/how-shannon-entropy-imposes-fundamental-limits-on-communication-20220906/",
+    "https://history.computer.org/pioneers/shannon.html",
+    "fonti/latino/macrobio-opera-jan-1848-vol2-saturnalia.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Bell Labs",
     "coin toss"
    ],
-   "verifica_testi_locali": "Passo non trovato: «capita aut navia» è in Macrobio (Saturnalia 1.7.22), non scaricato."
+   "verifica_testi_locali": "Passo riscontrato.",
+   "latino_testo": "Macrobio, Saturnalia 1.7.22: «cum pueri denarios in sublime iactantes capita aut navia lusu teste vetustatis exclamant»."
   },
   {
    "tappa": "5-26",
    "voce": "Il piede di John Harvard",
-   "latino": "Veritas",
-   "legame": "Si strofina il piede.",
-   "curiosita": "",
+   "latino": "fortuna",
+   "legame": "A Harvard, vicino a Boston, si dice che toccare il piede della statua di John Harvard porti fortuna.",
+   "curiosita": "Il piede è lucido come l'oro a forza di toccarlo. Ma la statua non è nemmeno il suo ritratto: per farla posò un ex studente.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Harvard"
+   "fonti": [
+    "https://news.harvard.edu/gazette/story/2019/09/iconic-john-harvard-statue-is-the-star-of-the-yard/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "John Harvard statue",
     "Boston"
-   ],
-   "verifica_testi_locali": "Passo non trovato: il motto «Veritas» di Harvard è moderno."
+   ]
   },
   {
    "tappa": "5-27",
-   "voce": "La fine del mondo del 2012",
-   "latino": "apocalypsis",
-   "legame": "Profezia maya.",
-   "curiosita": "",
-   "segnalazione": "Legame col luogo debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "NASA"
+   "voce": "L'anello di ferro degli ingegneri",
+   "latino": "ferreus anulus",
+   "legame": "In Canada gli ingegneri portano un anello di ferro: i primi li fecero i pazienti di un ospedale di Toronto.",
+   "curiosita": "Molti credono che il ferro venisse da un ponte crollato, come ammonimento. È una leggenda. Oggi quasi tutti sono d'acciaio, perché il ferro anneriva il dito.",
+   "segnalazione": "",
+   "fonti": [
+    "https://thecanadianencyclopedia.ca/en/article/iron-ring",
+    "fonti/latino/plinio-il-vecchio-naturalis-historia-mayhoff-vol5b-libri-33-37.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Maya 2012",
-    "Toronto"
+    "Iron Ring Canada",
+    "engineer iron ring"
    ],
-   "verifica_testi_locali": "Passo non trovato: «apocalypsis» è greco biblico, non in fonti/latino."
+   "verifica_testi_locali": "Passo riscontrato: a Roma si mandava un anello di ferro alla promessa sposa.",
+   "sostituita": "La fine del mondo del 2012: nessun legame con Toronto",
+   "latino_testo": "Plinio il Vecchio, NH 33.12: «etiam nunc sponsae muneris vice ferreus anulus mittitur»."
   },
   {
    "tappa": "5-28",
-   "voce": "L'IA come oracolo",
-   "latino": "deus ex machina",
-   "legame": "Magia dell'IA.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Orazio, Ars 191"
+   "voce": "Il pappagallo che sembra capire",
+   "latino": "psittacus",
+   "legame": "Alla fine del 2020 Timnit Gebru, a cui è dedicata la tappa, e altre studiose scrissero un articolo famoso. Chiama i programmi che scrivono testi «pappagalli stocastici»: imitano le parole senza capirle. Già Plinio raccontava di pappagalli che salutano l'imperatore.",
+   "curiosita": "«Stocastico» vuol dire «a caso»: il programma sceglie la parola più probabile.",
+   "segnalazione": "La superstizione è credere che chi parla bene capisca per forza. L'articolo è una tesi discussa, non un fatto provato.",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Stochastic_parrot",
+    "fonti/latino/plinio-il-vecchio-naturalis-historia-mayhoff-vol2-libri-7-15.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Seattle",
-    "AI"
+    "Psittacula parrot",
+    "Roman mosaic parrot"
    ],
-   "latino_testo": "Cicerone, De natura deorum 1.53: «ut tragici poetae cum explicare argumenti exitum non potestis, confugitis ad deum»; Orazio, Ars poetica 191-192: «nec deus intersit, nisi dignus vindice nodus / inciderit».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library): la formula «deus ex machina» non compare letteralmente nei testi locali; attestano la «soluzione per mezzo di un dio» nel teatro. Il legame con l'IA non è in testi locali."
+   "latino_testo": "Plinio il Vecchio, NH 10.117: «Super omnia humanas voces reddunt, psittaci quidem etiam sermocinantes. […] imperatores salutat et quae accipit verba pronuntiat».",
+   "verifica_testi_locali": "Passo riscontrato in Plinio (OCR di Mayhoff vol. II).",
+   "sostituita": "«L'IA come oracolo»: «deus ex machina» non compare nei testi locali e il legame era solo un'analogia."
   },
   {
    "tappa": "5-29",
-   "voce": "Il 5G e il complotto",
-   "latino": "cui bono",
-   "legame": "Antenne bruciate.",
+   "voce": "L'abracadabra contro la peste",
+   "latino": "abracadabra",
+   "legame": "Nel 2020 Londra ebbe la pandemia; nel 1665 aveva avuto la peste. Defoe racconta che molti portavano addosso amuleti e foglietti con la parola «abracadabra», scritta a triangolo, una lettera in meno per ogni riga.",
    "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "BBC"
+   "segnalazione": "Il libro di Defoe è un romanzo storico scritto da chi nel 1665 era un bambino: racconta usanze vere in forma di diario inventato.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/A-Journal-of-the-Plague-Year--13-Written-by-a-Citizen-Who-Continued-All-the-While-in-London_376/master/376.txt",
+    "D. Defoe, A Journal of the Plague Year (1722)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "5G mast",
-    "London"
+    "Abracadabra triangle amulet",
+    "Great Plague of London 1665"
    ],
-   "latino_testo": "Cicerone, Pro Sexto Roscio Amerino 84: «populus Romanus verissimum et sapientissimum iudicem putabat identidem in causis quaerere solebat 'cui bono' fuisset».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library). Il legame con il 5G è un'analogia."
+   "verifica_testi_locali": "La parola non è in fonti/latino; la fonte che la lega a Londra è Defoe.",
+   "sostituita": "«Il 5G e il complotto»: con «cui bono» era solo un'analogia; l'abracadabra a Londra è raccontato da una fonte aperta."
   },
   {
    "tappa": "5-30",
-   "voce": "Venerdì 17 e il VIXI",
-   "latino": "vixi",
-   "legame": "XVII anagramma di VIXI.",
-   "curiosita": "",
+   "voce": "Il terremoto di venerdì 17",
+   "latino": "dies Veneris",
+   "legame": "Il grande terremoto di Ferrara colpì nella notte di venerdì 17 novembre 1570, sotto Alfonso II.",
+   "curiosita": "Allora nessuno diede la colpa al numero 17: uno storico scrisse che era l'ira di Dio, perché il giorno prima era stato chiuso il banco dei prestiti ai poveri.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani"
+   "fonti": [
+    "https://archive.org/details/compendiohistori00guar",
+    "M. A. Guarini, Compendio historico delle chiese di Ferrara (1621)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Friday 17",
-    "Ferrara"
+    "terremoto Ferrara 1570",
+    "Ferrara earthquake 1570"
    ],
-   "latino_testo": "Virgilio, Eneide 4.653: «vixi et quem dederat cursum Fortuna peregi».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): attesta «vixi» come parola di chi muore. L'anagramma XVII = VIXI e l'uso romano di «vixit/vixerunt» come annuncio di morte non sono in testi locali (Cicerone, Philippicae e Plutarco non scaricati): voce non verificata."
+   "sostituita": "Venerdì 17 e il VIXI: l'anagramma non è in una fonte aperta"
   }
  ]
 }
