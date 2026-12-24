@@ -2944,22 +2944,24 @@
   },
   {
    "tappa": "5-28",
-   "voce": "L'IA come oracolo",
-   "latino": "deus ex machina",
-   "legame": "Magia dell'IA.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Orazio, Ars 191"
+   "voce": "Il pappagallo che sembra capire",
+   "latino": "psittacus",
+   "legame": "Alla fine del 2020 Timnit Gebru, a cui è dedicata la tappa, e altre studiose scrissero un articolo famoso. Chiama i programmi che scrivono testi «pappagalli stocastici»: imitano le parole senza capirle. Già Plinio raccontava di pappagalli che salutano l'imperatore.",
+   "curiosita": "«Stocastico» vuol dire «a caso»: il programma sceglie la parola più probabile.",
+   "segnalazione": "La superstizione è credere che chi parla bene capisca per forza. L'articolo è una tesi discussa, non un fatto provato.",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Stochastic_parrot",
+    "fonti/latino/plinio-il-vecchio-naturalis-historia-mayhoff-vol2-libri-7-15.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Seattle",
-    "AI"
+    "Psittacula parrot",
+    "Roman mosaic parrot"
    ],
-   "latino_testo": "Cicerone, De natura deorum 1.53: «ut tragici poetae cum explicare argumenti exitum non potestis, confugitis ad deum»; Orazio, Ars poetica 191-192: «nec deus intersit, nisi dignus vindice nodus / inciderit».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library): la formula «deus ex machina» non compare letteralmente nei testi locali; attestano la «soluzione per mezzo di un dio» nel teatro. Il legame con l'IA non è in testi locali."
+   "latino_testo": "Plinio il Vecchio, NH 10.117: «Super omnia humanas voces reddunt, psittaci quidem etiam sermocinantes. […] imperatores salutat et quae accipit verba pronuntiat».",
+   "verifica_testi_locali": "Passo riscontrato in Plinio (OCR di Mayhoff vol. II).",
+   "sostituita": "«L'IA come oracolo»: «deus ex machina» non compare nei testi locali e il legame era solo un'analogia."
   },
   {
    "tappa": "5-29",
