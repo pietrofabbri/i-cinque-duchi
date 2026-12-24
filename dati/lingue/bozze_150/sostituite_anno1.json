@@ -1012,6 +1012,32 @@
     "Valli di Comacchio fishing"
    ],
    "tappa_precedente": "1-30"
+  },
+  {
+   "lingua": "EL",
+   "tappa": "1-19",
+   "voce": "l'ossimiele dello speziale",
+   "legame": "L'ossimiele (aceto e miele, anche «scillitico») è nell'elenco dei medicamenti della spezieria dell'Arcispedale S. Anna, dove fu ricoverato Tasso.",
+   "curiosita": "Ossimiele vuol dire «acido-dolce»: i medici greci lo usavano già duemila anni fa.",
+   "segnalazione": "",
+   "fonti": [
+    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
+    "https://archive.org/details/hin-wel-all-00000027-001"
+   ],
+   "fonti_da_controllare": [
+    "Treccani, voce «Tasso»",
+    "Ospedale Sant'Anna di Ferrara (storia)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Oxymel",
+    "Ospedale Sant'Anna Ferrara spezieria"
+   ],
+   "parola_greca": "ὀξύμελι (oxýmeli)",
+   "legame_greco": "diretto: «aceto e miele», parola greca da cui «ossimiele»",
+   "sostituita": "il decotto dello speziale: generico",
+   "passo": "Brasavola, Examen omnium syruporum (1540), sull'ossimiele: «oxymel simplex, oxymel compositum, oxyzachara, oxymel squilliticum… oxymel simplex… potus antiquissimus est, quo Hippocrates et Galenus utebantur»; Campana 1808: «Miele con aceto, Ossimiele semplice: aceto comune una libbra, miele depurato libbre due».",
+   "tappa_precedente": "1-21"
   }
  ]
 }

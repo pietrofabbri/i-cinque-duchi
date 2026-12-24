@@ -409,29 +409,24 @@
   },
   {
    "tappa": "1-19",
-   "voce": "l'ossimiele dello speziale",
-   "legame": "L'ossimiele (aceto e miele, anche «scillitico») è nell'elenco dei medicamenti della spezieria dell'Arcispedale S. Anna, dove fu ricoverato Tasso.",
-   "curiosita": "Ossimiele vuol dire «acido-dolce»: i medici greci lo usavano già duemila anni fa.",
-   "segnalazione": "",
-   "fonti": [
-    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
-    "https://archive.org/details/hin-wel-all-00000027-001"
-   ],
+   "voce": "l'acqua delle fontane d'Ardenna",
+   "legame": "In cima alla colonna sta Ludovico Ariosto. Nel suo Orlando furioso chi beve a una fontana della selva d'Ardenna si innamora, chi beve all'altra, lì vicino, smette di amare: così Rinaldo insegue Angelica, che lo detesta.",
+   "curiosita": "I due si erano scambiati le parti: nel poema di Boiardo, scritto prima sempre per gli Este, era Angelica ad amare e Rinaldo a fuggire.",
+   "segnalazione": "Bevanda di fantasia. I versi sono citati a memoria: vanno riscontrati su un'edizione aperta prima di usarli.",
+   "fonti": [],
    "fonti_da_controllare": [
-    "Treccani, voce «Tasso»",
-    "Ospedale Sant'Anna di Ferrara (storia)"
+    "Ariosto, Orlando furioso I, 78",
+    "Boiardo, Orlando innamorato I, III"
    ],
-   "verificata": true,
+   "verificata": false,
    "termini_immagine": [
-    "Oxymel",
-    "Ospedale Sant'Anna Ferrara spezieria"
+    "Piazza Ariostea Ferrara",
+    "Orlando furioso Rinaldo Angelica fountain"
    ],
-   "parola_greca": "ὀξύμελι (oxýmeli)",
-   "legame_greco": "diretto: «aceto e miele», parola greca da cui «ossimiele»",
-   "sostituita": "il decotto dello speziale: generico",
-   "passo": "Brasavola, Examen omnium syruporum (1540), sull'ossimiele: «oxymel simplex, oxymel compositum, oxyzachara, oxymel squilliticum… oxymel simplex… potus antiquissimus est, quo Hippocrates et Galenus utebantur»; Campana 1808: «Miele con aceto, Ossimiele semplice: aceto comune una libbra, miele depurato libbre due».",
-   "tappa_precedente": "1-21",
-   "da_riscrivere": "segnaposto: questa voce non c'entra con Piazza Ariostea e colonna, ne serve una nuova"
+   "parola_greca": "ἔρως (érōs)",
+   "legame_greco": "indiretto: l'acqua che dà e toglie l'amore; érōs è la parola greca per l'amore-desiderio",
+   "passo": "Ariosto, Orlando furioso I, 78: «E questo hanno causato due fontane / che di diverso effetto hanno liquore, / ambe in Ardenna, e non sono lontane» (da riscontrare).",
+   "sostituita": "«l'ossimiele dello speziale»: non c'entrava con Piazza Ariostea e colonna (24/12/2026)."
   },
   {
    "tappa": "1-20",

@@ -190,7 +190,7 @@ I quattro rossi del 06/10/2026 e che cosa erano:
 
 ### 7.3 Prossimi passi, nell'ordine
 
-1. Scrivere e verificare le 57 voci nuove dell'anno 1 e i 21 legami (elenco: `python3 sorgenti/lingue/sposta_luoghi_anno1.py --controlla` per i conti, campi `da_riscrivere` e `legame_da_riscrivere` nei dati), poi cercare le immagini delle voci nuove.
+1. ~~Scrivere e verificare le voci nuove dell'anno 1 e i legami.~~ Fatto il 24/12/2026 per greco, inglese, ferrarese, latino e lingua dei segni; le voci tolte stanno in `dati/lingue/bozze_150/sostituite_anno1.json`. Restano a Pietro i nove cibi dell'italiano: proposta in `dati/lingue/bozze_150/PROPOSTA_CIBI_ANNO1.md`.
 2. Chiudere la tappa 1-1 con le approvazioni di Pietro; poi i punti di costruzione della lista di controllo (`modello-di-livello.md` §7: generatori, prototipo, test, verificatori).
 3. Finire il greco dell'anno 2, poi gli anni 3–5, un anno alla volta, con il metodo di `dati/lingue/bozze_150/VERIFICA_ANNO1.md`.
 4. Scrivere le tappe 1-2 … 1-30 con il modello, sull'esempio della 1-1.

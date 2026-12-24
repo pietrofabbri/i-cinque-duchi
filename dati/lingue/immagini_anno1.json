@@ -6831,16 +6831,15 @@
    "tappa": "1-19",
    "anno": 1,
    "numero": 19,
-   "voce": "l'ossimiele dello speziale",
+   "voce": "l'acqua delle fontane d'Ardenna",
    "luogo": "Piazza Ariostea e colonna",
-   "curiosita": "Ossimiele vuol dire «acido-dolce»: i medici greci lo usavano già duemila anni fa.",
-   "legame": "L'ossimiele (aceto e miele, anche «scillitico») è nell'elenco dei medicamenti della spezieria dell'Arcispedale S. Anna, dove fu ricoverato Tasso.",
+   "curiosita": "I due si erano scambiati le parti: nel poema di Boiardo, scritto prima sempre per gli Este, era Angelica ad amare e Rinaldo a fuggire.",
+   "legame": "In cima alla colonna sta Ludovico Ariosto. Nel suo Orlando furioso chi beve a una fontana della selva d'Ardenna si innamora, chi beve all'altra, lì vicino, smette di amare: così Rinaldo insegue Angelica, che lo detesta.",
    "termini": [
-    "Oxymel",
-    "Ospedale Sant'Anna Ferrara spezieria"
+    "Piazza Ariostea Ferrara",
+    "Orlando furioso Rinaldo Angelica fountain"
    ],
-   "candidati": [],
-   "stato": "cercata"
+   "candidati": []
   },
   {
    "chiave": "IT-1-26",
