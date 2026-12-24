@@ -634,15 +634,15 @@
       "tappa": "2-4",
       "voce": "la copiatura dei codici",
       "gesto": "scrivere con il calamo riga dopo riga",
-      "legame": "A Vivarium Cassiodoro fece copiare codici ai monaci.",
+      "legame": "A Vivarium i monaci copiavano libri: Cassiodoro, che fondò il monastero, loda i copisti, dice loro come evitare gli errori e parla anche dei rilegatori.",
       "curiosita": "",
-      "segnalazione": "Non verificata. Le Institutiones I 30 (copisti di Vivarium) non sono leggibili: l'OCR di Garet 1679/1729 è illeggibile in quel punto. Garet (Vita) dice che Cassiodoro portò a Vivarium codici da Roma e Ravenna per la biblioteca (archive.org bub_gb_28iRqVUzFtQC): conferma la biblioteca, non la copiatura.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Cassiodoro, Institutiones I, 15 (The Latin Library)",
-        "Treccani: Cassiodoro"
+      "segnalazione": "",
+      "fonti": [
+        "https://faculty.georgetown.edu/jod/inst-trans.html",
+        "Cassiodoro, Institutiones 1.30"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Cassiodorus Vivarium scriptorium",
         "copista monaco"
@@ -761,14 +761,15 @@
       "tappa": "2-11",
       "voce": "la salagione del pesce",
       "gesto": "disporre pesce e sale a strati nel recipiente",
-      "legame": "Elea era un porto di pescatori nel Mediterraneo; il pesce si conservava con il sale.",
+      "legame": "Strabone scrive che la terra di Elea era povera: per vivere, gli abitanti lavoravano soprattutto sul mare e avevano laboratori per salare il pesce.",
       "curiosita": "",
-      "segnalazione": "Non verificata. Pagina del Parco di Velia aperta il 14/12/2026: nessun cenno a salagione o produzioni artigianali. Da cercare: Strabone VI 1 su Elea e fonti sul porto.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Parco archeologico di Paestum e Velia"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-eng4.xml",
+        "Strabone, Geografia 6.1.1"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "salted fish ancient",
         "salagione pesce"
@@ -794,20 +795,21 @@
     },
     {
       "tappa": "2-13",
-      "voce": "la lucerna di terracotta",
-      "gesto": "premere l'argilla nelle due metà dello stampo",
-      "legame": "I Romani illuminavano le case con lucerne a olio in terracotta.",
+      "voce": "le vasche di pietra di Catone",
+      "gesto": "posare le lastre di pietra una accanto all'altra",
+      "legame": "Da censore Catone, con il collega Flacco, fece rivestire di pietra le vasche pubbliche dell'acqua e pulire e costruire le fogne di Roma.",
       "curiosita": "",
-      "segnalazione": "Non verificata. Lucerna: Roma generica. Per Catone sarebbe da leggere il De agri cultura (non scaricato; elenca acquisti di attrezzi e vesti «Romae»).",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Museo Nazionale Romano: lucerne"
+      "segnalazione": "",
+      "fonti": [
+        "Livio, Ab urbe condita 39.44 (fonti/latino/livio-ab-urbe-condita.txt)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Roman oil lamp terracotta",
-        "lucerna romana"
-      ]
+        "Roman street fountain basin",
+        "Cloaca Maxima"
+      ],
+      "sostituita": "«la lucerna di terracotta»: voce generica, senza una fonte che la leghi al luogo o al personaggio della tappa."
     },
     {
       "tappa": "2-14",
@@ -831,14 +833,14 @@
       "tappa": "2-15",
       "voce": "l'opera dei pupi siciliani",
       "gesto": "muovere il pupo con le aste di ferro",
-      "legame": "I pupi sono un'arte tipica di Palermo, riconosciuta dall'UNESCO (2008).",
+      "legame": "L'Opera dei pupi è il teatro delle marionette siciliane; Palermo è una delle sue due grandi scuole, insieme a Catania. Gli artigiani scolpiscono, dipingono e montano i pupi. È patrimonio dell'umanità UNESCO.",
       "curiosita": "",
-      "segnalazione": "Anno dell'iscrizione UNESCO da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "UNESCO: Opera dei pupi siciliani"
+      "segnalazione": "",
+      "fonti": [
+        "https://ich.unesco.org/en/RL/opera-dei-pupi-sicilian-puppet-theatre-00011"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Opera dei Pupi Palermo",
         "pupi siciliani Palermo"
@@ -864,51 +866,56 @@
     },
     {
       "tappa": "2-17",
-      "voce": "l'intaglio delle gemme",
-      "gesto": "incidere la pietra con una punta e polvere abrasiva",
-      "legame": "A Roma i sigilli e i cammei su gemma erano lavori di pregio.",
-      "curiosita": "",
-      "segnalazione": "Non verificata. Intaglio di gemme: Roma generica. Da cercare un mestiere legato ai Gracchi (per esempio i cippi dei triumviri agrari).",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: glittica"
+      "voce": "le pietre miliari di Gaio Gracco",
+      "gesto": "incidere i numeri sulla pietra con mazza e scalpello",
+      "legame": "Gaio Gracco, fratello di Tiberio, fece misurare le strade miglio per miglio e piantare colonne di pietra per segnare le distanze.",
+      "curiosita": "Mise anche altre pietre più basse ai lati della strada, per aiutare chi doveva salire a cavallo.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg052/tlg0007.tlg052.perseus-eng1.xml",
+        "Plutarco, Vita di Gaio Gracco 7"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Roman engraved gem",
-        "intaglio gemme romano"
-      ]
+        "Roman milestone",
+        "pietra miliare via Appia"
+      ],
+      "sostituita": "«l'intaglio delle gemme»: voce generica, senza una fonte che la leghi al luogo o al personaggio della tappa."
     },
     {
       "tappa": "2-18",
-      "voce": "il calcestruzzo romano",
-      "gesto": "gettare malta e pezzi di pietra dentro la cassaforma",
-      "legame": "L'opus caementicium costruì il Pantheon e molti edifici di Roma.",
-      "curiosita": "",
-      "segnalazione": "Non verificata. Calcestruzzo: Roma generica, e il Pantheon è posteriore a Cesare. Da cercare un'opera di Cesare con la sua tecnica (Foro di Cesare).",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: opus caementicium"
+      "voce": "la Venere di creta di Arcesilao",
+      "gesto": "modellare la creta con le dita e la stecca",
+      "legame": "Arcesilao fece la statua di Venere per il foro di Cesare. Plinio dice che i suoi modelli di creta costavano, agli stessi artisti, più delle opere finite di altri.",
+      "curiosita": "C'era tanta fretta di inaugurare il foro che la statua fu messa al suo posto prima di essere finita.",
+      "segnalazione": "",
+      "fonti": [
+        "Plinio il Vecchio, Naturalis historia 35.155-156 (fonti/latino/plinio-il-vecchio-naturalis-historia-mayhoff-vol5b-libri-33-37.txt)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "opus caementicium",
-        "calcestruzzo romano"
-      ]
+        "Venus Genetrix statue",
+        "Forum of Caesar"
+      ],
+      "sostituita": "«il calcestruzzo romano»: voce generica, senza una fonte che la leghi al luogo o al personaggio della tappa. Il Pantheon è posteriore a Cesare."
     },
     {
       "tappa": "2-19",
       "voce": "il bucchero etrusco",
       "gesto": "levigare il vaso di argilla nera",
-      "legame": "Chiusi è famosa per il bucchero, ceramica nera lucida degli Etruschi.",
+      "legame": "Il bucchero è la ceramica nera e lucida degli Etruschi: nelle tombe di Chiusi se ne è trovato di molto bello, oggi nel museo della città.",
       "curiosita": "",
-      "segnalazione": "Non verificata. Commons (14/12/2026): bucchero VII-IV sec. a.C., forse nato a Cerveteri; Chiusi non nominata. Manca una fonte museale su Chiusi.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Museo Archeologico Nazionale di Chiusi",
-        "Treccani: bucchero"
+      "segnalazione": "La fonte aggiunge che il bucchero non era solo etrusco.",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-5-Clervaux--to--Cockade-_31793/master/31793-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Clusium»",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-9-Slice-8-Ethiopia--to--Evangelical-Association-_35473/master/35473-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Etruria», Pottery"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "bucchero Chiusi",
         "Etruscan bucchero"
@@ -934,38 +941,41 @@
     },
     {
       "tappa": "2-21",
-      "voce": "il drappo del Palio",
-      "gesto": "tendere la stoffa pregiata e cucirla",
-      "legame": "Il Palio di Ferrara si corre dal Medioevo e assegna un drappo come premio.",
-      "curiosita": "",
-      "segnalazione": "Non verificata. Nei testi di Cittadella e Frizzi letti non c'è una fonte sul drappo del Palio; nessun legame fra Porta PT-AQU, Carlo Magno e il palio.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Ente Palio di Ferrara: storia"
+      "voce": "le tavole d'argento di Carlo Magno",
+      "gesto": "cesellare la lamina d'argento",
+      "legame": "Carlo Magno possedeva tre tavole d'argento con disegnate Costantinopoli, Roma e il mondo intero. Quella con Roma la lasciò alla chiesa di Ravenna.",
+      "curiosita": "Eginardo le elenca una per una, con forma e destinatario: è un inventario.",
+      "segnalazione": "",
+      "fonti": [
+        "Eginardo, Vita Karoli Magni 33 (fonti/latino/einardo-vita-karoli.txt)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Palio di Ferrara drappo",
-        "Palio Ferrara"
-      ]
+        "Carolingian silver",
+        "Charlemagne Einhard"
+      ],
+      "sostituita": "«il drappo del Palio»: nessuna fonte lega il drappo del Palio a Carlo Magno o alla porta."
     },
     {
       "tappa": "2-22",
-      "voce": "la forcola del remèr",
-      "gesto": "sagomare il noce con sgorbia e raspa",
-      "legame": "La forcola è l'appoggio del remo della gondola, fatta dai remèri veneziani.",
+      "voce": "il calafataggio dell'Arsenale",
+      "gesto": "spingere la stoppa fra le assi e coprirla di pece",
+      "legame": "Nell'Arsenale di Venezia si costruivano e si riparavano le navi. Dante, che visse negli anni di Marco Polo, descrive la pece che bolle d'inverno per chiudere le fessure degli scafi, e intorno chi fa remi, chi corde, chi vele.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: forcola",
-        "Gondola: Vela spa/Comune di Venezia"
+      "fonti": [
+        "https://archive.org/details/bub_gb_8lNQz_guT7oC",
+        "Dante, Inferno 21.7-15 (fonti/italiano/dante-divina-commedia-borghi-1837.txt)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "forcola Venice",
-        "forcola gondola"
-      ]
+        "Arsenale di Venezia",
+        "caulking ship",
+        "calafato"
+      ],
+      "sostituita": "«la forcola del remèr»: nessuna fonte aperta letta sulla forcola nell'epoca di Marco Polo."
     },
     {
       "tappa": "2-23",
@@ -987,20 +997,23 @@
     },
     {
       "tappa": "2-24",
-      "voce": "la seta fiorentina",
-      "gesto": "tessere l'ordito di seta al telaio",
-      "legame": "L'Arte di Por Santa Maria e la seta furono celebri a Firenze.",
+      "voce": "la facciata di Santa Maria Novella",
+      "gesto": "tagliare e accostare lastre di marmo bianco e verde",
+      "legame": "Leon Battista Alberti disegnò la facciata di Santa Maria Novella, a Firenze: Giovanni Rucellai la volle tutta di marmo e pagò i lavori, finiti intorno al 1477.",
       "curiosita": "",
-      "segnalazione": "Non verificata. Seta fiorentina: nessuna fonte aperta letta. Da cercare: fonte museale su Arte della Seta e cupola di Brunelleschi (epoca di Alberti).",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Arte della Seta"
+      "segnalazione": "I colori del marmo si vedono nell'opera; le fonti lette dicono solo «di marmo».",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Lives-of-the-Most-Eminent-Painters-Sculptors-and-Architects-Vol.-03--of-10---13-Filarete-and-__26860/master/26860-8.txt",
+        "Vasari, Vite, vita di Leon Battista Alberti",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Alberti/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Florentine silk weaving",
-        "seta fiorentina"
-      ]
+        "Santa Maria Novella facade",
+        "Alberti marble inlay"
+      ],
+      "sostituita": "«la seta fiorentina»: voce generica; la facciata è opera di Alberti, il personaggio della tappa."
     },
     {
       "tappa": "2-25",
