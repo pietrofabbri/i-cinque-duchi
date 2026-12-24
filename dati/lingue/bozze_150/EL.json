@@ -1793,21 +1793,23 @@
   },
   {
    "tappa": "4-2",
-   "voce": "il tamarindo del Cairo",
-   "legame": "Il tamarindo, bibita invernale del Cairo, arrivava con le carovane dall'India.",
+   "voce": "l'acqua negli otri di cammello",
+   "legame": "Per attraversare il deserto verso l'Egitto serviva acqua. Erodoto racconta che il re degli Arabi riempì d'acqua otri di pelle di cammello, li caricò sui cammelli e aspettò nel deserto l'esercito del re persiano Cambise.",
    "curiosita": "",
-   "segnalazione": "Da verificare il legame con le carovane del Cairo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «tamarindo»"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml",
+    "Erodoto, Storie 3.9"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "tamarind drink Cairo",
+    "goatskin water bag camel",
     "Cairo caravan"
    ],
-   "parola_greca": "φοῖνιξ (phoînix)",
-   "legame_greco": "indiretto: «dattero»; tamarindo viene dall'arabo tamr hindī, «dattero indiano»"
+   "parola_greca": "ἀσκός (askós)",
+   "legame_greco": "diretto: «otre»; Erodoto scrive ἀσκοὺς καμήλων πλήσας ὕδατος",
+   "sostituita": "«il tamarindo del Cairo»: nessuna fonte aperta lega il tamarindo alle carovane del Cairo."
   },
   {
    "tappa": "4-3",
@@ -1830,86 +1832,101 @@
   {
    "tappa": "4-4",
    "voce": "la birra egizia",
-   "legame": "Nel villaggio degli artigiani di Deir el-Medina, a Tebe, gli operai erano pagati in pane e birra.",
-   "curiosita": "Gli antichi Egizi chiamavano la birra heneqet.",
-   "segnalazione": "Alcol leggero: solo come storia del lavoro. Da verificare che «Tebe» sia quella egizia.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica, «Deir el-Medina»"
+   "legame": "Gli antichi Egizi, anche a Tebe, bevevano ogni giorno birra d'orzo. Ne parlano due greci: Erodoto, che dice che in Egitto si beveva un vino fatto con l'orzo, e Strabone, che la chiama zythos.",
+   "curiosita": "",
+   "segnalazione": "Alcol: solo come storia dell'alimentazione antica.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml",
+    "Erodoto, Storie 2.77",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+    "Strabone, Geografia 17.2.5"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Deir el-Medina",
-    "Egyptian beer"
+    "Egyptian beer model tomb",
+    "Thebes Egypt"
    ],
    "parola_greca": "ζῦθος (zýthos)",
    "legame_greco": "diretto: nome greco della birra d'orzo egizia"
   },
   {
    "tappa": "4-5",
-   "voce": "il lassi",
-   "legame": "Il lassi, bibita di yogurt, è tipico dell'India del nord, compresa Agra.",
+   "voce": "l'acqua del Gange di Akbar",
+   "legame": "L'imperatore Akbar, che regnava da Agra, a ogni pasto beveva acqua del Gange, filtrata con cura. La chiamava «acqua dell'immortalità».",
    "curiosita": "",
-   "segnalazione": "Da verificare il legame con Agra su una fonte di riferimento.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «lassi»"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Akbar-Emperor-of-India--13-A-Picture-of-Life-and-Customs-from-the-Sixteenth-Century_14134/master/14134-8.txt",
+    "R. von Garbe, Akbar, Emperor of India"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "lassi Agra",
-    "Taj Mahal"
+    "Akbar portrait",
+    "Ganges water vessel"
    ],
-   "parola_greca": "ὀξύγαλα (oxýgala)",
-   "legame_greco": "indiretto: «latte acido»"
+   "parola_greca": "Γάγγης (Gángēs)",
+   "legame_greco": "diretto: nome greco del Gange",
+   "sostituita": "«il lassi»: nessuna fonte aperta lega il lassi ad Agra."
   },
   {
    "tappa": "4-6",
    "voce": "il kumis",
-   "legame": "Il kumis, latte di giumenta fermentato, era la bevanda dei Mongoli; Guglielmo di Rubruck lo bevve a Karakorum nel 1254.",
-   "curiosita": "Ippocrate cita gli Sciti che mungevano le giumente.",
-   "segnalazione": "Alcol leggero: solo come bevanda dei nomadi. Da verificare il passo di Rubruck.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Guglielmo di Rubruck, Itinerarium"
+   "legame": "Il kumis, latte di giumenta fermentato, era la bevanda dei Mongoli. Guglielmo di Rubruck, che arrivò fino a Karakorum, spiega come si faceva: si sbatteva il latte in un grande otre finché cominciava a frizzare.",
+   "curiosita": "",
+   "segnalazione": "Leggermente alcolico: solo come storia dei nomadi.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Principal-Navigations-Voyages-Traffiques-and-Discoveries-of-the-English-Nation-Volume-02_7466/master/7466-8.txt",
+    "Guglielmo di Rubruck, Itinerario (ed. Hakluyt)",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-15-Slice-6-Justinian-II.--to--Kells-_40863/master/40863-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Karakorum»",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+    "Strabone, Geografia 7.3.7"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "kumis Mongolia",
     "Karakorum"
    ],
    "parola_greca": "ἱππάκη (hippákē)",
-   "legame_greco": "diretto: «formaggio di giumenta» in Ippocrate; da ἵππος «cavallo»"
+   "legame_greco": "diretto: cibo di latte di giumenta, che Eschilo (citato da Strabone 7.3.7) attribuisce agli Sciti; da ἵππος «cavallo»"
   },
   {
    "tappa": "4-7",
-   "voce": "la birra Broyhan",
-   "legame": "La Broyhan è la birra bianca inventata a Hannover da Cord Broyhan nel 1526.",
+   "voce": "il caffè ostacolato di Hannover",
+   "legame": "Nel Settecento il caffè entrò nelle case tedesche e a colazione prese il posto della zuppa di farina e della birra calda. In Prussia e a Hannover però trovò opposizione: comprarlo all'estero costava troppo.",
    "curiosita": "",
-   "segnalazione": "Alcol: solo come storia di Hannover. Da verificare data e luogo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Enciclopedia Britannica, «Hannover»"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/All-About-Coffee_28500/master/28500-8.txt",
+    "W. H. Ukers, All About Coffee (1922)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Broyhan beer",
+    "18th century coffee Germany",
     "Hannover Altes Rathaus"
    ],
-   "parola_greca": "ζῦθος (zýthos)",
-   "legame_greco": "diretto: «birra»"
+   "parola_greca": "καφές (kafés)",
+   "legame_greco": "indiretto: parola greca moderna, dal turco e dall'arabo",
+   "sostituita": "«la birra Broyhan»: nessuna fonte aperta sulla birra Broyhan."
   },
   {
    "tappa": "4-8",
    "voce": "la cioccolata di Linneo",
-   "legame": "Carlo Linneo, a Uppsala, chiamò il cacao Theobroma, «cibo degli dèi».",
-   "curiosita": "Il nome è del 1753.",
-   "segnalazione": "Da verificare l'anno nel testo di Linneo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Linneo, Species plantarum"
+   "legame": "Carlo Linneo, professore a Uppsala, diede alla pianta del cacao il nome Theobroma, «cibo degli dèi», perché apprezzava molto la cioccolata.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-6-Cockaigne--to--Columbus-Christopher-_31855/master/31855-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Cocoa»",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-16-Slice-6-Lightfoot-Joseph--to--Liquidation-_41472/master/41472-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Linnaeus»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Linnaeus Uppsala",
     "Theobroma cacao"
@@ -1919,21 +1936,23 @@
   },
   {
    "tappa": "4-9",
-   "voce": "il tè dei Tuareg",
-   "legame": "I Tuareg del Sahara offrono tre bicchieri di tè verde con la menta, uno amaro, uno dolce, uno dolcissimo.",
+   "voce": "il latte dei pasti di Timbuctù",
+   "legame": "Abd Salam Shabeeny, un viaggiatore marocchino del Settecento che visse a Timbuctù, racconta che durante i pasti la gente beveva solo acqua o latte.",
    "curiosita": "",
-   "segnalazione": "Da verificare il legame con Timbuctù.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica, «Tuareg»"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/An-Account-of-Timbuctoo-and-Housa-Territories-in-the-Interior-of-Africa_22631/master/22631-0.txt",
+    "Abd Salam Shabeeny, An Account of Timbuctoo and Housa (ed. J. G. Jackson)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Tuareg tea",
-    "Timbuktu"
+    "Timbuktu historic view",
+    "milk calabash Mali"
    ],
-   "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna"
+   "parola_greca": "γάλα (gála)",
+   "legame_greco": "diretto: «latte»; da qui «galassia», la Via Lattea",
+   "sostituita": "«il tè dei Tuareg»: nessuna fonte aperta sul tè dei Tuareg a Timbuctù."
   },
   {
    "tappa": "4-10",
@@ -1955,51 +1974,56 @@
   },
   {
    "tappa": "4-11",
-   "voce": "lo sherbet",
-   "legame": "Lo sherbet, dall'arabo sharba, «bevanda», era sciroppo di frutta e fiori nelle corti abbasidi; a Baghdad si traduceva dal greco.",
+   "voce": "l'acqua del Tigri",
+   "legame": "Baghdad è sul Tigri. Ancora nel 1911 l'acqua da bere si prendeva dal fiume e si portava in giro per la città in otri di pelle di capra, a spalla o a dorso d'asino.",
    "curiosita": "",
-   "segnalazione": "Da verificare la storia dello sherbet.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «sorbetto»"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Part-1-Slice-2-Baconthorpe--to--Bankruptcy-_27479/master/27479-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Bagdad»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "sherbet Baghdad",
-    "House of Wisdom"
+    "Baghdad water carrier",
+    "Tigris Baghdad"
    ],
-   "parola_greca": "ποτόν (potón)",
-   "legame_greco": "diretto: «bevanda», da πίνω «bere»"
+   "parola_greca": "Τίγρις (Tígris)",
+   "legame_greco": "diretto: nome greco del fiume",
+   "sostituita": "«lo sherbet»: nessuna fonte aperta sullo sherbet alla corte di Baghdad."
   },
   {
    "tappa": "4-12",
-   "voce": "il latte di soia",
-   "legame": "Il doujiang, latte di soia, è la bevanda della colazione cinese, anche con il jianbing.",
+   "voce": "l'acqua semplice di Confucio",
+   "legame": "Qufu è la città di Confucio. Nei Dialoghi (7.15) il maestro dice che si può essere felici anche con riso grezzo da mangiare, acqua da bere e il braccio piegato come cuscino.",
    "curiosita": "",
-   "segnalazione": "Da verificare il legame con Qufu.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica, «soybean»"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Chinese-Classics---Volume-1--Confucian-Analects_4094/master/4094-0.txt",
+    "Confucio, Dialoghi 7.15 (trad. J. Legge)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "doujiang soy milk",
+    "Confucius portrait",
     "Qufu"
    ],
-   "parola_greca": "χυλός (chylós)",
-   "legame_greco": "diretto: «succo», da cui «chilo»"
+   "parola_greca": "εὐδαιμονία (eudaimonía)",
+   "legame_greco": "indiretto: «felicità»; anche i filosofi greci discutevano di quanto poco basti per essere felici",
+   "sostituita": "«il latte di soia»: nessuna fonte aperta lega il latte di soia a Qufu."
   },
   {
    "tappa": "4-13",
    "voce": "il vino di Mareotide",
-   "legame": "Ateneo loda il vino di Mareotide, nei pressi di Alessandria.",
+   "legame": "Ateneo, scrittore greco d'Egitto, racconta che il vino mareotico prendeva il nome dal lago Mareotide, vicino ad Alessandria, e ne loda l'uva.",
    "curiosita": "",
-   "segnalazione": "Alcol: solo come storia ellenistica. Da verificare Ateneo I,33.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Ateneo, Deipnosofisti I,33"
+   "segnalazione": "Alcol: solo come storia ellenistica.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0008/tlg001/tlg0008.tlg001.perseus-grc3.xml",
+    "Ateneo, Deipnosofisti 1.60 (33d)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Mareotic wine",
     "Alexandria Pharos"
@@ -2009,15 +2033,18 @@
   },
   {
    "tappa": "4-14",
-   "voce": "il xocolatl azteco",
-   "legame": "Gli Aztechi bevevano il xocolatl, cacao amaro con spezie, e usavano i semi come moneta.",
-   "curiosita": "",
-   "segnalazione": "Da verificare, ad esempio Sahagún, Historia general.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Sahagún, Historia general, libro VIII"
+   "voce": "la cioccolata di Montezuma",
+   "legame": "A Tenochtitlán gli Aztechi bevevano una bevanda di cacao. Si racconta che per l'imperatore Montezuma se ne preparassero cinquanta brocche al giorno.",
+   "curiosita": "I semi di cacao servivano anche come moneta.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-6-Cockaigne--to--Columbus-Christopher-_31855/master/31855-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Cocoa»",
+    "https://raw.githubusercontent.com/GITenberg/Anahuac---or-Mexico-and-the-Mexicans-Ancient-and-Modern_13115/master/13115-8.txt",
+    "E. B. Tylor, Anahuac, or Mexico and the Mexicans (1861)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "xocolatl Aztec",
     "Tenochtitlan"
@@ -2045,93 +2072,105 @@
   },
   {
    "tappa": "4-16",
-   "voce": "lo sharbat di sattu",
-   "legame": "Lo sharbat di sattu è una bevanda del Bihar, la regione di Pataliputra.",
-   "curiosita": "Megastene, ambasciatore greco, visse a Pataliputra.",
-   "segnalazione": "Da verificare il legame con Pataliputra e il sattu antico.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Strabone, Geografia XV"
+   "voce": "la bevanda di riso di Megastene",
+   "legame": "Megastene, ambasciatore greco a Pataliputra, scrisse che gli Indiani non bevevano vino, se non nei sacrifici: la loro bevanda era fatta con il riso, non con l'orzo.",
+   "curiosita": "",
+   "segnalazione": "Bevanda probabilmente fermentata: solo come storia antica.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+    "Strabone, Geografia 2.1.9 e 15.1.53"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "sattu drink",
+    "rice India",
     "Pataliputra Megasthenes"
    ],
-   "parola_greca": "ἄλφιτον (álphiton)",
-   "legame_greco": "diretto: «farina d'orzo»"
+   "parola_greca": "ὄρυζα (óryza)",
+   "legame_greco": "diretto: «riso»; Strabone scrive πίνειν δʼ ἀπʼ ὀρύζης",
+   "sostituita": "«lo sharbat di sattu»: nessuna fonte aperta lega il sattu a Pataliputra; Megastene descrive invece una bevanda di riso."
   },
   {
    "tappa": "4-17",
-   "voce": "l'acqua di cocco",
-   "legame": "L'acqua di cocco si beve a Bombay.",
+   "voce": "il caffè dei venditori di Bombay",
+   "legame": "Nella Bombay di inizio Novecento, di sera, i venditori arabi giravano con la caffettiera e le tazzine senza manico. I clienti si sedevano in gruppo per la strada a bere caffè.",
    "curiosita": "Cosma Indicopleuste, greco di Alessandria, descrisse il cocco nel VI secolo.",
-   "segnalazione": "Da verificare il termine e il legame con Bombay.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cosma Indicopleuste, Topografia cristiana XI"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/By-Ways-of-Bombay_10071/master/10071-8.txt",
+    "S. M. Edwardes, By-Ways of Bombay (1912)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "coconut water Mumbai",
-    "Cosmas Indicopleustes"
+    "Bombay street 1900",
+    "Arab coffee seller"
    ],
-   "parola_greca": "ἀργέλλιον (argéllion)",
-   "legame_greco": "diretto: «noce di cocco» in Cosma Indicopleuste"
+   "parola_greca": "καφές (kafés)",
+   "legame_greco": "indiretto: parola greca moderna, dal turco e dall'arabo",
+   "sostituita": "«l'acqua di cocco»: nessuna fonte aperta su Cosma Indicopleuste né sull'acqua di cocco a Bombay."
   },
   {
    "tappa": "4-18",
-   "voce": "la boza",
-   "legame": "La boza, bevanda di miglio fermentato, si vende a Istanbul dalla Vefa Bozacısı dal 1876.",
-   "curiosita": "Costantinopoli era una città greca.",
-   "segnalazione": "Da verificare data e luogo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «boza»"
+   "voce": "il caffè di Costantinopoli",
+   "legame": "Nel 1554 due uomini venuti da Damasco e da Aleppo aprirono a Costantinopoli le prime due botteghe del caffè. Ci si andava per bere, chiacchierare e discutere.",
+   "curiosita": "A Ferrara, in quegli anni, regnava Ercole II.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/All-About-Coffee_28500/master/28500-8.txt",
+    "W. H. Ukers, All About Coffee (1922)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "boza Istanbul",
-    "Vefa Bozacısı"
+    "Ottoman coffeehouse",
+    "Istanbul"
    ],
-   "parola_greca": "κέγχρος (kénchros)",
-   "legame_greco": "diretto: «miglio»"
+   "parola_greca": "καφενείο (kafeneío)",
+   "legame_greco": "diretto: greco moderno, «bottega del caffè»",
+   "sostituita": "«la boza»: nessuna fonte aperta sulla boza e sulla bottega di Vefa."
   },
   {
    "tappa": "4-19",
-   "voce": "il sobia",
-   "legame": "Il sobia, latte di riso e cocco, si beve in Egitto nel Ramadan.",
+   "voce": "l'acqua del Nilo",
+   "legame": "Il Cairo beve l'acqua del Nilo. Per gli antichi era fra le più dolci del mondo: il re Tolomeo Filadelfo la mandava fino in Siria alla figlia Berenice, perché non ne bevesse altra.",
    "curiosita": "",
-   "segnalazione": "Da verificare l'uso al Cairo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «riso»"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0008/tlg001/tlg0008.tlg001.perseus-eng2.xml",
+    "Ateneo, Deipnosofisti 2.23",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-4-Part-4-Bulgaria--to--Calgary-_19846/master/19846-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Cairo»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "sobia Egypt",
-    "Cairo Khan el-Khalili"
+    "Nile Cairo",
+    "Ptolemy II"
    ],
-   "parola_greca": "ὄρυζα (órysa)",
-   "legame_greco": "diretto: «riso»"
+   "parola_greca": "Νεῖλος (Neîlos)",
+   "legame_greco": "diretto: nome greco del Nilo",
+   "sostituita": "«il sobia»: nessuna fonte aperta sul sobia al Cairo."
   },
   {
    "tappa": "4-20",
-   "voce": "il succo d'arancia",
-   "legame": "Le arance sono tra gli agrumi coltivati nei giardini della corte estense.",
+   "voce": "lo sciroppo di scorze d'arancia",
+   "legame": "Il medico ferrarese Brasavola, amico di Ercole II, scrive nel 1540 che lo sciroppo si può fare anche con le scorze d'arancia, ma riescono amare e poco gradevoli: lui preferiva quelle di cedro.",
    "curiosita": "In greco moderno l'arancia si dice come il Portogallo, da cui arrivavano.",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «arancia»"
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "A. Musa Brasavola, Examen omnium syruporum (1540)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "orange juice",
-    "Ferrara corte"
+    "Antonio Musa Brasavola",
+    "orange peel syrup"
    ],
    "parola_greca": "πορτοκάλι (portokáli)",
-   "legame_greco": "diretto: greco moderno, «arancia», dal Portogallo"
+   "legame_greco": "diretto: greco moderno, «arancia», dal Portogallo",
+   "sostituita": "«il succo d'arancia»: nessuna bevanda ferrarese documentata con il succo; Brasavola parla però di uno sciroppo di scorze."
   },
   {
    "tappa": "4-21",
@@ -2153,33 +2192,36 @@
   },
   {
    "tappa": "4-22",
-   "voce": "lo sciroppo di datteri",
-   "legame": "Erodoto scrive che a Babilonia le palme danno pane, vino e miele.",
+   "voce": "il vino e il miele di palma",
+   "legame": "Erodoto scrive che nella terra di Babilonia crescono palme dappertutto: dai loro frutti si ricavano cibo, vino e miele.",
    "curiosita": "",
-   "segnalazione": "Da verificare Erodoto I,193.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Erodoto, Storie I,193"
+   "segnalazione": "Vino di palma: solo come storia antica.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml",
+    "Erodoto, Storie 1.193"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "date syrup",
+    "date palm Mesopotamia",
     "Babylon"
    ],
    "parola_greca": "φοῖνιξ (phoînix)",
-   "legame_greco": "diretto: «dattero»; Fenici"
+   "legame_greco": "diretto: «palma» e «dattero»; la stessa parola indica anche la fenice"
   },
   {
    "tappa": "4-23",
    "voce": "il tè di Caterina di Braganza",
-   "legame": "Caterina di Braganza, nata a Lisbona, portò l'uso del tè in Inghilterra.",
-   "curiosita": "",
+   "legame": "La principessa portoghese Caterina di Braganza sposò il re d'Inghilterra nel 1662. Le si attribuisce il merito di aver reso popolare il tè in Gran Bretagna; in dote portò anche le isole di Bombay, sulla costa dell'India come Calicut.",
+   "curiosita": "Caterina non era nata a Lisbona ma a Vila Viçosa, nel sud del Portogallo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Oxford DNB, «Catherine of Braganza»"
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Catherine_of_Braganza",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-5-Slice-5-Cat--to--Celt-_33239/master/33239-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Catherine of Braganza»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Catherine of Braganza",
     "Lisbon"
@@ -2189,33 +2231,36 @@
   },
   {
    "tappa": "4-24",
-   "voce": "il tè Yunwu del Lushan",
-   "legame": "Il Lushan Yunwu è un tè verde del Jiangxi, la provincia di Nanchang.",
+   "voce": "il tè nero del lago Poyang",
+   "legame": "Nanchang è il capoluogo del Jiangxi. Da qui venivano alcuni dei migliori tè neri della Cina: scendevano lungo i fiumi fino al lago Poyang e poi verso lo Yangzi.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO, Monte Lushan"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-15-Slice-7-Kelly-Edward--to--Kite-_40769/master/40769-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Kiang-si»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Lushan Yunwu tea",
-    "Nanchang"
+    "Poyang Lake",
+    "Jiangxi tea"
    ],
    "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna"
+   "legame_greco": "indiretto: parola greca moderna",
+   "sostituita": "«il tè Yunwu del Lushan»: nessuna fonte aperta sul tè del Lushan; la Britannica descrive invece i tè neri della provincia."
   },
   {
    "tappa": "4-25",
    "voce": "il tè del Peggy Stewart",
-   "legame": "Nel 1774, ad Annapolis, la nave Peggy Stewart con il suo carico di tè fu bruciata dai coloni.",
+   "legame": "Nell'ottobre del 1774 la nave Peggy Stewart arrivò ad Annapolis carica di tè tassato. La folla era così furiosa che i proprietari bruciarono la nave con tutto il carico.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Maryland State Archives, Peggy Stewart"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Tea-Leavesnotes-and-biographical-notices-of-the-Boston-Tea-Party-_24321/master/24321-8.txt",
+    "F. S. Drake, Tea Leaves (1884)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Peggy Stewart Annapolis",
     "tea"
@@ -2226,14 +2271,17 @@
   {
    "tappa": "4-26",
    "voce": "l'atole",
-   "legame": "L'atole è una bevanda calda di mais, usata dagli Aztechi.",
+   "legame": "L'atole è una crema calda e liquida di mais e acqua, addolcita con zucchero o miele. Gli Aztechi la chiamavano atolli, e gli spagnoli impararono da loro il nome e la ricetta.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Sahagún, Historia general"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Life-in-Mexico_9364/master/9364-8.txt",
+    "F. Calderón de la Barca, Life in Mexico (1843)",
+    "https://raw.githubusercontent.com/GITenberg/Anahuac---or-Mexico-and-the-Mexicans-Ancient-and-Modern_13115/master/13115-8.txt",
+    "E. B. Tylor, Anahuac, or Mexico and the Mexicans (1861)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "atole",
     "Tenochtitlan market"
@@ -2243,39 +2291,45 @@
   },
   {
    "tappa": "4-27",
-   "voce": "il sahlep",
-   "legame": "Il sahlep è la bevanda calda a base di bulbi di orchidea, tipica d'inverno a Istanbul.",
-   "curiosita": "L'orchidea si chiama così per la forma del bulbo.",
+   "voce": "l'acqua dell'acquedotto di Valente",
+   "legame": "Costantinopoli, di fronte a Scutari, beveva l'acqua portata da lontano con gli acquedotti e conservata in cisterne enormi. L'acquedotto di Valente attraversa ancora la città fra una collina e l'altra.",
+   "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «salep»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-7-Slice-2-Constantine-Pavlovich--to--Convention-_30935/master/30935-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Constantinople»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "salep drink",
-    "Istanbul"
+    "Valens Aqueduct Istanbul",
+    "Basilica Cistern"
    ],
-   "parola_greca": "ὄρχις (órchis)",
-   "legame_greco": "diretto: «testicolo», da cui «orchidea»"
+   "parola_greca": "ὑδραγωγεῖον (hydragōgeîon)",
+   "legame_greco": "diretto: «acquedotto», da ὕδωρ «acqua» e ἄγω «condurre»",
+   "sostituita": "«il sahlep»: nessuna fonte aperta sul salep a Istanbul."
   },
   {
    "tappa": "4-28",
-   "voce": "il masala chai",
-   "legame": "Il masala chai è il tè indiano alle spezie; a Motihari nacque George Orwell, autore di «Una bella tazza di tè».",
+   "voce": "lo sherbet di bael",
+   "legame": "Il bael è un albero indiano dal frutto dolce e profumato. James Inglis, che lavorò nelle piantagioni di indaco del Champaran, la zona di Motihari, scrive che con il frutto si fa un'ottima bevanda.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Orwell, A Nice Cup of Tea (1946)"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Sport-and-Work-on-the-Nepaul-FrontierTwelve-Years-Sporting-Reminiscences-of-an-Indigo-Planter_10818/master/10818-8.txt",
+    "J. Inglis, Sport and Work on the Nepaul Frontier",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Part-1-Slice-2-Baconthorpe--to--Bankruptcy-_27479/master/27479-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Bael fruit»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "masala chai",
-    "Motihari"
+    "bael fruit",
+    "bael sherbet"
    ],
-   "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna"
+   "parola_greca": "Αἴγλη (Aíglē)",
+   "legame_greco": "diretto: «splendore», nome di una ninfa Esperide; da qui il nome scientifico Aegle marmelos",
+   "sostituita": "«il masala chai»: nessuna fonte aperta lega il masala chai a Motihari."
   },
   {
    "tappa": "4-29",
@@ -2297,21 +2351,23 @@
   },
   {
    "tappa": "4-30",
-   "voce": "il succo di susina",
-   "legame": "Le susine erano frutti della corte estense.",
+   "voce": "il decotto di prugne damaschine",
+   "legame": "Michele Savonarola, medico alla corte estense, distingue le varie specie di prugne e dice che il decotto delle damaschine, bevuto, calma le infiammazioni. Il suo libro si conserva ancora e si può sfogliare in digitale.",
    "curiosita": "",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «susina»"
+   "segnalazione": "Rimedio antico, non un consiglio medico.",
+   "fonti": [
+    "https://archive.org/details/librodellanatur00savogoog",
+    "M. Savonarola, Libro della natura et virtù delle cose che nutriscono (Venezia 1576)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "plum juice",
-    "Ferrara archivio"
+    "damson plums",
+    "Michele Savonarola medico"
    ],
    "parola_greca": "κοκκύμηλον (kokkýmēlon)",
-   "legame_greco": "diretto: «susina»"
+   "legame_greco": "diretto: «susina»",
+   "sostituita": "«il succo di susina»: nessuna fonte ferrarese sul succo; Savonarola parla però del decotto di prugne."
   },
   {
    "tappa": "5-1",

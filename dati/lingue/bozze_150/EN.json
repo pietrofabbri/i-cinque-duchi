@@ -1946,14 +1946,16 @@
     {
       "tappa": "4-16",
       "voce": "la vina di Samudragupta",
-      "legame": "Samudragupta, imperatore dei Gupta, appare su monete mentre suona la vina; Pataliputra era la sua capitale.",
+      "legame": "Samudragupta, imperatore dei Gupta, amava la musica: su alcune sue monete d'oro è seduto a gambe incrociate e suona la vina. La capitale della dinastia era Pataliputra.",
       "curiosita": "",
-      "segnalazione": "Da confermare sul museo.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "British Museum"
+      "segnalazione": "",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Samudragupta",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-12-Slice-6-Groups-Theory-of--to--Gwyniad-_38304/master/38304-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Gupta»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Samudragupta vina",
         "Pataliputra"
@@ -1962,20 +1964,20 @@
     },
     {
       "tappa": "4-17",
-      "voce": "il playback di Bollywood",
-      "legame": "Il cinema di Bombay è un'industria musicale: le canzoni sono cantate da cantanti di playback.",
-      "curiosita": "",
-      "segnalazione": "Solo titolo.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Bollywood»"
+      "voce": "le voci del playback indiano",
+      "legame": "Nei film indiani gli attori spesso non cantano davvero: la voce è di un cantante di playback, registrata prima. Le più famose, Lata Mangeshkar e Asha Bhosle, cantarono soprattutto nei film in hindi, il cinema di Bombay.",
+      "curiosita": "Nel 2011 il Guinness dei primati riconobbe Asha Bhosle come l'artista con più registrazioni della storia.",
+      "segnalazione": "",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Playback_singer"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Bollywood",
         "Bombay"
       ],
-      "aggancio_inglese": "«Jai Ho» (A. R. Rahman) vinse l'Oscar nel 2009 (solo titolo)."
+      "aggancio_inglese": "«Playback» è una parola inglese: vuol dire riproduzione di un suono registrato."
     },
     {
       "tappa": "4-18",
@@ -1997,14 +1999,14 @@
     {
       "tappa": "4-19",
       "voce": "la voce di Umm Kulthum",
-      "legame": "La cantante Umm Kulthum fu la grande voce del Cairo del Novecento.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Umm Kulthum»"
+      "legame": "Umm Kulthum si trasferì al Cairo nei primi anni Venti e lì diventò la cantante più amata d'Egitto. Per quarant'anni tenne un concerto ogni primo giovedì del mese.",
+      "curiosita": "In Egitto la chiamano «El Sett», la Signora. Al suo funerale, al Cairo nel 1975, si raccolsero milioni di persone.",
+      "segnalazione": "",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Umm_Kulthum"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Umm Kulthum",
         "Cairo"
@@ -2014,14 +2016,14 @@
     {
       "tappa": "4-20",
       "voce": "la musica di Cipriano de Rore",
-      "legame": "Cipriano de Rore, fiammingo, fu maestro di cappella di Ercole II a Ferrara.",
+      "legame": "Il fiammingo Cipriano de Rore fu maestro di cappella di Ercole II a Ferrara dal 1546. Scrisse per lui messe, mottetti, canzoni e madrigali, e lasciò il posto nel 1559.",
       "curiosita": "",
-      "segnalazione": "Date da confermare. Lockwood 1987 non tratta il servizio di Rore a Ferrara: lo cita solo (p. 322) fra gli autori di intonazioni di «Infelix ego».",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Cipriano de Rore»"
+      "segnalazione": "",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Cipriano_de_Rore"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Cipriano de Rore",
         "Ercole II d'Este"
@@ -2048,19 +2050,19 @@
     {
       "tappa": "4-22",
       "voce": "la canzone «Rivers of Babylon»",
-      "legame": "Il Salmo 137 («Presso i fiumi di Babilonia») ha ispirato canzoni moderne.",
+      "legame": "La canzone dei Melodians (1970) riprende il Salmo 137, il canto degli Ebrei esiliati che piangono presso i fiumi di Babilonia.",
       "curiosita": "",
-      "segnalazione": "Solo titolo.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Salmo 137"
+      "segnalazione": "",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Rivers_of_Babylon"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Rivers of Babylon",
         "Babilonia"
       ],
-      "aggancio_inglese": "La canzone è dei The Melodians e poi dei Boney M. (solo titolo)."
+      "aggancio_inglese": "La versione dei Boney M. (1978) restò cinque settimane al primo posto in Gran Bretagna (solo titolo)."
     },
     {
       "tappa": "4-23",
@@ -2136,14 +2138,16 @@
     {
       "tappa": "4-27",
       "voce": "la banda mehter",
-      "legame": "La banda mehter dei giannizzeri ottomani accompagnava l'esercito del sultano.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Mehter»"
+      "legame": "La banda mehter era la musica militare dei sultani ottomani, che regnavano da Costantinopoli. Suonava in battaglia per dare coraggio e in pace per mostrare la potenza dello stato.",
+      "curiosita": "Piacque anche in Europa: Gluck, Mozart e Beethoven si ispirarono alla musica dei giannizzeri.",
+      "segnalazione": "",
+      "fonti": [
+        "https://ktb.gov.tr/EN-98653/janissary-mehter-music.html",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-7-Slice-2-Constantine-Pavlovich--to--Convention-_30935/master/30935-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Constantinople»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Mehter",
         "Istanbul"

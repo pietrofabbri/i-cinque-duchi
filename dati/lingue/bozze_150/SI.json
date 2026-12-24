@@ -1660,14 +1660,14 @@
       "tappa": "4-3",
       "voce": "i guerrieri di terracotta",
       "gesto": "modellare l'argilla a mano",
-      "legame": "L'esercito di terracotta del primo imperatore Qin è a Xi'an, vicino all'antica capitale Xianyang.",
-      "curiosita": "",
-      "segnalazione": "Xianyang e Xi'an sono città diverse.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "UNESCO: Mausoleum of First Qin Emperor"
+      "legame": "Il primo imperatore, morto nel 210 a.C., fu sepolto fra i famosi guerrieri di terracotta. Il complesso della tomba riproduceva la pianta della sua capitale, Xianyang.",
+      "curiosita": "Alla tomba lavorarono operai venuti da tutte le province dell'impero.",
+      "segnalazione": "",
+      "fonti": [
+        "https://whc.unesco.org/en/list/441"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Terracotta Army",
         "guerrieri di terracotta"
@@ -1762,16 +1762,16 @@
     },
     {
       "tappa": "4-9",
-      "voce": "i mattoni di fango di Timbuctù",
-      "gesto": "modellare l'impasto di fango e stendere l'intonaco",
-      "legame": "Le moschee di Timbuctù sono costruite in fango (banco).",
+      "voce": "le moschee di terra di Timbuctù",
+      "gesto": "modellare la terra bagnata e rifare l'intonaco",
+      "legame": "Le tre grandi moschee di Timbuctù sono costruite con la terra. Da secoli gli abitanti le riparano con le tecniche tradizionali.",
       "curiosita": "",
-      "segnalazione": "Il Cairo A, con Timbuctù S: voce di Timbuctù.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "UNESCO: Timbuktu"
+      "segnalazione": "",
+      "fonti": [
+        "https://whc.unesco.org/en/list/119"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Timbuktu mud mosque",
         "moschea Timbuctù"
@@ -1995,15 +1995,16 @@
     {
       "tappa": "4-22",
       "voce": "i mattoni smaltati di Babilonia",
-      "gesto": "premere l'argilla negli stampi e smaltare",
-      "legame": "La Porta di Ishtar è fatta di mattoni smaltati.",
+      "gesto": "modellare i mattoni e coprirli di smalto colorato",
+      "legame": "A Babilonia la via delle processioni partiva dalla Porta di Ishtar: i suoi muri erano rivestiti di mattoni smaltati con una fila di leoni. Su altre porte il re Nabucodonosor fece mettere tori e draghi su fondo azzurro.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Pergamonmuseum"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Part-1-Slice-1-Austria-Lower--to--Bacon-_27478/master/27478-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Babylon»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Ishtar Gate",
         "porta di Ishtar"
@@ -2030,15 +2031,18 @@
     {
       "tappa": "4-24",
       "voce": "la porcellana blu e bianca",
-      "gesto": "dipingere con il cobalto prima dello smalto",
-      "legame": "Jingdezhen, nella provincia di Jiangxi di cui Nanchang è capoluogo, è la città della porcellana, esportata per mare.",
+      "gesto": "dipingere con il blu di cobalto prima dell'invetriatura",
+      "legame": "Jingdezhen, la città della porcellana dipinta di blu, è nella stessa provincia di Nanchang, il Jiangxi. Le vie d'acqua passano dal lago Poyang e arrivano allo Yangzi e al mare.",
       "curiosita": "",
-      "segnalazione": "Jingdezhen non è Nanchang: stessa provincia.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Jingdezhen"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-15-Slice-7-Kelly-Edward--to--Kite-_40769/master/40769-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Kiang-si»",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-5-Slice-6-Celtes-Konrad--to--Ceramics-_33295/master/33295-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Ceramics»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Jingdezhen porcelain",
         "porcellana blu bianca"

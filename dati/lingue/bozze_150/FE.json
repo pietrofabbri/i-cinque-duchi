@@ -2305,20 +2305,33 @@
     },
     {
       "tappa": "4-3",
-      "voce": "i detti sulla Cina e la lontananza",
-      "legame": "Xianyang fu capitale del primo imperatore cinese.",
+      "voce": "i detti sulle spacconate",
+      "legame": "A Xianyang regnò il primo imperatore, sepolto con un esercito di soldati di terracotta: guerrieri dall'aria terribile che non hanno mai combattuto. Vengono in mente gli spacconi dei detti ferraresi.",
       "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "segnalazione": "Il legame è un'analogia scherzosa.",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://whc.unesco.org/en/list/441"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Xianyang",
-        "Qin Shi Huang"
+        "Terracotta Army",
+        "Xianyang"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Amazzar set e strupiar quatórdas",
+          "significato": "Ammazzarne sette e storpiarne quattordici: fare lo spaccone, minacciare a parole.",
+          "fonte": "Ferri 1889, s.v. Quatórdas"
+        },
+        {
+          "detto": "Chi ass loda ss imbroda",
+          "significato": "Chi si vanta si rovina con le sue mani: chi si loda s'imbroda.",
+          "fonte": "Ferri 1889, s.v. Ludàr"
+        }
+      ],
+      "sostituita": "«i detti sulla Cina e la lontananza»: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "4-4",
