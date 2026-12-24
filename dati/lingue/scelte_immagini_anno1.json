@@ -2,12 +2,12 @@
  "versione": 1,
  "data": "2026-12-17",
  "stato": "scelte di Pietro sulla pagina «Scelta immagini anno 1» (https://claude.ai/artifact/4cnPtQf6qFe3uYSqy8NaBh, collezione db scelte_anno1), fatte fra il 14 e il 17/12/2026",
- "nota": "Provvisorie fino alla scrittura del livello: alla revisione livello per livello la scelta confermata passa in attestazione_oggetti.json. «nessuna» significa che nessun candidato va bene: la voce va disegnata o ricercata.",
+ "nota": "Provvisorie fino alla scrittura del livello: alla revisione livello per livello la scelta confermata passa in attestazione_oggetti.json. «nessuna» significa che nessun candidato va bene: la voce va disegnata o ricercata. Il 24/12/2026 sono entrate voci nuove (`da_cercare`): Pietro non le ha ancora viste e l'immagine è da cercare.",
  "conti": {
   "voci": 180,
-  "scelte": 39,
-  "nessuna": 141,
-  "senza_risposta": 0
+  "scelte": 35,
+  "nessuna": 102,
+  "senza_risposta": 43
  },
  "scelte": [
   {
@@ -115,43 +115,46 @@
    "id": "FE-1-04"
   },
   {
-   "aggiornato": "2026-12-14T23:33:55.334Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "LA",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-2",
    "url": "",
-   "voce": "L'aria cattiva delle paludi",
-   "id": "LA-1-02"
+   "voce": "L'acqua di Mercurio dei mercanti",
+   "id": "LA-1-02",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-14T23:34:08.348Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EN",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-2",
    "url": "",
-   "voce": "il pentagramma di Guido d'Arezzo",
-   "id": "EN-1-02"
+   "voce": "la moresca sulla corda",
+   "id": "EN-1-02",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-14T23:34:10.415Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "SI",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-3",
    "url": "",
-   "voce": "il pavimento della basilica di Pomposa",
-   "id": "SI-1-03"
+   "voce": "l'orologio della torre",
+   "id": "SI-1-03",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-14T23:34:17.501Z",
@@ -219,17 +222,18 @@
    "id": "EN-1-03"
   },
   {
-   "aggiornato": "2026-12-14T23:34:49.876Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "SI",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-4",
    "url": "",
-   "voce": "la scultura romanica del Duomo",
-   "id": "SI-1-04"
+   "voce": "i corali miniati della Cattedrale",
+   "id": "SI-1-04",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-14T23:34:51.766Z",
@@ -284,17 +288,18 @@
    "id": "LA-1-04"
   },
   {
-   "aggiornato": "2026-12-14T23:35:12.746Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EN",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-5",
    "url": "",
-   "voce": "la cantoria della Cattedrale",
-   "id": "EN-1-05"
+   "voce": "i violini di Giuseppe Marconcini",
+   "id": "EN-1-05",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-14T23:35:19.166Z",
@@ -310,7 +315,7 @@
    "id": "SI-1-02"
   },
   {
-   "aggiornato": "2026-12-14T23:35:20.972Z",
+   "aggiornato": "2026-12-15T18:48:20.836Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
@@ -319,7 +324,7 @@
    "nessuna": true,
    "tappa": "1-2",
    "url": "",
-   "voce": "la tisana bianca",
+   "voce": "lo sciroppo di more di gelso",
    "id": "EL-1-02"
   },
   {
@@ -388,17 +393,18 @@
    "id": "SI-1-14"
   },
   {
-   "aggiornato": "2026-12-15T18:45:11.174Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EL",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-3",
    "url": "",
-   "voce": "la tisana d'orzo e liquirizia",
-   "id": "EL-1-03"
+   "voce": "l'acqua di teriaca",
+   "id": "EL-1-03",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-15T18:45:24.880Z",
@@ -466,17 +472,18 @@
    "id": "SI-1-07"
   },
   {
-   "aggiornato": "2026-12-15T18:45:42.630Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EL",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-4",
    "url": "",
-   "voce": "la limonata di tamarindi",
-   "id": "EL-1-04"
+   "voce": "l'ossizzacchera",
+   "id": "EL-1-04",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-15T18:45:54.091Z",
@@ -544,17 +551,18 @@
    "id": "SI-1-08"
   },
   {
-   "aggiornato": "2026-12-15T18:46:13.444Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EL",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-11",
    "url": "",
-   "voce": "l'acqua di fior d'arancio",
-   "id": "EL-1-11"
+   "voce": "lo sciroppo di stecade",
+   "id": "EL-1-11",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-15T18:46:19.702Z",
@@ -648,17 +656,18 @@
    "id": "IT-1-11"
   },
   {
-   "aggiornato": "2026-12-15T18:46:42.763Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "FE",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-12",
    "url": "",
-   "voce": "i detti sui maestri e i dotti",
-   "id": "FE-1-12"
+   "voce": "i detti sulla fortuna e la ricchezza",
+   "id": "FE-1-12",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-15T18:46:43.708Z",
@@ -674,17 +683,18 @@
    "id": "LA-1-07"
   },
   {
-   "aggiornato": "2026-12-15T18:46:46.330Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EN",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-11",
    "url": "",
-   "voce": "il liuto di Pietrobono",
-   "id": "EN-1-11"
+   "voce": "il concerto di Alfonso della Viola",
+   "id": "EN-1-11",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-15T18:46:48.376Z",
@@ -726,43 +736,46 @@
    "id": "IT-1-12"
   },
   {
-   "aggiornato": "2026-12-15T18:46:57.581Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "FE",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-16",
    "url": "",
-   "voce": "i detti sulla tavola e il banchetto",
-   "id": "FE-1-16"
+   "voce": "i detti sul perdere e il ritrovare",
+   "id": "FE-1-16",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-15T18:46:58.315Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "LA",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-3",
    "url": "",
-   "voce": "L'assaggiatore contro i veleni",
-   "id": "LA-1-03"
+   "voce": "I malefici messi al bando",
+   "id": "LA-1-03",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-15T18:46:59.923Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EN",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-12",
    "url": "",
-   "voce": "la Missa Hercules Dux Ferrariae",
-   "id": "EN-1-12"
+   "voce": "la violeta di Caterina Vigri",
+   "id": "EN-1-12",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-15T18:47:00.861Z",
@@ -778,17 +791,18 @@
    "id": "SI-1-11"
   },
   {
-   "aggiornato": "2026-12-15T18:47:05.440Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EL",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-12",
    "url": "",
-   "voce": "l'acqua di cannella",
-   "id": "EL-1-12"
+   "voce": "gli sciroppi di suor Eleonora",
+   "id": "EL-1-12",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-15T18:47:08.953Z",
@@ -895,17 +909,18 @@
    "id": "FE-1-15"
   },
   {
-   "aggiornato": "2026-12-15T18:48:04.253Z",
-   "autore": "Zairon",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
+   "autore": "",
    "conferma_precedente": false,
-   "file": "File:Ferrara Palazzo Schifanoia Interno Salone dei Mesi 03.jpg",
-   "licenza": "CC BY-SA 4.0",
+   "file": null,
+   "licenza": "",
    "lingua": "LA",
    "nessuna": false,
    "tappa": "1-11",
-   "url": "https://commons.wikimedia.org/wiki/File:Ferrara_Palazzo_Schifanoia_Interno_Salone_dei_Mesi_03.jpg",
-   "voce": "I decani del Salone dei Mesi",
-   "id": "LA-1-11"
+   "url": "",
+   "voce": "Gli astrologi che ingannano i potenti",
+   "id": "LA-1-11",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-15T18:48:06.893Z",
@@ -934,7 +949,7 @@
    "id": "SI-1-15"
   },
   {
-   "aggiornato": "2026-12-15T18:48:20.836Z",
+   "aggiornato": "2026-12-17T17:41:02.256Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
@@ -943,7 +958,7 @@
    "nessuna": true,
    "tappa": "1-23",
    "url": "",
-   "voce": "lo sciroppo di more di gelso",
+   "voce": "lo sciroppo di more di rovo",
    "id": "EL-1-23"
   },
   {
@@ -1116,43 +1131,46 @@
    "id": "IT-1-16"
   },
   {
-   "aggiornato": "2026-12-17T17:34:05.793Z",
-   "autore": "Lungoleno",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
+   "autore": "",
    "conferma_precedente": false,
-   "file": "File:01 Palazzo Paradiso - via delle Scienze - Ferrara.jpg",
-   "licenza": "CC BY-SA 2.5",
+   "file": null,
+   "licenza": "",
    "lingua": "FE",
    "nessuna": false,
    "tappa": "1-17",
-   "url": "https://commons.wikimedia.org/wiki/File:01_Palazzo_Paradiso_-_via_delle_Scienze_-_Ferrara.jpg",
-   "voce": "i detti sul sapere e l'ignoranza",
-   "id": "FE-1-17"
+   "url": "",
+   "voce": "i detti sul diavolo",
+   "id": "FE-1-17",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:34:13.287Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "LA",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-12",
    "url": "",
-   "voce": "Le insegne del dottorato",
-   "id": "LA-1-12"
+   "voce": "Le Sibille di Casa Romei",
+   "id": "LA-1-12",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:34:15.117Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EN",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-16",
    "url": "",
-   "voce": "il Lauro verde del 1583",
-   "id": "EN-1-16"
+   "voce": "i melodrammi del Teatro Bonacossi",
+   "id": "EN-1-16",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-17T17:34:22.013Z",
@@ -1168,17 +1186,18 @@
    "id": "SI-1-25"
   },
   {
-   "aggiornato": "2026-12-17T17:34:29.650Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EL",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-15",
    "url": "",
-   "voce": "lo sciroppo di viole",
-   "id": "EL-1-15"
+   "voce": "lo sciroppo d'agresto",
+   "id": "EL-1-15",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-17T17:34:34.758Z",
@@ -1311,17 +1330,18 @@
    "id": "EN-1-25"
   },
   {
-   "aggiornato": "2026-12-17T17:35:41.254Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "SI",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-12",
    "url": "",
-   "voce": "la stampa del Furioso",
-   "id": "SI-1-12"
+   "voce": "gli affreschi staccati delle Sibille",
+   "id": "SI-1-12",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-17T17:35:50.159Z",
@@ -1350,7 +1370,7 @@
    "id": "IT-1-17"
   },
   {
-   "aggiornato": "2026-12-17T17:36:07.611Z",
+   "aggiornato": "2026-12-17T17:36:52.470Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
@@ -1359,60 +1379,64 @@
    "nessuna": true,
    "tappa": "1-19",
    "url": "",
-   "voce": "i detti sulla musica e il ballo",
+   "voce": "i detti sul cavallo",
    "id": "FE-1-19"
   },
   {
-   "aggiornato": "2026-12-17T17:36:09.143Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "LA",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-13",
    "url": "",
-   "voce": "Il mito degli Atii, antenati degli Este",
-   "id": "LA-1-13"
+   "voce": "La preghiera delle Vestali",
+   "id": "LA-1-13",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:36:16.114Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EN",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-17",
    "url": "",
-   "voce": "la rassegna Ferrara sotto le stelle",
-   "id": "EN-1-17"
+   "voce": "il balletto delle dame",
+   "id": "EN-1-17",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:36:20.260Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "SI",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-17",
    "url": "",
-   "voce": "la polvere da artiglieria del Castello",
-   "id": "SI-1-17"
+   "voce": "le grottesche della Palazzina",
+   "id": "SI-1-17",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:36:25.518Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EL",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-16",
    "url": "",
-   "voce": "il siero di latte",
-   "id": "EL-1-16"
+   "voce": "lo sciroppo di menta",
+   "id": "EL-1-16",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-17T17:38:40.805Z",
@@ -1428,59 +1452,63 @@
    "id": "IT-1-19"
   },
   {
-   "aggiornato": "2026-12-17T17:36:33.122Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "FE",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-20",
    "url": "",
-   "voce": "i detti sugli studenti e gli esami",
-   "id": "FE-1-20"
+   "voce": "i detti sull'occhio e lo sguardo",
+   "id": "FE-1-20",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:36:34.458Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "LA",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-17",
    "url": "",
-   "voce": "La cattedra di astrologia dello Studio",
-   "id": "LA-1-17"
+   "voce": "I lemuri di Marfisa",
+   "id": "LA-1-17",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:36:43.320Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EN",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-19",
    "url": "",
-   "voce": "gli enigmi musicali di Agostini",
-   "id": "EN-1-19"
+   "voce": "l'aria di Ruggiero",
+   "id": "EN-1-19",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:36:44.903Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "SI",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-19",
    "url": "",
-   "voce": "la poltrona di noce di Ariosto",
-   "id": "SI-1-19"
+   "voce": "la colonna del tagliapietra Antonio",
+   "id": "SI-1-19",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:36:47.322Z",
+   "aggiornato": "2026-12-15T18:46:13.444Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
@@ -1489,7 +1517,7 @@
    "nessuna": true,
    "tappa": "1-17",
    "url": "",
-   "voce": "l'acqua di finocchio",
+   "voce": "l'acqua di fior d'arancio",
    "id": "EL-1-17"
   },
   {
@@ -1506,56 +1534,60 @@
    "id": "IT-1-20"
   },
   {
-   "aggiornato": "2026-12-17T17:36:52.470Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "FE",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-23",
    "url": "",
-   "voce": "i detti sul cavallo",
-   "id": "FE-1-23"
+   "voce": "i detti sul distinguere e il confondere",
+   "id": "FE-1-23",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:36:53.784Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "LA",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-19",
    "url": "",
-   "voce": "La moneta d'oro nelle fondamenta",
-   "id": "LA-1-19"
+   "voce": "Il presagio delle statue a cavallo",
+   "id": "LA-1-19",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:36:59.387Z",
-   "autore": "Luzzascho Luzzaschi",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
+   "autore": "",
    "conferma_precedente": false,
-   "file": "File:Luzzaschi title page.jpg",
-   "licenza": "Public domain",
+   "file": null,
+   "licenza": "",
    "lingua": "EN",
    "nessuna": false,
    "tappa": "1-20",
-   "url": "https://commons.wikimedia.org/wiki/File:Luzzaschi_title_page.jpg",
-   "voce": "i madrigali di Luzzaschi",
-   "id": "EN-1-20"
+   "url": "",
+   "voce": "il Falstaff di Verdi",
+   "id": "EN-1-20",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:37:01.617Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "SI",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-20",
    "url": "",
-   "voce": "la bottega dell'orafo del Castello",
-   "id": "SI-1-20"
+   "voce": "il pastello di Boldini",
+   "id": "SI-1-20",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-17T17:37:03.007Z",
@@ -1675,17 +1707,18 @@
    "id": "FE-1-26"
   },
   {
-   "aggiornato": "2026-12-17T17:38:01.022Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "LA",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-20",
    "url": "",
-   "voce": "La bestemmia che ricade sul bestemmiatore",
-   "id": "LA-1-20"
+   "voce": "I satiri contro l'invidia",
+   "id": "LA-1-20",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-17T17:38:29.526Z",
@@ -1870,17 +1903,18 @@
    "id": "SI-1-29"
   },
   {
-   "aggiornato": "2026-12-17T17:41:02.256Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EL",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-20",
    "url": "",
-   "voce": "lo sciroppo di more di rovo",
-   "id": "EL-1-20"
+   "voce": "lo sciroppo di mirto",
+   "id": "EL-1-20",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-17T17:41:05.393Z",
@@ -2026,17 +2060,18 @@
    "id": "SI-1-24"
   },
   {
-   "aggiornato": "2026-12-17T17:42:13.035Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EL",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-22",
    "url": "",
-   "voce": "l'acqua acidulata con aria fissa",
-   "id": "EL-1-22"
+   "voce": "l'ossimele semplice",
+   "id": "EL-1-22",
+   "da_cercare": true
   },
   {
    "aggiornato": "2026-12-17T17:42:16.592Z",
@@ -2221,46 +2256,49 @@
    "id": "FE-1-02"
   },
   {
-   "aggiornato": "2026-12-17T17:43:58.519Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "LA",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-23",
    "url": "",
-   "voce": "L'apologo della Magia di Calcagnini",
-   "id": "LA-1-23"
+   "voce": "La mandragora dell'Orto",
+   "id": "LA-1-23",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:43:59.972Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EN",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-21",
    "url": "",
-   "voce": "il trattato musicale di Ugolino da Orvieto",
-   "id": "EN-1-21"
+   "voce": "i madrigali di Luca Marenzio",
+   "id": "EN-1-21",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:44:10.785Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "SI",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-22",
    "url": "",
-   "voce": "i calchi del Museo di Storia Naturale",
-   "id": "SI-1-22"
+   "voce": "gli archi di festa per Enrico III",
+   "id": "SI-1-22",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:44:14.163Z",
+   "aggiornato": "2026-12-14T23:35:20.972Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
@@ -2269,7 +2307,7 @@
    "nessuna": true,
    "tappa": "1-24",
    "url": "",
-   "voce": "il vino venduto al minuto",
+   "voce": "la tisana bianca",
    "id": "EL-1-24"
   },
   {
@@ -2286,69 +2324,74 @@
    "id": "IT-1-23"
   },
   {
-   "aggiornato": "2026-12-17T17:44:25.666Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "FE",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-30",
    "url": "",
-   "voce": "i detti sul calcio e il tifo",
-   "id": "FE-1-30"
+   "voce": "i detti sui santi",
+   "id": "FE-1-30",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:44:29.462Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "LA",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-29",
    "url": "",
-   "voce": "La disciplina etrusca di Spina",
-   "id": "LA-1-29"
+   "voce": "I doni ai Mani",
+   "id": "LA-1-29",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:44:32.344Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EN",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-23",
    "url": "",
-   "voce": "il Miserere di Josquin per Ercole",
-   "id": "EN-1-23"
+   "voce": "il flauto d'osso della preistoria",
+   "id": "EN-1-23",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:44:39.942Z",
-   "autore": "Francesco-1978",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
+   "autore": "",
    "conferma_precedente": false,
-   "file": "File:Lavoriero per la pesca di Anguille.jpg",
-   "licenza": "CC BY-SA 4.0",
+   "file": null,
+   "licenza": "",
    "lingua": "SI",
    "nessuna": false,
    "tappa": "1-23",
-   "url": "https://commons.wikimedia.org/wiki/File:Lavoriero_per_la_pesca_di_Anguille.jpg",
-   "voce": "il lavoriero delle valli",
-   "id": "SI-1-23"
+   "url": "",
+   "voce": "l'erbario di Antonio Campana",
+   "id": "SI-1-23",
+   "da_cercare": true
   },
   {
-   "aggiornato": "2026-12-17T17:44:46.175Z",
+   "aggiornato": "2026-12-24T00:00:00.000Z",
    "autore": "",
    "conferma_precedente": false,
    "file": null,
    "licenza": "",
    "lingua": "EL",
-   "nessuna": true,
+   "nessuna": false,
    "tappa": "1-30",
    "url": "",
-   "voce": "il vino delle sabbie",
-   "id": "EL-1-30"
+   "voce": "lo sciroppo d'issopo",
+   "id": "EL-1-30",
+   "da_cercare": true
   }
  ]
 }

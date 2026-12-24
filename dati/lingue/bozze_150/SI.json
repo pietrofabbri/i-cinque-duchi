@@ -44,43 +44,40 @@
     },
     {
       "tappa": "1-3",
-      "voce": "il pavimento della basilica di Pomposa",
-      "gesto": "incastrare tessere di marmo e pietra colorata come in un puzzle",
-      "legame": "Nella basilica dell'abbazia di Pomposa il pavimento è lavorato a mosaico e intarsio di pietre e marmi.",
-      "curiosita": "",
-      "segnalazione": "Datazione discordante fra le fonti (Wikipedia: intarsio di tipo cosmatesco XI-XII sec.; scheda regionale IBC: mosaico attribuito a maestranze ravennati del tardo VI sec., forse reimpiego): nel gioco non indicare una data finché non è chiarita.",
+      "voce": "l'orologio della torre",
+      "legame": "Nel 1566 il Comune decise di costruire un orologio pubblico per ornamento e comodità della città, e pensò di metterlo sulla torre del suo palazzo: Nicolò Bendedei fu incaricato di parlarne con l'architetto ducale Galasso Alghisi.",
+      "curiosita": "Prima degli orologi automatici le ore le batteva a mano un uomo, suonando la campana del Castello.",
+      "segnalazione": "Cittadella non sa dire se l'orologio fu poi messo proprio su quella torre.",
       "fonti": [
-        "https://en.wikipedia.org/wiki/Pomposa_Abbey",
-        "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/162043"
+        "https://archive.org/details/notizieamminist00cittgoog"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Pomposa Abbey floor",
-        "Abbazia di Pomposa pavimento"
+        "Turret clock mechanism",
+        "Ferrara torre dell'orologio"
       ],
-      "tappa_precedente": "1-2",
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Piazza Trento e Trieste e Palazzo della Ragione, ne serve una nuova"
+      "gesto": "incastrare le ruote dentate e far oscillare il bilanciere",
+      "sostituita": "«il pavimento della basilica di Pomposa»: non c'entrava con Piazza Trento e Trieste e Palazzo della Ragione (24/12/2026)."
     },
     {
       "tappa": "1-4",
-      "voce": "la scultura romanica del Duomo",
-      "gesto": "battere lo scalpello con il mazzuolo per far uscire le figure dalla pietra",
-      "legame": "La facciata del Duomo (cattedrale di San Giorgio) ha il protiro e il portale con sculture di Nicholaus, allievo forse di Wiligelmo (XII secolo): il San Giorgio e le Scene del Nuovo Testamento.",
-      "curiosita": "",
+      "voce": "i corali miniati della Cattedrale",
+      "legame": "Il museo conserva i grandi libri di canto della Cattedrale. Il Capitolo li fece scrivere e miniare a proprie spese dal 1471 al 1535: vi lavorarono Guglielmo del Magro, Jacopo Filippo d'Argenta, Martino da Modena e altri.",
+      "curiosita": "I corali erano molto grandi perché un intero coro doveva leggere dallo stesso libro.",
       "segnalazione": "",
       "fonti": [
-        "https://www.museionline.info/emilia-romagna-musei-monumenti/cattedrale-di-san-giorgio-ferrara",
-        "https://en.wikipedia.org/wiki/Ferrara_Cathedral"
+        "https://archive.org/details/notizieamminist00cittgoog",
+        "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26610"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Ferrara Cathedral portal Nicholaus",
-        "Cattedrale di Ferrara facciata"
+        "Antifonario miniato Ferrara",
+        "Jacopo Filippo d'Argenta"
       ],
-      "tappa_precedente": "1-3",
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Museo della Cattedrale, ne serve una nuova"
+      "gesto": "tracciare con la penna larga le note quadrate sul rigo",
+      "sostituita": "«la scultura romanica del Duomo»: non c'entrava con Museo della Cattedrale (24/12/2026)."
     },
     {
       "tappa": "1-5",
@@ -211,7 +208,7 @@
       "tappa": "1-11",
       "voce": "gli arazzi estensi dei Karcher",
       "gesto": "passare i fili di trama tra quelli d'ordito sul telaio",
-      "legame": "Nel 1536 il duca Ercole II fece venire da Bruxelles i fratelli Nicola e Giovanni Karcher e Giovanni Rost: nacque l'arazzeria ducale ferrarese; poi Giovanni Karcher la diresse per circa venticinque anni.",
+      "legame": "Il palazzo fu di Renata di Francia, moglie del duca Ercole II: lo stesso duca, nel 1536, fece venire da Bruxelles i fratelli Nicola e Giovanni Karcher e Giovanni Rost, e nacque l'arazzeria ducale ferrarese, che Giovanni Karcher diresse poi per circa venticinque anni.",
       "curiosita": "Il 15 ottobre 1550 fu firmato il contratto per otto arazzi del Duomo (storie di San Giorgio e di San Maurelio), tessuti da Giovanni Karcher tra il 1550 e il 1553 sui cartoni di Garofalo e Camillo Filippi.",
       "segnalazione": "L'arazzeria ducale è del 1536 (Ercole II), posteriore a Borso: nel livello non attribuirla a Borso.",
       "fonti": [
@@ -223,28 +220,25 @@
         "Karcher tapestry Ferrara",
         "arazzo estense Karcher"
       ],
-      "tappa_precedente": "1-10",
-      "legame_da_riscrivere": "il legame passa dalla persona, non dal luogo: va riscritto"
+      "tappa_precedente": "1-10"
     },
     {
       "tappa": "1-12",
-      "voce": "la stampa del Furioso",
-      "gesto": "inchiostrare i caratteri e abbassare il torchio sul foglio",
-      "legame": "L'Orlando furioso fu stampato a Ferrara il 22 aprile 1516 da Giovanni Mazzocchi (Mazocco dal Bondeno), come dice il colophon: la Biblioteca Ariostea ne conserva l'editio princeps.",
-      "curiosita": "Il libro fu finito di stampare a Ferrara il 22 aprile 1516.",
-      "segnalazione": "",
+      "voce": "gli affreschi staccati delle Sibille",
+      "legame": "Le Sibille dipinte a metà Quattrocento in una sala di Casa Romei furono staccate dal muro e portate su pannelli nel 1950; il restauro finì nel 1996.",
+      "curiosita": "Staccare un affresco significa portare via la pittura e lasciare il muro: il colore viene via con un velo di intonaco.",
+      "segnalazione": "La pagina non dice con quale tecnica furono staccate.",
       "fonti": [
-        "https://rivista.fondazioneestense.it/en/2006/item/21-orlando-a-ferrara",
-        "https://www.museoferrara.it/en/view/s/bc8c1079988541cfbed1bddaf0ad6930"
+        "https://rivista.fondazioneestense.it/en/1998/8/item/332-le-sibille-di-casa-romei.html"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Orlando Furioso 1516 first edition",
-        "Furioso 1516 Ferrara"
+        "Casa Romei Sibille",
+        "Fresco detachment strappo"
       ],
-      "tappa_precedente": "1-17",
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Casa Romei, ne serve una nuova"
+      "gesto": "incollare una tela sul dipinto e staccarla piano dal muro",
+      "sostituita": "«la stampa del Furioso»: non c'entrava con Casa Romei (24/12/2026)."
     },
     {
       "tappa": "1-13",
@@ -305,7 +299,7 @@
       "tappa": "1-16",
       "voce": "la miniatura della Bibbia di Borso",
       "gesto": "stendere la foglia d'oro e dipingere con pennelli finissimi",
-      "legame": "La Bibbia di Borso d'Este fu miniata nel 1455-61 alla corte di Ferrara da Taddeo Crivelli e Franco dei Russi con la loro équipe: due volumi di pergamena, 604 fogli miniati con molto oro.",
+      "legame": "Il palazzo ebbe padroni legati alla corte di Borso d'Este, come Sigismondo Cantelmo. Per Borso fu miniata, fra il 1455 e il 1461, la Bibbia di Taddeo Crivelli e Franco dei Russi con la loro équipe: due volumi di pergamena, 604 fogli miniati con molto oro.",
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
@@ -317,30 +311,26 @@
         "Bible of Borso d'Este",
         "Bibbia di Borso miniatura"
       ],
-      "tappa_precedente": "1-9",
-      "legame_da_riscrivere": "il legame passa dalla persona, non dal luogo: va riscritto"
+      "tappa_precedente": "1-9"
     },
     {
       "tappa": "1-17",
-      "voce": "la polvere da artiglieria del Castello",
-      "gesto": "dosare e macinare salnitro, zolfo e carbone",
-      "legame": "Cittadella ricorda da una cronaca che il 7 aprile 1482, in una delle torri del Castello, si lavorava la polvere da artiglieria («pestavano la polvere» con un mortaio di bronzo), e che Alfonso I aveva «inventata una fabbrica idraulica per meglio fabbricarla e granirla».",
-      "curiosita": "Il cronista modenese Lancillotti racconta che nel 1494 il Duca gli ordinò di preparare quattrocento libbre di polvere da bombarda: fece macinare salnitro, zolfo e carbone nei mulini (Cittadella).",
-      "segnalazione": "",
+      "voce": "le grottesche della Palazzina",
+      "legame": "I soffitti della Palazzina di Marfisa sono decorati a grottesche, piccole figure fantastiche e motivi vegetali, opera della bottega dei Filippi, la famiglia di pittori di Camillo e del Bastianino.",
+      "curiosita": "Le stanze furono a lungo dimenticate: quando la loggia fece da officina e fabbrica di sapone, il fumo annerì le pitture.",
+      "segnalazione": "Che il fumo venisse da quelle lavorazioni è una deduzione: le fonti parlano del fumo e dell'officina separatamente.",
       "fonti": [
-        "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
+        "https://rivista.fondazioneestense.it/en/1996/item/417-antichi-splendori-e-trascorse-miserie-di-un-luogo-di-delizia.html",
+        "https://archive.org/details/notizieamminist00cittgoog"
       ],
-      "fonti_da_controllare": [
-        "Archivio di Stato di Modena e di Ferrara: spese per la polveriera del Castello"
-      ],
+      "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Castello Estense Ferrara",
-        "gunpowder mill medieval"
+        "Palazzina Marfisa soffitto grottesche",
+        "Bastianino Filippi grottesche"
       ],
-      "sostituita": "la liuteria estense: nessuna fonte aperta documenta liutai al Castello (Cittadella 1868 registra nel 1475 «Maestro Antonio dai liuti» e fabbricatori di organi non legati al Castello; Lockwood è ad accesso ristretto); sostituita con il mestiere documentato nel Castello stesso.",
-      "tappa_precedente": "1-18",
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzina Marfisa d'Este, ne serve una nuova"
+      "gesto": "dipingere figurine sul soffitto a braccio alzato, col pennello sottile",
+      "sostituita": "«la polvere da artiglieria del Castello»: non c'entrava con Palazzina Marfisa d'Este (24/12/2026)."
     },
     {
       "tappa": "1-18",
@@ -365,40 +355,40 @@
     },
     {
       "tappa": "1-19",
-      "voce": "la poltrona di noce di Ariosto",
-      "gesto": "piallare e incastrare le assi di noce",
-      "legame": "La Biblioteca Ariostea, a Palazzo Paradiso, conserva la poltrona di noce del poeta, semplice, accanto al calamaio di bronzo.",
-      "curiosita": "",
+      "voce": "la colonna del tagliapietra Antonio",
+      "legame": "La colonna della piazza arrivò lungo il Po alla fine del Quattrocento. Il contratto per portarla qui e metterla in opera, con base, capitello e fregio, è di Antonio di Gregorio, tagliapietra.",
+      "curiosita": "Le colonne erano due: una cadde nel fiume durante lo scarico e non fu più ritrovata, l'altra fu trascinata fino alla piazza.",
       "segnalazione": "",
       "fonti": [
-        "https://www.museoferrara.it/en/view/s/bc8c1079988541cfbed1bddaf0ad6930"
+        "https://archive.org/details/notizieamminist00cittgoog"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Ariosto armchair Biblioteca Ariostea",
-        "poltrona Ariosto Ferrara"
+        "Piazza Ariostea colonna Ferrara",
+        "Stonemason chisel marble"
       ],
-      "sostituita": "la scrittura dell'autografo ariostesco: la fonte aperta sulla Biblioteca Ariostea non cita autografi dell'Orlando furioso (i manoscritti autografi nominati sono di Bassani).",
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Piazza Ariostea e colonna, ne serve una nuova"
+      "gesto": "battere col mazzuolo sullo scalpello per intagliare il marmo",
+      "sostituita": "«la poltrona di noce di Ariosto»: non c'entrava con Piazza Ariostea e colonna (24/12/2026)."
     },
     {
       "tappa": "1-20",
-      "voce": "la bottega dell'orafo del Castello",
-      "gesto": "cesellare il metallo con martelletti e punzoni",
-      "legame": "Sotto Alfonso I nel Castello Estense c'era una bottega d'orafo, accanto alla dispensa.",
-      "curiosita": "",
-      "segnalazione": "L'epoca è quella di Alfonso I (1505-34), posteriore a Borso.",
+      "voce": "il pastello di Boldini",
+      "legame": "Il museo di Palazzo Massari è dedicato al ferrarese Giovanni Boldini e ricostruisce l'atmosfera del suo studio di Parigi. Fra le opere c'è un grande pastello, il ritratto di Emiliana Concha de Ossa.",
+      "curiosita": "A pastello Boldini fece in circa cinque ore anche il celebre ritratto di Giuseppe Verdi.",
+      "segnalazione": "",
       "fonti": [
-        "https://www.castelloestense.it/en/the-castle/the-monument/the-palace/the-castle-under-alfonso-i"
+        "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/205197",
+        "https://en.wikipedia.org/wiki/Portrait_of_Giuseppe_Verdi"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Renaissance goldsmith chasing",
-        "oreficeria rinascimentale"
+        "Boldini Emiliana Concha de Ossa pastello",
+        "Museo Giovanni Boldini"
       ],
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Massari, ne serve una nuova"
+      "gesto": "strofinare il pastello sul foglio e sfumarlo col dito",
+      "sostituita": "«la bottega dell'orafo del Castello»: non c'entrava con Palazzo Massari (24/12/2026)."
     },
     {
       "tappa": "1-21",
@@ -420,46 +410,40 @@
     },
     {
       "tappa": "1-22",
-      "voce": "i calchi del Museo di Storia Naturale",
-      "gesto": "colare il materiale liquido nello stampo del fossile e lasciarlo indurire",
-      "legame": "Il Museo civico di Storia Naturale ha sede in Largo Florestano Vancini, 2, in un'ala dell'ex ospedale di Sant'Anna: fra i pezzi più rilevanti dell'itinerario di visita il Catalogo del patrimonio culturale dell'Emilia-Romagna elenca «i calchi di plesiosauro e di tirannosauro», e fra le tipologie di oggetti «Calchi» e «Diorami».",
-      "curiosita": "",
-      "segnalazione": "",
+      "voce": "gli archi di festa per Enrico III",
+      "legame": "Nel 1574 passò da Ferrara Enrico III, in viaggio dalla Polonia per diventare re di Francia. Al Quadrivio degli Angeli si alzò per lui un arco trionfale, su ordine dell'antiquario ducale Pirro Ligorio.",
+      "curiosita": "Il pittore che lavorò di più agli archi ricevette cento lire: a quei tempi una bella somma.",
+      "segnalazione": "L'anno 1574 si ricava dal viaggio del re; il pittore è un Nicolò Rosetti o Bosetti (OCR incerto).",
       "fonti": [
-        "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26607"
+        "https://archive.org/details/notizieamminist00cittgoog"
       ],
-      "fonti_da_controllare": [
-        "Museo civico di Storia Naturale di Ferrara: scheda sul laboratorio di preparazione dei calchi"
-      ],
+      "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Museo di Storia Naturale Ferrara",
-        "fossil cast plaster"
+        "Triumphal arch entry Henry III Venice 1574",
+        "Pirro Ligorio"
       ],
-      "sostituita": "la lavorazione del cuoio: mestiere generico senza fonte né legame con il vicolo del Chiozzino o con Largo Vancini (Cittadella documenta a Ferrara i «coramari d'oro», ma non in questo luogo).",
-      "tappa_precedente": "1-29",
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Quadrivio degli Angeli, ne serve una nuova"
+      "gesto": "montare il telaio di legno e dipingere la tela come se fosse marmo",
+      "sostituita": "«i calchi del Museo di Storia Naturale»: non c'entrava con Quadrivio degli Angeli (24/12/2026)."
     },
     {
       "tappa": "1-23",
-      "voce": "il lavoriero delle valli",
-      "gesto": "disporre e controllare le reti nei recinti a V",
-      "legame": "A Comacchio, vicino al Lido di Spina, il lavoriero è l'impianto di pesca tipico delle valli.",
-      "curiosita": "",
-      "segnalazione": "Che Lido di Spina sia parte di Comacchio non è stato riletto in questa verifica.",
+      "voce": "l'erbario di Antonio Campana",
+      "legame": "Antonio Campana, prefetto dell'Orto Botanico dal 1803 al 1832, raccolse un erbario di 50 volumi con più di 4400 piante essiccate, oggi conservato all'Università di Ferrara.",
+      "curiosita": "Il campione più antico con una data è del 1736: ha quasi trecento anni ed è ancora leggibile.",
+      "segnalazione": "Ai tempi di Campana l'Orto era in un'altra sede: qui sta dal 1962.",
       "fonti": [
-        "https://www.ferraraterraeacqua.it/en/comacchio/discover-the-area/nature-and-environment/parks-and-natural-reserves/the-valli-di-comacchio-po-delta-park/lavoriero"
+        "https://iris.unife.it/retrieve/e309ade5-3934-3969-e053-3a05fe0a2c94/Notiziario_5_1_2021%20Brancaleoni%20Nepi%20Gerdol.pdf",
+        "https://en.wikipedia.org/wiki/Palazzo_Turchi_di_Bagno"
       ],
-      "fonti_da_controllare": [
-        "Comune di Comacchio: Lido di Spina"
-      ],
+      "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "lavoriero Comacchio",
-        "Valli di Comacchio fishing"
+        "Herbarium specimen",
+        "Orto botanico Ferrara"
       ],
-      "tappa_precedente": "1-30",
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Turchi di Bagno e Orto Botanico, ne serve una nuova"
+      "gesto": "stendere la pianta fra due fogli e pressarla",
+      "sostituita": "«il lavoriero delle valli»: non c'entrava con Palazzo Turchi di Bagno e Orto Botanico (24/12/2026)."
     },
     {
       "tappa": "1-24",
@@ -484,7 +468,7 @@
       "tappa": "1-25",
       "voce": "il monumento funebre di Ariosto",
       "gesto": "sgrossare il blocco di marmo e poi levigarlo fino a farlo lucido",
-      "legame": "Nella sala principale della Biblioteca Ariostea (Palazzo Paradiso) sta la tomba di Ludovico Ariosto, trasferita qui nel 1801: disegnata da Giovan Battista Aleotti, fu eseguita in marmo di Verona da Alessandro Nani.",
+      "legame": "Qui Ariosto visse i suoi ultimi anni e morì nel 1533. La sua tomba, disegnata da Giovan Battista Aleotti ed eseguita in marmo di Verona da Alessandro Nani, era in San Benedetto; dal 1801 è a Palazzo Paradiso.",
       "curiosita": "Le spoglie del poeta furono portate qui il 6 giugno 1801 dalla chiesa di San Benedetto.",
       "segnalazione": "",
       "fonti": [
@@ -497,8 +481,7 @@
         "Biblioteca Ariostea Ariosto tomb"
       ],
       "sostituita": "l'inchiostro di galla: nessuna fonte su una produzione locale; legame solo generico con la biblioteca.",
-      "tappa_precedente": "1-15",
-      "legame_da_riscrivere": "il legame passa dalla persona, non dal luogo: va riscritto"
+      "tappa_precedente": "1-15"
     },
     {
       "tappa": "1-26",
@@ -523,7 +506,7 @@
       "tappa": "1-27",
       "voce": "la lavorazione della canapa",
       "gesto": "sfibrare gli steli battendoli con la gramola",
-      "legame": "Nel 1914 la provincia di Ferrara era la prima in Italia per la canapa (circa 30.000 ettari): gli steli si ammollavano nei maceri e la fibra si separava a mano con le gramole di legno.",
+      "legame": "Il monumento ricorda Teodoro Bonati, che studiò le acque del Ferrarese. Sulle terre asciugate si coltivava la canapa: nel 1914 la provincia era la prima in Italia, con circa 30.000 ettari; gli steli si ammollavano nei maceri e la fibra si separava con le gramole di legno.",
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
@@ -534,8 +517,7 @@
       "termini_immagine": [
         "hemp processing Ferrara",
         "canapa ferrarese gramolatura"
-      ],
-      "legame_da_riscrivere": "il legame e' solo per tema: va riscritto"
+      ]
     },
     {
       "tappa": "1-28",

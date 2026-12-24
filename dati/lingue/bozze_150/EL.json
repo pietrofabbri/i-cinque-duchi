@@ -26,78 +26,68 @@
   },
   {
    "tappa": "1-2",
-   "voce": "la tisana bianca",
-   "legame": "La «Tisana Bianca» è tra le tisane preparate dalla spezieria dell'Arcispedale S. Anna di Ferrara nel 1801; il termine tisana viene dal greco ptisánē, l'orzo mondato.",
-   "curiosita": "Ptisánē è l'orzo senza buccia: i medici greci davano l'acqua d'orzo ai malati.",
-   "segnalazione": "Il legame è con la città (spezieria di S. Anna), non con Piazza delle Erbe.",
+   "voce": "lo sciroppo di more di gelso",
+   "legame": "La loggia ospitava gli «strazzaroli», mercanti di drappi e di seterie. La seta viene dal gelso, le cui foglie nutrono i bachi: il ferrarese Brasavola lo ricorda nel suo libro sugli sciroppi, dove dalle more del gelso ricava il diamoron, già noto ai medici greci.",
+   "curiosita": "Brasavola scrive che a Ferrara si allevavano i bachi da seta con le foglie del gelso.",
+   "segnalazione": "Il legame passa dalla seta venduta nella loggia.",
    "fonti": [
-    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
-    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "https://archive.org/details/notizieamminist00cittgoog"
    ],
-   "fonti_da_controllare": [
-    "Treccani, voce «tisana»",
-    "Ippocrate, Sul regime delle malattie acute"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Barley water",
-    "Piazza delle Erbe Ferrara"
+    "mulberry syrup",
+    "mulberry tree Ferrara",
+    "Brasavola Examen syruporum"
    ],
-   "parola_greca": "πτισάνη (ptisánē)",
-   "legame_greco": "diretto: l'etimo di «tisana»",
-   "sostituita": "la tisana di erbe del mercato: voce generica, non documentata a Ferrara",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), voce «Orzo»: «Stimano in medicina per i decotti l'orzo nudo e mondo»; e, per l'altro orzo: «Il decotto dell'altro orzo si usa come Tisana nei mali catarrali». Riscontro dell'uso ferrarese della tisana d'orzo; il nome «tisana bianca» resta quello della spezieria di S. Anna (1801).",
-   "tappa_precedente": "1-4",
-   "da_riscrivere": "segnaposto: questa voce non c'entra con Loggia dei Merciai, ne serve una nuova"
+   "parola_greca": "διάμορον (diámoron)",
+   "legame_greco": "diretto: nome greco-medico del preparato di more, citato da Brasavola con Alessandro di Tralle",
+   "sostituita": "il succo di pera: generica, nessuna fonte ferrarese",
+   "passo": "Brasavola, Examen omnium syruporum (1540): «apud nos duo mororum genera reperiuntur, album et nigrum» e la ricetta del diamoron («recipe succi mororum sextarios quinque, decoquito donec mellis liquidi crassitudinem contrahat…»), con il rimando ad Alessandro di Tralle; «nutriuntur hi vermes apud nos mori foliis».",
+   "tappa_precedente": "1-23"
   },
   {
    "tappa": "1-3",
-   "voce": "la tisana d'orzo e liquirizia",
-   "legame": "La «Tisana d'orzo e liquirizia» è nell'elenco della spezieria dell'Arcispedale S. Anna di Ferrara del 1801.",
-   "curiosita": "Il nome greco della liquirizia, glykýrrhiza, vuol dire «radice dolce».",
-   "segnalazione": "Il legame è con la città (spezieria di S. Anna), non con il monastero di Sant'Antonio in Polesine.",
+   "voce": "l'acqua di teriaca",
+   "legame": "Sulla piazza si esibivano cerretani e saltimbanchi: ancora nel 1742 i Savi di Ferrara diedero una patente a uno di loro, che vendeva il suo antidoto, l'Orvietano. L'antidoto antico era la teriaca, e la Farmacopea ferrarese ne ricava un'acqua da bere a once.",
+   "curiosita": "Il cerretano del 1742 inghiottiva davanti a tutti sangue e interiora di rospo, poi «guariva» con il suo Orvietano.",
+   "segnalazione": "L'atto del 1742 parla dell'Orvietano, non della teriaca, e non nomina la piazza: il luogo si ricava dagli spettacoli del 1502, tenuti lì.",
    "fonti": [
-    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
+    "https://archive.org/details/notizieamminist00cittgoog",
     "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
    ],
-   "fonti_da_controllare": [
-    "Treccani, voce «liquirizia»",
-    "Dioscoride, De materia medica III"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Liquorice root",
-    "Sant'Antonio in Polesine Ferrara"
+    "Theriac jar",
+    "Charlatan selling medicine"
    ],
-   "parola_greca": "γλυκύρριζα (glykýrrhiza)",
-   "legame_greco": "diretto: «radice dolce», da cui «liquirizia»",
-   "sostituita": "il decotto di liquirizia: generico; il decotto di liquirizia in sé non è documentato a Sant'Antonio in Polesine",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), voci «Orzo» (decotti d'orzo, «Tisana») e «Liquirizia» («Sono adoprate nelle tossi facendone decotto»): i due ingredienti sono nella farmacopea ferrarese; il nome «tisana d'orzo e liquirizia» resta quello della spezieria di S. Anna (1801).",
-   "tappa_precedente": "1-5",
-   "da_riscrivere": "segnaposto: questa voce non c'entra con Piazza Trento e Trieste e Palazzo della Ragione, ne serve una nuova"
+   "parola_greca": "θηριακή (thēriakḗ)",
+   "legame_greco": "diretto: l'antidoto «contro le bestie velenose», da θηρίον, «animale selvatico»",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), «Acqua aromatica di teriaca»: sugo d'agresto libbre quattro, teriaca un'oncia, distillati a bagnomaria; «È creduta calmante e cordiale». Cittadella 1868, «Cerretani e Saltimbanchi».",
+   "sostituita": "«la tisana d'orzo e liquirizia»: non c'entrava con Piazza Trento e Trieste e Palazzo della Ragione (24/12/2026)."
   },
   {
    "tappa": "1-4",
-   "voce": "la limonata di tamarindi",
-   "legame": "La «Limonata di tamarindi» è tra le bevande medicinali della spezieria dell'Arcispedale S. Anna di Ferrara nel 1801.",
-   "curiosita": "Nell'Ottocento «limonata» indicava ogni bevanda acidula e rinfrescante data ai malati, anche senza limoni.",
-   "segnalazione": "Il legame è con la città (spezieria di S. Anna), non con il Palazzo della signoria. Parola greca moderna. Riscontro 09/12/2026: la «limonata di tamarindi» non compare in Campana 1808 e 1825, che hanno il tamarindo (polpa) e la «limonata minerale»; resta la fonte della spezieria di S. Anna.",
+   "voce": "l'ossizzacchera",
+   "legame": "Il Museo della Cattedrale custodisce la Madonna della Melagrana di Jacopo della Quercia (1406). Con il succo di melagrana, aceto e zucchero gli speziali preparavano l'ossizzacchera, che il ferrarese Brasavola descrive come bevanda gradevole per i febbricitanti.",
+   "curiosita": "Brasavola racconta che la faceva anche con altri succhi: agresto, limone o arancia.",
+   "segnalazione": "Il legame passa dalla melagrana scolpita: nessuna fonte dice che la bevanda si facesse a San Romano.",
    "fonti": [
-    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf"
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26610"
    ],
-   "fonti_da_controllare": [
-    "Savonarola, Libreto de tutte le cosse che se manzano (capitolo sul latte)"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Tamarind pods",
-    "Lemonade historic"
+    "Jacopo della Quercia Madonna della Melagrana",
+    "Pomegranate juice"
    ],
-   "parola_greca": "λεμονάδα (lemonáda)",
-   "legame_greco": "indiretto, parola del greco moderno per «limonata»; il tamarindo non ha nome greco antico",
-   "sostituita": "il siero di latte: generico, non documentato a Ferrara",
-   "tappa_precedente": "1-6",
-   "da_riscrivere": "segnaposto: questa voce non c'entra con Museo della Cattedrale, ne serve una nuova"
+   "parola_greca": "ὀξύς + σάκχαρ (oxýs + sákchar)",
+   "legame_greco": "diretto: «acido» più «zucchero»; Brasavola nota che gli speziali storpiavano oxysachar in oxyzachra",
+   "passo": "Brasavola, Examen omnium syruporum (1540), sull'oxysachar di Nicolò: «sacchari libra una, succi malorum granatorum unciae octo, aceti unciae quatuor»; «Est potus suavis» (testo normalizzato dall'OCR).",
+   "sostituita": "«la limonata di tamarindi»: non c'entrava con Museo della Cattedrale (24/12/2026)."
   },
   {
    "tappa": "1-5",
@@ -244,54 +234,45 @@
   },
   {
    "tappa": "1-11",
-   "voce": "l'acqua di fior d'arancio",
-   "legame": "Nel Ferrarese ottocentesco l'acqua stillata di fior d'arancio serviva a profumare sciroppi (Farmacopea ferrarese di Antonio Campana); l'«acqua di arancio» è nell'elenco della spezieria di S. Anna del 1801.",
-   "curiosita": "L'acqua di fior d'arancio si ottiene distillando i fiori: è uno dei profumi più antichi della farmacia.",
-   "segnalazione": "Il legame è con la città (farmacopea e spezieria di Ferrara), non con il Castello. Parola greca moderna.",
+   "voce": "lo sciroppo di stecade",
+   "legame": "Il palazzo fu la residenza di Renata di Francia, moglie di Ercole II. Brasavola, medico del duca, mette lo sciroppo di stecade, una lavanda selvatica, fra quelli che «usa il mio illustrissimo patrono Ercole, quarto duca di Ferrara».",
+   "curiosita": "Ercole II era il quarto duca di Ferrara, ma il secondo di nome Ercole: per questo nei libri lo si trova con numeri diversi.",
+   "segnalazione": "La fonte lega lo sciroppo al duca, non alla moglie né al palazzo.",
    "fonti": [
-    "https://movio.beniculturali.it/regemiliaromagna/saporinbiblioteca/application/mediaArchive/Pdf/_sezione_02_SANITA_AGRICOLTURA_E_ALIMENTAZIONE.pdf",
-    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
-    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/196614"
    ],
-   "fonti_da_controllare": [
-    "Archivio di Stato di Modena, fondo Camera ducale (spese di corte)"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Orange blossom water",
-    "Castello Estense Ferrara"
+    "Lavandula stoechas",
+    "Palazzo Renata di Francia Ferrara"
    ],
-   "parola_greca": "νεράντζι (nerántzi)",
-   "legame_greco": "indiretto, parola greca (moderna) per «arancio amaro», dal persiano; nel mondo greco l'agrume era il kítron",
-   "sostituita": "l'acqua fresca di neve: pratica generica delle corti, non documentata per il Castello",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), indice: «Acqua di fiori aranci, p. 124»; nella preparazione dello sciroppo di viole: «coll'acqua stillata di cannella, di fior d'aranci».",
-   "tappa_precedente": "1-7",
-   "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Renata di Francia, ne serve una nuova"
+   "parola_greca": "στοιχάς (stoichás)",
+   "legame_greco": "diretto: il nome greco della lavanda selvatica, passato nel latino stoechas",
+   "passo": "Brasavola, Examen omnium syruporum (1540): «Syrupus de stoechade tertio loco habetur… quibus illustrissimus patronus meus Hercules quartus Ferrariae Dux utitur» (testo normalizzato dall'OCR).",
+   "sostituita": "«l'acqua di fior d'arancio»: non c'entrava con Palazzo Renata di Francia (24/12/2026)."
   },
   {
    "tappa": "1-12",
-   "voce": "l'acqua di cannella",
-   "legame": "Nella Farmacopea ferrarese di Antonio Campana gli sciroppi si preparano anche con acqua stillata di cannella.",
-   "curiosita": "L'acqua stillata si ottiene facendo condensare il vapore dell'acqua in cui sono state messe a bagno le spezie.",
-   "segnalazione": "Il legame è con la città (Farmacopea ferrarese), non con il Palazzo di corte; la Farmacopea di Campana è ottocentesca.",
+   "voce": "gli sciroppi di suor Eleonora",
+   "legame": "Casa Romei fu unita al monastero del Corpus Domini. Lì viveva suor Eleonora d'Este, figlia del duca Alfonso I: Brasavola le dedica il suo libro sugli sciroppi e la loda perché prepara lei stessa le medicine per le consorelle malate.",
+   "curiosita": "Secondo Brasavola Eleonora lavorava ai medicinali nelle ore in cui le altre dormivano.",
+   "segnalazione": "La dedica parla del monastero: non dice in quale stanza Eleonora lavorasse.",
    "fonti": [
-    "https://movio.beniculturali.it/regemiliaromagna/saporinbiblioteca/application/mediaArchive/Pdf/_sezione_02_SANITA_AGRICOLTURA_E_ALIMENTAZIONE.pdf",
-    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "https://archive.org/details/compendiohistori00guar"
    ],
-   "fonti_da_controllare": [
-    "Messisbugo, Banchetti (ricettario)"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "cinnamon water",
-    "Palazzo Ducale Ferrara"
+    "Casa Romei Ferrara cortile",
+    "Apothecary nun medicine"
    ],
-   "parola_greca": "κιννάμωμον (kinnámōmon)",
-   "legame_greco": "diretto: «cannella», parola greca d'origine semitica",
-   "sostituita": "l'acqua di cannella: voce mantenuta, ma il legame «cucina di corte estense» non confermato; sostituito con la fonte della Farmacopea ferrarese",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), indice: «Acqua di cannella, p. 123»; e nella preparazione dello sciroppo di viole: «coll'acqua stillata di cannella».",
-   "tappa_precedente": "1-10",
-   "da_riscrivere": "segnaposto: questa voce non c'entra con Casa Romei, ne serve una nuova"
+   "parola_greca": "φάρμακον (phármakon)",
+   "legame_greco": "diretto: Brasavola chiama le medicine di Eleonora pharmaca, parola greca da cui «farmacia»",
+   "passo": "Brasavola, Examen omnium syruporum (1540), lettera dedicatoria a Eleonora d'Este: «tu apparandis ac concinnandis pharmacis diligentem operam praestas» (testo normalizzato dall'OCR). Guarini 1621: il duca Ercole I donò al Corpus Domini le case di Giovanni Romei.",
+   "sostituita": "«l'acqua di cannella»: non c'entrava con Casa Romei (24/12/2026)."
   },
   {
    "tappa": "1-13",
@@ -318,7 +299,7 @@
   {
    "tappa": "1-14",
    "voce": "il vino dei monaci benedettini",
-   "legame": "Pomposa è un monastero benedettino; la Regola di san Benedetto (cap. 40) concede ai monaci una emina di vino al giorno, con l'ammonimento a non eccedere.",
+   "legame": "Sant'Antonio in Polesine è un monastero benedettino: la Regola di san Benedetto (cap. 40), scritta per i monaci e seguita anche dalle monache, concede una emina di vino al giorno, con l'ammonimento a non eccedere.",
    "curiosita": "L'emina era una misura di circa un quarto di litro.",
    "segnalazione": "Nessuna fonte su un vino prodotto a Pomposa: il legame è con la Regola benedettina. Da presentare come misura (emina) e moderazione, non come vino attraente.",
    "fonti": [
@@ -336,78 +317,70 @@
    ],
    "parola_greca": "ἡμίνα (hemína)",
    "legame_greco": "diretto: misura greca (da cui il latino hemina) citata dalla Regola",
-   "tappa_precedente": "1-2",
-   "legame_da_riscrivere": "il legame e' solo per tema: va riscritto"
+   "tappa_precedente": "1-2"
   },
   {
    "tappa": "1-15",
-   "voce": "lo sciroppo di viole",
-   "legame": "Il ferrarese Antonio Musa Brasavola, docente dello Studio, scrisse l'Examen omnium syruporum (1538); la Farmacopea ferrarese di Antonio Campana ha la ricetta dello sciroppo di viole mammole con acqua piovana.",
-   "curiosita": "Lo iodio è chiamato così da íon: i suoi vapori sono viola.",
-   "segnalazione": "",
+   "voce": "lo sciroppo d'agresto",
+   "legame": "Schifanoia ha il Salone dei Mesi, dove ogni mese ha i suoi lavori. Anche gli sciroppi avevano il loro mese: per quello d'agresto, scrive Brasavola, l'uva acerba si coglie a metà luglio, prima che cominci a maturare.",
+   "curiosita": "I Greci usavano il miele al posto dello zucchero, che non avevano: il loro agresto dolce si chiamava omfacomele.",
+   "segnalazione": "Legame per il calendario dei lavori: lo sciroppo non è dipinto nel Salone.",
    "fonti": [
-    "https://storianaturale.comune.ferrara.it/modules/core/lib/d.php?c=istxN",
-    "https://movio.beniculturali.it/regemiliaromagna/saporinbiblioteca/application/mediaArchive/Pdf/_sezione_02_SANITA_AGRICOLTURA_E_ALIMENTAZIONE.pdf",
     "https://archive.org/details/hin-wel-all-00000027-001"
    ],
-   "fonti_da_controllare": [
-    "Brasavola, Examen omnium syruporum (1540)"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "violet syrup",
-    "Palazzo Paradiso Ferrara"
+    "Verjuice unripe grapes",
+    "Salone dei Mesi luglio Schifanoia"
    ],
-   "parola_greca": "ἴον (íon)",
-   "legame_greco": "diretto: «viola»",
-   "passo": "Brasavola, Examen omnium syruporum (1540), sul sciroppo di viole: «Nos Mesue imitamur, qui in hunc modum syrupum de violis parari iubet…» (viole, semi di cotogno, semi di malva, acqua di zucca, zucchero: «Hic est syrupus quo in publicis [officinis utimur]»); Campana 1808, voce «Viole mammole».",
-   "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Schifanoia, ne serve una nuova"
+   "parola_greca": "ὀμφακόμελι (omphakómeli)",
+   "legame_greco": "diretto: «uva acerba» (ómphax) più «miele»",
+   "passo": "Brasavola, Examen omnium syruporum (1540): «In Iulii mensis medio colligenda est, antequam fiat initium maturitatis»; «Paulus… de omphacomelite tractat» (testo normalizzato dall'OCR).",
+   "sostituita": "«lo sciroppo di viole»: non c'entrava con Palazzo Schifanoia (24/12/2026)."
   },
   {
    "tappa": "1-16",
-   "voce": "il siero di latte",
-   "legame": "Michele Savonarola, medico di corte a Ferrara, scrive nel suo trattato dietetico che l'«acqua del latte», il siero, «molto se usa in Ferrara», e che i ferraresi la considerano una medicina generale.",
-   "curiosita": "Savonarola cita i «ferraresi» che usavano il siero come rimedio, e discute se sia caldo o freddo.",
-   "segnalazione": "Riscontro nel Trattato utilissimo (1554), non nel Libreto. Il greco ὀρρός è da controllare su LSJ/Perseus (non raggiungibile). Il legame è con la corte (Savonarola medico degli Este), non con il Castello come edificio.",
+   "voce": "lo sciroppo di menta",
+   "legame": "I Bonacossi, che diedero il nome al palazzo, furono anche una famiglia di medici: Giacomo fu il primo medico di papa Paolo III. Il loro concittadino e contemporaneo Brasavola giudica lo sciroppo di menta ottimo per lo stomaco raffreddato e la nausea.",
+   "curiosita": "La ricetta non è solo menta: ci sono anche succo di mele cotogne e di melagrane, agri e dolci.",
+   "segnalazione": "Nessuna fonte dice che i medici Bonacossi prescrivessero proprio questo sciroppo.",
    "fonti": [
-    "https://archive.org/details/hin-wel-all-00002965-001"
+    "https://archive.org/details/bub_gb_SQ2_UNEH_DcC",
+    "https://archive.org/details/hin-wel-all-00000027-001"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "whey",
-    "Michele Savonarola",
-    "Castello Estense kitchen"
+    "Mentha syrup",
+    "Palazzo Bonacossi Ferrara"
    ],
-   "parola_greca": "ὀρρός (orrhós)",
-   "legame_greco": "diretto: parola greca per «siero di latte»",
-   "sostituita": "il latte di vacca: generica; Savonarola documenta più precisamente il siero ('acqua del latte') usato a Ferrara",
-   "passo": "Savonarola, Trattato utilissimo (1554), indice: «il decimo del latte, lattecini, corno e bottiero, caso, & anchora de aqua de latte che molto se usa in Ferrara»; capitolo «Secondo dubio del ferro caprino»: «l'acqua del latte medicina generale di tuoi Ferarexi».",
-   "tappa_precedente": "1-18",
-   "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Bonacossi, ne serve una nuova"
+   "parola_greca": "μίνθη (mínthē)",
+   "legame_greco": "diretto: il nome greco della menta, da cui il latino mentha",
+   "passo": "Brasavola, Examen omnium syruporum (1540): «Est autem optimus ad ventriculum, cum frigiditate peccaverit, et vomitus ac nauseas sanat» (testo normalizzato dall'OCR). Frizzi IV: «medico primario Giacomo Bonacossi nob. ferrarese».",
+   "sostituita": "«il siero di latte»: non c'entrava con Palazzo Bonacossi (24/12/2026)."
   },
   {
    "tappa": "1-17",
-   "voce": "l'acqua di finocchio",
-   "legame": "La Farmacopea ferrarese di Antonio Campana, professore al Liceo di Ferrara, elenca fra le acque stillate l'acqua di finocchio.",
-   "curiosita": "Antonio Campana fu professore di chimica, botanica e agricoltura nel Liceo di Ferrara (frontespizio della Farmacopea).",
-   "segnalazione": "Il legame è con la città (Farmacopea ferrarese, Ottocento), non con Palazzo Paradiso.",
+   "voce": "l'acqua di fior d'arancio",
+   "legame": "Accanto alla Palazzina di Marfisa si apre la Loggia degli Aranci, che dava sul giardino. Dai fiori d'arancio la Farmacopea ferrarese ricava un'acqua profumata, detta anche acqua lanfa, usata per aromatizzare gli sciroppi.",
+   "curiosita": "L'acqua di fior d'arancio si ottiene distillando i fiori: è uno dei profumi più antichi della farmacia.",
+   "segnalazione": "Il legame passa dal nome della loggia. Parola greca moderna.",
    "fonti": [
-    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
+    "https://archive.org/details/bub_gb_iq8p4j3qxUAC",
+    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
+    "https://rivista.fondazioneestense.it/en/1996/item/417-antichi-splendori-e-trascorse-miserie-di-un-luogo-di-delizia.html"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "fennel water",
-    "fennel plant",
-    "Farmacopea ferrarese Campana"
+    "Orange blossom water",
+    "Palazzina Marfisa d'Este loggia"
    ],
-   "parola_greca": "μάραθον (márathon)",
-   "legame_greco": "diretto: nome greco del finocchio",
-   "sostituita": "l'infuso di finocchio: generica, nessuna fonte ferrarese",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), indice delle acque: «Acqua di finocchio, p. 123».",
-   "tappa_precedente": "1-19",
-   "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzina Marfisa d'Este, ne serve una nuova"
+   "parola_greca": "νεράντζι (nerántzi)",
+   "legame_greco": "indiretto, parola greca (moderna) per «arancio amaro», dal persiano; nel mondo greco antico l'agrume era il kítron",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808): «Acqua aromatica di fiori aranci», «Acqua lanfa off.»",
+   "tappa_precedente": "1-11"
   },
   {
    "tappa": "1-18",
@@ -462,26 +435,24 @@
   },
   {
    "tappa": "1-20",
-   "voce": "lo sciroppo di more di rovo",
-   "legame": "Brasavola scrive che il rovo con le more piccole e nere (il «moro campagnola») cresce «ovunque» nei fossati del suolo ferrarese, e ne tratta lo sciroppo.",
-   "curiosita": "Per Brasavola nel suolo ferrarese si trovano «infiniti» rovi, anche senza spine.",
-   "segnalazione": "Il legame è con la campagna e i fossati ferraresi, non con la Certosa. Il greco βάτος è da controllare su un lessico (Perseus non è raggiungibile).",
+   "voce": "lo sciroppo di mirto",
+   "legame": "Alla fine del Settecento il giardino del palazzo, oggi Parco Massari, aveva un'aranciera e un orto botanico, il posto giusto per piante mediterranee come il mirto. Brasavola invitava gli speziali a fare lo sciroppo col succo fresco: il mirto, diceva, si trova vicinissimo a Ferrara.",
+   "curiosita": "Lo speziale del dialogo si scusa dicendo che il succo di mirto non si trova; Brasavola gli risponde che è più facile averlo del rabarbaro, che viene da fuori d'Italia.",
+   "segnalazione": "Il mirto non è nominato fra le piante del giardino: il legame è con l'aranciera e l'orto botanico.",
    "fonti": [
-    "https://archive.org/details/hin-wel-all-00000027-001"
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/196613"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "blackberry bramble",
-    "fossato campagna ferrarese",
-    "Examen syruporum Brasavola"
+    "Myrtus communis berries",
+    "Parco Massari Ferrara"
    ],
-   "parola_greca": "βάτος (bátos)",
-   "legame_greco": "diretto: nome greco del rovo (Teofrasto, Dioscoride; Brasavola cita il «cynosbatos»)",
-   "sostituita": "l'infuso di salice: generica, non documentata",
-   "passo": "Brasavola, Examen omnium syruporum (1540): «ille qui apud nos dicitur Routda, qui in Ferrariensibus fossis passim invenitur»; «Ferrariensi solo infiniti huius generis rubi inveniuntur».",
-   "tappa_precedente": "1-24",
-   "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Massari, ne serve una nuova"
+   "parola_greca": "μύρτος (mýrtos)",
+   "legame_greco": "diretto: il nome greco della pianta",
+   "passo": "Brasavola, Examen omnium syruporum (1540): «in propinquissima parte huius nostrae almae Ferrariae et myrtus et myrti fructus haberi possunt» (testo normalizzato dall'OCR).",
+   "sostituita": "«lo sciroppo di more di rovo»: non c'entrava con Palazzo Massari (24/12/2026)."
   },
   {
    "tappa": "1-21",
@@ -508,76 +479,76 @@
   },
   {
    "tappa": "1-22",
-   "voce": "l'acqua acidulata con aria fissa",
-   "legame": "La Farmacopea ferrarese di Antonio Campana (1808) dà la ricetta dell'acqua «acidulata con aria fissa», cioè acqua con gas carbonico, l'antenata dell'acqua gassata.",
-   "curiosita": "«Aria fissa» era il nome che i chimici del Settecento davano al gas carbonico.",
-   "segnalazione": "Il legame è con l'epoca (primo Ottocento) e con la città, non con il Museo del Risorgimento. Il parallelo con la gazzosa è dell'autore delle bozze, non della fonte.",
+   "voce": "l'ossimele semplice",
+   "legame": "Uno dei palazzi del Quadrivio, oggi Prosperi Sacrati, fu costruito per Francesco Castelli, medico del duca. L'ossimele, aceto e miele, era la bevanda dei medici per eccellenza: la dava ai malati già Ippocrate, ricorda il ferrarese Brasavola.",
+   "curiosita": "Ossimele vuol dire «acido-miele»: i Romani lo traducevano alla lettera, «aceto mielato».",
+   "segnalazione": "La fonte lega il palazzo al medico, non alla bevanda.",
    "fonti": [
-    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
+    "https://archive.org/details/bub_gb_SQ2_UNEH_DcC",
+    "https://archive.org/details/notizieamminist00cittgoog",
+    "https://archive.org/details/hin-wel-all-00000027-001"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "carbonated water",
-    "aria fissa",
-    "Farmacopea ferrarese Campana"
+    "Oxymel honey vinegar",
+    "Palazzo Prosperi Sacrati Ferrara"
    ],
-   "parola_greca": "ἀήρ (aḗr)",
-   "legame_greco": "indiretto: «aria fissa» traduce il gas, in greco aḗr (aria)",
-   "sostituita": "la gazzosa: generica, nessuna fonte ferrarese",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), «Acido carbonico»: «Acqua acidulata con aria fissa off. P.: carbonato di calce, acido solforico allungato… il gas acido carbonico… si unisce all'acqua fredda… e acquista un sapore…».",
-   "tappa_precedente": "1-26",
-   "da_riscrivere": "segnaposto: questa voce non c'entra con Quadrivio degli Angeli, ne serve una nuova"
+   "parola_greca": "ὀξύμελι (oxýmeli)",
+   "legame_greco": "diretto: «aceto» (óxos) più «miele» (méli)",
+   "passo": "Brasavola, Examen omnium syruporum (1540): «oxymel… ante ipsum Hippocrates aegris propinavit»; «Latini appellant acetum mulsum» (testo normalizzato dall'OCR). Frizzi IV: nella via degli Angeli il palazzo «di Francesco Castelli Medico ducale».",
+   "sostituita": "«l'acqua acidulata con aria fissa»: non c'entrava con Quadrivio degli Angeli (24/12/2026)."
   },
   {
    "tappa": "1-23",
-   "voce": "lo sciroppo di more di gelso",
-   "legame": "A Ferrara cresce il gelso, le cui foglie nutrono i bachi da seta; il ferrarese Antonio Musa Brasavola, nell'Examen omnium syruporum (1540), tratta il diamoron, lo sciroppo del succo di more che i medici greci conoscevano.",
-   "curiosita": "Brasavola scrive che a Ferrara si allevavano i bachi da seta con le foglie del gelso.",
-   "segnalazione": "Il legame è con la città, non con Schifanoia. Il nome greco diámoron è dedotto dal latino «diamorum» di Brasavola; da controllare su un lessico greco (Perseus non è raggiungibile).",
+   "voce": "lo sciroppo di more di rovo",
+   "legame": "Nell'Orto Botanico si impara a distinguere le piante, e Brasavola lo faceva già con i rovi: quello dalle more piccole e nere, scrive, cresce ovunque nei fossati del suolo ferrarese. Delle more tratta anche lo sciroppo.",
+   "curiosita": "Per Brasavola nel suolo ferrarese si trovano «infiniti» rovi, anche senza spine.",
+   "segnalazione": "Che il rovo sia coltivato nell'Orto è da verificare.",
    "fonti": [
     "https://archive.org/details/hin-wel-all-00000027-001"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "mulberry syrup",
-    "mulberry tree Ferrara",
-    "Brasavola Examen syruporum"
+    "blackberry bramble",
+    "fossato campagna ferrarese",
+    "Examen syruporum Brasavola"
    ],
-   "parola_greca": "διάμορον (diámoron)",
-   "legame_greco": "diretto: nome greco-medico del preparato di more, citato da Brasavola con Alessandro di Tralle",
-   "sostituita": "il succo di pera: generica, nessuna fonte ferrarese",
-   "passo": "Brasavola, Examen omnium syruporum (1540): «apud nos duo mororum genera reperiuntur, album et nigrum» e la ricetta del diamoron («recipe succi mororum sextarios quinque, decoquito donec mellis liquidi crassitudinem contrahat…»), con il rimando ad Alessandro di Tralle; «nutriuntur hi vermes apud nos mori foliis».",
-   "tappa_precedente": "1-12",
-   "legame_da_riscrivere": "il legame passa dalla persona, non dal luogo: va riscritto"
+   "parola_greca": "βάτος (bátos)",
+   "legame_greco": "diretto: nome greco del rovo (Teofrasto, Dioscoride; Brasavola cita il «cynosbatos»)",
+   "sostituita": "l'infuso di salice: generica, non documentata",
+   "passo": "Brasavola, Examen omnium syruporum (1540): «ille qui apud nos dicitur Routda, qui in Ferrariensibus fossis passim invenitur»; «Ferrariensi solo infiniti huius generis rubi inveniuntur».",
+   "tappa_precedente": "1-20"
   },
   {
    "tappa": "1-24",
-   "voce": "il vino venduto al minuto",
-   "legame": "Il Museo di Storia Naturale, in Largo Vancini, occupa un'ala dell'ex ospedale di S. Anna. Alla fine del Settecento il Legato card. Carafa ottenne una tassa permanente su terreni e «vino vendibile al minuto» a favore della Congregazione delle strade e dell'ospedale di S. Anna.",
-   "curiosita": "In greco antico κάπηλος è chi vende al minuto, il bottegaio o l'oste.",
-   "segnalazione": "Il legame è con l'ospedale di S. Anna (oggi parte del museo) e con la tassa sul vino al minuto, non con una bevanda tipica. Data della tassa: anni '80 del Settecento, dal contesto di Frizzi V (legazione Carafa).",
+   "voce": "la tisana bianca",
+   "legame": "Il museo racconta Ferrara dall'arrivo dei Francesi, nel 1796. Di quegli anni è l'elenco della spezieria dell'Arcispedale di Sant'Anna (1801), che comprende la «Tisana Bianca».",
+   "curiosita": "Ptisánē è l'orzo senza buccia: i medici greci davano l'acqua d'orzo ai malati.",
+   "segnalazione": "Il legame è con l'epoca del museo, non con la sede.",
    "fonti": [
-    "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
-    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26607"
+    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
+    "https://archive.org/details/bub_gb_iq8p4j3qxUAC",
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26609"
    ],
-   "fonti_da_controllare": [],
+   "fonti_da_controllare": [
+    "Treccani, voce «tisana»"
+   ],
    "verificata": true,
    "termini_immagine": [
-    "ospedale Sant'Anna Ferrara",
-    "osteria vino"
+    "Barley water",
+    "Museo del Risorgimento Ferrara"
    ],
-   "parola_greca": "κάπηλος (kápēlos)",
-   "legame_greco": "diretto: «venditore al minuto, oste»",
-   "sostituita": "il succo di carota: nessuna fonte su un succo di carota a Ferrara; sostituita con il vino al minuto, documentato in Frizzi V per l'ospedale di S. Anna",
-   "tappa_precedente": "1-29",
-   "da_riscrivere": "segnaposto: questa voce non c'entra con Museo del Risorgimento e della Resistenza, ne serve una nuova"
+   "parola_greca": "πτισάνη (ptisánē)",
+   "legame_greco": "diretto: l'etimo di «tisana»",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), voce «Orzo»: «Il decotto dell'altro orzo si usa come Tisana nei mali catarrali». Il nome «tisana bianca» è quello della spezieria di S. Anna (1801).",
+   "tappa_precedente": "1-2"
   },
   {
    "tappa": "1-25",
    "voce": "la sapa, il mosto cotto",
-   "legame": "Brasavola, ferrarese e contemporaneo di Ariosto, racconta che le donne di Ferrara conservavano la sapa, il succo d'uva cotto e ristretto, anche due o tre anni.",
+   "legame": "Nella casa di Ariosto c'era anche un orto, e negli stessi anni il ferrarese Brasavola racconta che le donne di Ferrara conservavano in casa la sapa, il succo d'uva cotto e ristretto, anche due o tre anni.",
    "curiosita": "Per Brasavola la sapa si fa a Ferrara cuocendo il mosto, e le massaie ferraresi non badavano alla luna, che gli antichi invece rispettavano.",
    "segnalazione": "Il legame con la Casa di Ariosto è l'epoca e la città (Brasavola 1500-1555, Ariosto 1474-1533), non la casa. La sapa è mosto ristretto, non alcolico; presentarla come sciroppo. Il greco ἕψημα è dedotto dal «hepsema» di Brasavola; da controllare su un lessico greco.",
    "fonti": [
@@ -594,8 +565,7 @@
    "legame_greco": "diretto: nome greco del mosto cotto, citato da Brasavola («hepsema»)",
    "sostituita": "l'acqua di fonte: poetica, non documentata",
    "passo": "Brasavola, Examen omnium syruporum (1540), sul Rob o sapa: «Vnde Ferrarienses mulieres per duos et tres annos sapam integram servant»; e: «Sireum, quod alii hepsema, nostri sapam appellant»; «defrutum coquendi… a Ferrariensibus mulieribus nunquam observantur» (la luna).",
-   "tappa_precedente": "1-17",
-   "legame_da_riscrivere": "il legame passa dalla persona, non dal luogo: va riscritto"
+   "tappa_precedente": "1-17"
   },
   {
    "tappa": "1-26",
@@ -622,7 +592,7 @@
   {
    "tappa": "1-27",
    "voce": "il vino rosso di Codigoro",
-   "legame": "Codigoro, nel Delta, è terra di bonifica: i canali della Bonificazione scaricano nel Po di Volana presso Codigoro. Fra le specialità di Ferrara il viaggiatore Valéry ricordava «le vin rouge du Codigoro», il vino rosso di Codigoro.",
+   "legame": "Teodoro Bonati, ricordato qui da un monumento, fu l'ingegnere delle acque del Ferrarese. Codigoro, dove scaricano nel Po di Volana i canali della bonifica, era nota anche per il vino: il viaggiatore Valéry cita fra le specialità di Ferrara «le vin rouge du Codigoro».",
    "curiosita": "«Ampelografia», lo studio delle varietà di vite, viene da ἄμπελος.",
    "segnalazione": "Fonte indiretta: Cittadella 1868 (sezione «Gastronomia») riporta la citazione di Valéry; non è un disciplinare né una fonte sul vitigno. Il legame con le terre di bonifica è il toponimo Codigoro (Frizzi I).",
    "fonti": [
@@ -639,13 +609,12 @@
    ],
    "parola_greca": "ἄμπελος (ámpelos)",
    "legame_greco": "diretto: «vite», da cui «ampelografia»",
-   "sostituita": "l'acqua in bottiglia di plastica: nessuna acqua ferrarese documentata, legame solo con la plastica; sostituita con il vino di Codigoro, documentato in Cittadella 1868",
-   "legame_da_riscrivere": "il legame e' solo per tema: va riscritto"
+   "sostituita": "l'acqua in bottiglia di plastica: nessuna acqua ferrarese documentata, legame solo con la plastica; sostituita con il vino di Codigoro, documentato in Cittadella 1868"
   },
   {
    "tappa": "1-28",
    "voce": "le acque minerali della Farmacia Navarra",
-   "legame": "La Farmacia Navarra di Ferrara (attiva dal 1738) dava «acque minerali di tutte le fonti»; compare nel film La lunga notte del '43, tratto da Bassani.",
+   "legame": "Nel cimitero ebraico è sepolto Giorgio Bassani. Da un suo racconto viene il film La lunga notte del '43, dove compare la Farmacia Navarra di Ferrara, attiva dal 1738, che dava «acque minerali di tutte le fonti».",
    "curiosita": "Gli arredi settecenteschi della Farmacia Navarra sono oggi esposti nel Sistema museale dell'Università di Ferrara.",
    "segnalazione": "Il legame con Bassani è per il film; nessun legame diretto con il muretto del Castello o con il cimitero.",
    "fonti": [
@@ -662,8 +631,7 @@
    ],
    "parola_greca": "ὕδωρ (hýdōr)",
    "legame_greco": "diretto: «acqua», da cui «idro-»; qui nel senso dell'acqua minerale",
-   "sostituita": "la tisana di camomilla: generica; la camomilla ha un nome greco, ma il legame con MEIS/cimitero/muretto non è documentato",
-   "legame_da_riscrivere": "il legame passa dalla persona, non dal luogo: va riscritto"
+   "sostituita": "la tisana di camomilla: generica; la camomilla ha un nome greco, ma il legame con MEIS/cimitero/muretto non è documentato"
   },
   {
    "tappa": "1-29",
@@ -690,25 +658,26 @@
   },
   {
    "tappa": "1-30",
-   "voce": "il vino delle sabbie",
-   "legame": "Il vino del Bosco Eliceo (Fortana, DOC) cresce sulle dune sabbiose del Delta, vicino ai Lidi ferraresi.",
-   "curiosita": "Il Fortana, un vino rosso frizzante, è detto «vino delle sabbie» perché le viti crescono in terra sabbiosa; secondo la tradizione fu amato da Giuseppe Verdi.",
-   "segnalazione": "Alcol: solo come prodotto del luogo. Letta la sintesi turistica, non il disciplinare DOC (agricoltura.regione.emilia-romagna.it).",
+   "voce": "lo sciroppo d'issopo",
+   "legame": "Nella chiesa della Certosa i monaci cantavano i salmi, e nel Miserere si chiede a Dio: «aspergimi con l'issopo e sarò puro». L'issopo era anche una pianta da spezieria: Brasavola ne riporta lo sciroppo, con finocchio e liquirizia.",
+   "curiosita": "La parola ha viaggiato dall'ebraico al greco e poi al latino: forse all'inizio indicava un'altra pianta.",
+   "segnalazione": "Legame per tema (la pianta del salmo). Da riscontrare il versetto (Salmo 50 della Vulgata) su un'edizione aperta.",
    "fonti": [
-    "https://www.ferraraterraeacqua.it/en/flavours/typical-products/bosco-eliceo-wines-doc",
-    "https://atlasobscura.com/articles/ferrara-italy-renaissance-food"
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "https://archive.org/details/bub_gb_SQ2_UNEH_DcC"
    ],
    "fonti_da_controllare": [
-    "https://agricoltura.regione.emilia-romagna.it/dop-igp/temi/vini-dop-e-igp-emilia-romagna/disciplinari-produzione-vini-dop-e-igp/doc-bosco-eliceo"
+    "Vulgata, Salmo 50 (51), 9"
    ],
    "verificata": true,
    "termini_immagine": [
-    "Bosco Eliceo vineyards",
-    "Lido di Spina sand"
+    "Hyssopus officinalis",
+    "San Cristoforo alla Certosa Ferrara"
    ],
-   "parola_greca": "ἄμμος (ámmos)",
-   "legame_greco": "diretto: «sabbia», da cui «ammofila»",
-   "da_riscrivere": "segnaposto: questa voce non c'entra con Certosa: chiesa di San Cristoforo, ne serve una nuova"
+   "parola_greca": "ὕσσωπος (hýssōpos)",
+   "legame_greco": "diretto: il nome greco della pianta, di origine semitica",
+   "passo": "Brasavola, Examen omnium syruporum (1540), sciroppo «de hyssopo» secondo Mesue: «Recipe hyssopi siccae, radicum apii, foeniculi, liquiritiae…» (testo normalizzato dall'OCR).",
+   "sostituita": "«il vino delle sabbie»: non c'entrava con Certosa: chiesa di San Cristoforo (24/12/2026)."
   },
   {
    "tappa": "2-1",

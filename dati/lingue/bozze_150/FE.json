@@ -36,7 +36,7 @@
     {
       "tappa": "1-2",
       "voce": "i detti sui mestieri e gli artigiani",
-      "legame": "Il quartiere del Chiozzino e di Largo Vancini ha tradizione artigiana; il campo raccoglie i detti sui mestieri.",
+      "legame": "La loggia fu costruita a spese dei merciai, che vi tenevano le botteghe lungo il fianco del Duomo; il campo raccoglie i detti sui mestieri.",
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
@@ -55,8 +55,7 @@
         "significato": "Chi ha una camicia, e chi non fila ne ha due (proverbio).",
         "fonte": "Ferri 1889, s.v. Camisa"
       },
-      "tappa_precedente": "1-29",
-      "legame_da_riscrivere": "il legame e' solo per tema: va riscritto"
+      "tappa_precedente": "1-29"
     },
     {
       "tappa": "1-3",
@@ -92,7 +91,7 @@
     {
       "tappa": "1-4",
       "voce": "i detti sulla campana e il campanile",
-      "legame": "Il campanile dell'abbazia di Pomposa, alto 48 metri e costruito nel 1063 dall'architetto Deusdedit, è il segno più riconoscibile del luogo; il vocabolario ferrarese ha modi di dire con la campana.",
+      "legame": "Il museo sta nell'ex chiesa di San Romano, accanto alla Cattedrale e di fronte al suo campanile. Un proverbio ferrarese mette insieme proprio le due chiese; gli altri modi di dire vengono dalla campana.",
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
@@ -109,6 +108,11 @@
       ],
       "esempio_noto": [
         {
+          "detto": "S. Ruman fa carità al Dòm",
+          "significato": "Il povero soccorre (aiuta) il ricco, e simili (proverbio).",
+          "fonte": "Ferri 1889, s.v. Dòm (aggiunte)"
+        },
+        {
           "detto": "Sunàr campana e martél",
           "significato": "Suonare le campane a stormo (letteralmente: suonare campana e martello).",
           "fonte": "Ferri 1889, s.v. Campana e s.v. Martél"
@@ -120,8 +124,7 @@
         }
       ],
       "sostituita": "i detti sulle valli di Comacchio: nessun detto o modo di dire sulle valli o sul Delta nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805), cercati l'08/12/2026 e di nuovo il 09/12/2026",
-      "tappa_precedente": "1-2",
-      "legame_da_riscrivere": "il legame e' solo per tema: va riscritto"
+      "tappa_precedente": "1-2"
     },
     {
       "tappa": "1-5",
@@ -315,7 +318,7 @@
     {
       "tappa": "1-11",
       "voce": "i detti sui signori e i potenti",
-      "legame": "Il Palazzo della signoria evoca il governo degli Este e il modo popolare di parlare dei potenti.",
+      "legame": "Il palazzo era degli Este, e vi abitò la duchessa Renata di Francia: il campo raccoglie il modo popolare di parlare dei signori.",
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
@@ -332,52 +335,42 @@
       ],
       "esempio_noto": [
         {
-          "detto": "S. Ruman fa carità al Dòm",
-          "significato": "Il povero soccorre (aiuta) il ricco, e simili (proverbio).",
-          "fonte": "Ferri 1889, s.v. Dòm (aggiunte)"
-        },
-        {
           "detto": "Darss di'aria",
           "significato": "Avere albagia, pavoneggiarsi; ostentare, mettersi in mostra.",
           "fonte": "Ferri 1889, s.v. Aria"
         }
       ],
-      "tappa_precedente": "1-6",
-      "legame_da_riscrivere": "il legame e' solo per tema: va riscritto"
+      "tappa_precedente": "1-6"
     },
     {
       "tappa": "1-12",
-      "voce": "i detti sui maestri e i dotti",
-      "legame": "Corte e Studio riuniscono letterati e maestri; il campo guarda a come il popolo ne parla.",
-      "curiosita": "",
-      "segnalazione": "La forma citata dalla Biblioteca Ariostea («èsar un libar strazà») è confermata da Ferri nella forma «Libar strazza»; il significato «dotto, eloquente» è quello di Ferri.",
+      "voce": "i detti sulla fortuna e la ricchezza",
+      "legame": "Giovanni Romei, padrone della casa, fece fortuna alla corte estense: sul suo sepolcro il poeta Tito Strozzi scrisse che nessun rovescio della sorte aveva spezzato le ricchezze che si era procurato. Il campo raccoglie i detti su fortuna e guadagno.",
+      "curiosita": "Romei andò ambasciatore da papa Pio II, che lo fece conte, e sposò una Este, Polissena.",
+      "segnalazione": "",
       "fonti": [
-        "https://archibiblio.comune.ferrara.it/modules/core/lib/d.php?c=swQSX",
-        "https://archibiblio.comune.fe.it/2290/qual-la",
-        "https://archive.org/details/vocabolarioferr00ferrgoog"
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://archive.org/details/compendiohistori00guar"
       ],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
-      ],
+      "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Ferrara corte estense",
-        "Studio ferrarese"
+        "Casa Romei Ferrara",
+        "Horseshoe luck"
       ],
       "esempio_noto": [
         {
-          "detto": "Libar strazza",
-          "significato": "Detto di uomo istruito, molto franco nel dire: eloquente, facondo (letteralmente: libro strappato).",
-          "fonte": "Ferri 1889, s.v. Libar"
+          "detto": "Un orb l'à truvà un fer da cavai",
+          "significato": "Un cieco ha trovato un ferro di cavallo: un colpo di fortuna straordinario (proverbio).",
+          "fonte": "Ferri 1889, s.v. Orb"
         },
         {
-          "detto": "Far al dutor",
-          "significato": "Ostentare dottrina: dottoreggiare.",
-          "fonte": "Ferri 1889, s.v. Dutòr"
+          "detto": "An s' dis gat fin che al n'è in t'al sàch",
+          "significato": "Non cantar vittoria finché non ne sei sicuro (letteralmente: non si dice gatto finché non è nel sacco).",
+          "fonte": "Ferri 1889, s.v. Gat"
         }
       ],
-      "tappa_precedente": "1-9",
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Casa Romei, ne serve una nuova"
+      "sostituita": "«i detti sui maestri e i dotti»: non c'entrava con Casa Romei (24/12/2026)."
     },
     {
       "tappa": "1-13",
@@ -477,71 +470,63 @@
     },
     {
       "tappa": "1-16",
-      "voce": "i detti sulla tavola e il banchetto",
-      "legame": "La corte estense è famosa per i banchetti; sulla cucina estense c'è uno studio di Guidetti sul dialetto ferrarese.",
+      "voce": "i detti sul perdere e il ritrovare",
+      "legame": "Il palazzo passò di mano molte volte: Diotisalvi Neroni, esule fiorentino, lo costruì, se lo vide confiscare e poi lo riebbe; dopo altri padroni arrivò ai Bonacossi. Il campo raccoglie i detti su ciò che si perde e si recupera.",
       "curiosita": "",
-      "segnalazione": "",
+      "segnalazione": "Voce del lemma da riscontrare sulla scansione (l'OCR è incerto) per i due proverbi.",
       "fonti": [
-        "https://archive.org/details/vocabolarioferr00ferrgoog"
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://archive.org/details/notizieamminist00cittgoog",
+        "https://archive.org/details/ilteatrodiferra00genngoog"
       ],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili",
-        "Wikiquote, Modi di dire ferraresi (https://it.wikiquote.org/wiki/Modi_di_dire_ferraresi): «Ligar i can con la salzzizza» (grande abbondanza), che cita Ferri 1889, p. 337; aprire Ferri per confermare"
-      ],
+      "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Banchetto rinascimentale",
-        "cucina estense"
+        "Palazzo Bonacossi Ferrara"
       ],
       "esempio_noto": [
         {
-          "detto": "Tròp fùm e poch arost",
-          "significato": "Per indicare che ci vuole meno apparenza e più sostanza: Manco fumo e più brace.",
-          "fonte": "Ferri 1889, s.v. Fum"
+          "detto": "Quél ch'an va in zzést va in mànagh",
+          "significato": "Quel che non va nelle maniche va nei gheroni: ciò che non serve da una parte serve dall'altra (proverbio).",
+          "fonte": "Ferri 1889, s.v. Mandga"
         },
         {
-          "detto": "Magnar fin che an s'in pòi più",
-          "significato": "Mangiare a crepapelle, a crepapancia.",
-          "fonte": "Ferri 1889, s.v. Magnar"
+          "detto": "Tut i fil s'ardus al pjtan",
+          "significato": "Tutti i fili si riducono al pettine: prima o poi tutte le cose vengono al dunque (proverbio).",
+          "fonte": "Ferri 1889, s.v. Pètan"
         }
       ],
-      "tappa_precedente": "1-10",
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Bonacossi, ne serve una nuova"
+      "sostituita": "«i detti sulla tavola e il banchetto»: non c'entrava con Palazzo Bonacossi (24/12/2026)."
     },
     {
       "tappa": "1-17",
-      "voce": "i detti sul sapere e l'ignoranza",
-      "legame": "Palazzo Paradiso, costruito da Alberto d'Este nel Trecento, dal 1567 è la sede dell'Università di Ferrara: il luogo dove si va per sapere (Frizzi, V; Cittadella 1868, voce «Università»). Il vocabolario di Ferri registra i modi di dire ferraresi sul sapere e sul non sapere.",
-      "curiosita": "Il nome «Paradiso» è molto più antico dell'Università: Frizzi osserva che il palazzo aveva questo nome «molto prima, né si sa il perché».",
+      "voce": "i detti sul diavolo",
+      "legame": "A fine Ottocento si raccontava che il fantasma di Marfisa uscisse ogni notte dalla Palazzina su una carrozza di fuoco, come una creatura del diavolo: è una leggenda senza basi storiche. Il campo raccoglie i detti sul diavolo.",
+      "curiosita": "La vera Marfisa ebbe otto figli e protesse il poeta Torquato Tasso.",
       "segnalazione": "",
       "fonti": [
         "https://archive.org/details/vocabolarioferr00ferrgoog",
-        "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
-        "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
+        "https://rivista.fondazioneestense.it/en/1996/item/417-antichi-splendori-e-trascorse-miserie-di-un-luogo-di-delizia.html",
+        "https://en.wikipedia.org/wiki/Marfisa_d%27Este"
       ],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
-      ],
+      "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Palazzo Paradiso Ferrara",
-        "Università di Ferrara Palazzo Paradiso"
+        "Palazzina Marfisa d'Este Ferrara"
       ],
       "esempio_noto": [
         {
-          "detto": "An saver un'aca",
-          "significato": "Essere ignorante, non saper nemmeno un'acca (la lettera H, che non si pronuncia).",
-          "fonte": "Ferri 1889, s.v. Aca"
+          "detto": "Ssgnàrss quand che a ss'à al diàvul adòss",
+          "significato": "Farsi il segno della croce quando si ha già il diavolo addosso: accorgersi del pericolo troppo tardi (proverbio).",
+          "fonte": "Ferri 1889, s.v. Diàvul"
         },
         {
-          "detto": "A 'n saver una cosa",
-          "significato": "Ignorare una cosa, esserne all'oscuro.",
-          "fonte": "Ferri 1889, s.v. Savèr"
+          "detto": "Un bon diavulàzz",
+          "significato": "Detto di un uomo alla buona, un buon pastricciano.",
+          "fonte": "Ferri 1889, s.v. Diàvul"
         }
       ],
-      "sostituita": "i detti sulla lettura e la carta: l'unico detto su carta e lettura, «Carta canta e vilàn dorm» (Ferri 1889, s.v. Carta), è già usato per 4-30; nei vocabolari non c'è nessun detto su libri, lettura o biblioteca.",
-      "tappa_precedente": "1-15",
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzina Marfisa d'Este, ne serve una nuova"
+      "sostituita": "«i detti sul sapere e l'ignoranza»: non c'entrava con Palazzina Marfisa d'Este (24/12/2026)."
     },
     {
       "tappa": "1-18",
@@ -571,53 +556,68 @@
     },
     {
       "tappa": "1-19",
-      "voce": "i detti sulla musica e il ballo",
-      "legame": "Alla corte estense la musica e il ballo erano parte della vita di corte.",
-      "curiosita": "",
-      "segnalazione": "Il legame con la musica passa dai pifferi (suonatori) della traduzione italiana.",
+      "voce": "i detti sul cavallo",
+      "legame": "La colonna della piazza doveva reggere la statua a cavallo del duca Ercole I, che non fu mai fatta. Il campo raccoglie i detti sul cavallo.",
+      "curiosita": "Le colonne dovevano essere due, ma una cadde nel Po mentre la scaricavano e non si ritrovò più.",
+      "segnalazione": "",
       "fonti": [
-        "https://archive.org/details/vocabolarioferr00ferrgoog"
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://archive.org/details/notizieamminist00cittgoog"
       ],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
-      ],
+      "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Musica estense",
-        "Castello Estense"
+        "Piazza Ariostea Ferrara",
+        "Palio di Ferrara"
       ],
-      "esempio_noto": {
-        "detto": "Ciapàrli invèzz ad darli",
-        "significato": "Far come i pifferi di montagna che andarono per suonare e furono sonati.",
-        "fonte": "Ferri 1889, s.v. Ciapàr"
-      },
-      "tappa_precedente": "1-18",
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Piazza Ariostea e colonna, ne serve una nuova"
+      "esempio_noto": [
+        {
+          "detto": "Essar a cavai d'bon vént",
+          "significato": "Trovarsi a buon punto in un'impresa; filare col vento in poppa.",
+          "fonte": "Ferri 1889, s.v. Cavai"
+        },
+        {
+          "detto": "Mulàr la bria s'al col",
+          "significato": "Lasciare operare uno a suo modo: dare la briglia sul collo ad uno.",
+          "fonte": "Ferri 1889, s.v. Bria"
+        },
+        {
+          "detto": "Cascar da cavai",
+          "significato": "Volar la sella o gli arcioni.",
+          "fonte": "Ferri 1889, s.v. Cascar"
+        }
+      ],
+      "tappa_precedente": "1-23"
     },
     {
       "tappa": "1-20",
-      "voce": "i detti sugli studenti e gli esami",
-      "legame": "Palazzo Paradiso fu legato allo Studio ferrarese, l'università: il campo copre i detti su studio ed esami.",
+      "voce": "i detti sull'occhio e lo sguardo",
+      "legame": "Il palazzo ospita il museo di Giovanni Boldini, famoso per i ritratti: figure che guardano chi le guarda. Il campo raccoglie i modi di dire sugli occhi.",
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
-        "https://archive.org/details/vocabolarioferr00ferrgoog"
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/205197"
       ],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
-      ],
+      "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Palazzo Paradiso",
-        "Università di Ferrara"
+        "Giovanni Boldini portrait",
+        "Palazzo Massari Ferrara"
       ],
-      "esempio_noto": {
-        "detto": "Chi nn'à testa, ha gamb",
-        "significato": "Chi non ha cervello abbia gambe.",
-        "fonte": "Ferri 1889, s.v. Gàmba"
-      },
-      "tappa_precedente": "1-19",
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Massari, ne serve una nuova"
+      "esempio_noto": [
+        {
+          "detto": "Guardar co la cova dj'òcc",
+          "significato": "Sbirciare (letteralmente: guardare con la coda dell'occhio).",
+          "fonte": "Ferri 1889, s.v. Guardar"
+        },
+        {
+          "detto": "Guardar sót òc",
+          "significato": "Sogguardare, guardare di sottecchi.",
+          "fonte": "Ferri 1889, s.v. Guardar"
+        }
+      ],
+      "sostituita": "«i detti sugli studenti e gli esami»: non c'entrava con Palazzo Massari (24/12/2026)."
     },
     {
       "tappa": "1-21",
@@ -683,40 +683,33 @@
     },
     {
       "tappa": "1-23",
-      "voce": "i detti sul cavallo",
-      "legame": "La corte estense era famosa per le scuderie e i cavalli; il campo raccoglie i detti sul cavallo.",
-      "curiosita": "",
-      "segnalazione": "",
+      "voce": "i detti sul distinguere e il confondere",
+      "legame": "Nell'Orto Botanico si impara a riconoscere le piante e a non scambiarne una per un'altra. Il campo raccoglie i detti su chi confonde le cose.",
+      "curiosita": "L'erbario del botanico Antonio Campana conta 50 volumi e più di 4400 campioni.",
+      "segnalazione": "Il senso letterale di «busgàt» (baco) va riscontrato.",
       "fonti": [
-        "https://archive.org/details/vocabolarioferr00ferrgoog"
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://iris.unife.it/retrieve/e309ade5-3934-3969-e053-3a05fe0a2c94/Notiziario_5_1_2021%20Brancaleoni%20Nepi%20Gerdol.pdf"
       ],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
-      ],
+      "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Palio di Ferrara",
-        "cavalli estensi"
+        "Orto botanico Ferrara",
+        "Herbarium specimen"
       ],
       "esempio_noto": [
         {
-          "detto": "Essar a cavai d'bon vént",
-          "significato": "Trovarsi a buon punto in un'impresa; filare col vento in poppa.",
-          "fonte": "Ferri 1889, s.v. Cavai"
+          "detto": "Tor un biss pr'un busgàt",
+          "significato": "Prendere una biscia per un baco: non distinguere una cosa dall'altra (proverbio).",
+          "fonte": "Ferri 1889, s.v. Bissa"
         },
         {
-          "detto": "Mulàr la bria s'al col",
-          "significato": "Lasciare operare uno a suo modo: dare la briglia sul collo ad uno.",
-          "fonte": "Ferri 1889, s.v. Bria"
-        },
-        {
-          "detto": "Cascar da cavai",
-          "significato": "Volar la sella o gli arcioni.",
-          "fonte": "Ferri 1889, s.v. Cascar"
+          "detto": "A lusòr ad candlina al rèmul par farina",
+          "significato": "Al lume di candela la crusca sembra farina: con poca luce ci si inganna (proverbio).",
+          "fonte": "Ferri 1889, s.v. Rèmul"
         }
       ],
-      "tappa_precedente": "1-20",
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Turchi di Bagno e Orto Botanico, ne serve una nuova"
+      "sostituita": "«i detti sul cavallo»: non c'entrava con Palazzo Turchi di Bagno e Orto Botanico (24/12/2026)."
     },
     {
       "tappa": "1-24",
@@ -800,7 +793,7 @@
     {
       "tappa": "1-27",
       "voce": "i detti sulla bonifica e le paludi",
-      "legame": "Le terre di bonifica ferraresi sono state strappate alle acque: campo centrale della storia locale.",
+      "legame": "Il monumento ricorda Teodoro Bonati, l'ingegnere che studiò le acque del Ferrarese, una terra strappata alle paludi; il campo raccoglie i detti sui campi e l'aratura.",
       "curiosita": "",
       "segnalazione": "Legame debole con la bonifica: il detto riguarda l'aratura (solchi diritti) in senso figurato.",
       "fonti": [
@@ -818,8 +811,7 @@
         "detto": "Arar drit e far bel solch",
         "significato": "In senso figurato, diportarsi bene; eseguire con impegno ed esattezza i propri doveri.",
         "fonte": "Ferri 1889, s.v. Arar"
-      },
-      "legame_da_riscrivere": "il legame passa dalla persona, non dal luogo: va riscritto"
+      }
     },
     {
       "tappa": "1-28",
@@ -891,27 +883,27 @@
     },
     {
       "tappa": "1-30",
-      "voce": "i detti sul calcio e il tifo",
-      "legame": "Lo stadio di Ferrara è lo stadio della SPAL: il campo raccoglie i detti del tifo.",
+      "voce": "i detti sui santi",
+      "legame": "La chiesa della Certosa è dedicata a san Cristoforo, il santo che aiuta chi è in cammino. Il campo raccoglie i detti sui santi.",
       "curiosita": "",
       "segnalazione": "",
       "fonti": [
         "https://archive.org/details/vocabolarioferr00ferrgoog"
       ],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
-      ],
+      "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "SPAL stadio Paolo Mazza",
-        "Lido di Spina"
+        "San Cristoforo alla Certosa Ferrara",
+        "Saint Christopher"
       ],
-      "esempio_noto": {
-        "detto": "An s'dis gat fin che al n'è in t'al sàch",
-        "significato": "Non cantar vittoria fin che non ne sei sicuro; non dir quattro se non l'hai nel sacco (proverbio).",
-        "fonte": "Ferri 1889, s.v. Gàt"
-      },
-      "da_riscrivere": "segnaposto: questa voce non c'entra con Certosa: chiesa di San Cristoforo, ne serve una nuova"
+      "esempio_noto": [
+        {
+          "detto": "Pr'andar in zò tuti i Sant aiuta",
+          "significato": "A scendere ogni santo aiuta: quando la strada è facile tutti danno una mano (proverbio).",
+          "fonte": "Ferri 1889, s.v. Inzó"
+        }
+      ],
+      "sostituita": "«i detti sul calcio e il tifo»: non c'entrava con Certosa: chiesa di San Cristoforo (24/12/2026)."
     },
     {
       "tappa": "2-1",
