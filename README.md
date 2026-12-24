@@ -233,7 +233,7 @@ I7 confronta i numeri che **una** sezione dichiara con il suo file. La regola ch
 |---|---|
 | Documenti con un controllo dichiarato | **15** |
 | Documenti senza controllo | **21** |
-| Numeri in prosa contati | **3151** |
+| Numeri in prosa contati | **3150** |
 | Documenti interamente guardati | **0** |
 | Dichiarazioni senza riscontro nel codice | **0** |
 
