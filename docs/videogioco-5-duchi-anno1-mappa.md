@@ -1,5 +1,5 @@
 ---
-titolo: Videogioco "I cinque duchi" — Anno I sulla mappa di Ferrara: il percorso unico
+titolo: 'Videogioco "I cinque duchi" — Anno I sulla mappa di Ferrara: il percorso unico'
 tipo: normativo
 versione: 0.10
 data: 2026-10-06

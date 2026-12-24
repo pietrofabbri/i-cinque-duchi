@@ -1,5 +1,5 @@
 ---
-titolo: Videogioco "I cinque duchi" — il sistema linguistico: sei lingue, novecento livelli
+titolo: 'Videogioco "I cinque duchi" — il sistema linguistico: sei lingue, novecento livelli'
 tipo: normativo
 versione: 0.11
 data: 2026-12-09

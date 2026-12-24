@@ -1,5 +1,5 @@
 ---
-titolo: Videogioco "I cinque duchi" — Storico: come ci si è arrivati
+titolo: 'Videogioco "I cinque duchi" — Storico: come ci si è arrivati'
 tipo: storico
 versione: 0.11
 data: 2026-10-08

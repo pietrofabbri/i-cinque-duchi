@@ -1,5 +1,5 @@
 ---
-titolo: Videogioco "I cinque duchi" — Come si gioca: interazione, strumenti veri, carte dei personaggi, memoria, contesto
+titolo: 'Videogioco "I cinque duchi" — Come si gioca: interazione, strumenti veri, carte dei personaggi, memoria, contesto'
 tipo: normativo
 versione: 0.9
 data: 2026-10-07

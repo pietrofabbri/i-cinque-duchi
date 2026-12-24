@@ -261,6 +261,7 @@ Il §3.1 contiene le **decisioni di Pietro**, cioè le scelte di progetto: non s
 
 **Documenti**
 - Ogni `.md` ha un'intestazione YAML (`titolo`, `versione`, `data`, `autore`, `documenti collegati`) e un **registro delle modifiche** in fondo.
+- **Un valore dell'intestazione che contiene «: » va tra virgolette**, e un campo non si ripete: altrimenti l'intestazione non è YAML valido e il grafo di `2b` legge male il titolo. Lo controlla `python3 sorgenti/intestazioni.py`, e `--correggi` mette le virgolette.
 - A ogni modifica si aumenta la versione e si aggiunge una riga al registro.
 - **Ogni documento dichiara il suo tipo** nell'intestazione (`tipo:`), uno fra cinque (decisione del 06/10/2026):
   - `normativo`: che cosa è deciso, scritto al presente. Non racconta come ci si è arrivati;

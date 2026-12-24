@@ -1,5 +1,5 @@
 ---
-titolo: Videogioco "I cinque duchi" — Anno I, Ferrara: narrazione, personaggi, luoghi
+titolo: 'Videogioco "I cinque duchi" — Anno I, Ferrara: narrazione, personaggi, luoghi'
 tipo: normativo
 versione: 0.3
 data: 2026-09-30

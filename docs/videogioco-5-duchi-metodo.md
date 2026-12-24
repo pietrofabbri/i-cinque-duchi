@@ -1,5 +1,5 @@
 ---
-titolo: Videogioco "I cinque duchi" — Metodo: come si lavora ai dati, ai controlli e ai documenti
+titolo: 'Videogioco "I cinque duchi" — Metodo: come si lavora ai dati, ai controlli e ai documenti'
 tipo: normativo
 versione: 0.1
 data: 2026-10-06
