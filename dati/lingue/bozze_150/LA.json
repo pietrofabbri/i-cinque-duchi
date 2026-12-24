@@ -2552,21 +2552,22 @@
   },
   {
    "tappa": "5-7",
-   "voce": "I corvi della Torre",
-   "latino": "corvus",
-   "legame": "Se i corvi lasciano la Torre cade il regno.",
-   "curiosita": "",
+   "voce": "Il profeta del terremoto",
+   "latino": "terrae motus",
+   "legame": "Nel 1761 due piccole scosse spaventarono Londra, e un soldato annunciò che una terza avrebbe distrutto la città.",
+   "curiosita": "Le scosse erano arrivate a un mese esatto l'una dall'altra, e in migliaia credettero che ne sarebbe venuta un'altra dopo un mese. Il 5 aprile non successe niente.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Historic Royal Palaces"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Memoirs-of-Extraordinary-Popular-Delusions-and-the-Madness-of-Crowds_24518/master/24518-0.txt",
+    "C. Mackay, Popular Delusions (1852), «Modern Prophecies»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Tower ravens",
-    "London"
+    "London earthquake 1761",
+    "William Bell prophecy"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sui corvi della Torre di Londra."
+   "sostituita": "I corvi della Torre: nessuna fonte aperta li conferma"
   },
   {
    "tappa": "5-8",
@@ -2612,14 +2613,15 @@
    "tappa": "5-10",
    "voce": "La notte di Valpurga",
    "latino": "Walpurgis",
-   "legame": "Falò a Stoccolma.",
-   "curiosita": "",
+   "legame": "In Svezia, il Paese di Stoccolma, la notte di Valpurga si accendono i falò e i ragazzi cantano.",
+   "curiosita": "I fuochi salutano la fine dell'inverno lungo e buio. Il nome viene da una santa, Valpurga.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Little-Erik-of-Sweden_36333/master/36333-8.txt",
+    "Little Erik of Sweden (racconto con note sulle usanze svedesi)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Walpurgis Stockholm",
     "bonfire"
@@ -2664,21 +2666,22 @@
   },
   {
    "tappa": "5-13",
-   "voce": "Newton alchimista",
-   "latino": "Jeova sanctus unus",
-   "legame": "Newton e l'alchimia.",
-   "curiosita": "",
+   "voce": "Newton contro l'astrologia",
+   "latino": "astrologia iudiciaria",
+   "legame": "Newton cominciò a studiare matematica a Cambridge per scoprire se l'astrologia dicesse il vero.",
+   "curiosita": "Provò a costruire un oroscopo usando la geometria di Euclide, e concluse che era una sciocchezza.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Keynes"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Life-of-Sir-Isaac-Newton_53311/master/53311-0.txt",
+    "D. Brewster, The Life of Sir Isaac Newton (1831)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Newton",
-    "Trinity College"
+    "Newton Cambridge",
+    "horoscope chart"
    ],
-   "verifica_testi_locali": "Passo non trovato: l'anagramma «Jeova sanctus unus» di Newton è moderno, non in fonti/latino."
+   "sostituita": "Newton alchimista: anagramma latino non trovato in una fonte aperta"
   },
   {
    "tappa": "5-14",
@@ -2700,21 +2703,22 @@
   },
   {
    "tappa": "5-15",
-   "voce": "Il tredicesimo piano",
-   "latino": "tredecim",
-   "legame": "Palazzi senza 13° piano.",
-   "curiosita": "",
+   "voce": "Le indovine di New York",
+   "latino": "ars divinandi",
+   "legame": "A metà Ottocento a New York le indovine mettevano annunci sui giornali e avevano in tutto più di duecento clienti al giorno.",
+   "curiosita": "Un giornalista andò a farsi leggere le carte da quasi tutte. Ognuna gli promise un futuro diverso, e lui ci scrisse un libro pieno di ironia.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Articoli"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Witches-of-New-York_31717/master/31717-8.txt",
+    "M. Thomson, The Witches of New York (1858)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Elevator 13",
-    "New York"
+    "fortune teller 1850s New York",
+    "tarot cards"
    ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sul tredicesimo piano."
+   "sostituita": "Il tredicesimo piano: nessuna fonte aperta"
   },
   {
    "tappa": "5-16",
@@ -2853,40 +2857,43 @@
   },
   {
    "tappa": "5-23",
-   "voce": "La paura dei buchi neri del CERN",
-   "latino": "dies irae",
-   "legame": "Timori 2008.",
-   "curiosita": "",
+   "voce": "I processi alle streghe di Ginevra",
+   "latino": "crimen magiae",
+   "legame": "A Ginevra si condannava a morte per stregoneria ancora nel 1652: fu l'ultima esecuzione nei cantoni protestanti svizzeri.",
+   "curiosita": "Nel 1701 un professore tedesco, Thomasius, scrisse contro questi processi una tesi in latino: «De crimine magiae», cioè il reato di magia.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Guardian"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Memoirs-of-Extraordinary-Popular-Delusions-and-the-Madness-of-Crowds_24518/master/24518-0.txt",
+    "C. Mackay, Popular Delusions (1852), «The Witch Mania»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "CERN",
-    "LHC"
+    "Geneva witch trials",
+    "Thomasius De crimine magiae"
    ],
-   "verifica_testi_locali": "Passo non trovato: «dies irae» è un inno medievale, non in fonti/latino."
+   "sostituita": "La paura dei buchi neri del CERN: nessuna fonte aperta"
   },
   {
    "tappa": "5-24",
-   "voce": "I portafortuna di Cheltenham",
-   "latino": "fortes fortuna adiuvat",
-   "legame": "Superstizioni corse.",
-   "curiosita": "",
-   "segnalazione": "Debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Terenzio, Phormio 203"
+   "voce": "La credenza delle mungitrici",
+   "latino": "variolae vaccinae",
+   "legame": "Nel Gloucestershire, la contea di Cheltenham, si credeva che chi prendeva il vaiolo delle mucche non prendesse più quello umano.",
+   "curiosita": "Il medico Jenner prese sul serio la diceria dei contadini, la controllò e scoprì che era vera. Da «vacca» viene la parola «vaccino».",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/An-Inquiry-into-the-Causes-and-Effects-of-the-Variolae-VaccinaeA-Disease-Discovered-in-Some-o__29414/master/29414-8.txt",
+    "E. Jenner, An Inquiry into the Causes and Effects of the Variolae Vaccinae (1798)",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-15-Slice-3-Japan---part--to--Jeveros-_41156/master/41156-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Jenner, Edward»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Cheltenham",
-    "horse racing"
+    "Edward Jenner",
+    "cowpox milkmaid"
    ],
-   "latino_testo": "Terenzio, Phormio 203: «tanto mage te advigilare aequomst: fortis fortuna adiuvat»; Livio 8.29.5: «eventus docuit fortes fortunam iuvare».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library). Il legame con Cheltenham non è in testi locali."
+   "sostituita": "I portafortuna di Cheltenham: legame debole, nessuna fonte"
   },
   {
    "tappa": "5-25",

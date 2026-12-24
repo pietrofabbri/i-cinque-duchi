@@ -2386,14 +2386,14 @@
   {
    "tappa": "5-1",
    "voce": "il Green River",
-   "legame": "Il Green River è una bibita verde nata a Chicago nel 1919.",
-   "curiosita": "",
+   "legame": "Il Green River è una bibita verde al limone e lime, prodotta a Chicago dal 1919.",
+   "curiosita": "Oggi si vende soprattutto a San Patrizio, quando Chicago tinge di verde anche il suo fiume.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Chicago Tribune, storia del Green River"
+   "fonti": [
+    "https://www.atlasobscura.com/foods/green-river-soda"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Green River soda",
     "Chicago"
@@ -2461,19 +2461,22 @@
   },
   {
    "tappa": "5-5",
-   "voce": "il tè freddo",
-   "legame": "Il tè freddo è la bevanda estiva americana.",
-   "curiosita": "",
-   "segnalazione": "Nessun legame verificato con Los Alamos: da sostituire.",
-   "fonti": [],
-   "fonti_da_controllare": [],
-   "verificata": false,
-   "termini_immagine": [
-    "iced tea",
-    "Los Alamos"
+   "voce": "il tè al ponte di Otowi",
+   "legame": "Vicino a Los Alamos, al ponte di Otowi, Edith Warner serviva tè e torta agli scienziati del progetto segreto.",
+   "curiosita": "La sua torta al cioccolato era famosa. Per andare da lei non serviva il permesso speciale richiesto per uscire fino a Santa Fe.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.nps.gov/places/otowi-bridge-edith-warner-s-house.htm"
    ],
-   "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna"
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Edith Warner tea room",
+    "Otowi Bridge"
+   ],
+   "parola_greca": "γέφυρα (géphyra)",
+   "legame_greco": "diretto: «ponte»",
+   "sostituita": "il tè freddo: nessun legame con Los Alamos"
   },
   {
    "tappa": "5-6",
@@ -2611,14 +2614,14 @@
   {
    "tappa": "5-13",
    "voce": "il caffè della Trojan Room",
-   "legame": "Alla Trojan Room del laboratorio di informatica di Cambridge nel 1991 fu messa la prima webcam, puntata su una caffettiera.",
-   "curiosita": "",
+   "legame": "Nel 1991, al laboratorio di informatica di Cambridge, una telecamera fu puntata sulla caffettiera della Trojan Room.",
+   "curiosita": "Serviva a sapere se c'era ancora caffè senza alzarsi. Nel 1993 finì in rete e diventò la prima webcam.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cambridge Computer Laboratory, Trojan Room coffee pot"
+   "fonti": [
+    "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Trojan Room coffee pot",
     "Cambridge Computer Laboratory"

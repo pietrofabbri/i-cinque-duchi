@@ -2174,16 +2174,16 @@
     },
     {
       "tappa": "5-1",
-      "voce": "le vetrate Tiffany",
-      "gesto": "avvolgere i bordi del vetro con nastro di rame e saldare",
-      "legame": "A Chicago, il Cultural Center ha una cupola Tiffany.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Chicago Cultural Center"
+      "voce": "la cupola di vetro Tiffany",
+      "gesto": "unire i pezzi di vetro con strisce di piombo",
+      "legame": "Al Cultural Center di Chicago c'è una cupola Tiffany larga più di 11 metri.",
+      "curiosita": "È fatta con circa 30.000 pezzi di vetro. Per restaurarla li hanno smontati, puliti a mano e rimontati.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.chicago.gov/city/en/depts/dca/supp_info/pbh.html"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Tiffany dome Chicago",
         "vetrata Tiffany"
@@ -2193,14 +2193,14 @@
       "tappa": "5-2",
       "voce": "il legno curvato Thonet",
       "gesto": "piegare il legno a vapore su una forma",
-      "legame": "Michael Thonet iniziò la sua produzione a Vienna.",
-      "curiosita": "",
+      "legame": "Michael Thonet si trasferì a Vienna e lì aprì con i figli la fabbrica di sedie in legno curvato.",
+      "curiosita": "Le sue sedie viaggiavano smontate, in pacchi piatti, e si montavano all'arrivo. Della famosa numero 14 se ne sono vendute più di 50 milioni.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Thonet"
+      "fonti": [
+        "https://www.vam.ac.uk/articles/thonet-and-the-invention-of-bentwood-furniture"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Thonet bentwood chair",
         "sedia Thonet"
@@ -2338,14 +2338,14 @@
       "tappa": "5-10",
       "voce": "le sculture lignee del Vasa",
       "gesto": "intagliare il legno con la sgorbia",
-      "legame": "La nave Vasa ha sculture in legno.",
-      "curiosita": "",
+      "legame": "La nave Vasa, oggi in un museo di Stoccolma, era coperta di oltre 700 sculture e decorazioni.",
+      "curiosita": "Oggi le vediamo scure, ma allora erano di colori forti e con molta foglia d'oro. Lo scultore più importante, Mårten Redtmer, era tedesco.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Vasamuseet"
+      "fonti": [
+        "https://www.vasamuseet.se/en/vasa-history/art"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Vasa ship carvings",
         "Vasa sculture"
@@ -2404,33 +2404,34 @@
     },
     {
       "tappa": "5-14",
-      "voce": "il vetro soffiato del New Jersey",
-      "gesto": "soffiare nella canna",
-      "legame": "Il New Jersey, lo stato di Princeton, ha una lunga tradizione vetraria (Millville, Wheaton).",
-      "curiosita": "",
-      "segnalazione": "Voce debole: nessun vetraio di Princeton noto; legame solo regionale.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Wheaton Arts"
+      "voce": "i mostri scolpiti di Princeton",
+      "gesto": "scolpire la pietra con mazzuolo e scalpello",
+      "legame": "Sugli edifici dell'università di Princeton ci sono decine di doccioni e figure scolpite.",
+      "curiosita": "Non fanno solo paura: tra loro ci sono una scimmia con la macchina fotografica e una scimmia che legge.",
+      "segnalazione": "",
+      "fonti": [
+        "https://princeton.edu/news/2010/10/28/creatures-abound-princetons-campus"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "New Jersey glass",
-        "vetro New Jersey"
-      ]
+        "Princeton gargoyles",
+        "gargoyle carving"
+      ],
+      "sostituita": "il vetro soffiato del New Jersey: nessun legame con Princeton"
     },
     {
       "tappa": "5-15",
       "voce": "gli operai del ferro dei grattacieli",
       "gesto": "ribattere i rivetti rossi",
-      "legame": "Gli operai mohawk lavorarono sulle strutture d'acciaio dei grattacieli di New York.",
-      "curiosita": "",
-      "segnalazione": "Da confermare su una fonte (Smithsonian).",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Smithsonian"
+      "legame": "Gli operai mohawk montarono l'acciaio di grandi grattacieli di New York, come l'Empire State Building.",
+      "curiosita": "Lavoravano in quattro: uno scaldava il rivetto, uno lo prendeva al volo, uno lo teneva fermo e uno lo ribatteva.",
+      "segnalazione": "",
+      "fonti": [
+        "https://history.com/news/mohawk-skywalkers-ironworkers-new-york-skyscrapers"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Mohawk ironworkers",
         "operai grattacieli"
@@ -2459,14 +2460,14 @@
       "tappa": "5-17",
       "voce": "i murales di Los Angeles",
       "gesto": "dipingere su grande parete",
-      "legame": "Los Angeles è la città dei grandi murales, come la Great Wall of Los Angeles.",
-      "curiosita": "",
+      "legame": "A Los Angeles il Great Wall è un murale lungo circa 800 metri, dipinto sull'argine di un canale.",
+      "curiosita": "Lo guidò l'artista Judy Baca con più di 400 persone, tra cui molti ragazzi. Ci vollero cinque estati.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "SPARC"
+      "fonti": [
+        "https://www.npr.org/2024/07/04/nx-s1-4914135/a-half-mile-long-mural-in-los-angeles-celebrates-the-history-of-california"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Great Wall of Los Angeles",
         "murales Los Angeles"
@@ -2476,14 +2477,14 @@
       "tappa": "5-18",
       "voce": "i jeans con i rivetti",
       "gesto": "cucire e fissare i rivetti",
-      "legame": "Levi Strauss fondò a San Francisco la sua azienda.",
-      "curiosita": "",
+      "legame": "Il mercante Levi Strauss, di San Francisco, brevettò nel 1873 con il sarto Jacob Davis i pantaloni con i rivetti.",
+      "curiosita": "L'idea nacque dalla moglie di un operaio, che chiese a Davis dei pantaloni che non si strappassero sempre.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Levi Strauss"
+      "fonti": [
+        "https://www.levistrauss.com/our-story/the-history-of-denim/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Levi Strauss rivets",
         "jeans rivetti"
@@ -2590,14 +2591,14 @@
       "tappa": "5-24",
       "voce": "i balconi in ghisa di Cheltenham",
       "gesto": "colare la ghisa negli stampi",
-      "legame": "Cheltenham è una città Regency, nota per i balconi in ferro e ghisa.",
-      "curiosita": "",
-      "segnalazione": "Legame con l'ufficio riservato del 1970 solo per la città (GCHQ).",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Cheltenham Civic Society"
+      "legame": "Cheltenham è famosa per i balconi e le verande in ferro e ghisa del primo Ottocento.",
+      "curiosita": "Uno dei disegni più amati era «cuore e caprifoglio». La ghisa colata negli stampi permetteva di fare pezzi tutti uguali.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.cheltenham.gov.uk/download/downloads/id/1344/the_conservation_and_renewal_of_historic_ironwork.pdf"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Cheltenham ironwork",
         "balcone Cheltenham"
@@ -2662,14 +2663,14 @@
       "tappa": "5-28",
       "voce": "il vetro soffiato di Chihuly",
       "gesto": "soffiare e girare la canna",
-      "legame": "Chihuly Garden and Glass a Seattle.",
-      "curiosita": "",
+      "legame": "Dale Chihuly, maestro del vetro soffiato, studiò a Seattle e fondò lì vicino una scuola di vetro.",
+      "curiosita": "Dopo un incidente perse la vista da un occhio. Da allora disegna le opere e altri maestri le soffiano per lui.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Chihuly Garden and Glass"
+      "fonti": [
+        "https://www.historylink.org/file/7754"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Chihuly glass",
         "Chihuly Seattle"

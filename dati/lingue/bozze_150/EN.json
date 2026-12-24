@@ -2234,14 +2234,14 @@
     {
       "tappa": "5-2",
       "voce": "il valzer viennese",
-      "legame": "Johann Strauss figlio rese Vienna capitale del valzer.",
-      "curiosita": "",
-      "segnalazione": "Da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: «Waltz»"
+      "legame": "Johann Strauss figlio, nato a Vienna, era chiamato «il re del valzer»; Sul bel Danubio blu fu suonato lì la prima volta nel 1867.",
+      "curiosita": "All'inizio il valzer faceva scandalo: era veloce e si ballava abbracciati, cosa mai vista nei balli eleganti.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.ebsco.com/research-starters/history/johann-strausss-blue-danube-premieres-vienna"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Johann Strauss",
         "Vienna"
@@ -2720,14 +2720,14 @@
     {
       "tappa": "5-30",
       "voce": "il Conservatorio Frescobaldi",
-      "legame": "Il Conservatorio di Ferrara porta il nome di Girolamo Frescobaldi.",
-      "curiosita": "",
-      "segnalazione": "Da confermare sul sito.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Sito del conservatorio"
+      "legame": "Il Conservatorio di Ferrara porta il nome di Girolamo Frescobaldi, musicista ferrarese del Seicento.",
+      "curiosita": "Sta dove c'era l'ospedale di Sant'Anna. Accanto all'auditorium si conserva la cella in cui fu rinchiuso il poeta Tasso.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.museoferrara.it/en/view/s/26e08c9b0205404183ace79aad8f658d"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Conservatorio Ferrara",
         "Frescobaldi"
