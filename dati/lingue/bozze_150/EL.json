@@ -2174,21 +2174,24 @@
   },
   {
    "tappa": "4-21",
-   "voce": "l'agua de azahar",
-   "legame": "L'agua de azahar, acqua di fiori d'arancio, è un'eredità araba della Spagna, usata anche per il marzapane di Toledo.",
-   "curiosita": "Antologia significa «raccolta di fiori».",
-   "segnalazione": "Da verificare il legame con Toledo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Real Academia Española, voce «azahar»"
+   "voce": "l'acqua del Tago",
+   "legame": "Toledo sta in alto, sopra il fiume Tago. Nel Cinquecento l'ingegnere Juanelo Turriano, nato in Italia, costruì una macchina che portava l'acqua dal fiume fino all'Alcázar, più in alto di quanto si fosse mai fatto.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Artificio_de_Juanelo",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+    "Strabone, Geografia 2.4.4"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "azahar water",
-    "Toledo Spain"
+    "Artificio de Juanelo Toledo",
+    "Tagus Toledo"
    ],
-   "parola_greca": "ἄνθος (ánthos)",
-   "legame_greco": "diretto: «fiore»; azahar viene dall'arabo az-zahr, «fiore»"
+   "parola_greca": "Τάγος (Tágos)",
+   "legame_greco": "diretto: nome greco del fiume, in Strabone",
+   "sostituita": "«l'agua de azahar»: nessuna fonte aperta lega l'acqua di fiori d'arancio a Toledo; l'acqua di fior d'arancio c'è già nella tappa 1-17."
   },
   {
    "tappa": "4-22",

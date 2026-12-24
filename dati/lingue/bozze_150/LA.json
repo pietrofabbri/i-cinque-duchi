@@ -2084,20 +2084,20 @@
   {
    "tappa": "4-14",
    "voce": "I presagi prima di Cortés",
-   "latino": "De orbe novo",
-   "legame": "Motecuhzoma avrebbe visto presagi.",
+   "latino": "omina",
+   "legame": "Il Codice fiorentino, scritto in Messico nel Cinquecento, racconta otto prodigi che avrebbero annunciato a Tenochtitlán l'arrivo degli spagnoli: una cometa, un tempio in fiamme, una donna fantasma che piangeva nella notte.",
    "curiosita": "",
-   "segnalazione": "Fonte latina debole; tappa debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Sahagún; Pietro Martire"
+   "segnalazione": "I presagi furono scritti dopo la conquista: può darsi che siano stati immaginati a cose fatte.",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Moctezuma_II"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Tenochtitlan",
     "omens"
    ],
-   "verifica_testi_locali": "Passo non trovato: Pietro Martire d'Anghiera (De orbe novo) non è in fonti/latino."
+   "verifica_testi_locali": "Nessun testo latino locale sui presagi: la voce si regge sulla pagina aperta, che cita il libro XII del Codice fiorentino."
   },
   {
    "tappa": "4-15",
@@ -2204,7 +2204,7 @@
    "tappa": "4-20",
    "voce": "La scarpa di Augusto",
    "latino": "laevus calceus",
-   "legame": "Celio Calcagnini, umanista ferrarese, dedicò a Ercole II alcuni dialoghi. In una lettera ricorda un presagio famoso: il giorno in cui rischiò la vita in una rivolta di soldati, Augusto si era infilato la scarpa sinistra al posto della destra.",
+   "legame": "Celio Calcagnini, umanista ferrarese, dedicò a Ercole II alcuni dialoghi. In una lettera ricorda un presagio famoso: il giorno in cui rischiò la vita in una rivolta di soldati, Augusto si era infilato male la scarpa sinistra.",
    "curiosita": "",
    "segnalazione": "",
    "fonti": [
@@ -2336,7 +2336,7 @@
    "tappa": "4-26",
    "voce": "La cerva bianca di Sertorio",
    "latino": "cerva alba",
-   "legame": "In Spagna il generale romano Sertorio aveva una cerva bianca. Fece credere ai soldati iberici che venisse dalla dea Diana e gli rivelasse i segreti dei nemici: per questo gli obbedivano come a un dio.",
+   "legame": "In Spagna il generale romano Sertorio aveva una cerva bianca. Fece credere ai soldati iberici che venisse dalla dea Diana e che gli dicesse che cosa fare: per questo gli obbedivano come a un dio.",
    "curiosita": "Quando la cerva si perse e fu ritrovata, Sertorio finse di averne sognato il ritorno e la fece entrare all'improvviso davanti a tutti.",
    "segnalazione": "",
    "fonti": [

@@ -1929,14 +1929,14 @@
     {
       "tappa": "4-15",
       "voce": "il modo ionico",
-      "legame": "Il modo ionico prende il nome dalla Ionia; nella teoria occidentale corrisponde alla scala maggiore.",
+      "legame": "Il modo ionico prende il nome dai Greci della Ionia. Glielo diede il teorico Glareano nel 1547, al tempo di Ercole II: è la nostra scala maggiore, quella di do.",
       "curiosita": "",
-      "segnalazione": "Da confermare su Grove.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Grove: «Mode»"
+      "segnalazione": "",
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Ionian_mode"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Modo ionico",
         "Ionia"

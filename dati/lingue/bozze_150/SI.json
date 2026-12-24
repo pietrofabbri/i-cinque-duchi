@@ -1679,14 +1679,14 @@
       "tappa": "4-4",
       "voce": "gli artigiani di Deir el-Medina",
       "gesto": "dipingere i geroglifici sulla parete",
-      "legame": "Gli artigiani delle tombe tebane vivevano a Deir el-Medina.",
-      "curiosita": "",
+      "legame": "A Deir el-Medina, davanti a Tebe, viveva il villaggio degli artigiani che scavavano e decoravano le tombe dei faraoni. Non erano schiavi: erano liberi, pagati dallo stato con razioni di cibo.",
+      "curiosita": "Una volta le razioni tardarono troppo: gli operai posarono gli attrezzi e se ne andarono. È uno dei primi scioperi della storia.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Deir el-Medina"
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Deir_el-Medina"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Deir el-Medina",
         "Valle dei Re artigiani"
