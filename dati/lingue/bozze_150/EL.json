@@ -2671,14 +2671,14 @@
   {
    "tappa": "5-16",
    "voce": "il succo di ciliegia",
-   "legame": "Lo stato di Washington è un grande produttore di ciliegie.",
-   "curiosita": "Il nome viene da Κερασοῦς, città del Mar Nero.",
+   "legame": "Lo Stato di Washington, quello di Seattle, è il primo produttore americano di ciliegie dolci.",
+   "curiosita": "La varietà più famosa, la Bing, porta il nome di Ah Bing, il cinese che guidava gli operai del frutteto.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Washington Tree Fruit Research Commission"
+   "fonti": [
+    "https://magazine.wsu.edu/2019/08/02/rainier-cherries/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "cherry juice",
     "Seattle"
@@ -2688,19 +2688,22 @@
   },
   {
    "tappa": "5-17",
-   "voce": "l'agua fresca",
-   "legame": "L'agua fresca, a Los Angeles, è la bevanda dei venditori ambulanti messicani.",
-   "curiosita": "",
+   "voce": "il succo d'arancia di Los Angeles",
+   "legame": "Nel 1926 Julius Freed aprì in centro a Los Angeles un chiosco di succo d'arancia.",
+   "curiosita": "Tre anni dopo il suo agente immobiliare lo cambiò con ghiaccio tritato e una polvere segreta. Nacque così la bibita Orange Julius, e gli incassi quintuplicarono.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [],
-   "verificata": false,
-   "termini_immagine": [
-    "agua fresca",
-    "Los Angeles"
+   "fonti": [
+    "https://www.sjpl.org/blogs/post/looking-back-a-devilish-good-drink-remembering-orange-julius/"
    ],
-   "parola_greca": "ὕδωρ (hýdōr)",
-   "legame_greco": "diretto: «acqua»"
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Orange Julius 1926",
+    "orange juice stand Los Angeles"
+   ],
+   "parola_greca": "πορτοκάλι (portokáli)",
+   "legame_greco": "indiretto: parola greca moderna",
+   "sostituita": "l'agua fresca: nessuna fonte aperta la lega a Los Angeles"
   },
   {
    "tappa": "5-18",
@@ -2842,12 +2845,14 @@
   {
    "tappa": "5-25",
    "voce": "il seltz",
-   "legame": "Il seltz è la bevanda di New York e del New Jersey.",
-   "curiosita": "",
+   "legame": "Il seltz in bottiglia col sifone si consegna ancora a casa a New York e in parte del New Jersey, lo Stato di Murray Hill.",
+   "curiosita": "È solo acqua del rubinetto con le bollicine. Una fabbrica di Brooklyn riempie le bottiglie con una macchina di più di cent'anni fa.",
    "segnalazione": "",
-   "fonti": [],
+   "fonti": [
+    "https://jewishstandard.timesofisrael.com/once-more-with-fizz/"
+   ],
    "fonti_da_controllare": [],
-   "verificata": false,
+   "verificata": true,
    "termini_immagine": [
     "seltzer siphon",
     "Murray Hill"

@@ -2550,9 +2550,6 @@
       "termini_immagine": [
         "Kinderdijk windmill",
         "mugnaio mulino"
-      ],
-      "f": [
-        "Comune di Rotterdam: Kinderdijk"
       ]
     },
     {
@@ -2612,7 +2609,7 @@
     {
       "tappa": "5-25",
       "voce": "il primo transistor fatto a mano",
-      "gesto": "incollare una striscia d'oro e tagliarla sottile",
+      "gesto": "fissare una striscia d'oro e aprirvi una fessura sottile",
       "legame": "Ai Bell Labs, nel dicembre 1947, Walter Brattain montò a mano il primo transistor.",
       "curiosita": "Era un triangolo di plastica con una striscia d'oro, spinto da una molla su un pezzetto di germanio. La fessura nell'oro doveva essere sottilissima.",
       "segnalazione": "",

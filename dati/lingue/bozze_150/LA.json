@@ -2496,19 +2496,19 @@
    "tappa": "5-4",
    "voce": "Il placebo",
    "latino": "placebo",
-   "legame": "Effetto placebo.",
-   "curiosita": "",
+   "legame": "A Bethesda l'NIH studia l'effetto placebo: a volte ci si sente meglio solo perché ci si aspetta che la cura funzioni.",
+   "curiosita": "«Placebo» in latino vuol dire «piacerò»: era la prima parola di una preghiera per i morti. Un placebo può calmare il dolore, ma non guarisce le infezioni.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "NIH"
+   "fonti": [
+    "https://newsinhealth.nih.gov/node/5056",
+    "https://www.jameslindlibrary.org/articles/william-cullen-and-a-missing-mind-body-link-in-the-early-history-of-placebos/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "NIH Bethesda",
     "placebo"
-   ],
-   "verifica_testi_locali": "Passo non trovato: «placebo» viene dalla Vulgata (Salmo 114,9), non in fonti/latino."
+   ]
   },
   {
    "tappa": "5-5",
@@ -2552,7 +2552,7 @@
   {
    "tappa": "5-7",
    "voce": "Il profeta del terremoto",
-   "latino": "terrae motus",
+   "latino": "vaticinium",
    "legame": "Nel 1761 due piccole scosse spaventarono Londra, e un soldato annunciò che una terza avrebbe distrutto la città.",
    "curiosita": "Le scosse erano arrivate a un mese esatto l'una dall'altra, e in migliaia credettero che ne sarebbe venuta un'altra dopo un mese. Il 5 aprile non successe niente.",
    "segnalazione": "",
@@ -2682,9 +2682,9 @@
   },
   {
    "tappa": "5-14",
-   "voce": "L'ignorabimus",
+   "voce": "L'ignorabimus di Hilbert",
    "latino": "ignorabimus",
-   "legame": "Hilbert non accettava che in matematica ci fosse un «ignorabimus», un «non lo sapremo mai». A Princeton, nel 1936, Church gli diede torto.",
+   "legame": "Hilbert diceva che in matematica non esiste «ignorabimus», cioè «non lo sapremo mai». A Princeton, nel 1936, Church trovò invece un limite.",
    "curiosita": "Church dimostrò in due pagine che nessun procedimento automatico può decidere tutte le questioni di logica.",
    "segnalazione": "",
    "fonti": [
@@ -2703,7 +2703,7 @@
    "voce": "Le indovine di New York",
    "latino": "ars divinandi",
    "legame": "A metà Ottocento a New York le indovine mettevano annunci sui giornali e avevano in tutto più di duecento clienti al giorno.",
-   "curiosita": "Un giornalista andò a farsi leggere le carte da quasi tutte. Ognuna gli promise un futuro diverso, e lui ci scrisse un libro pieno di ironia.",
+   "curiosita": "Un giornalista andò a farsi leggere il futuro da molte di loro. Gli promisero ricchezze, tante mogli e perfino una morte vicina, e lui ci scrisse un libro pieno di ironia.",
    "segnalazione": "",
    "fonti": [
     "https://raw.githubusercontent.com/GITenberg/The-Witches-of-New-York_31717/master/31717-8.txt",
@@ -2762,7 +2762,7 @@
    "voce": "La Winchester House",
    "latino": "manes",
    "legame": "A San Jose, vicino a Palo Alto, c'è una villa di 160 stanze che si dice costruita per paura dei fantasmi.",
-   "curiosita": "La vedova Winchester aveva sposato il figlio del fabbricante dei fucili. Che la perseguitassero gli spiriti era un pettegolezzo: nessun documento lo conferma.",
+   "curiosita": "La vedova Winchester aveva sposato il figlio del fabbricante dei fucili. Che la perseguitassero gli spiriti era un pettegolezzo: la storica della casa non può confermarlo.",
    "segnalazione": "",
    "fonti": [
     "https://news.scu.edu/haunted-or-not-we-ask-the-winchester-historian/"
@@ -2803,7 +2803,8 @@
    "segnalazione": "",
    "fonti": [
     "https://archive.org/details/compendiohistori00guar",
-    "M. A. Guarini, Compendio historico delle chiese di Ferrara (1621)"
+    "M. A. Guarini, Compendio historico delle chiese di Ferrara (1621)",
+    "fonti/latino/isidoro-etymologiae.txt"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
@@ -2811,7 +2812,9 @@
     "San Francesco Ferrara",
     "fonte battesimale"
    ],
-   "sostituita": "L'alloro che respinge il fulmine: nessun legame con Ferrara"
+   "sostituita": "L'alloro che respinge il fulmine: nessun legame con Ferrara",
+   "latino_testo": "Isidoro, Etymologiae 4.7.7: «Comitialis autem dictus, quod apud gentiles cum comitiorum die cuiquam accidisset, comitia dimittebantur».",
+   "verifica_testi_locali": "Passo riscontrato."
   },
   {
    "tappa": "5-21",
