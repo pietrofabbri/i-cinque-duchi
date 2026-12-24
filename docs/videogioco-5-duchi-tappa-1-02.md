@@ -16,7 +16,7 @@ documenti collegati: videogioco-5-duchi-modello-di-livello.md, videogioco-5-duch
 
 1. chi parla: un «noi», i merciai, con un emblema al posto del volto;
 2. lo staio di marmo come oggetto della tappa, accanto alla bilancia;
-3. i quattro dialoghi e il motto della carta;
+3. i tre dialoghi e il motto della carta;
 4. lo spostamento del pin, che oggi cade dentro la Cattedrale;
 5. i tre meccanismi nuovi: `bilancia`, `tacca`, `campiona`;
 6. i due personaggi delle visioni: Guglielmo Adelardi e Crespino;
@@ -521,7 +521,7 @@ Crespino non ha una scheda: serve un codice nuovo e un emblema **[da fare]**. Di
 | Lo staio di marmo | Versi il grano: il livello sale liscio. Poi conti gli stai: «Il grano scorre. Gli stai si contano.» | Frizzi, II |
 | **Suono e note** (aggancio trasversale, Musica) | Tieni premuto: un suono sale senza salti. Tocchi i tasti: sale a gradini. «Le note sono i passi del suono.» | `quadro-trasversale.md` §2.3 |
 | La terrazza | «Da quassù i principi guardavano i tornei.» | Cittadella, p. 95 |
-| Mestieri vietati | «Nel 1574 una visita del vescovado vietò qui i mestieri sporchi o rumorosi.» Tocchi quelli che secondo te disturbavano | Cittadella, p. 95. Chi fece la visita è **da verificare**: Cittadella dice che la decretò il papa Pio V |
+| Mestieri vietati | «Nel 1574 la Chiesa vietò in queste botteghe i mestieri sporchi o rumorosi.» Tocchi quelli che secondo te disturbavano | Cittadella, p. 95. Fu una visita decretata dal papa Pio V; chi la fece è **da verificare** |
 | La monetina | Aggiungi una monetina al piatto: «Se non si muove, la bilancia non era giusta.» | statuto degli speziali del 1382, in Cittadella, p. 363 |
 
 ---
@@ -606,7 +606,7 @@ Valgono quelle della 1-1 (§14.0): il testo autentico viene prima del nucleo; gr
 
 **Confronto filologico**: nessuno a questo livello. Il confronto tra varietà della stessa parola chiede dati che il progetto non ha ancora.
 
-**Oggetto: i detti sui mestieri.** Ferri, 1889, voce *Camisa*: «Chi lavora à 'na camisa e chi an' lavora n'à dò». Ferri lo spiega così: «Chi fila ha una camicia, e chi non fila ne ha due». Tre esercizi facoltativi: ricomponi, abbina, trova *camicia*. Il detto è amaro, e fa discutere: chi lavora ha meno di chi non lavora? **Da proporre al traduttore** **[da fare]**: il detto non è nel suo elenco di proverbi.
+**Oggetto: i detti sui mestieri.** Ferri, 1889, voce *Camisa*: «Chi lavora à 'na camisa e chi an' lavora n'à dò». Ferri lo spiega così: «Chi fila ha una camicia, e chi non fila ne ha due» (il primo *fila* nella scansione è guasto e si ricava dalla seconda metà). Tre esercizi facoltativi: ricomponi, abbina, trova *camicia*. Il detto è amaro, e fa discutere: chi lavora ha meno di chi non lavora? **Da proporre al traduttore** **[da fare]**: il detto non è nel suo elenco di proverbi.
 
 **Test, le dieci domande**: 3 vero o falso su Nannini; 2 luoghi o lingua; 2 significati; 1 *marzàr*; 1 ricomposizione; 1 abbinamento. Tre scritte:
 
@@ -670,7 +670,7 @@ Valgono quelle della 1-1 (§14.0): il testo autentico viene prima del nucleo; gr
 
 **Esempi.** *B bit it*: *bit* è il passato di *bite*, mordere. *T took it*: *took* è il passato di *take*, prendere. Il nome della lettera *B* si sente all'inizio di *bee*, quello della *T* di *tea*.
 
-**Comprensione** (gradino 1): `vf`: «B ha dato un morso alla torta.» **vero**. `intruso`: *bit*, *took*, *had*, *pie*: quale non è un'azione? **pie**.
+**Comprensione** (gradino 1): `vf`: «B ha dato un morso alla torta.» **vero**. `intruso`: *bit*, *took*, *had*, *pie*: quale non è un verbo? **pie**.
 
 **Produzione** (gradino 2): `costruisci`: ascolti sei lettere, L, O, G, G, I, A, e le metti in fila: **LOGGIA**. In testo libero, fuori soglia: «Write one line for the letter L.»
 
@@ -706,7 +706,7 @@ e continua nominando la loro identità culturale e linguistica, comprese le ling
 
 **Esempi.** Nella 1-1 l'articolo 2 diceva che cos'è una lingua; qui l'articolo 30 parla di cultura. La storia della comunità sorda in Italia ha date importanti, come il congresso di Milano del 1880: **da verificare**, nessuna pagina è stata aperta.
 
-**Comprensione** (gradino 1): `vf`: «L'articolo parla solo di sport.» **falso**. `intruso`: *lingua*, *storie*, *arte*, *silenzio*: quale non è una parte della cultura? **silenzio**.
+**Comprensione** (gradino 1): `vf`: «L'articolo parla solo di sport.» **falso**. `intruso`: *lingua*, *storie*, *arte*, *statura*: quale non è una parte della cultura? **statura**.
 
 **Produzione**: la seconda pagina del quaderno dei segni: un segno visto nel video, descritto con mano, luogo e movimento. La valuta il docente.
 
@@ -718,7 +718,7 @@ e continua nominando la loro identità culturale e linguistica, comprese le ling
 
 **Confronto filologico**: nessuno, come nella 1-1.
 
-**Oggetto: il barbiere della piazza del Duomo.** Il 22 gennaio 1412 maestro Bonaventura, barbiere, compra una bottega fra la piazza e la Cattedrale, accanto a quella dell'«uffizio delle biade» che teneva lo staio del Comune (Frizzi, II, riscontrato). È anche il miglior legame fra una lingua e l'informatica di questa tappa. Non ha però nessun legame con la cultura sorda: è solo il mestiere di cui si descrive il gesto.
+**Oggetto: il barbiere della piazza del Duomo.** Il 22 gennaio 1412 maestro Bonaventura, barbiere, compra una bottega fra la piazza e la Cattedrale, accanto a quella dell'«uffizio delle biade» che teneva lo staio del Comune (Frizzi, II, riscontrato). Porta il giocatore accanto alla misura pubblica, cioè all'oggetto dell'informatica. Non ha però nessun legame con la cultura sorda: è solo il mestiere di cui si descrive il gesto.
 
 **Test, le dieci domande**: 3 sull'articolo; 2 gesto o segno; 2 sulla parola *cultura*; 2 sui parametri; 1 su come si chiama l'attenzione. Tre scritte:
 
@@ -768,7 +768,7 @@ e continua nominando la loro identità culturale e linguistica, comprese le ling
 | *o* breve e lunga | una lettera sola | due lettere: ο breve, ω lunga |
 | *a* breve e lunga | una lettera sola; a volte l'apice | una lettera sola, α |
 
-*Che cosa fa il giocatore*: riceve cinque suoni e li scrive nei due alfabeti. Poi risponde: «Quale scrittura perde meno informazioni sulla durata?» **quella greca, ma solo per *e* e *o***. È la lezione dell'informatica: una scrittura è un campionamento, e ogni scrittura decide che cosa tenere e che cosa lasciar cadere. Sono nozioni di grammatica corrente: vanno riscontrate su un manuale **[da fare]**.
+*Che cosa fa il giocatore*: riceve cinque suoni e li scrive nei due alfabeti. Poi risponde: «Quale scrittura perde meno informazioni sulla durata?» **quella greca, ma solo per *e* e *o***. È la lezione dell'informatica: una scrittura quantizza la voce, cioè la riduce a pochi segni, e ogni scrittura decide che cosa tenere e che cosa lasciar cadere. Sono nozioni di grammatica corrente: vanno riscontrate su un manuale **[da fare]**.
 
 ---
 
@@ -843,7 +843,7 @@ La parola che lo studente scrive in `FE` può dire da dove viene: resta nel suo 
 ### 17.3 Errori trovati nei dati, non corretti
 
 - `dati/lingue/bozze_150/LA.json`, voce della 1-2: per la loggia scrive «Frizzi IV (1506…)». In Frizzi la loggia è del marzo **1473**, e Cittadella lo conferma.
-- `dati/lingue/bozze_150/FE.json`, stessa voce: il significato del detto comincia «Chi ha una camicia»; in Ferri è «Chi **fila** ha una camicia».
+- `dati/lingue/bozze_150/FE.json`, stessa voce: il significato del detto comincia «Chi ha una camicia»; in Ferri manca una parola per un guasto della scansione, e la seconda metà («chi non fila») dice che è *fila*.
 - `dati/premi.json`: gli oggetti della 1-2 sono quelli di prima dello spostamento delle voci.
 - `dati/incontri_livelli.json`: gli Adelardi hanno un codice nuovo, ma nel catalogo sono già P05.
 - Schede P90 e P05: il campo del livello dice 1-4 e 1-3; la tabella delle tappe li mette tutti e due nella 1-2.
