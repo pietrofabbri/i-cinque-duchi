@@ -2576,19 +2576,22 @@
   },
   {
    "tappa": "5-11",
-   "voce": "il sidro dolce del New Jersey",
-   "legame": "Il sidro dolce è la bevanda autunnale americana.",
-   "curiosita": "",
-   "segnalazione": "Nessun legame verificato con Princeton: da sostituire.",
-   "fonti": [],
-   "fonti_da_controllare": [],
-   "verificata": false,
-   "termini_immagine": [
-    "sweet cider",
-    "Princeton"
+   "voce": "il tè dei matematici",
+   "legame": "A Princeton, dagli anni Trenta, matematici e studenti si trovano ogni pomeriggio per bere il tè.",
+   "curiosita": "L'idea fu del professor Veblen: davanti a una tazza e a un biscotto ci si scambiano idee più facilmente che in aula.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.dailyprincetonian.com/article/2003/04/tea-for-two-and-two-plus-two-for-tea"
    ],
-   "parola_greca": "μῆλον (mêlon)",
-   "legame_greco": "diretto: «mela»"
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Fine Hall tea Princeton",
+    "math department tea"
+   ],
+   "parola_greca": "σχολή (scholḗ)",
+   "legame_greco": "diretto: «tempo libero», da cui «scuola»",
+   "sostituita": "il sidro dolce del New Jersey: nessun legame con Princeton"
   },
   {
    "tappa": "5-12",
@@ -2632,14 +2635,14 @@
   {
    "tappa": "5-14",
    "voce": "il succo di mirtillo",
-   "legame": "Il New Jersey è terra di mirtilli americani.",
-   "curiosita": "",
+   "legame": "Il New Jersey, lo Stato di Princeton, è la patria del mirtillo coltivato.",
+   "curiosita": "Prima i mirtilli si raccoglievano solo nei boschi. Nel 1916 Elizabeth White, figlia di agricoltori, e il botanico Coville ottennero il primo raccolto coltivato.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "USDA, blueberry history"
+   "fonti": [
+    "https://nj.gov/state/historical/assets/pdf/it-happened-here/ihhnj-er-blueberries.pdf"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "blueberry juice",
     "Princeton"
@@ -2650,14 +2653,14 @@
   {
    "tappa": "5-15",
    "voce": "l'egg cream",
-   "legame": "L'egg cream è la bibita di New York, senza uova né crema.",
-   "curiosita": "",
+   "legame": "L'egg cream è la bibita dei vecchi bar di New York: seltz, latte e sciroppo di cioccolato.",
+   "curiosita": "«Egg» vuol dire uovo e «cream» crema, ma dentro non c'è né l'uno né l'altra. Nessuno sa con certezza da dove venga il nome.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Oxford Companion to American Food"
+   "fonti": [
+    "https://www.atlasobscura.com/foods/egg-cream"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "egg cream",
     "New York"
@@ -2759,21 +2762,22 @@
   },
   {
    "tappa": "5-21",
-   "voce": "la karnemelk",
-   "legame": "La karnemelk è il latticello olandese.",
-   "curiosita": "",
+   "voce": "il tè e il caffè della Van Nelle",
+   "legame": "A Rotterdam la fabbrica Van Nelle, oggi patrimonio UNESCO, lavorava caffè e tè.",
+   "curiosita": "Fu costruita negli anni Venti con pareti di vetro, perché gli operai lavorassero alla luce del giorno.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «latticello»"
+   "fonti": [
+    "https://whc.unesco.org/en/list/1441"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "karnemelk",
-    "Rotterdam"
+    "Van Nelle fabriek",
+    "Van Nelle factory Rotterdam"
    ],
-   "parola_greca": "ὀρρός (orrhós)",
-   "legame_greco": "indiretto: «siero»"
+   "parola_greca": "φῶς (phôs)",
+   "legame_greco": "diretto: «luce», da cui «fotografia»",
+   "sostituita": "la karnemelk: nessun legame proprio con Rotterdam"
   },
   {
    "tappa": "5-22",
@@ -2871,19 +2875,22 @@
   },
   {
    "tappa": "5-27",
-   "voce": "l'acqua d'acero",
-   "legame": "L'acqua d'acero è la linfa dell'acero canadese.",
-   "curiosita": "",
+   "voce": "il ginger ale di Toronto",
+   "legame": "A Toronto il farmacista John McLaughlin creò nel 1904 il ginger ale Canada Dry.",
+   "curiosita": "Aveva cominciato con acque minerali e prodotti per i banchi delle bibite. È una bibita allo zenzero, senza alcol.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [],
-   "verificata": false,
-   "termini_immagine": [
-    "maple water",
-    "Toronto"
+   "fonti": [
+    "https://www.thecanadianencyclopedia.ca/en/article/john-j-mclaughlin"
    ],
-   "parola_greca": "σφένδαμνος (sphéndamnos)",
-   "legame_greco": "diretto: «acero»"
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Canada Dry 1904",
+    "J. J. McLaughlin Toronto"
+   ],
+   "parola_greca": "ξηρός (xērós)",
+   "legame_greco": "diretto: «secco», come l'inglese «dry» del nome",
+   "sostituita": "l'acqua d'acero: legame con il Canada, non con Toronto"
   },
   {
    "tappa": "5-28",

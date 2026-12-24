@@ -2515,14 +2515,14 @@
    "tappa": "5-5",
    "voce": "Il Monte Carlo e l'errore del giocatore",
    "latino": "alea iacta est",
-   "legame": "Monte Carlo nato a Los Alamos.",
-   "curiosita": "",
+   "legame": "Il metodo Monte Carlo, che usa il caso per fare i conti, nacque a Los Alamos nel 1946 e prese il nome da un casinò.",
+   "curiosita": "Il matematico Ulam, malato, giocava a solitario. Invece di calcolare le probabilità di vincere pensò: provo tante partite e conto le vittorie.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Svetonio, Iulius 32"
+   "fonti": [
+    "https://www.lanl.gov/media/publications/actinide-research-quarterly/1123-hitting-the-jackpot-the-birth-of-the-monte-carlo-method"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Los Alamos",
     "Monte Carlo"
@@ -2572,20 +2572,19 @@
   {
    "tappa": "5-8",
    "voce": "I riti dei cosmonauti",
-   "latino": "per aspera ad astra",
-   "legame": "Riti a Bajkonur.",
-   "curiosita": "",
+   "latino": "omen",
+   "legame": "A Bajkonur ogni cosmonauta, prima di partire, ripete riti portafortuna che risalgono a Gagarin.",
+   "curiosita": "La sera prima si guarda sempre lo stesso film, e chi vola nello spazio pianta un albero nel viale dell'albergo. Sugli autobus ci sono ferri di cavallo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Space.com"
+   "fonti": [
+    "https://www.esa.int/About_Us/ESA_history/50_years_of_humans_in_space/Gagarin_s_traditions"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Baikonur",
     "cosmonaut"
-   ],
-   "verifica_testi_locali": "Passo non trovato: il motto «per aspera ad astra» non figura in forma letterale nei testi locali (Seneca, Hercules furens 437, «non est ad astra mollis e terris via», non ritrovato nell'OCR del sito)."
+   ]
   },
   {
    "tappa": "5-9",
@@ -2630,39 +2629,38 @@
   },
   {
    "tappa": "5-11",
-   "voce": "Il cancello FitzRandolph",
-   "latino": "Dei sub numine viget",
-   "legame": "Chi lo attraversa non si laurea.",
-   "curiosita": "",
+   "voce": "Il cancello che porta sfortuna",
+   "latino": "limen",
+   "legame": "A Princeton gli studenti dicono che chi esce dal cancello FitzRandolph prima della laurea non si laurea più.",
+   "curiosita": "Il cancello è del 1905 e restava quasi sempre chiuso. La leggenda è nata dopo il 1970, quando fu aperto per sempre su richiesta degli studenti.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Princeton"
+   "fonti": [
+    "https://princeton.edu/news/2017/05/30/through-gates-myth-surrounding-fitzrandolph-gate"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "FitzRandolph Gate",
     "Princeton"
    ],
-   "verifica_testi_locali": "Passo non trovato: il motto di Princeton è moderno, non in fonti/latino."
+   "sostituita": "Il cancello FitzRandolph, con il motto «Dei sub numine viget»: stesso luogo, ma il motto non è nella fonte aperta"
   },
   {
    "tappa": "5-12",
    "voce": "Il martedì 13",
    "latino": "dies Martis",
-   "legame": "Il martedì 13.",
-   "curiosita": "",
+   "legame": "In Argentina, e quindi a Buenos Aires, il giorno sfortunato è il martedì 13, non il venerdì.",
+   "curiosita": "Martedì è il giorno di Marte, dio della guerra. Un proverbio spagnolo consiglia di non sposarsi e non mettersi in viaggio quel giorno.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani"
+   "fonti": [
+    "https://www.lanacion.com.ar/lifestyle/cual-es-la-diferencia-entre-el-martes-13-y-el-viernes-13-nid13062025/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Buenos Aires",
     "martes 13"
-   ],
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sul martedì 13 («dies Martis» non attestato in senso superstizioso)."
+   ]
   },
   {
    "tappa": "5-13",
@@ -2743,19 +2741,21 @@
    "tappa": "5-17",
    "voce": "Il tempo da terremoto",
    "latino": "terrae motus",
-   "legame": "Mito USGS.",
-   "curiosita": "",
+   "legame": "In California, terra di terremoti, molti credono che esista un «tempo da terremoto»: caldo e senza vento.",
+   "curiosita": "L'idea viene da Aristotele, che incolpava i venti chiusi nelle grotte. Le statistiche dicono che i terremoti arrivano con qualsiasi tempo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "USGS"
+   "fonti": [
+    "https://www.usgs.gov/faqs/there-earthquake-weather",
+    "fonti/latino/plinio-il-vecchio-naturalis-historia-praef-1-5.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "earthquake",
     "Los Angeles"
    ],
-   "verifica_testi_locali": "Passo non trovato: i segni dei terremoti di Plinio (NH 2.191-196) non sono leggibili nell'OCR; nessun testo locale sul «tempo da terremoto»."
+   "verifica_testi_locali": "Passo riscontrato: anche per Plinio la terra trema solo con mare calmo e cielo tranquillo.",
+   "latino_testo": "Plinio il Vecchio, NH 2.192: «neque enim umquam intremiscunt terrae nisi sopito mari caeloque adeo tranquillo»."
   },
   {
    "tappa": "5-18",

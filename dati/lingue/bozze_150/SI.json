@@ -2606,20 +2606,21 @@
     },
     {
       "tappa": "5-25",
-      "voce": "la saldatura a stagno dei circuiti",
-      "gesto": "appoggiare il saldatore",
-      "legame": "Nel 1948 ai Bell Labs di Murray Hill il transistor era ancora un oggetto fatto a mano.",
-      "curiosita": "",
-      "segnalazione": "Voce generica: saldatura non legata a un testo letto.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Bell Labs"
+      "voce": "il primo transistor fatto a mano",
+      "gesto": "incollare una striscia d'oro e tagliarla sottile",
+      "legame": "Ai Bell Labs, nel dicembre 1947, Walter Brattain montò a mano il primo transistor.",
+      "curiosita": "Era un triangolo di plastica con una striscia d'oro, spinto da una molla su un pezzetto di germanio. La fessura nell'oro doveva essere sottilissima.",
+      "segnalazione": "",
+      "fonti": [
+        "https://spectrum.ieee.org/transistor-history"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "soldering circuit",
-        "saldatura stagno"
-      ]
+        "first transistor 1947",
+        "point-contact transistor replica"
+      ],
+      "sostituita": "la saldatura a stagno dei circuiti: voce generica"
     },
     {
       "tappa": "5-26",
