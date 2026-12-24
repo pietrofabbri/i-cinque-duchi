@@ -2246,14 +2246,15 @@
       "tappa": "5-5",
       "voce": "la ceramica nera di San Ildefonso",
       "gesto": "lucidare il vaso con una pietra liscia",
-      "legame": "Il pueblo di San Ildefonso è vicino a Los Alamos.",
-      "curiosita": "",
+      "legame": "San Ildefonso, villaggio dei nativi Pueblo famoso per la ceramica nera, è vicino a Los Alamos.",
+      "curiosita": "Il nero non è vernice: a fine cottura si soffoca il fuoco con letame in polvere. Le pietre per lucidare passavano spesso di madre in figlia.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Smithsonian: Maria Martinez"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Pueblo-pottery-making-a-study-at-the-village-of-San-Ildefonso_67221/master/67221-0.txt",
+        "C. E. Guthe, Pueblo Pottery Making (1925)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "San Ildefonso black pottery",
         "Maria Martinez"
@@ -2437,20 +2438,22 @@
     },
     {
       "tappa": "5-16",
-      "voce": "i totem della costa nord-ovest",
-      "gesto": "intagliare il cedro con l'ascia",
-      "legame": "Seattle prende il nome da Si'ahl, capo dei Duwamish e Suquamish; i totem sono la scultura dei popoli della costa nord-ovest.",
-      "curiosita": "",
-      "segnalazione": "I Coast Salish di Seattle scolpivano pali e case; i totem alti sono di Tlingit e Haida: da precisare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Burke Museum"
+      "voce": "la canoa di cedro",
+      "gesto": "scavare il tronco e montare la prua intagliata",
+      "legame": "I Duwamish, il popolo della zona di Seattle, scavavano le canoe in tronchi di cedro.",
+      "curiosita": "Prua e poppa erano pezzi a parte, fissati con pioli e rametti di cedro ritorti. L'incastro era così preciso che non entrava acqua, anche senza pece.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Types-of-canoes-on-Puget-Sound_49144/master/49144-0.txt",
+        "T. T. Waterman e G. Coffin, Types of Canoes on Puget Sound (1920)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Salish totem",
-        "totem Seattle"
-      ]
+        "Salish cedar canoe",
+        "canoa Duwamish"
+      ],
+      "sostituita": "i totem della costa nord-ovest: i pali alti sono di altri popoli, non di quelli di Seattle"
     },
     {
       "tappa": "5-17",
@@ -2525,16 +2528,19 @@
       "tappa": "5-21",
       "voce": "il mugnaio dei mulini a vento",
       "gesto": "regolare le pale del mulino al vento",
-      "legame": "I mulini di Kinderdijk, nella zona di Rotterdam, sono patrimonio UNESCO; il mestiere del mugnaio è patrimonio immateriale (2017).",
-      "curiosita": "",
-      "segnalazione": "UNESCO letta (mestiere 2017 e sito Kinderdijk), ma vicinanza di Kinderdijk a Rotterdam non letta.",
+      "legame": "I mulini di Kinderdijk si incontrano risalendo il fiume da Rotterdam; il mestiere del mugnaio è patrimonio UNESCO dal 2017.",
+      "curiosita": "Molti mulini olandesi non macinano il grano: pompano via l'acqua, perché i campi non finiscano sommersi.",
+      "segnalazione": "",
       "fonti": [
-        "https://ich.unesco.org/en/RL/craft-of-the-miller-operating-windmills-and-watermills-01265?RL=01265"
+        "https://ich.unesco.org/en/RL/craft-of-the-miller-operating-windmills-and-watermills-01265",
+        "https://whc.unesco.org/en/list/818",
+        "https://raw.githubusercontent.com/GITenberg/A-Wanderer-in-Holland_14951/master/14951-8.txt",
+        "E. V. Lucas, A Wanderer in Holland (1905)",
+        "https://raw.githubusercontent.com/GITenberg/Holland-v.-1--of-2-_27799/master/27799-8.txt",
+        "E. De Amicis, Holland, vol. 1 (trad. inglese, 1894)"
       ],
-      "fonti_da_controllare": [
-        "UNESCO: Kinderdijk"
-      ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Kinderdijk windmill",
         "mugnaio mulino"
@@ -2618,14 +2624,15 @@
       "tappa": "5-26",
       "voce": "l'argenteria di Paul Revere",
       "gesto": "battere l'argento con il martello",
-      "legame": "Paul Revere, bostoniano, fu argentiere prima che patriota.",
-      "curiosita": "",
-      "segnalazione": "Boston 2018: la voce è storica, non dell'epoca.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Paul Revere"
+      "legame": "Paul Revere, l'eroe patriota di Boston, era di mestiere argentiere.",
+      "curiosita": "Sapeva fare di tutto: incideva vignette politiche, stampava banconote e fondeva campane.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/The-Silversmith-in-Eighteenth-Century-Williamsburg-An-Account-of-his-Life-Times-of-his-Craft_58066/master/58066-8.txt",
+        "The Silversmith in Eighteenth-Century Williamsburg (Colonial Williamsburg)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Paul Revere silver",
         "argenteria Revere"
@@ -2635,14 +2642,17 @@
       "tappa": "5-27",
       "voce": "la canoa di corteccia di betulla",
       "gesto": "cucire la corteccia sulle centine",
-      "legame": "Toronto sorge sul Toronto Carrying Place, portage usato dalle canoe indigene.",
-      "curiosita": "",
-      "segnalazione": "Voce debole: canoe di corteccia non attestate a Toronto in una fonte letta.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Toronto Carrying-Place"
+      "legame": "Nella Toronto dell'Ottocento canoe di tronco e di betulla approdavano sulla spiaggia del porto, cariche di pesce.",
+      "curiosita": "I fogli di corteccia si cucivano con le radici dell'abete nero, lunghe, sottili e robuste.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Toronto-of-Old_35225/master/35225-8.txt",
+        "H. Scadding, Toronto of Old (1873)",
+        "https://raw.githubusercontent.com/GITenberg/The-Bark-Canoes-and-Skin-Boats-of-North-America_50828/master/50828-0.txt",
+        "E. T. Adney e H. I. Chapelle, The Bark Canoes and Skin Boats of North America (1964)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "birchbark canoe",
         "canoa di betulla"

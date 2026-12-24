@@ -2590,14 +2590,17 @@
   {
    "tappa": "5-12",
    "voce": "il mate",
-   "legame": "Il mate è la bevanda nazionale argentina, bevuta con la bombilla.",
-   "curiosita": "",
+   "legame": "Il mate è l'infuso che gli argentini bevono ogni giorno; Buenos Aires è la capitale.",
+   "curiosita": "In origine «mate» era il nome della zucca che fa da tazza. Si beve con la bombilla, una cannuccia che ha il filtro in fondo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «mate»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Argentina-and-Uruguay_56186/master/56186-0.txt",
+    "G. Ross, Argentina and Uruguay (1917)",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-17-Slice-7-Mars--to--Matteawan-_42552/master/42552-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Maté»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "mate Argentina",
     "Buenos Aires"
@@ -2771,33 +2774,36 @@
   },
   {
    "tappa": "5-22",
-   "voce": "il tè verde",
-   "legame": "Il tè verde è la bevanda giapponese per eccellenza.",
-   "curiosita": "",
+   "voce": "il tè in polvere di Uji",
+   "legame": "Il tè di Uji, vicino a Kyoto, è da secoli uno dei più famosi del Giappone.",
+   "curiosita": "Nel 1191 il monaco Yeisai portò i semi dalla Cina insieme a un modo nuovo di bere il tè: foglie in polvere, sbattute nell'acqua calda con un frullino di bambù.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO, tè giapponese"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Book-of-Tea_769/master/769.txt",
+    "Okakura Kakuzō, The Book of Tea (1906)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "green tea Japan",
-    "sushi"
+    "Uji matcha",
+    "tè Uji Kyoto"
    ],
    "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna"
+   "legame_greco": "indiretto: parola greca moderna",
+   "sostituita": "il tè verde: troppo generico"
   },
   {
    "tappa": "5-23",
    "voce": "l'acqua del lago di Ginevra",
-   "legame": "Ginevra prende l'acqua potabile dal lago; Forel fondò la limnologia sul Lemano.",
-   "curiosita": "",
+   "legame": "Sul lago di Ginevra lo svizzero Forel studiò le onde e fondò la limnologia, la scienza dei laghi.",
+   "curiosita": "Il lago ha onde lente e nascoste, le sesse: tutta l'acqua dondola da una riva all'altra, come in una bacinella.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «limnologia»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-16-Slice-1-L--to--Lamellibranchia-_41902/master/41902-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Lake»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Lake Geneva",
     "Geneva Jet d'eau"

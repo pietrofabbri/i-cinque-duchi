@@ -2457,22 +2457,22 @@
   },
   {
    "tappa": "5-2",
-   "voce": "Freud e «aliquis»",
-   "latino": "aliquis",
-   "legame": "Freud dimentica la parola di Virgilio.",
-   "curiosita": "",
+   "voce": "Freud e il tabù",
+   "latino": "sacer",
+   "legame": "A Vienna Freud scrisse Totem e tabù: per lui il «sacer» dei Romani voleva dire la stessa cosa del tabù polinesiano.",
+   "curiosita": "La stessa parola indicava due cose opposte: ciò che è consacrato e ciò che è pericoloso da toccare.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Freud 1901"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Totem-and-TabooResemblances-Between-the-Psychic-Lives-of-Savages-and-Neurotics_41214/master/41214-8.txt",
+    "S. Freud, Totem and Taboo (1918), cap. 2"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Freud Vienna",
-    "Aeneid"
+    "Totem und Tabu"
    ],
-   "latino_testo": "Virgilio, Eneide 4.625: «exoriare aliquis nostris ex ossibus ultor».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): è il verso che Freud cita dimenticando «aliquis» (Psicopatologia della vita quotidiana). Il legame con Vienna non è in un testo locale."
+   "sostituita": "Freud e «aliquis»: nessuna fonte aperta la lega a Vienna"
   },
   {
    "tappa": "5-3",
