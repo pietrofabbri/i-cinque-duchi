@@ -1114,15 +1114,15 @@
     {
       "tappa": "3-1",
       "voce": "la fabbricazione del papiro",
-      "gesto": "intrecciare e battere le strisce di papiro",
-      "legame": "Alessandria fu il centro del commercio del papiro nel mondo antico.",
-      "curiosita": "",
-      "segnalazione": "Alessandria d'Egitto è fuori dall'Europa, come la tappa.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: papiro"
+      "gesto": "incrociare le strisce di papiro bagnate e pressarle",
+      "legame": "Varrone, citato da Plinio, collega la carta di papiro alla fondazione di Alessandria.",
+      "curiosita": "In realtà gli Egizi la usavano da molti secoli. Per Plinio i fogli si seccavano al sole.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/cplinisecundina02mayhgoog"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "papyrus making",
         "papiro Alessandria"
@@ -1130,33 +1130,34 @@
     },
     {
       "tappa": "3-2",
-      "voce": "la lavorazione dell'ambra",
-      "gesto": "levigare il pezzo con abrasivi",
-      "legame": "Frombork è sul Baltico, costa dell'ambra.",
-      "curiosita": "",
-      "segnalazione": "Legame debole: nessuna fonte letta su ambrai a Frombork.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: ambra"
+      "voce": "lo strumento parallattico di Copernico",
+      "gesto": "unire tre aste di legno e segnare le tacche",
+      "legame": "Copernico misurava il cielo con strumenti probabilmente di legno; il suo strumento parallattico era ancora a Frombork nel 1584.",
+      "curiosita": "Un aiutante di Tycho Brahe lo portò in Danimarca. Brahe ne fu così felice che gli dedicò una poesia.",
+      "segnalazione": "",
+      "fonti": [
+        "https://nct.umk.pl/en/science-and-discovery/astronomy/copernicus-astronomical-devices"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Baltic amber carving",
-        "ambra baltica"
-      ]
+        "Copernicus parallactic instrument",
+        "triquetrum"
+      ],
+      "sostituita": "«la lavorazione dell'ambra»: nessuna fonte su ambrai a Frombork."
     },
     {
       "tappa": "3-3",
       "voce": "la scultura della Pietà",
       "gesto": "scolpire il marmo con subbia e scalpello",
-      "legame": "La Pietà di Michelangelo (1498-99) è nella basilica di San Pietro a Roma.",
-      "curiosita": "",
+      "legame": "Michelangelo scolpì a Roma la Pietà, oggi nella basilica di San Pietro.",
+      "curiosita": "Gliela commissionò un cardinale francese.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Pietà vaticana"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Lives-of-the-Most-Eminent-Painters-Sculptors-and-Architects-Vol.-09--of-10---13-Michelagnolo-__32362/master/32362-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Michelangelo Pietà",
         "Pietà San Pietro"
@@ -1166,15 +1167,14 @@
       "tappa": "3-4",
       "voce": "la ceramica a figure nere",
       "gesto": "dipingere la sagoma con vernice nera e incidere i dettagli",
-      "legame": "Ad Atene i vasai del Ceramico facevano vasi a figure nere.",
+      "legame": "Ad Atene i vasai dipingevano figure nere sull'argilla rossa e incidevano i dettagli.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: black-figure",
-        "Museo del Ceramico"
+      "fonti": [
+        "https://www.metmuseum.org/essays/athenian-vase-painting-black-and-red-figure-techniques"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Attic black-figure vase",
         "ceramica attica figure nere"
@@ -1183,15 +1183,15 @@
     {
       "tappa": "3-5",
       "voce": "la ceramica a figure rosse",
-      "gesto": "dipingere lo sfondo lasciando l'argilla rossa",
-      "legame": "Atene inventò la figura rossa verso il 530 a.C.",
+      "gesto": "dipingere di nero lo sfondo lasciando le figure rosse",
+      "legame": "Ad Atene, verso il 530 a.C., nacque la tecnica a figure rosse.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: red-figure"
+      "fonti": [
+        "https://www.metmuseum.org/essays/athenian-vase-painting-black-and-red-figure-techniques"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Attic red-figure vase",
         "ceramica attica figure rosse"
@@ -1199,33 +1199,35 @@
     },
     {
       "tappa": "3-6",
-      "voce": "il marmo del Partenone",
-      "gesto": "lisciare il marmo con raspa e pomice",
-      "legame": "Il Partenone è in marmo del Pentelico.",
+      "voce": "il marmo pentelico dell'Acropoli",
+      "gesto": "squadrare e lisciare il blocco di marmo",
+      "legame": "Sull'Acropoli di Atene il tempio di Atena Nike è tutto in marmo del monte Pentelico.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Partenone"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-2-Slice-7-Arundel-Thomas--to--Athens-_34209/master/34209-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Parthenon marble Pentelic",
         "marmo pentelico"
-      ]
+      ],
+      "sostituita": "«il marmo del Partenone»: la fonte aperta parla con precisione del tempio di Atena Nike: voce allargata a tutta l'Acropoli."
     },
     {
       "tappa": "3-7",
       "voce": "il mosaico bizantino di Ravenna",
-      "gesto": "incastrare tessere di pasta di vetro nella malta",
-      "legame": "Le chiese di Ravenna hanno mosaici bizantini, patrimonio UNESCO.",
-      "curiosita": "",
+      "gesto": "mettere nella malta piccoli cubi di vetro colorato e dorato",
+      "legame": "Tra V e VI secolo le chiese di Ravenna furono coperte di mosaici.",
+      "curiosita": "Nelle tessere dorate la foglia d'oro è chiusa fra due vetri, così non si rovina.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "UNESCO: Early Christian Monuments of Ravenna"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Arts-and-Crafts-in-the-Middle-AgesA-Description-of-Mediaeval-Workmanship-in-Several-of-the-De__18212/master/18212-8.txt",
+        "https://raw.githubusercontent.com/GITenberg/Ravenna-a-Study_12542/master/12542.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Ravenna mosaic San Vitale",
         "mosaico di Ravenna"
@@ -1233,33 +1235,34 @@
     },
     {
       "tappa": "3-8",
-      "voce": "la lavorazione della breccia corallina",
-      "gesto": "squadrare e levigare il blocco",
-      "legame": "Il portale di Castel del Monte è in breccia corallina.",
-      "curiosita": "",
-      "segnalazione": "Legame con Castel del Monte da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Castel del Monte"
+      "voce": "i blocchi di calcare di Castel del Monte",
+      "gesto": "squadrare la pietra e posare i blocchi",
+      "legame": "Castel del Monte, voluto da Federico II, è costruito in blocchi di calcare.",
+      "curiosita": "Dentro c'erano anche marmi e mosaici, in gran parte portati via.",
+      "segnalazione": "",
+      "fonti": [
+        "https://whc.unesco.org/en/list/398"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Castel del Monte portal",
-        "breccia corallina"
-      ]
+        "Castel del Monte wall",
+        "limestone masonry"
+      ],
+      "sostituita": "«la lavorazione della breccia corallina»: la breccia corallina non è confermata dalla fonte UNESCO aperta."
     },
     {
       "tappa": "3-9",
       "voce": "il mosaico a ciottoli",
       "gesto": "disporre i ciottoli colorati nella malta",
-      "legame": "Pella ha mosaici a ciottoli del IV secolo a.C.",
-      "curiosita": "",
+      "legame": "A Pella, la città di Alessandro, i pavimenti delle case ricche erano scene fatte di ciottoli, alla fine del IV secolo a.C.",
+      "curiosita": "In una caccia al leone uno dei due cacciatori è forse Alessandro stesso.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "UNESCO/Museo di Pella"
+      "fonti": [
+        "https://worldhistory.org/image/5017"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Pella pebble mosaic",
         "mosaico a ciottoli Pella"
@@ -1268,15 +1271,16 @@
     {
       "tappa": "3-10",
       "voce": "la fusione dei cannoni",
-      "gesto": "versare il bronzo fuso nello stampo di terra",
-      "legame": "Alfonso I d'Este ebbe a Ferrara una celebre fonderia di artiglierie.",
-      "curiosita": "",
+      "gesto": "versare il bronzo fuso nello stampo",
+      "legame": "Alfonso I d'Este faceva fondere artiglierie a Ferrara e seguiva il lavoro di persona.",
+      "curiosita": "Nel 1511 il bronzo di una statua di papa Giulio II, opera di Michelangelo, diventò un cannone chiamato «la Giulia».",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Alfonso I d'Este"
+      "fonti": [
+        "https://www.treccani.it/enciclopedia/alfonso-i-d-este-duca-di-ferrara_(Dizionario-Biografico)/",
+        "https://raw.githubusercontent.com/GITenberg/Lives-of-the-Most-Eminent-Painters-Sculptors-and-Architects-Vol.-09--of-10---13-Michelagnolo-__32362/master/32362-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Alfonso I d'Este cannon foundry",
         "fonderia Alfonso I"
@@ -1284,33 +1288,35 @@
     },
     {
       "tappa": "3-11",
-      "voce": "la maiolica di Alfonso I",
-      "gesto": "immergere il vaso nello smalto e dipingerlo",
-      "legame": "Alfonso I fece sperimentare ceramiche di pregio in laboratorio.",
-      "curiosita": "",
-      "segnalazione": "Da confermare nelle fonti.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Alfonso I d'Este"
+      "voce": "le terrecotte di Alfonso I",
+      "gesto": "modellare il vaso al tornio e cuocerlo",
+      "legame": "Alfonso I faceva con le sue mani vasi e piatti di terracotta e li usava a tavola.",
+      "curiosita": "Un duca che fa il vasaio stupiva i contemporanei.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.treccani.it/enciclopedia/alfonso-i-d-este-duca-di-ferrara_(Dizionario-Biografico)/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Alfonso I d'Este ceramics",
         "maiolica estense Alfonso I"
-      ]
+      ],
+      "sostituita": "«la maiolica di Alfonso I»: la fonte parla di vasi e piatti in terracotta, non di maiolica."
     },
     {
       "tappa": "3-12",
       "voce": "le porte di bronzo di Aquisgrana",
       "gesto": "versare il bronzo fuso nello stampo",
-      "legame": "Le porte della Cappella Palatina sono di bronzo carolingio.",
-      "curiosita": "",
+      "legame": "La cappella di Carlo Magno ad Aquisgrana ha porte e cancellate di bronzo del suo tempo.",
+      "curiosita": "Già Einardo, il suo biografo, le ricordava con ammirazione.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "UNESCO: Aachen Cathedral"
+      "fonti": [
+        "https://whc.unesco.org/en/list/3",
+        "https://thelatinlibrary.com/ein.html"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Aachen bronze doors",
         "porte di bronzo Aquisgrana"
@@ -1320,14 +1326,14 @@
       "tappa": "3-13",
       "voce": "l'armatura milanese",
       "gesto": "battere la lamiera con il martello su una forma",
-      "legame": "Milano era capitale europea delle armature (Missaglia).",
-      "curiosita": "",
+      "legame": "Nel Quattrocento gli armaioli di Milano, come i Missaglia, vestivano di ferro i cavalieri di mezza Europa.",
+      "curiosita": "Si diceva che due sole botteghe avessero armato seimila soldati in pochi giorni.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Missaglia"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/The-Story-of-Milan_53961/master/53961-0.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Milanese armour",
         "armatura milanese Missaglia"
@@ -1336,15 +1342,15 @@
     {
       "tappa": "3-14",
       "voce": "la terracotta invetriata dei Della Robbia",
-      "gesto": "smaltare il rilievo prima della cottura",
-      "legame": "I Della Robbia, fiorentini, inventarono la terracotta invetriata.",
-      "curiosita": "",
+      "gesto": "smaltare il rilievo cotto e rimetterlo nel forno",
+      "legame": "Luca della Robbia, a Firenze, portò lo smalto bianco dei vasi sulle grandi sculture di terracotta.",
+      "curiosita": "Non inventò lo smalto: ebbe l'idea di usarlo per la scultura.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Della Robbia"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-7-Slice-10-David-St--to--Demidov-_38892/master/38892-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Della Robbia glazed terracotta",
         "terracotta invetriata Della Robbia"
@@ -1354,14 +1360,15 @@
       "tappa": "3-15",
       "voce": "i rilievi di Antonio Lombardo",
       "gesto": "scolpire a basso rilievo con scalpelli piccoli",
-      "legame": "Antonio Lombardo scolpì rilievi in marmo per il Camerino d'alabastro di Alfonso I.",
-      "curiosita": "",
+      "legame": "Antonio Lombardo scolpì per lo studio di marmo di Alfonso I a Ferrara rilievi come la Fucina di Vulcano (1508).",
+      "curiosita": "Per una figura prese a modello un gruppo antico famoso: il Laocoonte.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Lombardo, Antonio"
+      "fonti": [
+        "https://courtauld.ac.uk/research/research-resources/publications/immeditations-postgraduate-journal/immediations-online/2016-2/michele-collier-ambiguous-narratives-reading-allantica-reliefs-in-the-studiolo-in-early-sixteenth-century-italy/",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-16-Slice-8-Logarithm--to--Lord-Advocate-_42342/master/42342-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Antonio Lombardo relief",
         "Camerino d'alabastro"
@@ -1371,14 +1378,15 @@
       "tappa": "3-16",
       "voce": "il punzone del carattere mobile",
       "gesto": "incidere la lettera in rilievo su un punzone d'acciaio",
-      "legame": "Gutenberg, di Magonza, aveva formazione di orafo e creò i caratteri di metallo.",
-      "curiosita": "",
-      "segnalazione": "Formazione di orafo da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Gutenberg"
+      "legame": "A Magonza Gutenberg stampò con lettere di metallo mobili; la tradizione attribuisce al suo collaboratore Schoeffer i punzoni migliori.",
+      "curiosita": "Prima della stampa Gutenberg lavorava a specchi e pietre lucidate.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-12-Slice-6-Groups-Theory-of--to--Gwyniad-_38304/master/38304-8.txt",
+        "https://raw.githubusercontent.com/GITenberg/Gutenberg-and-the-Art-of-Printing_51358/master/51358-0.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Gutenberg punch",
         "punzone tipografico"
@@ -1386,33 +1394,34 @@
     },
     {
       "tappa": "3-17",
-      "voce": "il ricamo dei paramenti sacri",
-      "gesto": "ricamare con il filo d'oro e d'argento",
-      "legame": "La cappella ducale aveva paramenti ricamati.",
-      "curiosita": "",
-      "segnalazione": "Voce debole: nessuna fonte letta.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Archivio di Stato di Modena: Camera ducale"
+      "voce": "i libri di musica della cappella",
+      "gesto": "tracciare il rigo e scrivere le note con la penna",
+      "legame": "I cantori della cappella di Ercole I leggevano le messe su codici copiati a mano, come quello del 1481 con diciotto messe.",
+      "curiosita": "Li preparava una bottega di copisti che lavorava per il duca.",
+      "segnalazione": "",
+      "fonti": [
+        "Lockwood 1987, pp. 267-271"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "goldwork embroidery",
-        "ricamo oro paramenti"
-      ]
+        "choirbook manuscript 15th century",
+        "mensural notation"
+      ],
+      "sostituita": "«il ricamo dei paramenti sacri»: nessuna fonte sui paramenti ricamati della cappella ducale."
     },
     {
       "tappa": "3-18",
       "voce": "la stampa della Bibbia Poliglotta",
       "gesto": "comporre i caratteri e abbassare il torchio",
-      "legame": "La Poliglotta Complutense fu stampata ad Alcalá (1514-17).",
-      "curiosita": "",
+      "legame": "Ad Alcalá si stampò la Bibbia Complutense, con le lingue antiche affiancate, voluta dal cardinale Cisneros.",
+      "curiosita": "Il Nuovo Testamento era stampato già nel 1514, ma l'opera uscì solo nel 1522.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Polyglot Bible"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Slice-7-Bible--to--Bisectrix-_34702/master/34702-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Complutensian Polyglot",
         "Biblia Políglota Complutense"
@@ -1421,15 +1430,15 @@
     {
       "tappa": "3-19",
       "voce": "la cartiera di Basilea",
-      "gesto": "pescare l'impasto con la forma a setaccio",
-      "legame": "Il Museo della Carta di Basilea ha un'antica cartiera.",
+      "gesto": "pescare la pasta di carta con il setaccio",
+      "legame": "A Basilea un mulino medievale è oggi un museo dove si fa ancora la carta a mano.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Museo della Carta Basilea"
+      "fonti": [
+        "https://www.baslerpapiermuehle.ch/en"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Basel paper mill",
         "Basler Papiermühle"
@@ -1438,15 +1447,16 @@
     {
       "tappa": "3-20",
       "voce": "la macinazione dei pigmenti",
-      "gesto": "macinare i colori con la mola su lastra di pietra",
-      "legame": "Per i dipinti del Camerino si preparavano colori a olio con pigmenti macinati.",
-      "curiosita": "",
-      "segnalazione": "Voce generica.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Camerino d'alabastro"
+      "gesto": "macinare i colori con olio di noce o di lino",
+      "legame": "Tele a olio come quelle del camerino di Alfonso I cominciavano dai colori macinati in bottega.",
+      "curiosita": "Vasari preferiva l'olio di noce: con il tempo ingiallisce meno.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Vasari-on-technique-b-Being-the-introduction-to-the-three-arts-of-design-architecture-sculptu__73397/master/73397-0.txt",
+        "https://raw.githubusercontent.com/GITenberg/Lives-of-the-Most-Eminent-Painters-Sculptors-and-Architects-Vol.-09--of-10---13-Michelagnolo-__32362/master/32362-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "pigment grinding",
         "macinazione pigmenti"
@@ -1454,50 +1464,51 @@
     },
     {
       "tappa": "3-21",
-      "voce": "lo scrigno di Carlo Magno",
-      "gesto": "sbalzare le lamine d'oro e d'argento",
-      "legame": "Il Karlsschrein, scrigno d'oro, è nel duomo di Aquisgrana.",
-      "curiosita": "",
+      "voce": "il reliquiario del braccio di Carlo Magno",
+      "gesto": "sbalzare e dorare la lamina di metallo",
+      "legame": "Nel tesoro di Aquisgrana un reliquiario d'oro a forma di braccio custodiva le ossa del braccio destro di Carlo Magno.",
+      "curiosita": "Fu fatto nel XII secolo, più di trecento anni dopo la morte dell'imperatore.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Britannica: Aachen"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Arts-and-Crafts-in-the-Middle-AgesA-Description-of-Mediaeval-Workmanship-in-Several-of-the-De__18212/master/18212-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Karlsschrein Aachen",
-        "scrigno di Carlo Magno"
-      ]
+        "arm reliquary Charlemagne Aachen"
+      ],
+      "sostituita": "«lo scrigno di Carlo Magno»: per lo scrigno grande (Karlsschrein) non è stata aperta una fonte."
     },
     {
       "tappa": "3-22",
-      "voce": "il laterizio di Certaldo Alto",
-      "gesto": "modellare i mattoni in stampo",
-      "legame": "Il borgo di Certaldo Alto è costruito in laterizio.",
+      "voce": "i mattoni rossi di Certaldo",
+      "gesto": "premere l'argilla nello stampo e cuocerla",
+      "legame": "Certaldo, il paese di Boccaccio, è costruito in mattoni rossi.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Certaldo"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-5-Slice-7-Cerargyrite--to--Charing-Cross-_33365/master/33365-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Certaldo Alto brick",
         "Certaldo laterizio"
-      ]
+      ],
+      "sostituita": "«il laterizio di Certaldo Alto»: stessa materia, nome più semplice e fedele alla fonte."
     },
     {
       "tappa": "3-23",
       "voce": "le vetrate della Sainte-Chapelle",
       "gesto": "tagliare il vetro e legarlo con il piombo",
-      "legame": "La Sainte-Chapelle di Parigi ha vetrate del XIII secolo.",
-      "curiosita": "",
+      "legame": "Le quindici grandi finestre della Sainte-Chapelle di Parigi raccontano la Bibbia in 1113 pannelli di vetro del Duecento.",
+      "curiosita": "Circa due terzi dei vetri sono ancora quelli originali.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Centre des monuments nationaux"
+      "fonti": [
+        "https://www.sainte-chapelle.fr/en/discover/history-of-the-sainte-chapelle"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Sainte-Chapelle stained glass",
         "vetrata Sainte-Chapelle"
@@ -1524,14 +1535,14 @@
       "tappa": "3-25",
       "voce": "il vetro soffiato di Murano",
       "gesto": "soffiare nella canna e modellare con le pinze",
-      "legame": "Il vetro di Murano è celebre a Venezia.",
+      "legame": "Alla fine del Duecento Venezia spostò le fornaci del vetro sull'isola di Murano.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Murano"
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-12-Slice-1-Gichtel-Johann--to--Glory-_38539/master/38539-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Murano glass blowing",
         "vetro di Murano"
@@ -1541,14 +1552,14 @@
       "tappa": "3-26",
       "voce": "la fusione delle campane",
       "gesto": "versare il bronzo fuso nello stampo della campana",
-      "legame": "La campana Big Ben è nel Palazzo di Westminster.",
+      "legame": "La campana Big Ben di Westminster fu fusa nel 1858 e pesa più di tredici tonnellate.",
       "curiosita": "",
-      "segnalazione": "Epoca successiva ad Alfonso I.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Parliament UK: Big Ben"
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Slice-5-Bedlam--to--Benson-George-_34533/master/34533-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Big Ben bell",
         "campana Big Ben"
@@ -1557,15 +1568,15 @@
     {
       "tappa": "3-27",
       "voce": "l'ebanisteria di Boulle",
-      "gesto": "incastrare ottone e tartaruga nel legno",
-      "legame": "Boulle lavorò per Luigi XIV nel Louvre.",
-      "curiosita": "",
-      "segnalazione": "Epoca successiva ad Alfonso I.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Boulle"
+      "gesto": "incollare fogli di ottone e tartaruga e segarli insieme",
+      "legame": "André-Charles Boulle aveva casa e bottega nelle gallerie del Louvre, a Parigi, per concessione del re.",
+      "curiosita": "Segando insieme due fogli otteneva due intarsi: uno chiaro su scuro e uno scuro su chiaro.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-4-Slice-3-Borgia-Lucrezia--to--Bradford-John-_33698/master/33698-8.txt"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Boulle marquetry",
         "Boulle Louvre"
@@ -1592,14 +1603,14 @@
       "tappa": "3-29",
       "voce": "la bolla di piombo papale",
       "gesto": "premere le due matrici sul disco di piombo",
-      "legame": "La Curia papale sigilla gli atti con bolle di piombo.",
-      "curiosita": "",
-      "segnalazione": "Lockwood 1987 (p. 103, nota al cap. II) ricorda che la bolla papale che scelse Ferrara per il concilio (1437) la definisce «locum quidem gratum Graecis»; non dice nulla del sigillo di piombo.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: bolla"
+      "legame": "Da Roma i papi sigillavano i documenti solenni con un disco di piombo.",
+      "curiosita": "Su un lato ci sono le teste dei santi Pietro e Paolo, sull'altro il nome del papa. Da «bolla» viene il nome dei documenti.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.treccani.it/enciclopedia/bolla_(Enciclopedia-Italiana)/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "papal bulla lead seal",
         "bolla papale piombo"
@@ -1609,14 +1620,14 @@
       "tappa": "3-30",
       "voce": "i bronzetti dell'Antico",
       "gesto": "ritoccare il bronzetto con il cesello",
-      "legame": "L'Antico lavorò per i Gonzaga di Mantova.",
+      "legame": "A Mantova l'Antico fece per i Gonzaga piccole statue di bronzo ispirate a quelle romane.",
       "curiosita": "",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: Antico"
+      "fonti": [
+        "https://courtauld.ac.uk/research/research-resources/publications/immeditations-postgraduate-journal/immediations-online/2016-2/michele-collier-ambiguous-narratives-reading-allantica-reliefs-in-the-studiolo-in-early-sixteenth-century-italy/"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Antico bronze Gonzaga",
         "bronzetti Antico Mantova"
