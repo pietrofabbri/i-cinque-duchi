@@ -1235,21 +1235,21 @@
     },
     {
       "tappa": "3-8",
-      "voce": "i blocchi di calcare di Castel del Monte",
-      "gesto": "squadrare la pietra e posare i blocchi",
-      "legame": "Castel del Monte, voluto da Federico II, è costruito in blocchi di calcare.",
-      "curiosita": "Dentro c'erano anche marmi e mosaici, in gran parte portati via.",
+      "voce": "la lavorazione della breccia corallina",
+      "gesto": "squadrare e levigare il blocco",
+      "legame": "A Castel del Monte Federico II fece unire tre pietre: calcare delle Murge, marmo e breccia corallina.",
+      "curiosita": "Il castello ha otto lati. Molti dei marmi dell'interno sono stati portati via.",
       "segnalazione": "",
       "fonti": [
+        "https://cultura.gov.it/index.php/luogo/storia-e-struttura-di-castel-del-monte",
         "https://whc.unesco.org/en/list/398"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Castel del Monte wall",
-        "limestone masonry"
-      ],
-      "sostituita": "«la lavorazione della breccia corallina»: la breccia corallina non è confermata dalla fonte UNESCO aperta."
+        "Castel del Monte portal",
+        "breccia corallina"
+      ]
     },
     {
       "tappa": "3-9",

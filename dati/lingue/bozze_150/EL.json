@@ -1369,21 +1369,22 @@
   },
   {
    "tappa": "3-8",
-   "voce": "il latte di mandorla pugliese",
-   "legame": "Il latte di mandorla è una bevanda tipica della Puglia, terra di mandorleti.",
-   "curiosita": "Le tonsille si chiamano amigdale, «piccole mandorle».",
-   "segnalazione": "Nessun legame specifico con Castel del Monte.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Mipaaf, prodotti agroalimentari tradizionali, Puglia"
+   "voce": "l'acqua piovana di Castel del Monte",
+   "legame": "Nel castello di Federico II cinque torri su otto hanno cisterne sospese che raccoglievano la pioggia.",
+   "curiosita": "L'acqua scendeva fino ai bagni: nel Duecento il castello aveva già lavabi e latrine con acqua corrente.",
+   "segnalazione": "",
+   "fonti": [
+    "https://ese-journals.unisalento.it/index.php/idomeneo/article/view/32857/27094"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "almond milk Puglia",
-    "Castel del Monte"
+    "Castel del Monte towers",
+    "medieval cistern"
    ],
-   "parola_greca": "ἀμύγδαλον (amýgdalon)",
-   "legame_greco": "diretto: «mandorla», da cui «amigdala»"
+   "parola_greca": "ὄμβρος (ómbros)",
+   "legame_greco": "diretto: «pioggia», da cui «ombrofilo», detto delle piante che amano la pioggia",
+   "sostituita": "«il latte di mandorla pugliese»: nessun legame specifico fra il latte di mandorla e Castel del Monte."
   },
   {
    "tappa": "3-9",
@@ -1587,21 +1588,22 @@
   },
   {
    "tappa": "3-19",
-   "voce": "il Rivella",
-   "legame": "Il Rivella, bibita svizzera a base di siero di latte, è nato nel 1952 a Rothrist, in Svizzera.",
-   "curiosita": "",
-   "segnalazione": "Rothrist non è Basilea: il legame è svizzero, non cittadino. Da sostituire se si trova meglio.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Rivella, storia (sito ufficiale)"
+   "voce": "l'acqua del Reno filtrata a Basilea",
+   "legame": "L'acqua di Basilea viene dal Reno: passa attraverso filtri di sabbia e il terreno, poi arriva nelle case.",
+   "curiosita": "Anche le fontane pubbliche di Bettingen, un comune del cantone, danno quest'acqua potabile.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.bs.ch/en/node/30677"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Rivella bottle",
-    "Basel Münster"
+    "Basel Rhine",
+    "Basel fountain"
    ],
-   "parola_greca": "ὀρρός (orrhós)",
-   "legame_greco": "diretto: «siero»"
+   "parola_greca": "ἠθμός (ēthmós)",
+   "legame_greco": "diretto: «filtro, colino», da cui «etmoide», l'osso del naso pieno di forellini",
+   "sostituita": "«il Rivella»: Rothrist non è Basilea."
   },
   {
    "tappa": "3-20",
