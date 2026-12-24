@@ -668,29 +668,30 @@
     },
     {
       "tappa": "2-6",
-      "voce": "la ceramica a vernice nera",
-      "gesto": "tornire l'argilla al tornio e verniciare il vaso",
-      "legame": "Elea fu colonia focea; la ceramica era in uso nel suo porto.",
-      "curiosita": "",
-      "segnalazione": "Non verificata. La pagina del Parco archeologico di Velia (parchipaestumvelia.cultura.gov.it, aperta il 14/12/2026) parla di artigianato solo in generale: nessuna produzione ceramica a Elea attestata.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Parco archeologico di Paestum e Velia",
-        "Treccani: Velia"
+      "voce": "gli incisori delle monete di Velia",
+      "gesto": "incidere una figura piccolissima nel conio di metallo",
+      "legame": "Elea, che i Romani chiamavano Velia, batteva belle monete d'argento con la testa di Atena e un leone. Su alcune, nell'elmo della dea, si legge il nome dell'incisore: Kleudoros, Philistion.",
+      "curiosita": "La firma è nascosta sull'elmo: bisogna cercarla con la lente.",
+      "segnalazione": "Le monete firmate sono del 400 a.C. circa e dopo: più tarde di Parmenide. Altra voce sulle monete: 2-2 (Crotone), ma lì il gesto è battere il conio.",
+      "fonti": [
+        "https://archive.org/details/historianumorumm00head",
+        "B. V. Head, Historia Numorum (1911), s.v. Velia, p. 88-89 (fonti/inglese/head-historia-numorum-1911.txt)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Velia ceramica",
-        "Elea Velia pottery"
-      ]
+        "Velia didrachm Athena lion",
+        "Velia coin Kleudoros"
+      ],
+      "sostituita": "«la ceramica a vernice nera»: nessuna fonte letta attesta una produzione di ceramica a vernice nera a Elea."
     },
     {
       "tappa": "2-7",
-      "voce": "i marmi greci della villa di Cicerone",
+      "voce": "i rilievi greci della villa di Cicerone",
       "gesto": "scolpire figure in rilievo nella pietra",
       "legame": "Cicerone aveva una villa a Tuscolo. In una lettera chiede all'amico Attico, che stava ad Atene, dei rilievi da murare nell'ingresso e due vere da pozzo scolpite.",
       "curiosita": "Nella stessa lettera Cicerone confessa di mettere da parte i risparmi per comprare la biblioteca di Attico.",
-      "segnalazione": "Il lavoro è di scultori greci, non di artigiani di Tuscolo. Che le opere fossero di marmo non è detto nella lettera.",
+      "segnalazione": "Il lavoro è di scultori greci, non di artigiani di Tuscolo. La lettera non dice di che pietra fossero.",
       "fonti": [
         "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0474/phi057/phi0474.phi057.perseus-eng2.xml",
         "Cicerone, Lettere ad Attico 1.10"

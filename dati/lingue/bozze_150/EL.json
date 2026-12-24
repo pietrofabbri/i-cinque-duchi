@@ -819,14 +819,15 @@
   {
    "tappa": "2-8",
    "voce": "l'acqua dei fontanili",
-   "legame": "I fontanili sono le risorgive della pianura lombarda, che alimentano le risaie da cui viene il riso del risotto.",
-   "curiosita": "Pegaso significa «quello delle sorgenti».",
-   "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «fontanile»"
+   "legame": "I fontanili sono sorgenti della pianura intorno a Milano: l'uomo le ha scavate per far uscire l'acqua di falda e portarla nei campi. Dal Quattrocento, il secolo di Leonardo, bagnano anche le risaie.",
+   "curiosita": "L'acqua del fontanile è tiepida d'inverno e fresca d'estate: così i prati restavano verdi anche con il gelo.",
+   "segnalazione": "L'acqua serve soprattutto a irrigare. Un legame diretto con Leonardo non è nella fonte.",
+   "fonti": [
+    "https://opencms10.cittametropolitana.mi.it/export/sites/default/parco_agricolo_sud_milano/pubblicazioni/.content/allegati/volumi/Indagine_conoscitiva_fontanili.pdf",
+    "Parco Agricolo Sud Milano, Indagine conoscitiva sui fontanili"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "fontanile Lombardia",
     "Milano Naviglio"
@@ -1022,9 +1023,9 @@
   {
    "tappa": "2-18",
    "voce": "l'acqua dei nasoni",
-   "legame": "A Roma le fontanelle di ghisa, dette nasoni, danno acqua potabile gratuita dal 1874: oggi sono quasi 2.500, anche a due passi dal Foro di Cesare.",
+   "legame": "A Roma le fontanelle di ghisa, dette nasoni, danno acqua potabile gratuita dal 1874: oggi sono quasi 2.500, più di 200 nel centro storico.",
    "curiosita": "Se tappi il nasone con un dito, l'acqua esce da un forellino in alto e si beve meglio.",
-   "segnalazione": "I nasoni sono moderni: il legame con Cesare è solo Roma.",
+   "segnalazione": "",
    "fonti": [
     "https://www.turismoroma.it/it/page/i-nasoni-le-fontanelle-di-roma"
    ],
@@ -1233,7 +1234,8 @@
    "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Adiantum capillus-veneris"
+    "Adiantum capillus-veneris",
+    "maidenhair fern"
    ],
    "parola_greca": "ἀδίαντον (adíanton)",
    "legame_greco": "diretto: «che non si bagna», il nome greco del capelvenere",

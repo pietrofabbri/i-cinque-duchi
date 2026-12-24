@@ -671,9 +671,9 @@
    "tappa": "2-1",
    "voce": "Il ghiaccio che diventa cristallo",
    "latino": "crystallus",
-   "legame": "Ötzi rimase nel ghiaccio delle Alpi per più di cinquemila anni. Gli antichi credevano che proprio lì il ghiaccio, dopo tanti anni, diventasse pietra: il cristallo di rocca.",
+   "legame": "Ötzi rimase nel ghiaccio delle Alpi per più di cinquemila anni. Gli antichi credevano che lassù la neve e il ghiaccio, dopo tanti anni, diventassero pietra: il cristallo di rocca.",
    "curiosita": "Il nome viene dal greco krýstallos, che vuol dire «ghiaccio».",
-   "segnalazione": "È una credenza sulle Alpi, non su Ötzi: per l'età del Rame non esistono testi.",
+   "segnalazione": "",
    "fonti": [
     "https://thelatinlibrary.com/isidore/16.shtml",
     "Plinio il Vecchio, Naturalis historia 37.23 (fonti/latino, Mayhoff vol. V)"
@@ -989,7 +989,7 @@
     "Fabius Maximus Cunctator"
    ],
    "verifica_testi_locali": "Passo riscontrato in fonti/latino/livio-ab-urbe-condita.txt (libro 27, ortografia con «u» per «v»).",
-   "latino_testo": "Livio 27.16.7-8: «sed maiore animo generis eius praeda abstinuit Fabius quam Marcellus; qui interroganti scribae quid fieri signis uellet ingentis magnitudinis—di sunt, suo quisque habitu in modum pugnantium formati—deos iratos Tarentinis relinqui iussit».",
+   "latino_testo": "Livio 27.16.7-8: «sed maiore animo generis eius praeda abstinuit Fabius quam Marcellus; qui interroganti scribae quid fieri signis uellet ingentis magnitudinis (di sunt, suo quisque habitu in modum pugnantium formati) deos iratos Tarentinis relinqui iussit».",
    "sostituita": "Vecchia voce: «Il tarantismo» (tarantula). Sostituita perché tarantismo e «tarantula» non compaiono in nessun testo latino disponibile."
   },
   {
@@ -1082,10 +1082,12 @@
    "tappa": "2-21",
    "voce": "Carlo Magno e la caccia alle streghe",
    "latino": "striga",
-   "legame": "La porta porta ad Aquisgrana, da Carlo Magno. Per i Sassoni appena conquistati fece una legge sorprendente: a morte chi bruciava una donna credendola una strega. Indovini e maghi, invece, diventavano servi della Chiesa.",
-   "curiosita": "La gente credeva che le streghe mangiassero gli uomini. Per vendetta, qualcuno mangiava loro.",
-   "segnalazione": "Il testo latino della legge (Capitulatio de partibus Saxoniae) non è stato aperto: «striga» viene dai lavori precedenti del progetto.",
+   "legame": "La porta porta ad Aquisgrana, da Carlo Magno. Per i Sassoni appena conquistati fece una legge sorprendente: a morte chi bruciava una persona credendola una strega. Gli indovini, invece, andavano consegnati alla Chiesa.",
+   "curiosita": "La gente credeva che le streghe mangiassero gli uomini. Qualcuno arrivava a mangiare la presunta strega.",
+   "segnalazione": "Le fonti aperte sono in inglese: la parola latina «striga» viene dai lavori precedenti del progetto e non è riscontrata su un'edizione.",
    "fonti": [
+    "https://sourcebooks.web.fordham.edu/source/carol-saxony.asp",
+    "Capitolare per la Sassonia (775-790), cap. 6 e 23",
     "https://raw.githubusercontent.com/GITenberg/A-History-of-The-Inquisition-of-The-Middle-Ages--volume-III_39580/master/39580-0.txt",
     "H. C. Lea, A History of the Inquisition of the Middle Ages, vol. III"
    ],
@@ -1157,21 +1159,25 @@
   },
   {
    "tappa": "2-25",
-   "voce": "Il morbo gallico e le stelle",
-   "latino": "morbus Gallicus",
-   "legame": "Leoniceno scrisse a Ferrara sul morbo gallico (1497).",
-   "curiosita": "",
-   "segnalazione": "Nessun testo latino locale su una superstizione legata all'Addizione Erculea; Prisciani e Leoniceno non sono scaricati.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Leoniceno, De epidemia quam vulgo morbum Gallicum vocant (1497)"
+   "voce": "Leoniceno e gli errori di Plinio",
+   "latino": "De Plinii erroribus",
+   "legame": "Nel 1492 cominciava l'Addizione Erculea. Lo stesso anno Nicolò Leoniceno, medico e professore a Ferrara, pubblicò un libro sugli errori di Plinio: anche un autore antico e famoso può sbagliare, e non va creduto a occhi chiusi.",
+   "curiosita": "Non tutti furono d'accordo: l'anno dopo Pandolfo Collenuccio scrisse una risposta a Leoniceno.",
+   "segnalazione": "Data e titolo vengono da Wikipedia; Borsetti conferma solo che Leoniceno insegnò a Ferrara.",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Niccolo_Leoniceno",
+    "https://archive.org/details/historiaalmifer00barugoog",
+    "Borsetti, Historia almi Ferrariae gymnasii (1735)",
+    "Lockwood 1987, p. 168 (inizio dell'Addizione, 1492)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Leoniceno",
-    "syphilis"
+    "Niccolò Leoniceno",
+    "Pliny Naturalis historia incunabulum"
    ],
-   "verifica_testi_locali": "Passo non trovato: lo scritto di Leoniceno sul morbo gallico non è in fonti/latino."
+   "verifica_testi_locali": "Leoniceno è ricordato fra i maestri dello Studio in fonti/latino/borsetti-historia-almi-ferrariae-gymnasii-1735.txt; il testo sugli errori di Plinio non è fra i file locali.",
+   "sostituita": "«Il morbo gallico e le stelle»: nessuna fonte aperta lega lo scritto di Leoniceno sul morbo gallico alle stelle."
   },
   {
    "tappa": "2-26",
@@ -1218,9 +1224,9 @@
    "tappa": "2-28",
    "voce": "I due cavalieri che portano la notizia",
    "latino": "Castor et Pollux",
-   "legame": "I corrieri portano notizie. Cicerone racconta di due misteriosi: di notte due giovani su cavalli bianchi dissero a Vatinio che il re Perseo era stato preso quel giorno. Li credettero gli dèi Castore e Polluce.",
+   "legame": "I corrieri portano notizie. Cicerone racconta di due misteriosi: di notte due giovani su cavalli bianchi dissero a Vatinio che il re Perseo era stato preso quel giorno. Per i Romani erano gli dèi Castore e Polluce.",
    "curiosita": "Il Senato all'inizio non credette a Vatinio e lo mise in prigione. Quando arrivò la lettera vera, con lo stesso giorno, gli regalò un campo.",
-   "segnalazione": "Il legame con i corrieri di corte è di tema, non di luogo.",
+   "segnalazione": "",
    "fonti": [
     "https://thelatinlibrary.com/cicero/nd2.shtml",
     "Cicerone, De natura deorum 2.6"
