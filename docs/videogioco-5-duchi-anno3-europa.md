@@ -1,12 +1,10 @@
 ---
-titolo: Videogioco "I cinque duchi" — Anno III, i personaggi d'Europa: la corte di Ferrara e la carta a strati
+titolo: 'Videogioco "I cinque duchi" — Anno III, i personaggi d''Europa: la corte di Ferrara e la carta a strati'
 tipo: normativo
 versione: 0.6
 data: 2026-10-07
 autore: Pietro Fabbri (con Claude)
-revisioni: v0.1 (prima stesione dell'01/10/2026); v0.2 (correzione di un errore di calcolo sulla morte di Alfonso I); v0.3 (rimandi di versione); v0.4 (le sedici decisioni di Pietro del 02/10/2026: il vuoto del Novecento è risolto con (d)+(b), una sostituzione e un atlante di tredici voci; i codici `Q` sono confermati; le tre facoltative continentali dell'Europa centro-orientale, nordica e balcanica sono assegnate; v0.5 (le 30 schede dei personaggi dell'anno sono in `dati/`, estratte dal §5))
-data: 2026-10-01
-autore: Pietro Fabbri (con Claude)
+revisioni: "v0.1 (prima stesione dell'01/10/2026); v0.2 (correzione di un errore di calcolo sulla morte di Alfonso I); v0.3 (rimandi di versione); v0.4 (le sedici decisioni di Pietro del 02/10/2026: il vuoto del Novecento è risolto con (d)+(b), una sostituzione e un atlante di tredici voci; i codici `Q` sono confermati; le tre facoltative continentali dell'Europa centro-orientale, nordica e balcanica sono assegnate; v0.5 (le 30 schede dei personaggi dell'anno sono in `dati/`, estratte dal §5))"
 fonte del materiale: due documenti di progettazione storico-pedagogica di Pietro ("ANNO III — I PERSONAGGI D'EUROPA" e "ANNO III — L'EUROPA ATTRAVERSO I SECOLI"), 01/10/2026
 dati: videogioco-5-duchi-anno3-personaggi.json (v0.5, le 30 schede del §5); videogioco-5-duchi-anno3-europa.json (da generare, v0.1)
 documenti collegati: videogioco-5-duchi-schema-livelli.md (v1.1, livelli 3-1…3-30), videogioco-5-duchi-curricolo.md (v0.1, §4 cornice narrativa e §5.3 elenco dei livelli dell'anno 3), videogioco-5-duchi-luoghi.md (v0.6, §4.7 i buchi geografici come facoltative continentali), videogioco-5-duchi-anno5-mondo.md (v0.7, che riprende il Novecento che qui era un vuoto), videogioco-5-duchi-anno2-penisola.md (v0.3, da cui questo documento continua le convenzioni), videogioco-5-duchi-anno1-ferrara.md (v0.3), videogioco-5-duchi-anno1-mappa.md (v0.10), videogioco-5-duchi-esercizi.md (v0.3), videogioco-5-duchi-quadro-trasversale.md (v0.2), videogioco-5-duchi-gioco.md (v0.9), videogioco-5-duchi-meccaniche.md (v0.7)

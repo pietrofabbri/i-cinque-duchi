@@ -1,5 +1,5 @@
 ---
-titolo: Videogioco "I cinque duchi" — i percorsi del duca: mezzi di trasporto, copertura della mappa e ritorni
+titolo: 'Videogioco "I cinque duchi" — i percorsi del duca: mezzi di trasporto, copertura della mappa e ritorni'
 tipo: normativo
 versione: 0.7
 data: 2026-10-07

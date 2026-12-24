@@ -1,5 +1,5 @@
 ---
-titolo: Videogioco "I cinque duchi" — audit delle questioni aperte: la lista operativa
+titolo: 'Videogioco "I cinque duchi" — audit delle questioni aperte: la lista operativa'
 tipo: audit
 versione: 0.34
 data: 2026-10-08

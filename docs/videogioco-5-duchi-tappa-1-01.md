@@ -1,5 +1,5 @@
 ---
-titolo: Videogioco "I cinque duchi" — Tappa 1-1 (San Maurelio: il Po, Voghenza, la Cattedrale): specifica completa dei sette livelli con il modello di livello
+titolo: 'Videogioco "I cinque duchi" — Tappa 1-1 (San Maurelio: il Po, Voghenza, la Cattedrale): specifica completa dei sette livelli con il modello di livello'
 tipo: normativo
 versione: 1.0
 data: 2026-12-17
