@@ -43,7 +43,8 @@
         "Guido d'Arezzo",
         "Abbazia di Pomposa"
       ],
-      "aggancio_inglese": "In inglese il rigo musicale è «staff» (o «stave»): la «staff notation» di Guido."
+      "aggancio_inglese": "In inglese il rigo musicale è «staff» (o «stave»): la «staff notation» di Guido.",
+      "da_riscrivere": "segnaposto: questa voce non c'entra con Loggia dei Merciai, ne serve una nuova"
     },
     {
       "tappa": "1-3",
@@ -70,6 +71,26 @@
     },
     {
       "tappa": "1-4",
+      "voce": "l'organo del Duomo dipinto da Tura",
+      "legame": "Il nuovo organo della cattedrale fu costruito nel 1465-68 e nel 1469 Cosmè Tura ne dipinse le ante con scene di San Giorgio, oggi al «Museo del Duomo» (Lockwood, pp. 39, 97, 115 n. 167, 152 n. 40). La cattedrale dista circa 350 m dal vicolo (coordinate del repository).",
+      "curiosita": "Dopo la partenza di Robertus de Anglia nel 1467 la cattedrale era in «uno stato di letargo» (Lockwood, p. 97).",
+      "segnalazione": "Da confermare che il «Museo del Duomo» di Lockwood sia il Museo della Cattedrale; il legame con il vicolo è di vicinanza (circa 350 m), non di luogo.",
+      "fonti": [
+        "Lockwood 1987, pp. 39, 97, 115 (n. 167), 152 (n. 40)"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Cosmè Tura organo Duomo",
+        "Museo della Cattedrale Ferrara",
+        "San Giorgio Tura"
+      ],
+      "aggancio_inglese": "",
+      "sostituita": "«il Ferrara Buskers Festival»: la pagina del festival cita Castello e Quadrivio degli Angeli, non il vicolo.",
+      "tappa_precedente": "1-23"
+    },
+    {
+      "tappa": "1-5",
       "voce": "la cantoria della Cattedrale",
       "legame": "Sulla piazza dà la Cattedrale (un atto del 1412 pone la piazza e la Cattedrale a confine di una bottega, Frizzi II). Nella Cattedrale il Capitolo teneva cantori e suonatori salariati: Cittadella riporta l'ordine di pagamento del 3 agosto 1577 «de' denari della Cantoria» ai cantori, con soprani e un «cantarino».",
       "curiosita": "Nel 1688 uscì a stampa, presso Bernardino Pomatelli, una «Tabella e norma dei giorni nei quali devono venire a cantare in Duomo i Musici della Cattedrale di Ferrara».",
@@ -88,29 +109,32 @@
         "choir loft"
       ],
       "aggancio_inglese": "",
-      "sostituita": "la musica di Jacob Obrecht: Obrecht lavorò per Ercole I e morì a Ferrara nel 1505 (fatti confermati), ma nessuna fonte lo lega alla Piazza delle Erbe; sostituita con la cantoria della Cattedrale, documentata da Cittadella"
+      "sostituita": "la musica di Jacob Obrecht: Obrecht lavorò per Ercole I e morì a Ferrara nel 1505 (fatti confermati), ma nessuna fonte lo lega alla Piazza delle Erbe; sostituita con la cantoria della Cattedrale, documentata da Cittadella",
+      "tappa_precedente": "1-4",
+      "da_riscrivere": "segnaposto: questa voce non c'entra con Vicolo del Chiozzino, ne serve una nuova"
     },
     {
-      "tappa": "1-5",
-      "voce": "il canto gregoriano delle monache",
-      "legame": "Nel monastero benedettino di Sant'Antonio in Polesine vivono ancora oggi le monache: ai vespri cantano canto gregoriano.",
-      "curiosita": "Sotto Alfonso II i monasteri femminili di Sant'Antonio, San Silvestro e San Vito «facevano grande spicco nella musica» (Frizzi, IV).",
-      "segnalazione": "",
+      "tappa": "1-6",
+      "voce": "i balli di Guglielmo Ebreo da Pesaro",
+      "legame": "Guglielmo Ebreo da Pesaro, nel suo trattato di danza, dice di aver coreografato le nozze di Leonello d'Este con Maria d'Aragona nel 1444; se è la stessa persona di Giovanni Ambrosia da Pesaro, nel 1481 era ancora a Ferrara a insegnare danza alla piccola Isabella d'Este (Lockwood, p. 87).",
+      "curiosita": "Dice di aver passato trent'anni a girare per le corti (Lockwood, p. 87).",
+      "segnalazione": "Il legame con il MEIS e l'ex ghetto è tematico (storia ebraica), non topografico: Lockwood non lega Guglielmo a quel luogo. L'identità con Giovanni Ambrosia è un'ipotesi.",
       "fonti": [
-        "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/abbeys-monasteries-sanctuaries/monastery-of-santantonio-in-polesine",
-        "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt"
+        "Lockwood 1987, p. 87"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Sant'Antonio in Polesine",
-        "canto gregoriano",
-        "monastero Ferrara affreschi"
+        "Guglielmo Ebreo da Pesaro",
+        "MEIS Ferrara",
+        "danza rinascimentale"
       ],
-      "aggancio_inglese": "In inglese «plainchant» (o «plainsong»): il canto liturgico a una voce."
+      "aggancio_inglese": "",
+      "sostituita": "«il canto sinagogale ferrarese»: nessuna fonte, nemmeno Lockwood, sul canto delle sinagoghe di Ferrara.",
+      "tappa_precedente": "1-11"
     },
     {
-      "tappa": "1-6",
+      "tappa": "1-7",
       "voce": "la danza di Domenico da Piacenza",
       "legame": "Domenico da Piacenza fu maestro di ballo alla corte estense di Ferrara, dove rimase fino alla morte; nel 1445 scrisse «De la arte di ballare et danzare», il più antico trattato di danza conservato.",
       "curiosita": "Il suo trattato è il più antico manuale di danza giunto fino a noi; i suoi allievi Guglielmo Ebreo e Antonio Cornazano ne seguirono il modello.",
@@ -126,10 +150,11 @@
         "Domenico da Piacenza",
         "De arte saltandi manoscritto"
       ],
-      "aggancio_inglese": "«Ballet» viene dall'italiano «balletto», diminutivo di «ballo»."
+      "aggancio_inglese": "«Ballet» viene dall'italiano «balletto», diminutivo di «ballo».",
+      "tappa_precedente": "1-6"
     },
     {
-      "tappa": "1-7",
+      "tappa": "1-8",
       "voce": "il Concerto delle dame",
       "legame": "Nella corte di Alfonso II, al Castello, un gruppo di cantanti professioniste (Peverara, Guarini, d'Arco, Molza) faceva parte della «musica secreta» del duca.",
       "curiosita": "Luzzaschi, Wert e Marenzio scrissero musica per il concerto ferrarese.",
@@ -143,10 +168,30 @@
         "Concerto delle dame Ferrara",
         "Castello Estense"
       ],
-      "aggancio_inglese": "La parola inglese «concert» deriva dall'italiano «concerto» (da controllare su un dizionario etimologico)."
+      "aggancio_inglese": "La parola inglese «concert» deriva dall'italiano «concerto» (da controllare su un dizionario etimologico).",
+      "tappa_precedente": "1-7"
     },
     {
-      "tappa": "1-8",
+      "tappa": "1-9",
+      "voce": "il progetto Ferrara Musica di Abbado",
+      "legame": "Claudio Abbado creò Ferrara Musica e portò la Chamber Orchestra of Europe al Teatro Comunale (che oggi porta il suo nome).",
+      "curiosita": "I primi concerti furono nell'aprile 1989; Abbado tornò ogni anno fino al 1998 e chiuse con il «Don Giovanni» di Mozart.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.coeurope.org/?p=294",
+        "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/villas-historical-residences-and-theatres/municipal-theater"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Claudio Abbado Ferrara",
+        "Teatro Comunale di Ferrara"
+      ],
+      "aggancio_inglese": "",
+      "tappa_precedente": "1-25"
+    },
+    {
+      "tappa": "1-10",
       "voce": "lo studente-organista Rudolph Agricola",
       "legame": "Rudolph Agricola di Groninga studiò allo Studio di Ferrara e fu organista nella cappella di Ercole I; nel 1476 tenne all'Università la «famosa allocuzione inaugurale» in cui lodava le doti musicali del duca (Lockwood, p. 193). Nella tabella dei salari del 1476 compare come «Rodolfo de Frisia» (pp. 192, 224). Lo Studio fu riaperto da Leonello nel 1442 (p. 58); il legame con Palazzo Paradiso è quello della tappa (sede storica dell'università).",
       "curiosita": "Non va confuso con il compositore Alexander Agricola, che visitò Ferrara nel 1474 (Lockwood, p. 199).",
@@ -161,10 +206,11 @@
         "Università di Ferrara Studio"
       ],
       "aggancio_inglese": "",
-      "sostituita": "«l'arcicembalo di Vicentino»: nessuna fonte, nemmeno Lockwood (che lo nomina solo a p. 322), lo lega allo Studio o a Palazzo Paradiso."
+      "sostituita": "«l'arcicembalo di Vicentino»: nessuna fonte, nemmeno Lockwood (che lo nomina solo a p. 322), lo lega allo Studio o a Palazzo Paradiso.",
+      "tappa_precedente": "1-8"
     },
     {
-      "tappa": "1-9",
+      "tappa": "1-11",
       "voce": "il liuto di Pietrobono",
       "legame": "Pietrobono dal Chitarrino (Pietrobono de' Burzelli o Bruzelli), nato a Ferrara, è pagato dalla corte dal 1441 (Lockwood, p. 131) e riceve una medaglia nel 1447 (p. 133); un rogito del 1452 citato da Cittadella lo dice «supremo chitarista» e la sua fama «diffusa per tutto il mondo». Nel 1484 Caleffini lo chiama «meiore maestro de sonare leuto de Christiani» (Lockwood, p. 133). Morì nel 1497 (registrato il 20 settembre nel Libro della Compagnia della Morte, p. 135).",
       "curiosita": "Era anche il barbiere di Borso e già ricco negli anni Quaranta; Borso gli aveva dato il dazio sui facchini (Lockwood, p. 133); la «Cronaca Caleffini» dice che «non ha briga de sbarbirare».",
@@ -180,10 +226,12 @@
         "Pietrobono dal Chitarrino",
         "Rinascimento liuto"
       ],
-      "aggancio_inglese": "«Lute» (liuto): vedi anche l'origine araba al-ʿūd."
+      "aggancio_inglese": "«Lute» (liuto): vedi anche l'origine araba al-ʿūd.",
+      "tappa_precedente": "1-9",
+      "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Renata di Francia, ne serve una nuova"
     },
     {
-      "tappa": "1-10",
+      "tappa": "1-12",
       "voce": "la Missa Hercules Dux Ferrariae",
       "legame": "Josquin Desprez scrisse la «Missa Hercules dux Ferrariae», il cui titolo significa «Ercole duca di Ferrara», cioè Ercole I d'Este (duca dal 1471 al 1505); fu stampata da Petrucci nel giugno 1505 nel secondo libro di messe di Josquin (Lockwood, p. 297).",
       "curiosita": "Il tema è un «soggetto cavato» dalle vocali del titolo (Zarlino, p. 159); Lockwood (p. 299) la crede probabilmente la prima messa di questo tipo, con dodici esposizioni triple, forse un'eco delle dodici fatiche di Ercole.",
@@ -202,29 +250,54 @@
         "Missa Hercules Dux Ferrariae",
         "Ercole I d'Este"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "",
+      "tappa_precedente": "1-10",
+      "da_riscrivere": "segnaposto: questa voce non c'entra con Casa Romei, ne serve una nuova"
     },
     {
-      "tappa": "1-11",
-      "voce": "i balli di Guglielmo Ebreo da Pesaro",
-      "legame": "Guglielmo Ebreo da Pesaro, nel suo trattato di danza, dice di aver coreografato le nozze di Leonello d'Este con Maria d'Aragona nel 1444; se è la stessa persona di Giovanni Ambrosia da Pesaro, nel 1481 era ancora a Ferrara a insegnare danza alla piccola Isabella d'Este (Lockwood, p. 87).",
-      "curiosita": "Dice di aver passato trent'anni a girare per le corti (Lockwood, p. 87).",
-      "segnalazione": "Il legame con il MEIS e l'ex ghetto è tematico (storia ebraica), non topografico: Lockwood non lega Guglielmo a quel luogo. L'identità con Giovanni Ambrosia è un'ipotesi.",
+      "tappa": "1-13",
+      "voce": "i canti delle nozze di Lucrezia",
+      "legame": "Alle nozze di Lucrezia Borgia con Alfonso d'Este (febbraio 1502) la sua compagnia comprendeva «trombetti, musici e giocolieri», si tennero «per 8 giorni banchetti, danze» nel palazzo di corte e nella sala del Palazzo della Ragione si recitarono commedie di Plauto «con inframmessi canti e balli alla moresca»; Lucrezia fu sepolta «nella Chiesa interna del Corpus Domini» (Frizzi, IV). Lockwood (pp. 341-342) aggiunge: cinque commedie di Plauto in nove giorni, un intermedio con musica mantovana diretta da Bartolomeo Tromboncino, una moresca con quattro cantori e un liutista su un carro, e la canzone a quattro voci «O triumphale diamante» in lode di Ercole.",
+      "curiosita": "La sposa arrivò da Roma con una compagnia che, contando tutti, toccava le 600 persone, fra cui trombetti e musici; Ferrara sembrava «quasi un esercito» (Frizzi, IV). Un cavallo fu travestito da unicorno (Lockwood, p. 340); il Coglia ideò il ballo delle maschere «dele torze» (p. 247).",
+      "segnalazione": "",
       "fonti": [
-        "Lockwood 1987, p. 87"
+        "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
+        "Lockwood 1987, pp. 247, 340-342"
       ],
       "fonti_da_controllare": [],
       "verificata": true,
       "termini_immagine": [
-        "Guglielmo Ebreo da Pesaro",
-        "MEIS Ferrara",
-        "danza rinascimentale"
+        "Lucrezia Borgia",
+        "Corpus Domini Ferrara",
+        "moresca Renaissance dance"
       ],
       "aggancio_inglese": "",
-      "sostituita": "«il canto sinagogale ferrarese»: nessuna fonte, nemmeno Lockwood, sul canto delle sinagoghe di Ferrara."
+      "sostituita": "«le nozze musicali di Lucrezia»: stessa idea, ma senza una fonte sulle musiche; ora precisata sul passo di Frizzi (canti e moresche).",
+      "tappa_precedente": "1-16",
+      "legame_da_riscrivere": "il legame passa dalla persona, non dal luogo: va riscritto"
     },
     {
-      "tappa": "1-12",
+      "tappa": "1-14",
+      "voce": "il canto gregoriano delle monache",
+      "legame": "Nel monastero benedettino di Sant'Antonio in Polesine vivono ancora oggi le monache: ai vespri cantano canto gregoriano.",
+      "curiosita": "Sotto Alfonso II i monasteri femminili di Sant'Antonio, San Silvestro e San Vito «facevano grande spicco nella musica» (Frizzi, IV).",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/abbeys-monasteries-sanctuaries/monastery-of-santantonio-in-polesine",
+        "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Sant'Antonio in Polesine",
+        "canto gregoriano",
+        "monastero Ferrara affreschi"
+      ],
+      "aggancio_inglese": "In inglese «plainchant» (o «plainsong»): il canto liturgico a una voce.",
+      "tappa_precedente": "1-5"
+    },
+    {
+      "tappa": "1-15",
       "voce": "i musicisti di Schifanoia",
       "legame": "Nel Salone dei Mesi di Schifanoia, voluto da Borso, ad aprile «alcuni giovani cortigiani si scambiano effusioni, giocano e suonano» sotto il Trionfo di Venere, e a settembre, fra le figure dei decani, il primo (l'identità è «assai dubbia») è «un curioso suonatore di flauto».",
       "curiosita": "",
@@ -240,55 +313,11 @@
         "Palazzo Schifanoia Salone dei Mesi",
         "Schifanoia musicisti affresco"
       ],
-      "aggancio_inglese": ""
-    },
-    {
-      "tappa": "1-13",
-      "voce": "le trombe partite dalla Certosa per andare a prendere Lucrezia",
-      "legame": "Il 9 dicembre la cavalcata mandata a Roma a prendere la sposa Lucrezia Borgia si radunò «al palazzo del Card. Ippolito alla Certosa» e partì «a suon di trombe», attraversando la città.",
-      "curiosita": "Erano circa 670 persone, con 580 fra cavalli e muli e 50 carrette di bagagli; ne facevano parte il cardinale Ippolito d'Este e i suoi fratelli.",
-      "segnalazione": "Fonte del fatto: Frizzi IV; l'anno 1501 è ancora dedotto (le nozze con i Borgia furono nel febbraio 1502, Lockwood p. 166, coerente con una partenza in dicembre 1501). Lockwood non descrive la cavalcata. Sul contesto: i trombetti di corte (pp. 84, 179-180); la Certosa di Borso e i suoi corali (pp. 120, 127); il possesso dei certosini nel giugno 1461 (p. 125).",
-      "fonti": [
-        "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
-        "Lockwood 1987, pp. 84, 120, 125, 127, 166, 179-180"
-      ],
-      "fonti_da_controllare": [],
-      "verificata": true,
-      "termini_immagine": [
-        "Certosa di Ferrara",
-        "Lucrezia Borgia Ferrara",
-        "trumpets"
-      ],
       "aggancio_inglese": "",
-      "sostituita": "il Miserere di Josquin: legame con Ercole I e la corte, ma nessuna fonte lo lega alla Certosa o alla Pinacoteca (scheda IMSLP senza data né luogo); sostituita con le trombe della cavalcata partita dal palazzo alla Certosa"
+      "tappa_precedente": "1-12"
     },
     {
-      "tappa": "1-14",
-      "voce": "i madrigali di Gesualdo nel palagio sulla strada degli Angeli",
-      "legame": "Nel dicembre 1594, dopo le nozze con Eleonora d'Este, Carlo Gesualdo, «intendentissimo di musica», trovando Ferrara «convertita in un teatro musicale», prese in affitto «il palagio di Marco Pio su la strada degli Angeli» (Frizzi IV); la via degli Angeli è quella dei palazzi iniziati nel 1496 con le nuove mura (Cittadella). I suoi due primi libri di madrigali furono stampati a Ferrara da Vittorio Baldini nel 1594 (IMSLP).",
-      "curiosita": "Voleva portare con sé anche il Tasso, ma il duca non acconsentì. Nel 1473 il Comune pagò quattro tamburini per festeggiare sui carri l'ingresso di Eleonora d'Aragona, moglie di Ercole I (Cittadella).",
-      "segnalazione": "Il legame è con la via degli Angeli, asse dell'espansione di Ercole I; Frizzi e Cittadella dicono «strada/via degli Angeli», non «Addizione Erculea» (identificazione dedotta dai palazzi iniziati dopo le nuove mura del 1496). Cittadella aggiunge che un palazzo di via degli Angeli (Nappi, 1493) ospitò Gesualdo: i due passi non coincidono sul proprietario (Marco Pio / Nappi). Lockwood (che si ferma al 1505) non tratta Gesualdo, ma conferma il contesto: l'Addizione Erculea iniziò nel 1492 con Biagio Rossetti e i palazzi maggiori furono finiti negli anni Novanta (pp. 168, 241, 243, 355); le mura del 1496 di Cittadella non sono in contraddizione.",
-      "fonti": [
-        "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
-        "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
-        "https://imslp.org/wiki/Madrigals,_Libro_1_(Gesualdo,_Carlo)",
-        "https://imslp.org/wiki/Madrigals,_Libro_2_(Gesualdo,_Carlo)",
-        "Lockwood 1987, pp. 168, 241, 243, 355"
-      ],
-      "fonti_da_controllare": [
-        "Newcomb, «The Madrigal at Ferrara 1579-1597» (indicato da Lockwood, p. 7)"
-      ],
-      "verificata": true,
-      "termini_immagine": [
-        "Carlo Gesualdo",
-        "Corso Ercole I d'Este Ferrara",
-        "Addizione Erculea"
-      ],
-      "aggancio_inglese": "",
-      "sostituita": "i tamburini del Palio: nessuna fonte aperta sulla musica del corteo del Palio; sostituita con Gesualdo, documentato per la via degli Angeli dell'Addizione"
-    },
-    {
-      "tappa": "1-15",
+      "tappa": "1-16",
       "voce": "il Lauro verde del 1583",
       "legame": "«Il Lauro verde, madrigali à sei voci di diversi autori» fu stampato a Ferrara da Vittorio Baldini nel 1583 e raccoglie 31 madrigali di Marenzio, Wert, Luzzaschi e di ferraresi; il catalogo della Biblioteca comunale (Ariostea, a Palazzo Paradiso) ne registra un esemplare, e Cittadella ricorda che nel 1583 Vittorio Baldini e Alfonso Bianchi, che copiavano musica, pagarono due copisti «di avere lavorato nella musica del Lauro Verde».",
       "curiosita": "Nei titoli dei madrigali ricorre di continuo il lauro o l'alloro: «Ecco il bel Lauro verde», «Cresci, bel verde Alloro», «Dal mio Lauro novello».",
@@ -308,51 +337,12 @@
         "Biblioteca Ariostea Palazzo Paradiso"
       ],
       "aggancio_inglese": "«Laurel» (alloro) viene dal latino laurus: la corona di alloro, per poeti e vincitori, in inglese si dice «laurel wreath».",
-      "sostituita": "«l'aria di Ruggiero»: schema di basso nato «probabilmente» dalla recitazione del Furioso, ma solo Wikipedia lo dice e la scheda IMSLP delle «Partite sopra Ruggiero» di Pasquini non ha data né dedica. [Sostituzione precedente: «i madrigali sull'Orlando furioso»: nessun titolo preciso di madrigale era verificabile; sostituita con una musica concreta legata al poema.]"
-    },
-    {
-      "tappa": "1-16",
-      "voce": "i canti delle nozze di Lucrezia",
-      "legame": "Alle nozze di Lucrezia Borgia con Alfonso d'Este (febbraio 1502) la sua compagnia comprendeva «trombetti, musici e giocolieri», si tennero «per 8 giorni banchetti, danze» nel palazzo di corte e nella sala del Palazzo della Ragione si recitarono commedie di Plauto «con inframmessi canti e balli alla moresca»; Lucrezia fu sepolta «nella Chiesa interna del Corpus Domini» (Frizzi, IV). Lockwood (pp. 341-342) aggiunge: cinque commedie di Plauto in nove giorni, un intermedio con musica mantovana diretta da Bartolomeo Tromboncino, una moresca con quattro cantori e un liutista su un carro, e la canzone a quattro voci «O triumphale diamante» in lode di Ercole.",
-      "curiosita": "La sposa arrivò da Roma con una compagnia che, contando tutti, toccava le 600 persone, fra cui trombetti e musici; Ferrara sembrava «quasi un esercito» (Frizzi, IV). Un cavallo fu travestito da unicorno (Lockwood, p. 340); il Coglia ideò il ballo delle maschere «dele torze» (p. 247).",
-      "segnalazione": "",
-      "fonti": [
-        "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
-        "Lockwood 1987, pp. 247, 340-342"
-      ],
-      "fonti_da_controllare": [],
-      "verificata": true,
-      "termini_immagine": [
-        "Lucrezia Borgia",
-        "Corpus Domini Ferrara",
-        "moresca Renaissance dance"
-      ],
-      "aggancio_inglese": "",
-      "sostituita": "«le nozze musicali di Lucrezia»: stessa idea, ma senza una fonte sulle musiche; ora precisata sul passo di Frizzi (canti e moresche)."
+      "sostituita": "«l'aria di Ruggiero»: schema di basso nato «probabilmente» dalla recitazione del Furioso, ma solo Wikipedia lo dice e la scheda IMSLP delle «Partite sopra Ruggiero» di Pasquini non ha data né dedica. [Sostituzione precedente: «i madrigali sull'Orlando furioso»: nessun titolo preciso di madrigale era verificabile; sostituita con una musica concreta legata al poema.]",
+      "tappa_precedente": "1-15",
+      "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Bonacossi, ne serve una nuova"
     },
     {
       "tappa": "1-17",
-      "voce": "gli intermedi per la «Cassaria»",
-      "legame": "Girolamo da Sestola, detto il Coglia, ideò e mise in scena gli intermedi fra gli atti delle commedie ferraresi, in particolare nel 1508 per la prima della «Cassaria», «primo capolavoro dell'amico Ariosto» (Lockwood, p. 247). Ariosto era al servizio di Ercole I già alla fine degli anni Novanta (pp. 167, 243).",
-      "curiosita": "Il Coglia fu «cortegiano, cavaliere, ballerino, musicista, spia, gazzettino, emissario» (Lockwood, p. 247).",
-      "segnalazione": "Lockwood non dice nulla sulla casa di Ariosto: il legame con il luogo è quello con la famiglia e con le commedie.",
-      "fonti": [
-        "Lockwood 1987, pp. 167, 243, 247"
-      ],
-      "fonti_da_controllare": [
-        "Treccani: «Ariosto, Ludovico»",
-        "Lockwood, «Musicisti a Ferrara all'epoca di Ariosto», Quaderni della RIM V (1981), pp. 7-29 (citato a p. 257, n. 17)"
-      ],
-      "verificata": true,
-      "termini_immagine": [
-        "La Cassaria Ariosto",
-        "Casa di Ariosto Ferrara"
-      ],
-      "aggancio_inglese": "George Gascoigne tradusse «I Suppositi» come «Supposes» (1566): fonte di una parte della «Bisbetica domata» di Shakespeare.",
-      "sostituita": "«la musica delle commedie ariostesche»: nessuna fonte letta parlava della musica; ora precisata sugli intermedi della Cassaria (Lockwood, p. 247)."
-    },
-    {
-      "tappa": "1-18",
       "voce": "la rassegna Ferrara sotto le stelle",
       "legame": "Dal cortile del Castello estense (Largo Castello) si tiene ogni estate la rassegna di concerti di musica contemporanea.",
       "curiosita": "Nel 2026 è alla trentesima edizione.",
@@ -366,7 +356,29 @@
         "Ferrara sotto le stelle",
         "Castello Estense cortile"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "",
+      "tappa_precedente": "1-18",
+      "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzina Marfisa d'Este, ne serve una nuova"
+    },
+    {
+      "tappa": "1-18",
+      "voce": "il Combattimento di Tancredi e Clorinda",
+      "legame": "Torquato Tasso fu rinchiuso nell'ospedale di Sant'Anna dal 1579 al 1586; nel 1624 Monteverdi mise in musica un episodio della sua «Gerusalemme liberata».",
+      "curiosita": "La cella di Tasso, in un'ala dell'ospedale costruita dopo il terremoto del 1570, fu demolita nel 1932-33 per aprire via Boldini.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.britannica.com/EBchecked/topic/584002/Torquato-Tasso",
+        "https://www.britannica.com:443/topic/The-Combat-of-Tancredi-and-Clorinda",
+        "https://virtualheritage.unife.it/assets/psife/pdf/LUIGI_GRASSI_Arcispedale_S.Anna_e_Tasso.pdf"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Ospedale di Sant'Anna Ferrara",
+        "Monteverdi Combattimento"
+      ],
+      "aggancio_inglese": "Edward Fairfax tradusse la «Gerusalemme liberata» in inglese nel 1600.",
+      "tappa_precedente": "1-21"
     },
     {
       "tappa": "1-19",
@@ -390,7 +402,8 @@
         "Biblioteca Ariostea Palazzo Paradiso"
       ],
       "aggancio_inglese": "",
-      "sostituita": "«i madrigali di Lodovico Agostini»: il legame con Palazzo Paradiso era generico; ora la voce è un'opera precisa, con l'esemplare registrato nella biblioteca che ha sede nel palazzo."
+      "sostituita": "«i madrigali di Lodovico Agostini»: il legame con Palazzo Paradiso era generico; ora la voce è un'opera precisa, con l'esemplare registrato nella biblioteca che ha sede nel palazzo.",
+      "da_riscrivere": "segnaposto: questa voce non c'entra con Piazza Ariostea e colonna, ne serve una nuova"
     },
     {
       "tappa": "1-20",
@@ -409,162 +422,11 @@
         "Luzzasco Luzzaschi",
         "Madrigali per cantare et sonare"
       ],
-      "aggancio_inglese": ""
+      "aggancio_inglese": "",
+      "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Massari, ne serve una nuova"
     },
     {
       "tappa": "1-21",
-      "voce": "il Combattimento di Tancredi e Clorinda",
-      "legame": "Torquato Tasso fu rinchiuso nell'ospedale di Sant'Anna dal 1579 al 1586; nel 1624 Monteverdi mise in musica un episodio della sua «Gerusalemme liberata».",
-      "curiosita": "La cella di Tasso, in un'ala dell'ospedale costruita dopo il terremoto del 1570, fu demolita nel 1932-33 per aprire via Boldini.",
-      "segnalazione": "",
-      "fonti": [
-        "https://www.britannica.com/EBchecked/topic/584002/Torquato-Tasso",
-        "https://www.britannica.com:443/topic/The-Combat-of-Tancredi-and-Clorinda",
-        "https://virtualheritage.unife.it/assets/psife/pdf/LUIGI_GRASSI_Arcispedale_S.Anna_e_Tasso.pdf"
-      ],
-      "fonti_da_controllare": [],
-      "verificata": true,
-      "termini_immagine": [
-        "Ospedale di Sant'Anna Ferrara",
-        "Monteverdi Combattimento"
-      ],
-      "aggancio_inglese": "Edward Fairfax tradusse la «Gerusalemme liberata» in inglese nel 1600."
-    },
-    {
-      "tappa": "1-22",
-      "voce": "il Jazz Club Ferrara",
-      "legame": "Ha sede nel Torrione San Giovanni, un bastione delle mura rinascimentali.",
-      "curiosita": "Il club nacque nel 1977 e ha ospitato Miles Davis, Ornette Coleman e la Count Basie Big Band.",
-      "segnalazione": "",
-      "fonti": [
-        "https://www.ferraraterraeacqua.it/en/ferrara/enjoy-and-relax/leisure-time/music-and-dance/jazz-club"
-      ],
-      "fonti_da_controllare": [],
-      "verificata": true,
-      "termini_immagine": [
-        "Jazz Club Ferrara",
-        "Torrione San Giovanni"
-      ],
-      "aggancio_inglese": "«Jazz» è una parola inglese americana."
-    },
-    {
-      "tappa": "1-23",
-      "voce": "l'organo del Duomo dipinto da Tura",
-      "legame": "Il nuovo organo della cattedrale fu costruito nel 1465-68 e nel 1469 Cosmè Tura ne dipinse le ante con scene di San Giorgio, oggi al «Museo del Duomo» (Lockwood, pp. 39, 97, 115 n. 167, 152 n. 40). La cattedrale dista circa 350 m dal vicolo (coordinate del repository).",
-      "curiosita": "Dopo la partenza di Robertus de Anglia nel 1467 la cattedrale era in «uno stato di letargo» (Lockwood, p. 97).",
-      "segnalazione": "Da confermare che il «Museo del Duomo» di Lockwood sia il Museo della Cattedrale; il legame con il vicolo è di vicinanza (circa 350 m), non di luogo.",
-      "fonti": [
-        "Lockwood 1987, pp. 39, 97, 115 (n. 167), 152 (n. 40)"
-      ],
-      "fonti_da_controllare": [],
-      "verificata": true,
-      "termini_immagine": [
-        "Cosmè Tura organo Duomo",
-        "Museo della Cattedrale Ferrara",
-        "San Giorgio Tura"
-      ],
-      "aggancio_inglese": "",
-      "sostituita": "«il Ferrara Buskers Festival»: la pagina del festival cita Castello e Quadrivio degli Angeli, non il vicolo."
-    },
-    {
-      "tappa": "1-24",
-      "voce": "i corali di Borso per la Certosa",
-      "legame": "Borso fece fare «grandi corali» per la Certosa appena fondata (Lockwood, p. 120): i certosini presero possesso nel giugno 1461 (p. 125) e ricevettero manoscritti di canto «sfarzosi, ma puramente tradizionali» (p. 127), cioè canto piano e non polifonia.",
-      "curiosita": "Pochi anni dopo Ercole I commissionò una serie di corali per la cattedrale, «quasi a eguagliare quelli, rinomati, di Borso per la Certosa» (Lockwood, p. 267).",
-      "segnalazione": "Lockwood non indica dove i corali siano oggi.",
-      "fonti": [
-        "Lockwood 1987, pp. 120, 125, 127, 151 (n. 33), 267"
-      ],
-      "fonti_da_controllare": [
-        "Hermann (citato da Lockwood, p. 151, nn. 32-33)"
-      ],
-      "verificata": true,
-      "termini_immagine": [
-        "Certosa di Ferrara",
-        "Borso d'Este",
-        "corali miniati"
-      ],
-      "aggancio_inglese": "",
-      "sostituita": "«le toccate di Frescobaldi»: nessuna fonte, nemmeno Lockwood, lo lega al Po o alla Certosa."
-    },
-    {
-      "tappa": "1-25",
-      "voce": "il progetto Ferrara Musica di Abbado",
-      "legame": "Claudio Abbado creò Ferrara Musica e portò la Chamber Orchestra of Europe al Teatro Comunale (che oggi porta il suo nome).",
-      "curiosita": "I primi concerti furono nell'aprile 1989; Abbado tornò ogni anno fino al 1998 e chiuse con il «Don Giovanni» di Mozart.",
-      "segnalazione": "",
-      "fonti": [
-        "https://www.coeurope.org/?p=294",
-        "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/villas-historical-residences-and-theatres/municipal-theater"
-      ],
-      "fonti_da_controllare": [],
-      "verificata": true,
-      "termini_immagine": [
-        "Claudio Abbado Ferrara",
-        "Teatro Comunale di Ferrara"
-      ],
-      "aggancio_inglese": ""
-    },
-    {
-      "tappa": "1-26",
-      "voce": "il Canto degli Italiani",
-      "legame": "L'inno di Mameli e Novaro (1847) è il canto simbolo del Risorgimento, raccontato nei musei del Risorgimento.",
-      "curiosita": "",
-      "segnalazione": "La pagina di Ferrara Terra e Acqua sul Museo del Risorgimento e della Resistenza (aperta) elenca documenti, uniformi, bandiere della Repubblica Cispadana, i «Bersaglieri del Po» del 1848 e reperti della Fortezza pontificia: nessun inno o canto. Resta un legame generico con il museo; da cercare un canto o un inno documentato a Ferrara nel Risorgimento. Verifica finale 09/12/2026: nessun inno o canto del Risorgimento in Cittadella (1868) o nelle altre fonti locali; voce lasciata aperta. Lockwood (che si ferma al 1505) non tratta il Risorgimento. Il museo e le mura stanno sull'asse dell'Addizione Erculea (pp. 168, 241, 243, 355) ma non vi lega musica; Gesualdo (via degli Angeli) è già in 1-14. Il Palazzo dei Diamanti, vicino al museo, è accostato alla Missa «Hercules» (p. 355), già usata in 1-10: possibile spostarla in 1-13 o 1-26. Ultimo controllo 11/12/2026 su Lockwood (testo cercato per Mameli, inno, Risorgimento, 1848, mura, bastioni, torrione, fortezza, Castello): nessun legame nuovo; voce lasciata aperta.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Museo del Risorgimento e della Resistenza di Ferrara: catalogo",
-        "Un canto del 1848 dei Bersaglieri del Po",
-        "Lockwood 1987, pp. 168, 241, 243, 355 (solo contesto urbano)"
-      ],
-      "verificata": false,
-      "termini_immagine": [
-        "Canto degli Italiani",
-        "Museo del Risorgimento Ferrara"
-      ],
-      "aggancio_inglese": ""
-    },
-    {
-      "tappa": "1-27",
-      "voce": "i canti delle mondine",
-      "legame": "Nelle terre di bonifica del Ferrarese e del Delta del Po si coltivava il riso; le mondine cantavano durante il lavoro.",
-      "curiosita": "",
-      "segnalazione": "Cercato ancora il 09/12/2026: nessuna fonte aperta sui canti delle mondine nel Ferrarese (il Quaderno ferrarese 7/2025 di Unife cita il riso a Denore e Parasacco, non i canti). Il riso del Delta e la monda a mano sono confermati; i canti no. Da trovare una fonte sui canti nel Ferrarese o sostituire. Verifica finale 09/12/2026: nei testi locali (Frizzi, Cittadella) non compaiono mondine né canti; voce lasciata aperta. Lockwood non ha nulla su bonifica, riso o mondine. L'unico musicista delle terre del Delta è Robertus de Anglia, cantore di Rinaldo Maria d'Este, commendatario di Pomposa e amministratore di Codigoro nel 1454 (pp. 143-144); Pomposa è però il luogo di 1-2 e il legame con la bonifica non è in Lockwood. Ultimo controllo 11/12/2026 su Lockwood (riso, bonifica, Delta, Po, valli, palude, Codigoro): nessun legame nuovo oltre a Robertus de Anglia (Codigoro e Pomposa, pp. 143-144, già citato); voce lasciata aperta.",
-      "fonti": [
-        "https://artsandculture.google.com/exhibit/gQclGGwV"
-      ],
-      "fonti_da_controllare": [
-        "UNESCO / Treccani: «Mondine»"
-      ],
-      "verificata": false,
-      "termini_immagine": [
-        "Mondine risaia",
-        "Delta del Po riso"
-      ],
-      "aggancio_inglese": ""
-    },
-    {
-      "tappa": "1-28",
-      "voce": "la musica dei Finzi-Contini",
-      "legame": "Il film «Il giardino dei Finzi-Contini» (1970) è tratto dal romanzo di Bassani, ambientato a Ferrara: la colonna sonora è di Manuel De Sica.",
-      "curiosita": "Il film vinse l'Oscar per il film straniero.",
-      "segnalazione": "Britannica conferma il film (1970, ambientato a Ferrara); la colonna sonora di Manuel De Sica è nota solo da Wikipedia (orientamento) e nessun brano preciso è confermato. Per i luoghi della tappa (MEIS, cimitero di via delle Vigne, muretto del Castello) manca un legame con una musica. Verifica finale 09/12/2026: la pagina Britannica del film (https://www.britannica.com/topic/The-Garden-of-the-Finzi-Continis-film) non nomina compositore né musiche, né una scheda IMSLP li riguarda; voce lasciata aperta. Lockwood non lega musica al MEIS, al cimitero di via delle Vigne o al Castello; l'unico musicista con epiteto ebraico, Guglielmo Ebreo, è usato in 1-11. Ultimo controllo 11/12/2026 su Lockwood (ebrei, giudei, ghetto, mura, Castello): l'unico musicista ebreo è Guglielmo Ebreo da Pesaro (p. 87), già in 1-11; nessun legame nuovo con MEIS, cimitero o Castello; voce lasciata aperta.",
-      "fonti": [
-        "https://www.britannica.com/topic/The-Garden-of-the-Finzi-Continis-film"
-      ],
-      "fonti_da_controllare": [
-        "Archivio del film",
-        "Treccani: «Il giardino dei Finzi-Contini»"
-      ],
-      "verificata": false,
-      "termini_immagine": [
-        "Il giardino dei Finzi-Contini",
-        "Cimitero ebraico Ferrara"
-      ],
-      "aggancio_inglese": ""
-    },
-    {
-      "tappa": "1-29",
       "voce": "il trattato musicale di Ugolino da Orvieto",
       "legame": "Ugolino da Orvieto fu arciprete del capitolo della cattedrale dal 1431 alla morte (1457); la sua «Declaratio musicae disciplinae», in cinque libri, è l'unica e più grande opera di teoria musicale prodotta a Ferrara (Lockwood, pp. 94-98): ne restano dieci copie, almeno due fatte a Ferrara, e un inventario della cattedrale del 1466 ne elenca una rilegata. La cattedrale dista circa 350 m dal vicolo.",
       "curiosita": "Nel 1431 Traversari lo chiamava «il mio amico di antica data e musicalmente il più erudito» (Lockwood, p. 94); nel 1443 si progettò una schola cantorum (p. 97).",
@@ -582,10 +444,38 @@
         "Cattedrale di Ferrara"
       ],
       "aggancio_inglese": "",
-      "sostituita": "i madrigali di Gesualdo: spostati su 1-14, dove Frizzi e Cittadella li legano alla via degli Angeli; qui non c'era alcun legame con il luogo Poi «la musica stampata a Ferrara da Vittorio Baldini»: nessuna fonte la lega al Vicolo del Chiozzino o a Largo Vancini."
+      "sostituita": "i madrigali di Gesualdo: spostati su 1-14, dove Frizzi e Cittadella li legano alla via degli Angeli; qui non c'era alcun legame con il luogo Poi «la musica stampata a Ferrara da Vittorio Baldini»: nessuna fonte la lega al Vicolo del Chiozzino o a Largo Vancini.",
+      "tappa_precedente": "1-29",
+      "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo dei Diamanti, ne serve una nuova"
     },
     {
-      "tappa": "1-30",
+      "tappa": "1-22",
+      "voce": "i madrigali di Gesualdo nel palagio sulla strada degli Angeli",
+      "legame": "Nel dicembre 1594, dopo le nozze con Eleonora d'Este, Carlo Gesualdo, «intendentissimo di musica», trovando Ferrara «convertita in un teatro musicale», prese in affitto «il palagio di Marco Pio su la strada degli Angeli» (Frizzi IV); la via degli Angeli è quella dei palazzi iniziati nel 1496 con le nuove mura (Cittadella). I suoi due primi libri di madrigali furono stampati a Ferrara da Vittorio Baldini nel 1594 (IMSLP).",
+      "curiosita": "Voleva portare con sé anche il Tasso, ma il duca non acconsentì. Nel 1473 il Comune pagò quattro tamburini per festeggiare sui carri l'ingresso di Eleonora d'Aragona, moglie di Ercole I (Cittadella).",
+      "segnalazione": "Il legame è con la via degli Angeli, asse dell'espansione di Ercole I; Frizzi e Cittadella dicono «strada/via degli Angeli», non «Addizione Erculea» (identificazione dedotta dai palazzi iniziati dopo le nuove mura del 1496). Cittadella aggiunge che un palazzo di via degli Angeli (Nappi, 1493) ospitò Gesualdo: i due passi non coincidono sul proprietario (Marco Pio / Nappi). Lockwood (che si ferma al 1505) non tratta Gesualdo, ma conferma il contesto: l'Addizione Erculea iniziò nel 1492 con Biagio Rossetti e i palazzi maggiori furono finiti negli anni Novanta (pp. 168, 241, 243, 355); le mura del 1496 di Cittadella non sono in contraddizione.",
+      "fonti": [
+        "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
+        "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
+        "https://imslp.org/wiki/Madrigals,_Libro_1_(Gesualdo,_Carlo)",
+        "https://imslp.org/wiki/Madrigals,_Libro_2_(Gesualdo,_Carlo)",
+        "Lockwood 1987, pp. 168, 241, 243, 355"
+      ],
+      "fonti_da_controllare": [
+        "Newcomb, «The Madrigal at Ferrara 1579-1597» (indicato da Lockwood, p. 7)"
+      ],
+      "verificata": true,
+      "termini_immagine": [
+        "Carlo Gesualdo",
+        "Corso Ercole I d'Este Ferrara",
+        "Addizione Erculea"
+      ],
+      "aggancio_inglese": "",
+      "sostituita": "i tamburini del Palio: nessuna fonte aperta sulla musica del corteo del Palio; sostituita con Gesualdo, documentato per la via degli Angeli dell'Addizione",
+      "tappa_precedente": "1-14"
+    },
+    {
+      "tappa": "1-23",
       "voce": "il Miserere di Josquin per Ercole",
       "legame": "Josquin scrisse il «Miserere» (salmo 50) a cinque voci per Ercole I «su esplicita richiesta» (Lockwood, pp. 168, 253, 318; Folengo); una sesta voce fu aggiunta da Bidon (p. 253). Macey lo lega alla meditazione di Savonarola sul salmo 50, stampata per prima a Ferrara (p. 322); Savonarola nacque a Ferrara nel 1452 (Britannica).",
       "curiosita": "Un sermone di Savonarola paragona un cantore a «uno vitello» per la voce grossa (Lockwood, p. 314); Ercole simpatizzava per Savonarola (p. 242).",
@@ -605,7 +495,153 @@
         "Savonarola"
       ],
       "aggancio_inglese": "",
-      "sostituita": "«le laude di Savonarola»: nessun passo su laude in Lockwood né in Britannica."
+      "sostituita": "«le laude di Savonarola»: nessun passo su laude in Lockwood né in Britannica.",
+      "tappa_precedente": "1-30",
+      "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Turchi di Bagno e Orto Botanico, ne serve una nuova"
+    },
+    {
+      "tappa": "1-24",
+      "voce": "il Canto degli Italiani",
+      "legame": "L'inno di Mameli e Novaro (1847) è il canto simbolo del Risorgimento, raccontato nei musei del Risorgimento.",
+      "curiosita": "",
+      "segnalazione": "La pagina di Ferrara Terra e Acqua sul Museo del Risorgimento e della Resistenza (aperta) elenca documenti, uniformi, bandiere della Repubblica Cispadana, i «Bersaglieri del Po» del 1848 e reperti della Fortezza pontificia: nessun inno o canto. Resta un legame generico con il museo; da cercare un canto o un inno documentato a Ferrara nel Risorgimento. Verifica finale 09/12/2026: nessun inno o canto del Risorgimento in Cittadella (1868) o nelle altre fonti locali; voce lasciata aperta. Lockwood (che si ferma al 1505) non tratta il Risorgimento. Il museo e le mura stanno sull'asse dell'Addizione Erculea (pp. 168, 241, 243, 355) ma non vi lega musica; Gesualdo (via degli Angeli) è già in 1-14. Il Palazzo dei Diamanti, vicino al museo, è accostato alla Missa «Hercules» (p. 355), già usata in 1-10: possibile spostarla in 1-13 o 1-26. Ultimo controllo 11/12/2026 su Lockwood (testo cercato per Mameli, inno, Risorgimento, 1848, mura, bastioni, torrione, fortezza, Castello): nessun legame nuovo; voce lasciata aperta.",
+      "fonti": [],
+      "fonti_da_controllare": [
+        "Museo del Risorgimento e della Resistenza di Ferrara: catalogo",
+        "Un canto del 1848 dei Bersaglieri del Po",
+        "Lockwood 1987, pp. 168, 241, 243, 355 (solo contesto urbano)"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Canto degli Italiani",
+        "Museo del Risorgimento Ferrara"
+      ],
+      "aggancio_inglese": "",
+      "tappa_precedente": "1-26"
+    },
+    {
+      "tappa": "1-25",
+      "voce": "gli intermedi per la «Cassaria»",
+      "legame": "Girolamo da Sestola, detto il Coglia, ideò e mise in scena gli intermedi fra gli atti delle commedie ferraresi, in particolare nel 1508 per la prima della «Cassaria», «primo capolavoro dell'amico Ariosto» (Lockwood, p. 247). Ariosto era al servizio di Ercole I già alla fine degli anni Novanta (pp. 167, 243).",
+      "curiosita": "Il Coglia fu «cortegiano, cavaliere, ballerino, musicista, spia, gazzettino, emissario» (Lockwood, p. 247).",
+      "segnalazione": "Lockwood non dice nulla sulla casa di Ariosto: il legame con il luogo è quello con la famiglia e con le commedie.",
+      "fonti": [
+        "Lockwood 1987, pp. 167, 243, 247"
+      ],
+      "fonti_da_controllare": [
+        "Treccani: «Ariosto, Ludovico»",
+        "Lockwood, «Musicisti a Ferrara all'epoca di Ariosto», Quaderni della RIM V (1981), pp. 7-29 (citato a p. 257, n. 17)"
+      ],
+      "verificata": true,
+      "termini_immagine": [
+        "La Cassaria Ariosto",
+        "Casa di Ariosto Ferrara"
+      ],
+      "aggancio_inglese": "George Gascoigne tradusse «I Suppositi» come «Supposes» (1566): fonte di una parte della «Bisbetica domata» di Shakespeare.",
+      "sostituita": "«la musica delle commedie ariostesche»: nessuna fonte letta parlava della musica; ora precisata sugli intermedi della Cassaria (Lockwood, p. 247).",
+      "tappa_precedente": "1-17"
+    },
+    {
+      "tappa": "1-26",
+      "voce": "il Jazz Club Ferrara",
+      "legame": "Ha sede nel Torrione San Giovanni, un bastione delle mura rinascimentali.",
+      "curiosita": "Il club nacque nel 1977 e ha ospitato Miles Davis, Ornette Coleman e la Count Basie Big Band.",
+      "segnalazione": "",
+      "fonti": [
+        "https://www.ferraraterraeacqua.it/en/ferrara/enjoy-and-relax/leisure-time/music-and-dance/jazz-club"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Jazz Club Ferrara",
+        "Torrione San Giovanni"
+      ],
+      "aggancio_inglese": "«Jazz» è una parola inglese americana.",
+      "tappa_precedente": "1-22"
+    },
+    {
+      "tappa": "1-27",
+      "voce": "i canti delle mondine",
+      "legame": "Nelle terre di bonifica del Ferrarese e del Delta del Po si coltivava il riso; le mondine cantavano durante il lavoro.",
+      "curiosita": "",
+      "segnalazione": "Cercato ancora il 09/12/2026: nessuna fonte aperta sui canti delle mondine nel Ferrarese (il Quaderno ferrarese 7/2025 di Unife cita il riso a Denore e Parasacco, non i canti). Il riso del Delta e la monda a mano sono confermati; i canti no. Da trovare una fonte sui canti nel Ferrarese o sostituire. Verifica finale 09/12/2026: nei testi locali (Frizzi, Cittadella) non compaiono mondine né canti; voce lasciata aperta. Lockwood non ha nulla su bonifica, riso o mondine. L'unico musicista delle terre del Delta è Robertus de Anglia, cantore di Rinaldo Maria d'Este, commendatario di Pomposa e amministratore di Codigoro nel 1454 (pp. 143-144); Pomposa è però il luogo di 1-2 e il legame con la bonifica non è in Lockwood. Ultimo controllo 11/12/2026 su Lockwood (riso, bonifica, Delta, Po, valli, palude, Codigoro): nessun legame nuovo oltre a Robertus de Anglia (Codigoro e Pomposa, pp. 143-144, già citato); voce lasciata aperta.",
+      "fonti": [
+        "https://artsandculture.google.com/exhibit/gQclGGwV"
+      ],
+      "fonti_da_controllare": [
+        "UNESCO / Treccani: «Mondine»"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Mondine risaia",
+        "Delta del Po riso"
+      ],
+      "aggancio_inglese": "",
+      "legame_da_riscrivere": "il legame e' solo per tema: va riscritto"
+    },
+    {
+      "tappa": "1-28",
+      "voce": "la musica dei Finzi-Contini",
+      "legame": "Il film «Il giardino dei Finzi-Contini» (1970) è tratto dal romanzo di Bassani, ambientato a Ferrara: la colonna sonora è di Manuel De Sica.",
+      "curiosita": "Il film vinse l'Oscar per il film straniero.",
+      "segnalazione": "Britannica conferma il film (1970, ambientato a Ferrara); la colonna sonora di Manuel De Sica è nota solo da Wikipedia (orientamento) e nessun brano preciso è confermato. Per i luoghi della tappa (MEIS, cimitero di via delle Vigne, muretto del Castello) manca un legame con una musica. Verifica finale 09/12/2026: la pagina Britannica del film (https://www.britannica.com/topic/The-Garden-of-the-Finzi-Continis-film) non nomina compositore né musiche, né una scheda IMSLP li riguarda; voce lasciata aperta. Lockwood non lega musica al MEIS, al cimitero di via delle Vigne o al Castello; l'unico musicista con epiteto ebraico, Guglielmo Ebreo, è usato in 1-11. Ultimo controllo 11/12/2026 su Lockwood (ebrei, giudei, ghetto, mura, Castello): l'unico musicista ebreo è Guglielmo Ebreo da Pesaro (p. 87), già in 1-11; nessun legame nuovo con MEIS, cimitero o Castello; voce lasciata aperta.",
+      "fonti": [
+        "https://www.britannica.com/topic/The-Garden-of-the-Finzi-Continis-film"
+      ],
+      "fonti_da_controllare": [
+        "Archivio del film",
+        "Treccani: «Il giardino dei Finzi-Contini»"
+      ],
+      "verificata": false,
+      "termini_immagine": [
+        "Il giardino dei Finzi-Contini",
+        "Cimitero ebraico Ferrara"
+      ],
+      "aggancio_inglese": "",
+      "legame_da_riscrivere": "il legame passa dalla persona, non dal luogo: va riscritto"
+    },
+    {
+      "tappa": "1-29",
+      "voce": "le trombe partite dalla Certosa per andare a prendere Lucrezia",
+      "legame": "Il 9 dicembre la cavalcata mandata a Roma a prendere la sposa Lucrezia Borgia si radunò «al palazzo del Card. Ippolito alla Certosa» e partì «a suon di trombe», attraversando la città.",
+      "curiosita": "Erano circa 670 persone, con 580 fra cavalli e muli e 50 carrette di bagagli; ne facevano parte il cardinale Ippolito d'Este e i suoi fratelli.",
+      "segnalazione": "Fonte del fatto: Frizzi IV; l'anno 1501 è ancora dedotto (le nozze con i Borgia furono nel febbraio 1502, Lockwood p. 166, coerente con una partenza in dicembre 1501). Lockwood non descrive la cavalcata. Sul contesto: i trombetti di corte (pp. 84, 179-180); la Certosa di Borso e i suoi corali (pp. 120, 127); il possesso dei certosini nel giugno 1461 (p. 125).",
+      "fonti": [
+        "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
+        "Lockwood 1987, pp. 84, 120, 125, 127, 166, 179-180"
+      ],
+      "fonti_da_controllare": [],
+      "verificata": true,
+      "termini_immagine": [
+        "Certosa di Ferrara",
+        "Lucrezia Borgia Ferrara",
+        "trumpets"
+      ],
+      "aggancio_inglese": "",
+      "sostituita": "il Miserere di Josquin: legame con Ercole I e la corte, ma nessuna fonte lo lega alla Certosa o alla Pinacoteca (scheda IMSLP senza data né luogo); sostituita con le trombe della cavalcata partita dal palazzo alla Certosa",
+      "tappa_precedente": "1-13"
+    },
+    {
+      "tappa": "1-30",
+      "voce": "i corali di Borso per la Certosa",
+      "legame": "Borso fece fare «grandi corali» per la Certosa appena fondata (Lockwood, p. 120): i certosini presero possesso nel giugno 1461 (p. 125) e ricevettero manoscritti di canto «sfarzosi, ma puramente tradizionali» (p. 127), cioè canto piano e non polifonia.",
+      "curiosita": "Pochi anni dopo Ercole I commissionò una serie di corali per la cattedrale, «quasi a eguagliare quelli, rinomati, di Borso per la Certosa» (Lockwood, p. 267).",
+      "segnalazione": "Lockwood non indica dove i corali siano oggi.",
+      "fonti": [
+        "Lockwood 1987, pp. 120, 125, 127, 151 (n. 33), 267"
+      ],
+      "fonti_da_controllare": [
+        "Hermann (citato da Lockwood, p. 151, nn. 32-33)"
+      ],
+      "verificata": true,
+      "termini_immagine": [
+        "Certosa di Ferrara",
+        "Borso d'Este",
+        "corali miniati"
+      ],
+      "aggancio_inglese": "",
+      "sostituita": "«le toccate di Frescobaldi»: nessuna fonte, nemmeno Lockwood, lo lega al Po o alla Certosa.",
+      "tappa_precedente": "1-24"
     },
     {
       "tappa": "2-1",

@@ -182,7 +182,7 @@ I quattro rossi del 06/10/2026 e che cosa erano:
 
 ### 7.2 Che cosa aspetta Pietro (in ordine di urgenza)
 
-1. **I luoghi dell'anno 1 nelle voci delle lingue (17/12/2026, bloccante).** `dati/lingue/bozze_150/tappe.json` prende i luoghi dell'anno 1 dalla tabella superata di `anno1-ferrara.md` §6.2, non dalla catena della mappa (`anno1-mappa.md`, che è quella valida dal 28/09/2026). Coincide solo la 1-1; dalla 1-2 in poi le voci sono legate a un altro luogo (1-2 Pomposa invece della Loggia dei Merciai, 1-8 lo Studio invece del Castello, ecc.). Strade proposte: (a) **consigliata** — riassegnare ogni voce alla tappa della mappa che ha lo stesso luogo (Castello, Schifanoia, MEIS, Sant'Antonio in Polesine, Palazzo Paradiso, Casa di Ariosto, Certosa compaiono in entrambe le tabelle) e rifare le voci dei luoghi rimasti scoperti; (b) rifare tutte le voci sui luoghi della mappa; (c) tornare alla vecchia tabella (sconsigliata: personaggi, mappa e prototipo seguono la mappa). **Da controllare anche per gli anni 2–5**: da quale tabella vengono i luoghi di `tappe.json`, e se coincidono con le tabelle delle tappe di `anno2-penisola.md`, `anno3-europa.md`, `anno4-mondo.md`, `anno5-mondo.md`.
+1. ~~**I luoghi dell'anno 1 nelle voci delle lingue (17/12/2026, bloccante).**~~ **Deciso da Pietro il 24/12/2026: si spostano** (strada a). Fatto con `sorgenti/lingue/sposta_luoghi_anno1.py`: 123 voci su 180 stanno alla tappa della mappa con il loro luogo (20 non si sono mosse), 21 di queste hanno il legame da riscrivere (campo `legame_da_riscrivere`). Le altre 57 non avevano posto: restano nei file come segnaposto con il campo `da_riscrivere`, e quelle tappe aspettano una voce nuova. Il confronto è in `dati/lingue/bozze_150/CONFRONTO_LUOGHI_ANNO1.md`; gli anni 2–5 erano già a posto. Da rileggere da Pietro: le destinazioni sono un giudizio, non un calcolo.
 2. **Le decisioni della tappa 1-1**: i sette premi proposti (le licenze delle immagini sono ancora da verificare su Commons), il nuovo dialogo di San Maurelio (il vecchio diceva «fui vescovo qui», che nessuna fonte sostiene), Plinio come personaggio facoltativo alla lapide, i testi autentici incerti, la soglia provvisoria dei livelli linguistici. Elenco completo: §«Da approvare» di `tappa-1-01.md`.
 3. **Il ferrarese per luoghi lontani**: negli anni 2–5 molte tappe non hanno un detto ferrarese legato al luogo. Proposta: ammettere un legame per tema (per esempio un detto sul vino a una tappa del vino). Da decidere.
 4. **Le tappe «porta» dell'anno 2** (2-12, 2-21, 2-27, 2-29): la voce si lega al mondo del personaggio dietro la porta, non a Ferrara? Applicato in via provvisoria solo a 2-12.
@@ -190,7 +190,7 @@ I quattro rossi del 06/10/2026 e che cosa erano:
 
 ### 7.3 Prossimi passi, nell'ordine
 
-1. Applicare la decisione 7.2.1 sui luoghi (riassegnare o rifare le voci), poi rifare la ricerca delle immagini per le voci spostate.
+1. Scrivere e verificare le 57 voci nuove dell'anno 1 e i 21 legami (elenco: `python3 sorgenti/lingue/sposta_luoghi_anno1.py --controlla` per i conti, campi `da_riscrivere` e `legame_da_riscrivere` nei dati), poi cercare le immagini delle voci nuove.
 2. Chiudere la tappa 1-1 con le approvazioni di Pietro; poi i punti di costruzione della lista di controllo (`modello-di-livello.md` §7: generatori, prototipo, test, verificatori).
 3. Finire il greco dell'anno 2, poi gli anni 3–5, un anno alla volta, con il metodo di `dati/lingue/bozze_150/VERIFICA_ANNO1.md`.
 4. Scrivere le tappe 1-2 … 1-30 con il modello, sull'esempio della 1-1.

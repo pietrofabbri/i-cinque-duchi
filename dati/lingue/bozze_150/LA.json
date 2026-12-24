@@ -44,28 +44,34 @@
     "Pomposa abbey Codigoro"
    ],
    "latino_testo": "Varrone, Rerum rusticarum 1.12.2: «crescunt animalia quaedam minuta, quae non possunt oculi consequi, et per aera intus in corpus per os ac nares perveniunt atque efficiunt difficilis morbos»; Plinio il Vecchio, NH 3.120 (le paludi del delta): «in Atrianorum paludes quae Septem Maria appellantur».",
-   "verifica_testi_locali": "Passi riscontrati nei testi locali (Latin Library: varrone-res-rusticae.txt, libro 1 cap. 12; plinio-il-vecchio-naturalis-historia-praef-1-5.txt, libro 3 par. 120). Legame confermato il 09/12/2026 dal documento «The Pomposa building complex» dei Musei dell'Emilia-Romagna (aperto): colloca Pomposa nel «Po river Delta» e scrive «Outbreaks of malaria further contributed to the depopulation». Varrone non nomina Pomposa: il nesso è fra paludi e febbri."
+   "verifica_testi_locali": "Passi riscontrati nei testi locali (Latin Library: varrone-res-rusticae.txt, libro 1 cap. 12; plinio-il-vecchio-naturalis-historia-praef-1-5.txt, libro 3 par. 120). Legame confermato il 09/12/2026 dal documento «The Pomposa building complex» dei Musei dell'Emilia-Romagna (aperto): colloca Pomposa nel «Po river Delta» e scrive «Outbreaks of malaria further contributed to the depopulation». Varrone non nomina Pomposa: il nesso è fra paludi e febbri.",
+   "da_riscrivere": "segnaposto: questa voce non c'entra con Loggia dei Merciai, ne serve una nuova"
   },
   {
    "tappa": "1-3",
-   "voce": "Il liocorno di Borso",
-   "latino": "monoceros",
-   "legame": "Il liocorno che purifica l'acqua con il corno compare nella Bibbia di Borso d'Este (1455-61, Biblioteca Estense) ed è un simbolo estense; sul portale di Schifanoia (1470) c'è un liocorno; si credeva che il corno rendesse innocui i veleni (Ctesia, Eliano).",
-   "curiosita": "Eliano scrisse che chi beve da questo corno non può essere ucciso dal veleno.",
-   "segnalazione": "Il legame con la piazza e il palazzo comunale passa solo da Borso, signore che vi risiedeva: non è documentato un liocorno proprio lì.",
+   "voce": "L'assaggiatore contro i veleni",
+   "latino": "praegustator",
+   "legame": "Alla corte di Ferrara la paura del veleno era concreta: nella congiura del 1506 contro Alfonso I il cantore Gianni «tentò, ma non gli riuscì, di avvelenare il Duca», e si raccontava che il re di Napoli avesse voluto avvelenare Ercole I (Frizzi). Contro questo pericolo i principi romani avevano il praegustator, che assaggiava i cibi; Tacito ricorda quello di Claudio, Aloto, complice proprio di un avvelenamento.",
+   "curiosita": "",
+   "segnalazione": "",
    "fonti": [
-    "https://www.finestresullarte.info/en/works-and-artists/the-unicorn-in-renaissance-art-from-the-este-family-to-raphael-and-beyond",
-    "https://archive.org/stream/cplinisecundina02mayhgoog/cplinisecundina02mayhgoog_djvu.txt"
+    "https://thelatinlibrary.com/tacitus/tac.ann12.shtml",
+    "https://thelatinlibrary.com/suetonius/suet.claudius.html",
+    "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt"
    ],
-   "fonti_da_controllare": [],
+   "fonti_da_controllare": [
+    "Messisbugo, Banchetti (1549): un passo sull'assaggio delle vivande alla corte estense renderebbe il legame più diretto (l'OCR dell'edizione 1626 su archive.org è illeggibile)"
+   ],
    "verificata": true,
    "termini_immagine": [
-    "Bibbia di Borso d'Este unicorno",
-    "unicorn Borso d'Este impresa"
+    "credenza Este banchetto",
+    "Roman praegustator poison"
    ],
-   "nota_verifica": "Plinio, NH 8.76 (Mayhoff; cap. 8.31) riscontrato nel testo latino: «asperrimam autem feram monocerotem, reliquo corpore equo similem; capite cervo; pedibus elephanto; cauda apro; ... uno cornu nigro media fronte». Il passo descrive il monoceros ma non dice che il corno neutralizzi i veleni (questo è in Ctesia/Eliano, non riaperti).",
-   "latino_testo": "Plinio il Vecchio, NH 8.76 (cap. 31): «asperrimam autem feram monocerotem, reliquo corpore equo similem; capite cervo; pedibus elephanto; cauda apro; mugitu gravi; uno cornu nigro media fronte cubitorum duum eminente. hanc feram vivam negant capi».",
-   "verifica_testi_locali": "Passo riscontrato (Mayhoff vol. II, OCR). Plinio non dice che il corno purifichi l'acqua o neutralizzi i veleni: quel tratto è in Ctesia/Eliano (greco, non scaricati). Il legame estense passa da fonti non latine."
+   "latino_testo": "Tacito, Annales 12.66: «cuius minister e spadonibus fuit Halotus, inferre epulas et explorare gustu solitus»; Svetonio, Claudio 44.2: «per Halotum spadonem praegustatorem».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library: Tacito, Annales 12.66; Svetonio, Claudio 44.2). Legame col luogo riscontrato in fonti/inglese/bub_gb_SQ2_UNEH_DcC.txt (Frizzi IV).",
+   "nota_verifica": "Riaperta il 09/12/2026. Legame col luogo: Frizzi, Memorie, vol. IV (OCR, riga 11022, congiura di don Giulio e don Ferrante, 1506): «Intanto Gianni il Cantore tentò, ma non gli riuscì, di avvelenare il Duca»; e (riga 5497) il Diario parmense riferisce «l'intenzione del Re di avvelenare il Duca» Ercole. Il legame è la paura del veleno a corte, documentata; l'uso dell'assaggiatore alla corte estense non è attestato nelle fonti aperte (vedi fonti_da_controllare).",
+   "tappa_precedente": "1-10",
+   "da_riscrivere": "segnaposto: questa voce non c'entra con Piazza Trento e Trieste e Palazzo della Ragione, ne serve una nuova"
   },
   {
    "tappa": "1-4",
@@ -91,51 +97,73 @@
   },
   {
    "tappa": "1-5",
-   "voce": "Il fuoco di Sant'Antonio",
-   "latino": "ignis sacer",
-   "legame": "Il monastero di Sant'Antonio in Polesine, a Ferrara, è intitolato a sant'Antonio abate, il santo del «fuoco di Sant'Antonio», nome dell'ergotismo (intossicazione da segale cornuta, detta anche «fuoco sacro»), che i monaci votati al santo curavano. In latino «sacer ignis» è un male che brucia le membra, che Virgilio descrive nel bestiame; l'identificazione con l'ergotismo è medievale.",
-   "curiosita": "L'ergotismo nasceva dalla segale cornuta, un fungo del grano, ed era scambiato per castigo divino.",
+   "voce": "Il mago, che il popolo chiama malefico",
+   "latino": "vulgo malefici",
+   "legame": "Il vicolo porta il nome di Bartolomeo Chiozzi (1671-1741), ingegnere idraulico ricordato come «il Mago Chiozzino»; Isidoro di Siviglia, il manuale del Medioevo, spiega che i maghi sono quelli che «il popolo chiama malefici» per la gravità delle loro azioni: è il sospetto che un sapere difficile può attirare.",
+   "curiosita": "Isidoro attribuisce ai maghi il potere di sconvolgere gli elementi e di uccidere con la sola forza di un incantesimo, senza veleno.",
    "segnalazione": "",
    "fonti": [
-    "https://www.museionline.info/tipologie-museo/monastero-di-santantonio-in-polesine-ferrara",
-    "https://www.worldhistory.org/trans/it/1-19015/il-fuoco-di-santantonio/",
-    "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/abbeys-monasteries-sanctuaries/monastery-of-santantonio-in-polesine",
-    "https://thelatinlibrary.com/vergil/geo3.shtml"
+    "https://thelatinlibrary.com/isidore/8.shtml"
+   ],
+   "fonti_da_controllare": [
+    "Una fonte d'archivio o istituzionale aperta sul soprannome «Mago Chiozzino» e sull'intitolazione del vicolo (1967): finora il dato viene da docs/videogioco-5-duchi-anno1-ferrara.md (personaggio P59), che rimanda a una fonte enciclopedica"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Vicolo del Chiozzino Ferrara",
+    "medieval magician manuscript"
+   ],
+   "nota_verifica": "Decisione presa il 09/12/2026 su delega di Pietro (AGENTS.md, punto sui candidati Giraldi e Calcagnini): il candidato Giraldi (Lari dei crocicchi) aveva un legame solo d'autore; la nuova voce si lega al nome stesso del vicolo, il «Mago» Chiozzino, che nel gioco è un personaggio scelto da Pietro (P59). Il passo latino è riscontrato; il soprannome è un dato dei documenti del progetto, non di una fonte esterna aperta (vedi fonti_da_controllare).",
+   "latino_testo": "Isidoro, Etymologiae 8.9.9: «Magi sunt, qui vulgo malefici ob facinorum magnitudinem nuncupantur. Hi et elementa concutiunt, turbant mentes hominum, ac sine ullo veneni haustu violentia tantum carminis interimunt».",
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/isidoro-etymologiae.txt (pagina isidore/8.shtml, cap. IX De magis, [9]).",
+   "sostituita": "Vecchia voce: «I Lari dei crocicchi» (compitum). Sostituita su delega di Pietro (decisione dell'08/12/2026 lasciata aperta, chiusa il 09/12/2026): i Lari dei crocicchi (Ovidio, Varrone) e il candidato Giraldi avevano con il vicolo un legame solo di analogia o d'autore; la nuova voce si lega al soprannome di «mago» che dà il nome al vicolo.",
+   "tappa_precedente": "1-23"
+  },
+  {
+   "tappa": "1-6",
+   "voce": "La «barbara superstitio» di Cicerone",
+   "latino": "superstitio",
+   "legame": "Il museo e l'ex ghetto raccontano la storia degli Ebrei di Ferrara. Cicerone (Pro Flacco 28.67) chiama la loro religione «barbara superstitio», un pregiudizio antico che a Ferrara diventa norma: gli Statuti del 1567 obbligano gli ebrei della città e del distretto a portare un segno di stoffa gialla (le donne anelli alle orecchie).",
+   "curiosita": "Per Cicerone i «superstitiosi» erano quelli che pregavano tutto il giorno perché i figli restassero in vita (superstites): De natura deorum 2.72.",
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/cicero/flacco.shtml",
+    "https://archive.org/details/bub_gb_8CUrDkzSc9UC"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Sant'Antonio in Polesine Ferrara",
-    "ergotism St Anthony's fire"
+    "MEIS Ferrara",
+    "Museo nazionale dell'ebraismo italiano"
    ],
-   "latino_testo": "Virgilio, Georgiche 3.566: «tempore contactos artus sacer ignis edebat».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library, Georgiche 3.566: «sacer ignis» in una moria del bestiame). Legame aperto il 09/12/2026: museionline.info scrive che il monastero «è intitolato a Sant'Antonio Abate»; World History Encyclopedia (it) identifica il fuoco di Sant'Antonio con l'ergotismo e ricorda i monaci «votati a Sant'Antonio Abate» che curavano i malati. Nessuna di queste pagine dice che nel monastero ferrarese si curasse l'ergotismo: il legame è l'intitolazione al santo. Il nome latino «ignis sacer» riferito all'ergotismo non è attestato nelle pagine aperte."
-  },
-  {
-   "tappa": "1-6",
-   "voce": "L'astrologo Pellegrino Prisciani",
-   "latino": "astrologia",
-   "legame": "Pellegrino Prisciani (1435-1518), astrologo, archivista e storico al servizio di Leonello e Borso d'Este, è indicato come ispiratore del ciclo astrologico del Salone dei Mesi in una lettera del pittore Francesco del Cossa a Borso (1470); scrisse in latino gli «Historiae Ferrarienses».",
-   "curiosita": "Il ciclo del Salone dei Mesi è stato definito «un monumentale oroscopo illustrato», pensato per Borso.",
-   "segnalazione": "",
-   "fonti": [
-    "https://iris.unito.it/retrieve/f1763aa6-cdf7-4b8d-a28e-7ec847d02008/Casolari_Panero%20%281%29.pdf",
-    "https://iris.unife.it/retrieve/94391c48-03cb-4ba9-af5b-0816121289d2/2021schifanoia.pdf",
-    "https://en.wikipedia.org/wiki/Pellegrino_Prisciani"
-   ],
-   "fonti_da_controllare": [
-    "Treccani, Dizionario Biografico, «Prisciani, Pellegrino» (non raggiungibile)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "Palazzo Ducale Ferrara",
-    "Pellegrino Prisciani medal"
-   ],
-   "sostituita": "Vecchia voce: «L'astrologo di corte di Borso» (mathematicus, Pietro Bono Avogario). Sostituita perché il ruolo di Avogario alla corte di Borso non ha trovato conferma in nessuna fonte aperta; Prisciani, invece, è documentato.",
-   "verifica_testi_locali": "Passo non trovato: gli scritti di Prisciani (Historiae Ferrarienses, Spectacula) non sono su archive.org in testo; né Calcagnini né Giraldi (scaricati) lo nominano. Verifica fatta solo sulle fonti secondarie già elencate."
+   "latino_testo": "Cicerone, Pro Flacco 28.67: «Huic autem barbarae superstitioni resistere severitatis, multitudinem Iudaeorum flagrantem non numquam in contionibus pro re publica contemnere gravitatis summae fuit». Statuta urbis Ferrariae (1567), Liber VII, rubrica «De signo portando per hebraeos et hebraeas» (OCR «Defigno portando per hebrs.os£$ hcbr&as. LXIIIT.»): «omnes et singuli hebraei ab annis duodecim supra ... in civitate et districtu Ferrariae teneantur et debeant portare unum lignum panni, vel telae zallae, sive croceei coloris» (trascrizione normalizzata dall'OCR, che dà, alla lettera: «omnes &c finguli hebrxi ab annis duodecim liipra » liantes & habitantes in ciuitare&rdiilridu Ferrarix teneantur, & debeant portare vntim lignum panni, vel telx zall?,fiue crocei colo- ris»).",
+   "verifica_testi_locali": "Passi riscontrati: Cicerone (Latin Library; il testo scaricato numera il paragrafo 67) e Statuti di Ferrara 1567 (archive.org, OCR con errori: la forma va riscontrata sulla scansione prima di mostrarla a video). Il legame col luogo è nel testo ferrarese: gli Statuti regolano gli ebrei «civitatis Ferrariae» (obbligo del segno, rubrica in Liber VII; divieto di restituire pegni senza bollettino, Liber IV). Il passo degli Statuti non parla di «superstitio»: mostra il pregiudizio antico diventato norma nella città del MEIS.",
+   "tappa_precedente": "1-11"
   },
   {
    "tappa": "1-7",
+   "voce": "La fisiognomica di Savonarola",
+   "latino": "physiognomia",
+   "legame": "Michele Savonarola, medico di Niccolò III e poi di Leonello d'Este a Ferrara dal 1440, scrisse in latino lo «Speculum physionomiae» (1442), dedicato a Leonello: dal volto e dal corpo si credeva di leggere il carattere, per scegliere consiglieri fidati.",
+   "curiosita": "Era il nonno del frate Girolamo Savonarola.",
+   "segnalazione": "",
+   "fonti": [
+    "https://aro-isig.fbk.eu/issues/2020/1/michele-savonarola-medico-humano-manuela-bragagnolo/pdf/",
+    "https://en.wikipedia.org/wiki/Michele_Savonarola"
+   ],
+   "fonti_da_controllare": [
+    "Treccani, Dizionario Biografico, «Savonarola, Michele» (non raggiungibile)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Michele Savonarola",
+    "Ferrara court physician"
+   ],
+   "verifica_testi_locali": "Passo non trovato: lo «Speculum physionomiae» di Michele Savonarola non risulta in testo su archive.org (non ha edizione a stampa antica); nessun testo locale.",
+   "tappa_precedente": "1-9"
+  },
+  {
+   "tappa": "1-8",
    "voce": "San Michele, patrono del Castello",
    "latino": "Michael et angeli eius",
    "legame": "Il Castello fu cominciato nel 1385 il giorno di san Michele, «al quale il detto Castello venne dedicato» (Guarini 1621), e per molto tempo «si chiamò il castel di s. Michele» (Frizzi); l'arcangelo che sconfigge il drago era il protettore contro il demonio, e la Vulgata lo racconta nell'Apocalisse.",
@@ -155,10 +183,35 @@
    "nota_verifica": "Guarini 1621, lib. III, parrocchia di San Giuliano (OCR, righe 9725-9728): il Castello «principiato a' 2[9] di Settembre, giorno della festività di S. Michele, al quale il detto Castello venne dedicato» (l'OCR legge «20»; Frizzi dice «l'ultimo di Settembre» e «il giorno di s. Michele»). Frizzi, Memorie, vol. III, anno 1385 (OCR, riga 18446): «egli si chiamò lungo tempo il castel di s. Michele».",
    "latino_testo": "Vulgata, Apocalisse 12,7-9: «Et factum est praelium magnum in caelo: Michael et angeli eius praeliabantur cum dracone, et draco pugnabat, et angeli eius: et non valuerunt ... Et proiectus est draco ille magnus, serpens antiquus, qui vocatur diabolus, et Satanas».",
    "verifica_testi_locali": "Passo riscontrato in fonti/latino/vulgata-apocalypsis.txt (The Latin Library, scaricato il 09/12/2026). Dedica del Castello riscontrata in fonti/inglese/compendiohistori00guar.txt e bub_gb_mTIIuxgOJ4EC.txt (Frizzi III).",
-   "sostituita": "Vecchia voce: «Il fantasma di Parisina» (lemures). Sostituita perché la leggenda dello spettro di Parisina non ha fonte seria e i lemures di Ovidio non hanno legame col Castello; la nuova voce usa la dedica documentata del Castello a san Michele e il latino della Vulgata."
+   "sostituita": "Vecchia voce: «Il fantasma di Parisina» (lemures). Sostituita perché la leggenda dello spettro di Parisina non ha fonte seria e i lemures di Ovidio non hanno legame col Castello; la nuova voce usa la dedica documentata del Castello a san Michele e il latino della Vulgata.",
+   "tappa_precedente": "1-7"
   },
   {
-   "tappa": "1-8",
+   "tappa": "1-9",
+   "voce": "La fortuna del lotto",
+   "latino": "Quid enim sors est?",
+   "legame": "Per costruire un teatro pubblico, il futuro Teatro Comunale, dal 1773 il cardinale legato Borghese «tentò di metterne insieme il denaro occorrente per via di lotto, ma non ne riuscì» (Frizzi); il teatro fu poi finito negli anni Novanta del Settecento. Il lotto vive di superstizione (numeri dei sogni, giorni fortunati): già Cicerone si chiedeva che cosa sia la sorte, e rispondeva che è puro caso.",
+   "curiosita": "A Ferrara, scriveva Cittadella nel 1868, c'erano ancora «femmine astute e mercenarie» che per pochi soldi predicevano i numeri del lotto.",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
+    "https://thelatinlibrary.com/cicero/divinatione2.shtml"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Teatro Comunale Ferrara",
+    "lotto ticket 18th century"
+   ],
+   "nota_verifica": "Frizzi, Memorie, vol. V (OCR, righe 11520-11525): «Fin dal 1773 erano entrati i nostri concittadini nella brama di avere un teatro, che fosse pubblico ... Tentò il Legato Borghese di metterne insieme il denaro occorrente per via di lotto, ma non ne riuscì»; righe 11719-11735: il nuovo teatro pubblico, su disegno di Antonio Foschini, cominciato nell'ottobre 1790 e «compiuto ... dopo cinque anni circa». Cittadella, Notizie (1868), OCR righe 19218-19221: le donne che «predicono la sorte nel gioco del lotto».",
+   "latino_testo": "Cicerone, De divinatione 2.85: «Quid enim sors est? Idem prope modum quod micare, quod talos iacere, quod tesseras, quibus in rebus temeritas et casus, non ratio nec consilium valet. Tota res est inventa fallaciis aut ad quaestum aut ad superstitionem aut ad errorem».",
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/cicerone-de-divinatione.txt (libro II). Legame riscontrato in fonti/inglese/bub_gb_1lXHfCKgUw8C.txt (Frizzi V) e notizieamminist00cittgoog.txt (Cittadella).",
+   "sostituita": "Vecchia voce: «Il silenzio rituale: favete linguis» (favete linguis). Sostituita perché «in bocca al lupo» come uso teatrale non ha fonte e il silenzio rituale non ha legame col Teatro Comunale; la nuova voce parte da un fatto documentato della storia del teatro (il tentativo di finanziarlo con il lotto).",
+   "tappa_precedente": "1-25"
+  },
+  {
+   "tappa": "1-10",
    "voce": "La magia amatoria di Calcagnini",
    "latino": "amatoria magia",
    "legame": "Celio Calcagnini (Ferrara 1479-1541), professore di lettere all'Università di Ferrara dal 1520 circa fino alla morte, scrisse in latino l'«Amatoriae magiae compendium», dedicato a Niccolò da Correggio: raccoglie ciò che gli scrittori antichi dicevano dei venefici e delle arti magiche, e distingue una magia «esploratrice dei miracoli» da una magia da condannare come superstizione.",
@@ -176,75 +229,11 @@
    ],
    "sostituita": "Vecchia voce: «Le sorti virgiliane» (sortes Vergilianae). Sostituita perché non esiste alcuna fonte che le colleghi allo Studio ferrarese: il legame era solo di analogia (uso attestato per Adriano, non per Ferrara). Sostituita con un testo latino scritto da un docente dello Studio.",
    "latino_testo": "Calcagnini, «Amatoriae magiae compendium», dedicato a Niccolò da Correggio (Opera aliquot, Basilea 1544, inizio alla pagina che l'OCR numera «49 7», verosimilmente p. 497), cap. «Quid et qualis magia»: la magia è divisa in una «divinorum atque humanorum miraculorum exploratrix» e in una «execrabilium superstitionum sediatrix» (trascrizione normalizzata dall'OCR, che confonde s/f).",
-   "verifica_testi_locali": "Opera e distinzione riscontrate nell'OCR dell'edizione 1544. Il passo sugli starnuti, gli orecchi che ronzano e gli occhi che sussultano citato nella curiosità non è stato ritrovato: va riscontrato sulla scansione. L'indice dell'OCR registra «Sternutantes cur salutemus» a p. 585 (altra opera della raccolta)."
-  },
-  {
-   "tappa": "1-9",
-   "voce": "La fisiognomica di Savonarola",
-   "latino": "physiognomia",
-   "legame": "Michele Savonarola, medico di Niccolò III e poi di Leonello d'Este a Ferrara dal 1440, scrisse in latino lo «Speculum physionomiae» (1442), dedicato a Leonello: dal volto e dal corpo si credeva di leggere il carattere, per scegliere consiglieri fidati.",
-   "curiosita": "Era il nonno del frate Girolamo Savonarola.",
-   "segnalazione": "",
-   "fonti": [
-    "https://aro-isig.fbk.eu/issues/2020/1/michele-savonarola-medico-humano-manuela-bragagnolo/pdf/",
-    "https://en.wikipedia.org/wiki/Michele_Savonarola"
-   ],
-   "fonti_da_controllare": [
-    "Treccani, Dizionario Biografico, «Savonarola, Michele» (non raggiungibile)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "Michele Savonarola",
-    "Ferrara court physician"
-   ],
-   "verifica_testi_locali": "Passo non trovato: lo «Speculum physionomiae» di Michele Savonarola non risulta in testo su archive.org (non ha edizione a stampa antica); nessun testo locale."
-  },
-  {
-   "tappa": "1-10",
-   "voce": "L'assaggiatore contro i veleni",
-   "latino": "praegustator",
-   "legame": "Alla corte di Ferrara la paura del veleno era concreta: nella congiura del 1506 contro Alfonso I il cantore Gianni «tentò, ma non gli riuscì, di avvelenare il Duca», e si raccontava che il re di Napoli avesse voluto avvelenare Ercole I (Frizzi). Contro questo pericolo i principi romani avevano il praegustator, che assaggiava i cibi; Tacito ricorda quello di Claudio, Aloto, complice proprio di un avvelenamento.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [
-    "https://thelatinlibrary.com/tacitus/tac.ann12.shtml",
-    "https://thelatinlibrary.com/suetonius/suet.claudius.html",
-    "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt"
-   ],
-   "fonti_da_controllare": [
-    "Messisbugo, Banchetti (1549): un passo sull'assaggio delle vivande alla corte estense renderebbe il legame più diretto (l'OCR dell'edizione 1626 su archive.org è illeggibile)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "credenza Este banchetto",
-    "Roman praegustator poison"
-   ],
-   "latino_testo": "Tacito, Annales 12.66: «cuius minister e spadonibus fuit Halotus, inferre epulas et explorare gustu solitus»; Svetonio, Claudio 44.2: «per Halotum spadonem praegustatorem».",
-   "verifica_testi_locali": "Passi riscontrati (Latin Library: Tacito, Annales 12.66; Svetonio, Claudio 44.2). Legame col luogo riscontrato in fonti/inglese/bub_gb_SQ2_UNEH_DcC.txt (Frizzi IV).",
-   "nota_verifica": "Riaperta il 09/12/2026. Legame col luogo: Frizzi, Memorie, vol. IV (OCR, riga 11022, congiura di don Giulio e don Ferrante, 1506): «Intanto Gianni il Cantore tentò, ma non gli riuscì, di avvelenare il Duca»; e (riga 5497) il Diario parmense riferisce «l'intenzione del Re di avvelenare il Duca» Ercole. Il legame è la paura del veleno a corte, documentata; l'uso dell'assaggiatore alla corte estense non è attestato nelle fonti aperte (vedi fonti_da_controllare)."
+   "verifica_testi_locali": "Opera e distinzione riscontrate nell'OCR dell'edizione 1544. Il passo sugli starnuti, gli orecchi che ronzano e gli occhi che sussultano citato nella curiosità non è stato ritrovato: va riscontrato sulla scansione. L'indice dell'OCR registra «Sternutantes cur salutemus» a p. 585 (altra opera della raccolta).",
+   "tappa_precedente": "1-8"
   },
   {
    "tappa": "1-11",
-   "voce": "La «barbara superstitio» di Cicerone",
-   "latino": "superstitio",
-   "legame": "Il museo e l'ex ghetto raccontano la storia degli Ebrei di Ferrara. Cicerone (Pro Flacco 28.67) chiama la loro religione «barbara superstitio», un pregiudizio antico che a Ferrara diventa norma: gli Statuti del 1567 obbligano gli ebrei della città e del distretto a portare un segno di stoffa gialla (le donne anelli alle orecchie).",
-   "curiosita": "Per Cicerone i «superstitiosi» erano quelli che pregavano tutto il giorno perché i figli restassero in vita (superstites): De natura deorum 2.72.",
-   "segnalazione": "",
-   "fonti": [
-    "https://thelatinlibrary.com/cicero/flacco.shtml",
-    "https://archive.org/details/bub_gb_8CUrDkzSc9UC"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "MEIS Ferrara",
-    "Museo nazionale dell'ebraismo italiano"
-   ],
-   "latino_testo": "Cicerone, Pro Flacco 28.67: «Huic autem barbarae superstitioni resistere severitatis, multitudinem Iudaeorum flagrantem non numquam in contionibus pro re publica contemnere gravitatis summae fuit». Statuta urbis Ferrariae (1567), Liber VII, rubrica «De signo portando per hebraeos et hebraeas» (OCR «Defigno portando per hebrs.os£$ hcbr&as. LXIIIT.»): «omnes et singuli hebraei ab annis duodecim supra ... in civitate et districtu Ferrariae teneantur et debeant portare unum lignum panni, vel telae zallae, sive croceei coloris» (trascrizione normalizzata dall'OCR, che dà, alla lettera: «omnes &c finguli hebrxi ab annis duodecim liipra » liantes & habitantes in ciuitare&rdiilridu Ferrarix teneantur, & debeant portare vntim lignum panni, vel telx zall?,fiue crocei colo- ris»).",
-   "verifica_testi_locali": "Passi riscontrati: Cicerone (Latin Library; il testo scaricato numera il paragrafo 67) e Statuti di Ferrara 1567 (archive.org, OCR con errori: la forma va riscontrata sulla scansione prima di mostrarla a video). Il legame col luogo è nel testo ferrarese: gli Statuti regolano gli ebrei «civitatis Ferrariae» (obbligo del segno, rubrica in Liber VII; divieto di restituire pegni senza bollettino, Liber IV). Il passo degli Statuti non parla di «superstitio»: mostra il pregiudizio antico diventato norma nella città del MEIS."
-  },
-  {
-   "tappa": "1-12",
    "voce": "I decani del Salone dei Mesi",
    "latino": "decani",
    "legame": "Nel Salone dei Mesi di Schifanoia ogni mese ha il suo segno zodiacale e tre decani (36 in tutto), figure astrologiche di origine egizia; il programma deriva soprattutto dall'«Introductorium» di Abu Ma'shar e da Manilio, e lo si collega a Borso e a Prisciani.",
@@ -261,55 +250,12 @@
     "Salone dei Mesi Schifanoia",
     "Schifanoia decans"
    ],
-   "verifica_testi_locali": "Passo non trovato: i decani si descrivono in Manilio (Astronomica 4) e in Firmico Materno (Mathesis 2.4), non scaricati; nessun testo locale li nomina."
+   "verifica_testi_locali": "Passo non trovato: i decani si descrivono in Manilio (Astronomica 4) e in Firmico Materno (Mathesis 2.4), non scaricati; nessun testo locale li nomina.",
+   "tappa_precedente": "1-12",
+   "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Renata di Francia, ne serve una nuova"
   },
   {
-   "tappa": "1-13",
-   "voce": "San Cristoforo della Certosa",
-   "latino": "portitor",
-   "legame": "La Certosa, fondata da Borso, è la chiesa di San Cristoforo, il gigante che portò sulle spalle Gesù bambino attraverso il fiume; Battista Guarino la celebrò in distici latini, e i monaci vi custodivano «buona parte di una spalla di S. Cristoforo legata in oro», donata da Borso, che l'aveva avuta da papa Paolo II (Scalabrini 1773).",
-   "curiosita": "Nei suoi versi l'umanista Battista Guarino chiama Gesù bambino «Tonantem», il Tonante: il nome che i poeti latini davano a Giove.",
-   "segnalazione": "",
-   "fonti": [
-    "https://archive.org/stream/compendiohistori00guar/compendiohistori00guar_djvu.txt",
-    "https://archive.org/stream/memorieistoriche00scal/memorieistoriche00scal_djvu.txt",
-    "https://thelatinlibrary.com/voragine/chris.shtml"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Certosa di Ferrara San Cristoforo",
-    "Saint Christopher carrying Christ child"
-   ],
-   "nota_verifica": "Voce e legame riscontrati: Guarini 1621, lib. III, contrada degli Angeli (OCR, righe 7007-7012), versi di «Battista Guarini il Vecchio» sulla Certosa; Scalabrini 1773, voce S. Cristoforo Mart. (OCR, righe 5075-5150), fondazione di Borso e reliquia della spalla. La leggenda del gigante che porta Cristo è anche in Iacopo da Varazze, Legenda aurea, De Sancto Christophoro (Latin Library).",
-   "latino_testo": "Battista Guarino, distici sulla Certosa, in Guarini 1621, lib. III: «Christophoro templum sacrum est, qui dicitur altos / per pelagi fluctus portitor iste pedes. / Et sublatum humeris parvum gessisse Tonantem / ...» (forma normalizzata; OCR: «Chriftopharo templum facrum eB , qui dicitur altos / Ter pelagi fiutlus portitor ifie pedes . / Etfublatum humeris pamum geiìajfe tonantem»). Legenda aurea: «Christophorus igitur puerum sibi in umeris elevans et baculum suum accipiens flumen transiturus intravit».",
-   "verifica_testi_locali": "Passo trovato in fonti/inglese/compendiohistori00guar.txt (righe 7007-7010); reliquia in fonti/latino/scalabrini-memorie-istoriche-chiese-ferrara-1773.txt (righe 5148-5150); Legenda aurea in fonti/latino/iacopo-da-varazze-legenda-aurea-christophorus.txt (il sito ha «numen» per «flumen», errore di trascrizione). «Tonantem» (il Tonante) è il nome di Giove usato dall'umanista per Cristo.",
-   "sostituita": "Vecchia voce: «La terra lieve sui defunti» (sit tibi terra levis). Sostituita perché la formula «sit tibi terra levis» non ha nessuna attestazione ferrarese e il legame con la Certosa era solo un'analogia; la nuova voce è il santo titolare della chiesa della Certosa, con un testo latino di un umanista ferrarese sul luogo."
-  },
-  {
-   "tappa": "1-14",
-   "voce": "Il diamante contro i malefici",
-   "latino": "maleficis resistere artibus",
-   "legame": "Il diamante chiuso in un anello era l'impresa di Ercole I d'Este (Frizzi), il duca dell'Addizione Erculea; nella nuova città sorse il palazzo di Sigismondo d'Este «detto de' Diamanti» (Frizzi). Isidoro di Siviglia, il libro di scienze più letto del Medioevo, scrive che il diamante scopre i veleni, scaccia le paure vane e resiste alle arti dei malefici.",
-   "curiosita": "Isidoro scrive anche che il diamante, che non cede né al ferro né al fuoco, si spezza solo se bagnato di sangue di capro caldo.",
-   "segnalazione": "",
-   "fonti": [
-    "https://thelatinlibrary.com/isidore/16.shtml",
-    "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Palazzo dei Diamanti Ferrara",
-    "Este diamond ring impresa"
-   ],
-   "nota_verifica": "Frizzi, Memorie, vol. IV (OCR, riga 3972): giostra con due squadre, «l'una un diamante chiuso in anello, impresa usata da Ercole Est.»; (riga 8286) nelle nuove vie dell'Addizione «L'altro di Sigismondo Est. detto de' Diamanti». Il passo di Isidoro è medievale (VII secolo) e distinto da quello di Plinio (NH 37.61) già usato alla tappa 4-5.",
-   "latino_testo": "Isidoro, Etymologiae 16.13.2-3: «Sed dum sit invictus ferri ignisque contemptor, hircino rumpitur sanguine recenti et calido maceratus ... Fertur quoque in electri similitudine venena deprehendere, metus vanos expellere, maleficis resistere artibus».",
-   "verifica_testi_locali": "Passo riscontrato in fonti/latino/isidoro-etymologiae.txt (pagina isidore/16.shtml, cap. XIII De crystallinis, paragrafi [2]-[3]). Legame riscontrato in fonti/inglese/bub_gb_SQ2_UNEH_DcC.txt (Frizzi IV).",
-   "sostituita": "Vecchia voce: «Il solco sacro del pomerio» (pomerium). Sostituita perché nessun testo lega il solco sacro del pomerio all'Addizione Erculea (era un'analogia romana); la nuova voce parte dall'impresa del diamante di Ercole I e dal Palazzo dei Diamanti, cuore dell'Addizione, con il latino medievale di Isidoro."
-  },
-  {
-   "tappa": "1-15",
+   "tappa": "1-12",
    "voce": "Le insegne del dottorato",
    "latino": "librum clausum, mox apertum",
    "legame": "Palazzo Paradiso fu dal 1567 la sede delle scuole dello Studio di Ferrara (Borsetti 1735). Al nuovo dottore si consegnavano insegne con un significato quasi magico: il libro prima chiuso e poi aperto, l'anello, il berretto e il bacio; Celio Calcagnini, professore dello Studio, ne spiega il senso nel discorso per il dottorato di Ruben, un medico ebreo.",
@@ -328,53 +274,12 @@
    "nota_verifica": "Sede: Borsetti, Historia almi Ferrariae gymnasii (1735), OCR righe 11590-11592 (la sede costruita da Alberto d'Este, «quamque nos Paradisi Palatium appellamus») e riga 12006-12007 («de Aede Paradisi, ad quam Scholae, ut diximus anno 1567. fuerant translatae»). Rito: Calcagnini, Opera aliquot (1544), «In doctoratu Ruben Hebraei oratio», p. 556 dell'indice.",
    "latino_testo": "Calcagnini, In doctoratu Ruben Hebraei oratio (Opera aliquot, 1544): «nos tibi recepta a maioribus consuetudine haec insignia tradimus. Imprimis librum clausum, mox apertum, ut intelligas tibi nihil esse praecipitandum ... Exornamus et te hoc annulo ... Capitium etiam capiti tuo imponimus» (forma normalizzata; OCR: «Imprimis libru c!aufum,mox aper/ tum, ut intelligas tibi nihil efle prxeipitandum»).",
    "verifica_testi_locali": "Passo trovato in fonti/latino/calcagnini-opera-aliquot-1544.txt (righe 35834-35842); sede dello Studio in fonti/latino/borsetti-historia-almi-ferrariae-gymnasii-1735.txt. Calcagnini morì nel 1541, prima del trasferimento a Palazzo Paradiso: il legame è con lo Studio, di cui il palazzo è la sede storica.",
-   "sostituita": "Vecchia voce: «La maledizione contro i ladri di libri» (anathema sit). Sostituita perché non c'è nessuna fonte su maledizioni contro i ladri di libri nei codici dell'Ariostea; la nuova voce usa un rito dello Studio di Ferrara, la cui sede storica è Palazzo Paradiso, descritto in latino da un professore ferrarese."
+   "sostituita": "Vecchia voce: «La maledizione contro i ladri di libri» (anathema sit). Sostituita perché non c'è nessuna fonte su maledizioni contro i ladri di libri nei codici dell'Ariostea; la nuova voce usa un rito dello Studio di Ferrara, la cui sede storica è Palazzo Paradiso, descritto in latino da un professore ferrarese.",
+   "tappa_precedente": "1-15",
+   "da_riscrivere": "segnaposto: questa voce non c'entra con Casa Romei, ne serve una nuova"
   },
   {
-   "tappa": "1-16",
-   "voce": "Le stimmate di Lucia da Narni",
-   "latino": "stigmata",
-   "legame": "La beata Lucia da Narni, domenicana con le stimmate, fu chiamata a Ferrara dal duca Ercole I d'Este, che la volle come consigliera spirituale e come fondatrice di un nuovo convento (accolta nel 1499): per alcuni era una santa, per altri una impostora.",
-   "curiosita": "Dopo la morte di Ercole I (1505) le stimmate svanirono e lei visse isolata fino al 1544.",
-   "segnalazione": "Il legame col luogo passa dal duca Ercole I (Castello): il convento fondato da Lucia non è il Corpus Domini. Vulgata, Gal 6,17 «stigmata Iesu in corpore meo porto» da riaprire.",
-   "fonti": [
-    "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lucia-narni-1476-1544",
-    "https://en.wikipedia.org/wiki/Lucy_Brocadelli"
-   ],
-   "fonti_da_controllare": [
-    "Vulgata, Lettera ai Galati 6,17",
-    "Treccani, «Lucia da Narni» (non raggiungibile)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "Lucia da Narni",
-    "Castello Estense Ferrara"
-   ],
-   "sostituita": "Vecchia voce: «Hocus pocus e il Corpus Domini» (hoc est corpus). Sostituita perché l'etimologia di «hocus pocus» è solo un'ipotesi e il legame con il monastero è di sola assonanza col nome.",
-   "verifica_testi_locali": "Passo non trovato: nessun testo locale sulle stimmate di Lucia da Narni."
-  },
-  {
-   "tappa": "1-17",
-   "voce": "Il negromante di Ariosto",
-   "latino": "necromantia",
-   "legame": "Ludovico Ariosto, a cui è dedicata la casa, scrisse «Il Negromante», commedia su un astrologo-mago imbroglione; in una lettera da Ferrara del 17 dicembre 1532 egli stesso scrive che il Negromante e la Lena «sono state recitate in questa terra solamente». Isidoro (Etymologiae 8.9.11) spiega i necromantici come coloro che pretendono di far rispondere i morti resuscitati.",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [
-    "https://archive.org/details/commedieesatire00ariouoft",
-    "https://thelatinlibrary.com/isidore/8.shtml"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Casa di Ariosto Ferrara",
-    "Ariosto Il negromante"
-   ],
-   "latino_testo": "Isidoro, Etymologiae 8.9.11: «Necromantii sunt, quorum praecantationibus videntur resuscitati mortui divinare, et ad interrogata respondere». Ariosto, lettera a Guidobaldo Feltrio della Rovere, «Di Ferrara, agli XVII di decembre» 1532 (in Commedie e satire, ed. 1900, testo italiano): «L'altre due, cioè la Lena ed il Negromante, sono state recitate in questa terra solamente, per quanto io sappia».",
-   "verifica_testi_locali": "Passo di Isidoro riscontrato nel file locale isidoro-etymologiae.txt (libro 8 cap. 9). La lettera è in fonti/latino/ariosto-commedie-e-satire-1900.txt (OCR; nel testo le righe sono precedute da virgolette di citazione, qui tolte). Il legame è con la persona a cui la casa è intitolata, non con la casa: non c'è una fonte aperta che dica che il Negromante fu scritto lì."
-  },
-  {
-   "tappa": "1-18",
+   "tappa": "1-13",
    "voce": "Il mito degli Atii, antenati degli Este",
    "latino": "genus unde Atii duxere",
    "legame": "Nel cortile del Castello Alfonso II fece dipingere nel 1577 i ritratti dei principi estensi con un'iscrizione latina che fa discendere la famiglia da «C. Atius» (Guarini 1621); era il mito che legava gli Este agli Atii romani e, attraverso Virgilio, al piccolo Ati, compagno di Iulo figlio di Enea.",
@@ -393,10 +298,82 @@
    "nota_verifica": "Guarini 1621, lib. III, Castello (OCR, righe 9768-9775): sopra la loggia all'ingresso dalla porta di San Giuliano si legge l'iscrizione «che racconta l'origine della detta Serenissima Famiglia». La lettura della prima riga è guasta nell'OCR: si citano solo le parole sicure.",
    "latino_testo": "Iscrizione di Alfonso II nel cortile del Castello (Guarini 1621): «... gentis Principum a C. Atio ... genus ducentium ... has etiam Imagines una cum insignibus ... in hoc Arcis a se instauratae Atrio suspiciendas proposuit Serenissimus Alfonsus II Ferrariae Dux. Anno Domini MDLXXVII» (forma normalizzata delle parti leggibili; OCR: «K.AÙ& gentis Trindpum x C. Atio Vob.genus ducentium», «bcts etiam Imagines , vna cum infignibus», «in hoc /Ircis a [e instaurata .Atrio fujpicienda-s propofuit Sereniffimns lAlfonfits II- Ferraria Dux . Anno Domini M D LXXFIT»: l'anno è letto LXXVII ma è incerto). Virgilio, Eneide 5.568-569: «alter Atys, genus unde Atii duxere Latini, / paruus Atys pueroque puer dilectus Iulo».",
    "verifica_testi_locali": "Iscrizione trovata in fonti/inglese/compendiohistori00guar.txt (riga 9772 e seguenti); Virgilio riscontrato in fonti/latino/virgilio-aeneis.txt (Eneide 5.568-569). Che l'iscrizione si riferisca a Virgilio è un'interpretazione: l'iscrizione nomina solo «C. Atius».",
-   "sostituita": "Vecchia voce: «Il giuramento di fedeltà» (sacramentum). Sostituita perché nessuna fonte dice che nel Castello si prestasse il giuramento di fedeltà (il «sacramentum» era un'analogia romana); la nuova voce è un'iscrizione latina che sta davvero nel cortile del Castello."
+   "sostituita": "Vecchia voce: «Il giuramento di fedeltà» (sacramentum). Sostituita perché nessuna fonte dice che nel Castello si prestasse il giuramento di fedeltà (il «sacramentum» era un'analogia romana); la nuova voce è un'iscrizione latina che sta davvero nel cortile del Castello.",
+   "tappa_precedente": "1-18",
+   "da_riscrivere": "segnaposto: questa voce non c'entra con Monastero del Corpus Domini, ne serve una nuova"
   },
   {
-   "tappa": "1-19",
+   "tappa": "1-14",
+   "voce": "Il fuoco di Sant'Antonio",
+   "latino": "ignis sacer",
+   "legame": "Il monastero di Sant'Antonio in Polesine, a Ferrara, è intitolato a sant'Antonio abate, il santo del «fuoco di Sant'Antonio», nome dell'ergotismo (intossicazione da segale cornuta, detta anche «fuoco sacro»), che i monaci votati al santo curavano. In latino «sacer ignis» è un male che brucia le membra, che Virgilio descrive nel bestiame; l'identificazione con l'ergotismo è medievale.",
+   "curiosita": "L'ergotismo nasceva dalla segale cornuta, un fungo del grano, ed era scambiato per castigo divino.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.museionline.info/tipologie-museo/monastero-di-santantonio-in-polesine-ferrara",
+    "https://www.worldhistory.org/trans/it/1-19015/il-fuoco-di-santantonio/",
+    "https://www.ferraraterraeacqua.it/en/ferrara/discover-the-area/art-and-culture/abbeys-monasteries-sanctuaries/monastery-of-santantonio-in-polesine",
+    "https://thelatinlibrary.com/vergil/geo3.shtml"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Sant'Antonio in Polesine Ferrara",
+    "ergotism St Anthony's fire"
+   ],
+   "latino_testo": "Virgilio, Georgiche 3.566: «tempore contactos artus sacer ignis edebat».",
+   "verifica_testi_locali": "Passo riscontrato (Latin Library, Georgiche 3.566: «sacer ignis» in una moria del bestiame). Legame aperto il 09/12/2026: museionline.info scrive che il monastero «è intitolato a Sant'Antonio Abate»; World History Encyclopedia (it) identifica il fuoco di Sant'Antonio con l'ergotismo e ricorda i monaci «votati a Sant'Antonio Abate» che curavano i malati. Nessuna di queste pagine dice che nel monastero ferrarese si curasse l'ergotismo: il legame è l'intitolazione al santo. Il nome latino «ignis sacer» riferito all'ergotismo non è attestato nelle pagine aperte.",
+   "tappa_precedente": "1-5"
+  },
+  {
+   "tappa": "1-15",
+   "voce": "Il liocorno di Borso",
+   "latino": "monoceros",
+   "legame": "Il liocorno che purifica l'acqua con il corno compare nella Bibbia di Borso d'Este (1455-61, Biblioteca Estense) ed è un simbolo estense; sul portale di Schifanoia (1470) c'è un liocorno; si credeva che il corno rendesse innocui i veleni (Ctesia, Eliano).",
+   "curiosita": "Eliano scrisse che chi beve da questo corno non può essere ucciso dal veleno.",
+   "segnalazione": "Il legame con la piazza e il palazzo comunale passa solo da Borso, signore che vi risiedeva: non è documentato un liocorno proprio lì.",
+   "fonti": [
+    "https://www.finestresullarte.info/en/works-and-artists/the-unicorn-in-renaissance-art-from-the-este-family-to-raphael-and-beyond",
+    "https://archive.org/stream/cplinisecundina02mayhgoog/cplinisecundina02mayhgoog_djvu.txt"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Bibbia di Borso d'Este unicorno",
+    "unicorn Borso d'Este impresa"
+   ],
+   "nota_verifica": "Plinio, NH 8.76 (Mayhoff; cap. 8.31) riscontrato nel testo latino: «asperrimam autem feram monocerotem, reliquo corpore equo similem; capite cervo; pedibus elephanto; cauda apro; ... uno cornu nigro media fronte». Il passo descrive il monoceros ma non dice che il corno neutralizzi i veleni (questo è in Ctesia/Eliano, non riaperti).",
+   "latino_testo": "Plinio il Vecchio, NH 8.76 (cap. 31): «asperrimam autem feram monocerotem, reliquo corpore equo similem; capite cervo; pedibus elephanto; cauda apro; mugitu gravi; uno cornu nigro media fronte cubitorum duum eminente. hanc feram vivam negant capi».",
+   "verifica_testi_locali": "Passo riscontrato (Mayhoff vol. II, OCR). Plinio non dice che il corno purifichi l'acqua o neutralizzi i veleni: quel tratto è in Ctesia/Eliano (greco, non scaricati). Il legame estense passa da fonti non latine.",
+   "tappa_precedente": "1-3"
+  },
+  {
+   "tappa": "1-16",
+   "voce": "L'astrologo Pellegrino Prisciani",
+   "latino": "astrologia",
+   "legame": "Pellegrino Prisciani (1435-1518), astrologo, archivista e storico al servizio di Leonello e Borso d'Este, è indicato come ispiratore del ciclo astrologico del Salone dei Mesi in una lettera del pittore Francesco del Cossa a Borso (1470); scrisse in latino gli «Historiae Ferrarienses».",
+   "curiosita": "Il ciclo del Salone dei Mesi è stato definito «un monumentale oroscopo illustrato», pensato per Borso.",
+   "segnalazione": "",
+   "fonti": [
+    "https://iris.unito.it/retrieve/f1763aa6-cdf7-4b8d-a28e-7ec847d02008/Casolari_Panero%20%281%29.pdf",
+    "https://iris.unife.it/retrieve/94391c48-03cb-4ba9-af5b-0816121289d2/2021schifanoia.pdf",
+    "https://en.wikipedia.org/wiki/Pellegrino_Prisciani"
+   ],
+   "fonti_da_controllare": [
+    "Treccani, Dizionario Biografico, «Prisciani, Pellegrino» (non raggiungibile)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Palazzo Ducale Ferrara",
+    "Pellegrino Prisciani medal"
+   ],
+   "sostituita": "Vecchia voce: «L'astrologo di corte di Borso» (mathematicus, Pietro Bono Avogario). Sostituita perché il ruolo di Avogario alla corte di Borso non ha trovato conferma in nessuna fonte aperta; Prisciani, invece, è documentato.",
+   "verifica_testi_locali": "Passo non trovato: gli scritti di Prisciani (Historiae Ferrarienses, Spectacula) non sono su archive.org in testo; né Calcagnini né Giraldi (scaricati) lo nominano. Verifica fatta solo sulle fonti secondarie già elencate.",
+   "tappa_precedente": "1-6",
+   "legame_da_riscrivere": "il legame passa dalla persona, non dal luogo: va riscritto"
+  },
+  {
+   "tappa": "1-17",
    "voce": "La cattedra di astrologia dello Studio",
    "latino": "Doctor legens Astrologiam",
    "legame": "Allo Studio di Ferrara, la cui sede fu dal 1567 Palazzo Paradiso (Borsetti 1735), l'astrologia era materia d'insegnamento: gli statuti dell'Università degli artisti e dei medici fissano l'ora della lezione del dottore che «legge Astrologia» e vietano agli altri di fargli concorrenza.",
@@ -414,33 +391,12 @@
    "nota_verifica": "Borsetti 1735, libro IV, statuti dell'Università degli artisti e dei medici, Statutum XLVI «De hora qua debeant legere Doctores» (OCR, righe 22375-22400, p. 415). Sede a Palazzo Paradiso dal 1567: stesso volume, righe 11590-11592 e 12006-12007. Il tema astrologico è vicino alle tappe 1-6 e 1-12, ma qui la voce è l'insegnamento universitario.",
    "latino_testo": "Borsetti 1735, Statutum XLVI: «Et quod legens Astronomiam legat omni die Festivo ... Item statuerunt, quod nullus possit concurrere cum Doctore legente Astrologiam, nec in legendo, nec in disputando, nisi legeret in eadem scientia easdem lectiones» (forma normalizzata; OCR: «nullus poflit. concurare càm Doélore legente Aftrolog)am , nèc in legéndo y nèc in difputando»). Inizio delle lezioni: «statim post pulsationem Missae S. Georgii Episcopatus».",
    "verifica_testi_locali": "Passo trovato in fonti/latino/borsetti-historia-almi-ferrariae-gymnasii-1735.txt (righe 22375-22399).",
-   "sostituita": "Vecchia voce: «Il gufo, uccello di cattivo augurio» (bubo). Sostituita perché il gufo di cattivo augurio (Virgilio, Plinio) non ha legame con Palazzo Paradiso se non d'autore; la nuova voce è una norma latina dello Studio di Ferrara, la cui sede storica è Palazzo Paradiso."
+   "sostituita": "Vecchia voce: «Il gufo, uccello di cattivo augurio» (bubo). Sostituita perché il gufo di cattivo augurio (Virgilio, Plinio) non ha legame con Palazzo Paradiso se non d'autore; la nuova voce è una norma latina dello Studio di Ferrara, la cui sede storica è Palazzo Paradiso.",
+   "tappa_precedente": "1-19",
+   "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzina Marfisa d'Este, ne serve una nuova"
   },
   {
-   "tappa": "1-20",
-   "voce": "La moneta d'oro nelle fondamenta",
-   "latino": "iniectae fundamentis stipes",
-   "legame": "Alla fondazione del Castello, nel 1385, il marchese Alberto d'Este «solennemente vi pose la prima pietra con un ducato d'oro» e ne regalò un altro al muratore (Frizzi; anche Guarini 1621): un gesto di buon augurio antichissimo, che Tacito descrive alla rifondazione del tempio di Giove sul Campidoglio, quando nelle fondamenta si gettarono monete d'argento e d'oro come avevano ordinato gli aruspici.",
-   "curiosita": "Il secondo ducato d'oro fu regalato al muratore, Giovanni Naselli, che costruì il Castello sul disegno dell'architetto Bartolino da Novara (Guarini 1621).",
-   "segnalazione": "",
-   "fonti": [
-    "https://archive.org/stream/bub_gb_mTIIuxgOJ4EC/bub_gb_mTIIuxgOJ4EC_djvu.txt",
-    "https://archive.org/stream/compendiohistori00guar/compendiohistori00guar_djvu.txt",
-    "https://thelatinlibrary.com/tacitus/tac.hist4.shtml"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Castello Estense Ferrara",
-    "foundation stone coin"
-   ],
-   "nota_verifica": "Frizzi, Memorie, vol. III, anno 1385 (OCR, righe 18440-18442): «Solennemente vi pose la prima pietra con un ducato d'oro il March. Alberto, che un altra simile moneta regalò al muratore». Guarini 1621, lib. III (OCR, righe 9728-9729): «ponendovi la pietra fondamentale il Marchese Alberto suo fratello, insieme con un ducato d'oro, donandone un'altro al muratore».",
-   "latino_testo": "Tacito, Historiae 4.53: «saxum ingens traxere. passimque iniectae fundamentis argenti aurique stipes et metallorum primitiae, nullis fornacibus victae, sed ut gignuntur: praedixere haruspices ne temeraretur opus saxo aurove in aliud destinato».",
-   "verifica_testi_locali": "Passo riscontrato in fonti/latino/tacito-historiae.txt (libro IV, [53]). Legame riscontrato in fonti/inglese/bub_gb_mTIIuxgOJ4EC.txt (Frizzi III) e compendiohistori00guar.txt.",
-   "sostituita": "Vecchia voce: «Le campane contro il temporale» (fulgura frango). Sostituita perché nessuna fonte attesta campane con «fulgura frango» nel Castello né l'uso di suonarle contro il temporale; la nuova voce è un rito di buon augurio documentato proprio alla fondazione del Castello."
-  },
-  {
-   "tappa": "1-21",
+   "tappa": "1-18",
    "voce": "Il nome di Gesù sulla prima pietra",
    "latino": "in nomine Iesu",
    "legame": "L'ospedale di Sant'Anna, dove sarà rinchiuso Tasso, fu fondato dal beato Giovanni da Tossignano, vescovo di Ferrara, che «vi pose la pietra fondamentale, in cui era scolpito il nome di Giesù» (Guarini 1621): il nome santo, diffuso da san Bernardino come segno IHS, doveva proteggere l'edificio e i malati. Il versetto latino della devozione è di san Paolo.",
@@ -461,10 +417,36 @@
    "nota_verifica": "Guarini 1621, lib. IV, «S. Anna Spedale grande» (OCR, righe 10783-10791): l'ospedale cominciato da Giovanni da Tossignano «nel qual egli vi pose la pietra fondamentale, in cui era scolpito il nome di Giesù» (anni Quaranta del Quattrocento). Scalabrini 1773, voce S. Anna (OCR, righe 6101-6105): ospedale «per gli Infermi feriti, e pazzi». Il collegamento con la devozione di san Bernardino è di contesto e non è detto da Guarini. Tasso a Sant'Anna: Frizzi, Memorie, vol. IV (OCR, righe 20783-20790), Tasso «veggendosi allo spedale» accusa «il Priore dello spedale Agostino Mosti» (Mosti era priore di Sant'Anna secondo Guarini, lib. IV).",
    "latino_testo": "Vulgata, Lettera ai Filippesi 2,10: «ut in nomine Iesu omne genu flectat caelestium, terrestrium et infernorum».",
    "verifica_testi_locali": "Passo riscontrato in fonti/latino/vulgata-ad-philippenses.txt (The Latin Library, scaricato il 09/12/2026). Legame in fonti/inglese/compendiohistori00guar.txt e fonti/latino/scalabrini-memorie-istoriche-chiese-ferrara-1773.txt. Lo spirito familiare di Tasso (vecchia voce) resta solo nel Messaggiero italiano; Frizzi IV ricorda che a Sant'Anna Tasso si credeva «or per avvelenato, or per allacciato da stregherie».",
-   "sostituita": "Vecchia voce: «Lo spirito familiare di Tasso» (genius). Sostituita perché nessuna fonte aperta lega il «genius» oraziano a Tasso né data il Messaggiero al periodo di Sant'Anna; la nuova voce è un gesto di protezione documentato alla fondazione dell'ospedale."
+   "sostituita": "Vecchia voce: «Lo spirito familiare di Tasso» (genius). Sostituita perché nessuna fonte aperta lega il «genius» oraziano a Tasso né data il Messaggiero al periodo di Sant'Anna; la nuova voce è un gesto di protezione documentato alla fondazione dell'ospedale.",
+   "tappa_precedente": "1-21"
   },
   {
-   "tappa": "1-22",
+   "tappa": "1-19",
+   "voce": "La moneta d'oro nelle fondamenta",
+   "latino": "iniectae fundamentis stipes",
+   "legame": "Alla fondazione del Castello, nel 1385, il marchese Alberto d'Este «solennemente vi pose la prima pietra con un ducato d'oro» e ne regalò un altro al muratore (Frizzi; anche Guarini 1621): un gesto di buon augurio antichissimo, che Tacito descrive alla rifondazione del tempio di Giove sul Campidoglio, quando nelle fondamenta si gettarono monete d'argento e d'oro come avevano ordinato gli aruspici.",
+   "curiosita": "Il secondo ducato d'oro fu regalato al muratore, Giovanni Naselli, che costruì il Castello sul disegno dell'architetto Bartolino da Novara (Guarini 1621).",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/stream/bub_gb_mTIIuxgOJ4EC/bub_gb_mTIIuxgOJ4EC_djvu.txt",
+    "https://archive.org/stream/compendiohistori00guar/compendiohistori00guar_djvu.txt",
+    "https://thelatinlibrary.com/tacitus/tac.hist4.shtml"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Castello Estense Ferrara",
+    "foundation stone coin"
+   ],
+   "nota_verifica": "Frizzi, Memorie, vol. III, anno 1385 (OCR, righe 18440-18442): «Solennemente vi pose la prima pietra con un ducato d'oro il March. Alberto, che un altra simile moneta regalò al muratore». Guarini 1621, lib. III (OCR, righe 9728-9729): «ponendovi la pietra fondamentale il Marchese Alberto suo fratello, insieme con un ducato d'oro, donandone un'altro al muratore».",
+   "latino_testo": "Tacito, Historiae 4.53: «saxum ingens traxere. passimque iniectae fundamentis argenti aurique stipes et metallorum primitiae, nullis fornacibus victae, sed ut gignuntur: praedixere haruspices ne temeraretur opus saxo aurove in aliud destinato».",
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/tacito-historiae.txt (libro IV, [53]). Legame riscontrato in fonti/inglese/bub_gb_mTIIuxgOJ4EC.txt (Frizzi III) e compendiohistori00guar.txt.",
+   "sostituita": "Vecchia voce: «Le campane contro il temporale» (fulgura frango). Sostituita perché nessuna fonte attesta campane con «fulgura frango» nel Castello né l'uso di suonarle contro il temporale; la nuova voce è un rito di buon augurio documentato proprio alla fondazione del Castello.",
+   "tappa_precedente": "1-20",
+   "da_riscrivere": "segnaposto: questa voce non c'entra con Piazza Ariostea e colonna, ne serve una nuova"
+  },
+  {
+   "tappa": "1-20",
    "voce": "La bestemmia che ricade sul bestemmiatore",
    "latino": "in caput maledicum",
    "legame": "Le leggi del Comune di Ferrara, gli Statuti riformati nel 1567, puniscono con multe chi bestemmia Dio, la Vergine e i santi, ma premettono che le bestemmie, per giusto giudizio di Dio, si rivolgono piuttosto contro il capo di chi le pronuncia: una credenza antica sulla parola che torna indietro come una maledizione.",
@@ -482,76 +464,85 @@
    "nota_verifica": "Statuta urbis Ferrariae (1567), libro delle pene, rubrica LXIII «De poena eius, qui vituperaverit Deum, et beatam Virginem, alios sanctos, et sanctas Dei» (OCR, righe 14783-14820). Legame col luogo: gli Statuti sono la legge del Comune, che ha sede nel Palazzo Municipale; il passaggio dal palazzo ducale al municipio non è documentato nelle fonti locali qui citate.",
    "latino_testo": "Statuta urbis Ferrariae 1567, rub. LXIII: «contra eos, qui divini numinis contemptores verbis, aut factis verendam omnipotentis Dei maiestatem, et Sanctorum suorum temerarie vituperare conantur, quamvis existimemus has horrendas blasphemias potius in caput maledicum iusto Dei iudicio convertendas» (forma normalizzata; OCR: «quamuisexilb'memushashoiTc- dasblafphcmias potius in caput maledicum iuilo Dei iudicioconuer rendas»).",
    "verifica_testi_locali": "Passo trovato in fonti/latino/statuta-urbis-ferrariae-1567.txt (righe 14786-14792).",
-   "sostituita": "Vecchia voce: «La porta maledetta di Roma» (porta scelerata). Sostituita perché la «porta scelerata» dei Fabi (Livio) era un'analogia romana senza legame con Ferrara; la nuova voce è una credenza scritta nelle leggi latine del Comune di Ferrara."
+   "sostituita": "Vecchia voce: «La porta maledetta di Roma» (porta scelerata). Sostituita perché la «porta scelerata» dei Fabi (Livio) era un'analogia romana senza legame con Ferrara; la nuova voce è una credenza scritta nelle leggi latine del Comune di Ferrara.",
+   "tappa_precedente": "1-22",
+   "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Massari, ne serve una nuova"
+  },
+  {
+   "tappa": "1-21",
+   "voce": "Il diamante contro i malefici",
+   "latino": "maleficis resistere artibus",
+   "legame": "Il diamante chiuso in un anello era l'impresa di Ercole I d'Este (Frizzi), il duca dell'Addizione Erculea; nella nuova città sorse il palazzo di Sigismondo d'Este «detto de' Diamanti» (Frizzi). Isidoro di Siviglia, il libro di scienze più letto del Medioevo, scrive che il diamante scopre i veleni, scaccia le paure vane e resiste alle arti dei malefici.",
+   "curiosita": "Isidoro scrive anche che il diamante, che non cede né al ferro né al fuoco, si spezza solo se bagnato di sangue di capro caldo.",
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/isidore/16.shtml",
+    "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Palazzo dei Diamanti Ferrara",
+    "Este diamond ring impresa"
+   ],
+   "nota_verifica": "Frizzi, Memorie, vol. IV (OCR, riga 3972): giostra con due squadre, «l'una un diamante chiuso in anello, impresa usata da Ercole Est.»; (riga 8286) nelle nuove vie dell'Addizione «L'altro di Sigismondo Est. detto de' Diamanti». Il passo di Isidoro è medievale (VII secolo) e distinto da quello di Plinio (NH 37.61) già usato alla tappa 4-5.",
+   "latino_testo": "Isidoro, Etymologiae 16.13.2-3: «Sed dum sit invictus ferri ignisque contemptor, hircino rumpitur sanguine recenti et calido maceratus ... Fertur quoque in electri similitudine venena deprehendere, metus vanos expellere, maleficis resistere artibus».",
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/isidoro-etymologiae.txt (pagina isidore/16.shtml, cap. XIII De crystallinis, paragrafi [2]-[3]). Legame riscontrato in fonti/inglese/bub_gb_SQ2_UNEH_DcC.txt (Frizzi IV).",
+   "sostituita": "Vecchia voce: «Il solco sacro del pomerio» (pomerium). Sostituita perché nessun testo lega il solco sacro del pomerio all'Addizione Erculea (era un'analogia romana); la nuova voce parte dall'impresa del diamante di Ercole I e dal Palazzo dei Diamanti, cuore dell'Addizione, con il latino medievale di Isidoro.",
+   "tappa_precedente": "1-14"
+  },
+  {
+   "tappa": "1-22",
+   "voce": "Le stimmate di Lucia da Narni",
+   "latino": "stigmata",
+   "legame": "La beata Lucia da Narni, domenicana con le stimmate, fu chiamata a Ferrara dal duca Ercole I d'Este, che la volle come consigliera spirituale e come fondatrice di un nuovo convento (accolta nel 1499): per alcuni era una santa, per altri una impostora.",
+   "curiosita": "Dopo la morte di Ercole I (1505) le stimmate svanirono e lei visse isolata fino al 1544.",
+   "segnalazione": "Il legame col luogo passa dal duca Ercole I (Castello): il convento fondato da Lucia non è il Corpus Domini. Vulgata, Gal 6,17 «stigmata Iesu in corpore meo porto» da riaprire.",
+   "fonti": [
+    "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lucia-narni-1476-1544",
+    "https://en.wikipedia.org/wiki/Lucy_Brocadelli"
+   ],
+   "fonti_da_controllare": [
+    "Vulgata, Lettera ai Galati 6,17",
+    "Treccani, «Lucia da Narni» (non raggiungibile)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Lucia da Narni",
+    "Castello Estense Ferrara"
+   ],
+   "sostituita": "Vecchia voce: «Hocus pocus e il Corpus Domini» (hoc est corpus). Sostituita perché l'etimologia di «hocus pocus» è solo un'ipotesi e il legame con il monastero è di sola assonanza col nome.",
+   "verifica_testi_locali": "Passo non trovato: nessun testo locale sulle stimmate di Lucia da Narni.",
+   "tappa_precedente": "1-16",
+   "legame_da_riscrivere": "il legame passa dalla persona, non dal luogo: va riscritto"
   },
   {
    "tappa": "1-23",
-   "voce": "Il mago, che il popolo chiama malefico",
-   "latino": "vulgo malefici",
-   "legame": "Il vicolo porta il nome di Bartolomeo Chiozzi (1671-1741), ingegnere idraulico ricordato come «il Mago Chiozzino»; Isidoro di Siviglia, il manuale del Medioevo, spiega che i maghi sono quelli che «il popolo chiama malefici» per la gravità delle loro azioni: è il sospetto che un sapere difficile può attirare.",
-   "curiosita": "Isidoro attribuisce ai maghi il potere di sconvolgere gli elementi e di uccidere con la sola forza di un incantesimo, senza veleno.",
+   "voce": "L'apologo della Magia di Calcagnini",
+   "latino": "Credulitatem peperit",
+   "legame": "Il livello torna al vicolo del «Mago» Chiozzino per chiedersi come si distingue un fatto da una leggenda; l'umanista ferrarese Celio Calcagnini lo racconta con una favola latina: la Vanità, unita al Meraviglioso, generò la Magia, nemica della Verità, che volò nelle teste degli sciocchi e lì partorì la Credulità.",
+   "curiosita": "Calcagnini dice di avere sentito la favola da una vecchia «esperta di queste cose», appoggiata al gomito e al bastone, che gliela disse «come un oracolo».",
    "segnalazione": "",
    "fonti": [
-    "https://thelatinlibrary.com/isidore/8.shtml"
+    "https://archive.org/stream/bub_gb_HErTCJrgVJ0C/bub_gb_HErTCJrgVJ0C_djvu.txt"
    ],
    "fonti_da_controllare": [
-    "Una fonte d'archivio o istituzionale aperta sul soprannome «Mago Chiozzino» e sull'intitolazione del vicolo (1967): finora il dato viene da docs/videogioco-5-duchi-anno1-ferrara.md (personaggio P59), che rimanda a una fonte enciclopedica"
+    "Come per la tappa 1-23: una fonte esterna aperta sul soprannome «Mago Chiozzino»"
    ],
    "verificata": true,
    "termini_immagine": [
     "Vicolo del Chiozzino Ferrara",
-    "medieval magician manuscript"
+    "Celio Calcagnini portrait"
    ],
-   "nota_verifica": "Decisione presa il 09/12/2026 su delega di Pietro (AGENTS.md, punto sui candidati Giraldi e Calcagnini): il candidato Giraldi (Lari dei crocicchi) aveva un legame solo d'autore; la nuova voce si lega al nome stesso del vicolo, il «Mago» Chiozzino, che nel gioco è un personaggio scelto da Pietro (P59). Il passo latino è riscontrato; il soprannome è un dato dei documenti del progetto, non di una fonte esterna aperta (vedi fonti_da_controllare).",
-   "latino_testo": "Isidoro, Etymologiae 8.9.9: «Magi sunt, qui vulgo malefici ob facinorum magnitudinem nuncupantur. Hi et elementa concutiunt, turbant mentes hominum, ac sine ullo veneni haustu violentia tantum carminis interimunt».",
-   "verifica_testi_locali": "Passo riscontrato in fonti/latino/isidoro-etymologiae.txt (pagina isidore/8.shtml, cap. IX De magis, [9]).",
-   "sostituita": "Vecchia voce: «I Lari dei crocicchi» (compitum). Sostituita su delega di Pietro (decisione dell'08/12/2026 lasciata aperta, chiusa il 09/12/2026): i Lari dei crocicchi (Ovidio, Varrone) e il candidato Giraldi avevano con il vicolo un legame solo di analogia o d'autore; la nuova voce si lega al soprannome di «mago» che dà il nome al vicolo."
+   "nota_verifica": "Decisione presa il 09/12/2026 su delega di Pietro: il candidato Calcagnini sullo starnuto (Opera aliquot, «hinc sternutamentis salutamus») aveva con il vicolo un legame solo d'autore; il nuovo passo, dello stesso umanista ferrarese, riguarda la magia e la credulità, che sono il tema del «Mago» Chiozzino e della missione sulle fonti (docs/videogioco-5-duchi-anno1-ferrara.md, §7.2).",
+   "latino_testo": "Calcagnini, Amatoriae magiae compendium, Apologus Magiae (Opera aliquot, 1544): «Vanitas olim iuncta Miraculo furtivo concubitu progenuit Magiam ... reformidansque ne forte Veritas, cum qua perpetuas inimicitias gerit ... suum partum enecaret ... Quae mox in grandiorem aetatem adulta ... evolavit in fatuorum arces: ibique nidulans Credulitatem peperit» (forma normalizzata; OCR: «Vanitas olim iunefla Miraculo furtiuo concubitu progenuit Magiam», «Veritas cu qua perpetuas inimicitiasgerit», «euolauit in fatuorum arccs:ibi<p nidulans Credulitate peperit»).",
+   "verifica_testi_locali": "Passo trovato in fonti/latino/calcagnini-opera-aliquot-1544.txt (righe 32618-32626). L'OCR ha «Credulitate» (con il segno di abbreviazione perso): la forma è «Credulitatem».",
+   "sostituita": "Vecchia voce: «Lo starnuto che porta bene» (sternumentum). Sostituita su delega di Pietro (decisione dell'08/12/2026 lasciata aperta, chiusa il 09/12/2026): lo starnuto (Plinio, NH 28.23, e il candidato Calcagnini) non aveva legame col vicolo; il nuovo passo, dello stesso umanista ferrarese, parla di magia e credulità, il tema del Mago Chiozzino e della verifica delle fonti.",
+   "tappa_precedente": "1-29",
+   "da_riscrivere": "segnaposto: questa voce non c'entra con Palazzo Turchi di Bagno e Orto Botanico, ne serve una nuova"
   },
   {
    "tappa": "1-24",
-   "voce": "La piena del Po dopo Cesare",
-   "latino": "fluviorum rex Eridanus",
-   "legame": "Il Po, che Plinio chiama Eridano (NH 37.31-32), scorre nel territorio ferrarese: Virgilio elenca fra i presagi della morte di Cesare la piena del Po, «re dei fiumi» (Georgiche 1.481-483).",
-   "curiosita": "",
-   "segnalazione": "",
-   "fonti": [
-    "https://thelatinlibrary.com/vergil/geo1.shtml",
-    "https://archive.org/stream/cplinisecundina05plingoog/cplinisecundina05plingoog_djvu.txt"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Po river flood",
-    "Certosa Ferrara"
-   ],
-   "latino_testo": "Virgilio, Georgiche 1.481-482: «proluit insano contorquens uertice siluas / fluuiorum rex Eridanus camposque per omnis»; Plinio il Vecchio, NH 37.31: «iuxta Eridanum amnem quem Padum vocavimus».",
-   "verifica_testi_locali": "Passi riscontrati; l'identificazione Eridano = Po è nel testo di Plinio. Il legame con il territorio ferrarese passa dal Po."
-  },
-  {
-   "tappa": "1-25",
-   "voce": "La fortuna del lotto",
-   "latino": "Quid enim sors est?",
-   "legame": "Per costruire un teatro pubblico, il futuro Teatro Comunale, dal 1773 il cardinale legato Borghese «tentò di metterne insieme il denaro occorrente per via di lotto, ma non ne riuscì» (Frizzi); il teatro fu poi finito negli anni Novanta del Settecento. Il lotto vive di superstizione (numeri dei sogni, giorni fortunati): già Cicerone si chiedeva che cosa sia la sorte, e rispondeva che è puro caso.",
-   "curiosita": "A Ferrara, scriveva Cittadella nel 1868, c'erano ancora «femmine astute e mercenarie» che per pochi soldi predicevano i numeri del lotto.",
-   "segnalazione": "",
-   "fonti": [
-    "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
-    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
-    "https://thelatinlibrary.com/cicero/divinatione2.shtml"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Teatro Comunale Ferrara",
-    "lotto ticket 18th century"
-   ],
-   "nota_verifica": "Frizzi, Memorie, vol. V (OCR, righe 11520-11525): «Fin dal 1773 erano entrati i nostri concittadini nella brama di avere un teatro, che fosse pubblico ... Tentò il Legato Borghese di metterne insieme il denaro occorrente per via di lotto, ma non ne riuscì»; righe 11719-11735: il nuovo teatro pubblico, su disegno di Antonio Foschini, cominciato nell'ottobre 1790 e «compiuto ... dopo cinque anni circa». Cittadella, Notizie (1868), OCR righe 19218-19221: le donne che «predicono la sorte nel gioco del lotto».",
-   "latino_testo": "Cicerone, De divinatione 2.85: «Quid enim sors est? Idem prope modum quod micare, quod talos iacere, quod tesseras, quibus in rebus temeritas et casus, non ratio nec consilium valet. Tota res est inventa fallaciis aut ad quaestum aut ad superstitionem aut ad errorem».",
-   "verifica_testi_locali": "Passo riscontrato in fonti/latino/cicerone-de-divinatione.txt (libro II). Legame riscontrato in fonti/inglese/bub_gb_1lXHfCKgUw8C.txt (Frizzi V) e notizieamminist00cittgoog.txt (Cittadella).",
-   "sostituita": "Vecchia voce: «Il silenzio rituale: favete linguis» (favete linguis). Sostituita perché «in bocca al lupo» come uso teatrale non ha fonte e il silenzio rituale non ha legame col Teatro Comunale; la nuova voce parte da un fatto documentato della storia del teatro (il tentativo di finanziarlo con il lotto)."
-  },
-  {
-   "tappa": "1-26",
    "voce": "Pio IX e la fama di iettatore",
    "latino": "fascinum",
    "legame": "Nell'Ottocento si diceva che Pio IX, sovrano di Ferrara fino al 1859, portasse il malocchio: un inglese del 1895 riferisce che i romani attribuivano alla sua benedizione persino le sconfitte della guerra contro l'Austria del 1848, la prima guerra del Risorgimento; i Latini chiamavano il malocchio fascinum.",
@@ -570,10 +561,32 @@
    ],
    "latino_testo": "Virgilio, Ecloghe 3.103: «nescio quis teneros oculus mihi fascinat agnos».",
    "verifica_testi_locali": "Passo latino riscontrato (Latin Library, Ecloghe 3.103: «fascinat»). La fama di iettatore è riscontrata in fonti/latino/elworthy-the-evil-eye-1895.txt (testo inglese di supporto); il soggiorno ferrarese del 1857 in fonti/inglese/notizieamminist00cittgoog.txt.",
-   "nota_verifica": "Riaperta il 09/12/2026. Elworthy, The Evil Eye (Londra 1895), cap. I (OCR, righe 1992-2017): «Pope Pio Nono was supposed to be a jettatore, and the most devout Catholics, whilst asking his blessing, used to point two fingers at him» (citazione da Truth, 4/11/1893) e il racconto romano: «We all did very well in the campaign against the Austrians in '48 ... when suddenly he blessed the cause, and everything went to the bad at once». Cittadella 1868 (OCR, riga 14465): medaglie «donata da Pio IX nel 1857 nel suo soggiorno in Ferrara». Il legame col Museo del Risorgimento è d'epoca: Pio IX è il papa del 1848 e dell'ultimo governo pontificio a Ferrara."
+   "nota_verifica": "Riaperta il 09/12/2026. Elworthy, The Evil Eye (Londra 1895), cap. I (OCR, righe 1992-2017): «Pope Pio Nono was supposed to be a jettatore, and the most devout Catholics, whilst asking his blessing, used to point two fingers at him» (citazione da Truth, 4/11/1893) e il racconto romano: «We all did very well in the campaign against the Austrians in '48 ... when suddenly he blessed the cause, and everything went to the bad at once». Cittadella 1868 (OCR, riga 14465): medaglie «donata da Pio IX nel 1857 nel suo soggiorno in Ferrara». Il legame col Museo del Risorgimento è d'epoca: Pio IX è il papa del 1848 e dell'ultimo governo pontificio a Ferrara.",
+   "tappa_precedente": "1-26"
   },
   {
-   "tappa": "1-27",
+   "tappa": "1-25",
+   "voce": "Il negromante di Ariosto",
+   "latino": "necromantia",
+   "legame": "Ludovico Ariosto, a cui è dedicata la casa, scrisse «Il Negromante», commedia su un astrologo-mago imbroglione; in una lettera da Ferrara del 17 dicembre 1532 egli stesso scrive che il Negromante e la Lena «sono state recitate in questa terra solamente». Isidoro (Etymologiae 8.9.11) spiega i necromantici come coloro che pretendono di far rispondere i morti resuscitati.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/commedieesatire00ariouoft",
+    "https://thelatinlibrary.com/isidore/8.shtml"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Casa di Ariosto Ferrara",
+    "Ariosto Il negromante"
+   ],
+   "latino_testo": "Isidoro, Etymologiae 8.9.11: «Necromantii sunt, quorum praecantationibus videntur resuscitati mortui divinare, et ad interrogata respondere». Ariosto, lettera a Guidobaldo Feltrio della Rovere, «Di Ferrara, agli XVII di decembre» 1532 (in Commedie e satire, ed. 1900, testo italiano): «L'altre due, cioè la Lena ed il Negromante, sono state recitate in questa terra solamente, per quanto io sappia».",
+   "verifica_testi_locali": "Passo di Isidoro riscontrato nel file locale isidoro-etymologiae.txt (libro 8 cap. 9). La lettera è in fonti/latino/ariosto-commedie-e-satire-1900.txt (OCR; nel testo le righe sono precedute da virgolette di citazione, qui tolte). Il legame è con la persona a cui la casa è intitolata, non con la casa: non c'è una fonte aperta che dica che il Negromante fu scritto lì.",
+   "tappa_precedente": "1-17"
+  },
+  {
+   "tappa": "1-26",
    "voce": "L'alchimia e la pietra filosofale",
    "latino": "philosophici lapidis",
    "legame": "Nelle terre di bonifica è sorto il polo chimico di Ferrara; la chimica nasce dall'alchimia, e Ferrara ne aveva già fatto i conti: uno statuto del 1438 vietava di vendere o tenere «anelli o centure o altre cose de Archimia» (Cittadella), e l'umanista ferrarese Celio Calcagnini scrive che furono i «chymistae» in cerca della pietra filosofale a scoprire, per caso, la polvere da sparo.",
@@ -591,7 +604,31 @@
    ],
    "verifica_testi_locali": "Passo trovato in fonti/latino/calcagnini-opera-aliquot-1544.txt (righe 20338-20341); lo statuto del 1438 in fonti/inglese/notizieamminist00cittgoog.txt (riga 19255). L'espressione «lapis philosophorum» della vecchia bozza non compare: Calcagnini scrive «philosophici lapidis», e il campo latino è stato corretto.",
    "latino_testo": "Calcagnini, Opera aliquot (Basilea 1544): «Debemus hoc malum Germanis, casu rerum fere omnium magistro autore. Nam quom ex iis, qui se Democritios chymistas profitentur, quidam in disquisitione philosophici lapidis commixtionem nitri, sulphuris, et attriti carbonis atque id genus aliorum fomitum fecisset, quanta eorum vis foret, ex attactu ignis intellexit» (forma normalizzata; OCR: «Debemus hoc malum Germanif, cafu rerum fere omnium magifiro autore. Nam quom ex rjs, qui fc Democrititios chymifias profitetur, quidam in difquifitione philofophici lapidis comifiionem ni/ tri.fulphuris, SC attriti carbonis»).",
-   "nota_verifica": "Riaperta il 09/12/2026. Il legame col polo chimico è di tema (chimica erede dell'alchimia) e si appoggia a due fonti ferraresi: Cittadella, Notizie (1868), OCR righe 19252-19256: «nello statuto delle bollette del 1438 alla Rubrica ... vi è il divieto di vendere, o tenere anelli o centure o altre cose de Archimia (Alchimia), e quelli se debano condemnare e punire»; Calcagnini, Opera aliquot (1544), passo sulla polvere da sparo (OCR, righe 20338-20341). Non si afferma che il polo chimico discenda storicamente da alchimisti ferraresi."
+   "nota_verifica": "Riaperta il 09/12/2026. Il legame col polo chimico è di tema (chimica erede dell'alchimia) e si appoggia a due fonti ferraresi: Cittadella, Notizie (1868), OCR righe 19252-19256: «nello statuto delle bollette del 1438 alla Rubrica ... vi è il divieto di vendere, o tenere anelli o centure o altre cose de Archimia (Alchimia), e quelli se debano condemnare e punire»; Calcagnini, Opera aliquot (1544), passo sulla polvere da sparo (OCR, righe 20338-20341). Non si afferma che il polo chimico discenda storicamente da alchimisti ferraresi.",
+   "tappa_precedente": "1-27",
+   "legame_da_riscrivere": "il legame passa dalla persona, non dal luogo: va riscritto"
+  },
+  {
+   "tappa": "1-27",
+   "voce": "La piena del Po dopo Cesare",
+   "latino": "fluviorum rex Eridanus",
+   "legame": "Il Po, che Plinio chiama Eridano (NH 37.31-32), scorre nel territorio ferrarese: Virgilio elenca fra i presagi della morte di Cesare la piena del Po, «re dei fiumi» (Georgiche 1.481-483).",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/vergil/geo1.shtml",
+    "https://archive.org/stream/cplinisecundina05plingoog/cplinisecundina05plingoog_djvu.txt"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Po river flood",
+    "Certosa Ferrara"
+   ],
+   "latino_testo": "Virgilio, Georgiche 1.481-482: «proluit insano contorquens uertice siluas / fluuiorum rex Eridanus camposque per omnis»; Plinio il Vecchio, NH 37.31: «iuxta Eridanum amnem quem Padum vocavimus».",
+   "verifica_testi_locali": "Passi riscontrati; l'identificazione Eridano = Po è nel testo di Plinio. Il legame con il territorio ferrarese passa dal Po.",
+   "tappa_precedente": "1-24",
+   "legame_da_riscrivere": "il legame passa dalla persona, non dal luogo: va riscritto"
   },
   {
    "tappa": "1-28",
@@ -617,29 +654,6 @@
   },
   {
    "tappa": "1-29",
-   "voce": "L'apologo della Magia di Calcagnini",
-   "latino": "Credulitatem peperit",
-   "legame": "Il livello torna al vicolo del «Mago» Chiozzino per chiedersi come si distingue un fatto da una leggenda; l'umanista ferrarese Celio Calcagnini lo racconta con una favola latina: la Vanità, unita al Meraviglioso, generò la Magia, nemica della Verità, che volò nelle teste degli sciocchi e lì partorì la Credulità.",
-   "curiosita": "Calcagnini dice di avere sentito la favola da una vecchia «esperta di queste cose», appoggiata al gomito e al bastone, che gliela disse «come un oracolo».",
-   "segnalazione": "",
-   "fonti": [
-    "https://archive.org/stream/bub_gb_HErTCJrgVJ0C/bub_gb_HErTCJrgVJ0C_djvu.txt"
-   ],
-   "fonti_da_controllare": [
-    "Come per la tappa 1-23: una fonte esterna aperta sul soprannome «Mago Chiozzino»"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "Vicolo del Chiozzino Ferrara",
-    "Celio Calcagnini portrait"
-   ],
-   "nota_verifica": "Decisione presa il 09/12/2026 su delega di Pietro: il candidato Calcagnini sullo starnuto (Opera aliquot, «hinc sternutamentis salutamus») aveva con il vicolo un legame solo d'autore; il nuovo passo, dello stesso umanista ferrarese, riguarda la magia e la credulità, che sono il tema del «Mago» Chiozzino e della missione sulle fonti (docs/videogioco-5-duchi-anno1-ferrara.md, §7.2).",
-   "latino_testo": "Calcagnini, Amatoriae magiae compendium, Apologus Magiae (Opera aliquot, 1544): «Vanitas olim iuncta Miraculo furtivo concubitu progenuit Magiam ... reformidansque ne forte Veritas, cum qua perpetuas inimicitias gerit ... suum partum enecaret ... Quae mox in grandiorem aetatem adulta ... evolavit in fatuorum arces: ibique nidulans Credulitatem peperit» (forma normalizzata; OCR: «Vanitas olim iunefla Miraculo furtiuo concubitu progenuit Magiam», «Veritas cu qua perpetuas inimicitiasgerit», «euolauit in fatuorum arccs:ibi<p nidulans Credulitate peperit»).",
-   "verifica_testi_locali": "Passo trovato in fonti/latino/calcagnini-opera-aliquot-1544.txt (righe 32618-32626). L'OCR ha «Credulitate» (con il segno di abbreviazione perso): la forma è «Credulitatem».",
-   "sostituita": "Vecchia voce: «Lo starnuto che porta bene» (sternumentum). Sostituita su delega di Pietro (decisione dell'08/12/2026 lasciata aperta, chiusa il 09/12/2026): lo starnuto (Plinio, NH 28.23, e il candidato Calcagnini) non aveva legame col vicolo; il nuovo passo, dello stesso umanista ferrarese, parla di magia e credulità, il tema del Mago Chiozzino e della verifica delle fonti."
-  },
-  {
-   "tappa": "1-30",
    "voce": "La disciplina etrusca di Spina",
    "latino": "Etrusca disciplina",
    "legame": "Spina sorgeva presso la foce del Po (Plinio, NH 3.120), in un delta dove Plinio e Livio mettono gli Etruschi: i Tusci scavarono la fossa Flavia e Atria era «oppidum Tuscorum». Gli Etruschi avevano la disciplina per leggere fulmini e interiora, di cui parla Cicerone.",
@@ -657,7 +671,33 @@
     "Lido di Spina"
    ],
    "latino_testo": "Plinio il Vecchio, NH 3.120: «ab aliis Spineticum ab urbe Spina, quae fuit iuxta, praevalens, ut Delphicis creditum est thesauris, condita a Diomede»; «fossa Flavia, quam primi a Sagi fecere Tusci ... nobili portu oppidi Tuscorum Atriae». Livio 5.33 (il file locale non numera i paragrafi): «Tuscorum ante Romanum imperium late terra marique opes patuere»; «quae trans Padum omnia loca ... usque ad Alpes tenuere». Cicerone, De divinatione 1.93: «Etrusci autem, quod religione imbuti studiosius et crebrius hostias immolabant, extorum cognitioni se maxume dediderunt»; 1.72: «quod Etruscorum declarant, et haruspicini et fulgurales et rituales libri».",
-   "verifica_testi_locali": "Passi riscontrati nei testi locali (Latin Library). Nessun testo latino locale dice in una frase «Spina era etrusca»: il carattere etrusco dell'area viene da Plinio (Tusci nel delta, Atria «oppidum Tuscorum») e da Livio (Etruschi oltre il Po fino alle Alpi); la pratica della disciplina a Spina non è attestata dai testi. Livio: il passo è nella pagina liv.5 del file locale, cap. 33 (confermato dal contesto sui Galli di Clusium)."
+   "verifica_testi_locali": "Passi riscontrati nei testi locali (Latin Library). Nessun testo latino locale dice in una frase «Spina era etrusca»: il carattere etrusco dell'area viene da Plinio (Tusci nel delta, Atria «oppidum Tuscorum») e da Livio (Etruschi oltre il Po fino alle Alpi); la pratica della disciplina a Spina non è attestata dai testi. Livio: il passo è nella pagina liv.5 del file locale, cap. 33 (confermato dal contesto sui Galli di Clusium).",
+   "tappa_precedente": "1-30",
+   "da_riscrivere": "segnaposto: questa voce non c'entra con Certosa: cimitero monumentale, ne serve una nuova"
+  },
+  {
+   "tappa": "1-30",
+   "voce": "San Cristoforo della Certosa",
+   "latino": "portitor",
+   "legame": "La Certosa, fondata da Borso, è la chiesa di San Cristoforo, il gigante che portò sulle spalle Gesù bambino attraverso il fiume; Battista Guarino la celebrò in distici latini, e i monaci vi custodivano «buona parte di una spalla di S. Cristoforo legata in oro», donata da Borso, che l'aveva avuta da papa Paolo II (Scalabrini 1773).",
+   "curiosita": "Nei suoi versi l'umanista Battista Guarino chiama Gesù bambino «Tonantem», il Tonante: il nome che i poeti latini davano a Giove.",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/stream/compendiohistori00guar/compendiohistori00guar_djvu.txt",
+    "https://archive.org/stream/memorieistoriche00scal/memorieistoriche00scal_djvu.txt",
+    "https://thelatinlibrary.com/voragine/chris.shtml"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Certosa di Ferrara San Cristoforo",
+    "Saint Christopher carrying Christ child"
+   ],
+   "nota_verifica": "Voce e legame riscontrati: Guarini 1621, lib. III, contrada degli Angeli (OCR, righe 7007-7012), versi di «Battista Guarini il Vecchio» sulla Certosa; Scalabrini 1773, voce S. Cristoforo Mart. (OCR, righe 5075-5150), fondazione di Borso e reliquia della spalla. La leggenda del gigante che porta Cristo è anche in Iacopo da Varazze, Legenda aurea, De Sancto Christophoro (Latin Library).",
+   "latino_testo": "Battista Guarino, distici sulla Certosa, in Guarini 1621, lib. III: «Christophoro templum sacrum est, qui dicitur altos / per pelagi fluctus portitor iste pedes. / Et sublatum humeris parvum gessisse Tonantem / ...» (forma normalizzata; OCR: «Chriftopharo templum facrum eB , qui dicitur altos / Ter pelagi fiutlus portitor ifie pedes . / Etfublatum humeris pamum geiìajfe tonantem»). Legenda aurea: «Christophorus igitur puerum sibi in umeris elevans et baculum suum accipiens flumen transiturus intravit».",
+   "verifica_testi_locali": "Passo trovato in fonti/inglese/compendiohistori00guar.txt (righe 7007-7010); reliquia in fonti/latino/scalabrini-memorie-istoriche-chiese-ferrara-1773.txt (righe 5148-5150); Legenda aurea in fonti/latino/iacopo-da-varazze-legenda-aurea-christophorus.txt (il sito ha «numen» per «flumen», errore di trascrizione). «Tonantem» (il Tonante) è il nome di Giove usato dall'umanista per Cristo.",
+   "sostituita": "Vecchia voce: «La terra lieve sui defunti» (sit tibi terra levis). Sostituita perché la formula «sit tibi terra levis» non ha nessuna attestazione ferrarese e il legame con la Certosa era solo un'analogia; la nuova voce è il santo titolare della chiesa della Certosa, con un testo latino di un umanista ferrarese sul luogo.",
+   "tappa_precedente": "1-13"
   },
   {
    "tappa": "2-1",

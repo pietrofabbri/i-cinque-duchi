@@ -154,6 +154,9 @@ def voci(sigla):
 def documento():
     vecchi = {t["numero"]: t["luogo"] for t in leggi("bozze_150", "tappe.json") if t["anno"] == 1}
     nuovi = catena()
+    if all(vecchi[n] == nuovi[n][0].split(" (")[0] for n in nuovi):
+        raise SystemExit("le voci sono gia' state spostate (sposta_luoghi_anno1.py): il confronto resta quello "
+                         "del 24/12/2026 e non si rigenera")
     assert len(vecchi) == len(nuovi) == 30
     scelte = leggi("scelte_immagini_anno1.json")["scelte"]
     con_immagine = {(s["lingua"], int(s["tappa"][2:])) for s in scelte if not s["nessuna"]}

@@ -14229,10 +14229,34 @@
    "soggetto": "nelle"
   },
   {
-   "numero": 1,
+   "numero": 123,
    "riga": 185,
-   "scritto": "1",
-   "soggetto": "dalla"
+   "scritto": "123",
+   "soggetto": "voci"
+  },
+  {
+   "numero": 180,
+   "riga": 185,
+   "scritto": "180",
+   "soggetto": "stanno"
+  },
+  {
+   "numero": 20,
+   "riga": 185,
+   "scritto": "20",
+   "soggetto": "non"
+  },
+  {
+   "numero": 57,
+   "riga": 185,
+   "scritto": "57",
+   "soggetto": "non"
+  },
+  {
+   "numero": 5,
+   "riga": 185,
+   "scritto": "5",
+   "soggetto": "erano"
   },
   {
    "numero": 7,
@@ -14251,6 +14275,18 @@
    "riga": 189,
    "scritto": "141",
    "soggetto": "immagini"
+  },
+  {
+   "numero": 57,
+   "riga": 193,
+   "scritto": "57",
+   "soggetto": "voci"
+  },
+  {
+   "numero": 21,
+   "riga": 193,
+   "scritto": "21",
+   "soggetto": "legami"
   },
   {
    "numero": 429,
