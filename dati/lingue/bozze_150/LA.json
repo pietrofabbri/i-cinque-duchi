@@ -2721,14 +2721,15 @@
    "tappa": "5-16",
    "voce": "Il primo salmone",
    "latino": "salmo",
-   "legame": "Cerimonia del primo salmone.",
-   "curiosita": "",
+   "legame": "Nella zona di Seattle molti popoli nativi onorano con una festa il primo salmone pescato nella stagione.",
+   "curiosita": "Dopo il banchetto le lische tornano nel fiume, con la testa verso monte: così, secondo la credenza, i salmoni torneranno.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio, NH 9.68"
+   "fonti": [
+    "https://ospi.k12.wa.us/sites/default/files/2023-10/peunit2firstsalmonceremony.pdf",
+    "https://www.uwb.edu/cosee/salmon-people/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "First Salmon",
     "Seattle"
@@ -2759,20 +2760,19 @@
   {
    "tappa": "5-18",
    "voce": "La Winchester House",
-   "latino": "requiescat in pace",
-   "legame": "Spiriti e Winchester.",
-   "curiosita": "",
+   "latino": "manes",
+   "legame": "A San Jose, vicino a Palo Alto, c'è una villa di 160 stanze che si dice costruita per paura dei fantasmi.",
+   "curiosita": "La vedova Winchester aveva sposato il figlio del fabbricante dei fucili. Che la perseguitassero gli spiriti era un pettegolezzo: nessun documento lo conferma.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Winchester"
+   "fonti": [
+    "https://news.scu.edu/haunted-or-not-we-ask-the-winchester-historian/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Winchester Mystery House",
     "San Jose"
-   ],
-   "verifica_testi_locali": "Passo non trovato: «requiescat in pace» è liturgico, non in fonti/latino."
+   ]
   },
   {
    "tappa": "5-19",
@@ -2796,22 +2796,22 @@
   },
   {
    "tappa": "5-20",
-   "voce": "L'alloro che respinge il fulmine",
-   "latino": "laurus",
-   "legame": "Plinio; la corona d'alloro dei laureati.",
-   "curiosita": "",
+   "voce": "Il fonte contro il mal caduco",
+   "latino": "morbus comitialis",
+   "legame": "A Ferrara si diceva che chi era battezzato nel fonte di San Francesco non avrebbe mai sofferto di mal caduco.",
+   "curiosita": "Il mal caduco è l'epilessia, che oggi si cura con le medicine. I Romani la chiamavano «morbus comitialis», perché un attacco faceva sciogliere le assemblee.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Plinio 15.134"
+   "fonti": [
+    "https://archive.org/details/compendiohistori00guar",
+    "M. A. Guarini, Compendio historico delle chiese di Ferrara (1621)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "laurea",
-    "Ferrara"
+    "San Francesco Ferrara",
+    "fonte battesimale"
    ],
-   "latino_testo": "Plinio il Vecchio, NH 2.146: «ex iis, quae terra gignuntur, lauri fruticem non icit nec umquam quinque altius pedibus descendit in terram» (OCR di Mayhoff vol. I).",
-   "verifica_testi_locali": "Passo riscontrato: il fulmine non colpisce l'alloro. Il testo non parla della corona dei laureati: legame con Ferrara non provato."
+   "sostituita": "L'alloro che respinge il fulmine: nessun legame con Ferrara"
   },
   {
    "tappa": "5-21",
@@ -2898,55 +2898,60 @@
    "tappa": "5-25",
    "voce": "Testa o croce dei Romani",
    "latino": "capita aut navia",
-   "legame": "Il bit e la moneta.",
-   "curiosita": "",
+   "legame": "Con il lancio di una moneta si spiega il bit, l'unità dell'informazione di Shannon, che lavorava ai Bell Labs.",
+   "curiosita": "I ragazzi romani giocavano già a testa o croce, ma gridavano «teste o navi»: sulle monete antiche c'erano un dio e una nave.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Macrobio 1.7.22"
+   "fonti": [
+    "https://www.quantamagazine.org/how-shannon-entropy-imposes-fundamental-limits-on-communication-20220906/",
+    "https://history.computer.org/pioneers/shannon.html",
+    "fonti/latino/macrobio-opera-jan-1848-vol2-saturnalia.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Bell Labs",
     "coin toss"
    ],
-   "verifica_testi_locali": "Passo non trovato: «capita aut navia» è in Macrobio (Saturnalia 1.7.22), non scaricato."
+   "verifica_testi_locali": "Passo riscontrato.",
+   "latino_testo": "Macrobio, Saturnalia 1.7.22: «cum pueri denarios in sublime iactantes capita aut navia lusu teste vetustatis exclamant»."
   },
   {
    "tappa": "5-26",
    "voce": "Il piede di John Harvard",
-   "latino": "Veritas",
-   "legame": "Si strofina il piede.",
-   "curiosita": "",
+   "latino": "fortuna",
+   "legame": "A Harvard, vicino a Boston, si dice che toccare il piede della statua di John Harvard porti fortuna.",
+   "curiosita": "Il piede è lucido come l'oro a forza di toccarlo. Ma la statua non è nemmeno il suo ritratto: per farla posò uno studente.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Harvard"
+   "fonti": [
+    "https://news.harvard.edu/gazette/story/2019/09/iconic-john-harvard-statue-is-the-star-of-the-yard/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "John Harvard statue",
     "Boston"
-   ],
-   "verifica_testi_locali": "Passo non trovato: il motto «Veritas» di Harvard è moderno."
+   ]
   },
   {
    "tappa": "5-27",
-   "voce": "La fine del mondo del 2012",
-   "latino": "apocalypsis",
-   "legame": "Profezia maya.",
-   "curiosita": "",
-   "segnalazione": "Legame col luogo debole.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "NASA"
+   "voce": "L'anello di ferro degli ingegneri",
+   "latino": "ferreus anulus",
+   "legame": "In Canada gli ingegneri portano un anello di ferro: i primi li fecero i pazienti di un ospedale di Toronto.",
+   "curiosita": "Molti credono che il ferro venisse da un ponte crollato, come ammonimento. È una leggenda. Oggi quasi tutti sono d'acciaio, perché il ferro anneriva il dito.",
+   "segnalazione": "",
+   "fonti": [
+    "https://thecanadianencyclopedia.ca/en/article/iron-ring",
+    "fonti/latino/plinio-il-vecchio-naturalis-historia-mayhoff-vol5b-libri-33-37.txt"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Maya 2012",
-    "Toronto"
+    "Iron Ring Canada",
+    "engineer iron ring"
    ],
-   "verifica_testi_locali": "Passo non trovato: «apocalypsis» è greco biblico, non in fonti/latino."
+   "verifica_testi_locali": "Passo riscontrato: a Roma si mandava un anello di ferro alla promessa sposa.",
+   "sostituita": "La fine del mondo del 2012: nessun legame con Toronto",
+   "latino_testo": "Plinio il Vecchio, NH 33.12: «etiam nunc sponsae muneris vice ferreus anulus mittitur»."
   },
   {
    "tappa": "5-28",
@@ -2991,22 +2996,22 @@
   },
   {
    "tappa": "5-30",
-   "voce": "Venerdì 17 e il VIXI",
-   "latino": "vixi",
-   "legame": "XVII anagramma di VIXI.",
-   "curiosita": "",
+   "voce": "Il terremoto di venerdì 17",
+   "latino": "dies Veneris",
+   "legame": "Il grande terremoto di Ferrara colpì nella notte di venerdì 17 novembre 1570, sotto Alfonso II.",
+   "curiosita": "Allora nessuno diede la colpa al numero 17: uno storico scrisse che era l'ira di Dio, perché il giorno prima era stato chiuso il banco dei prestiti ai poveri.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani"
+   "fonti": [
+    "https://archive.org/details/compendiohistori00guar",
+    "M. A. Guarini, Compendio historico delle chiese di Ferrara (1621)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Friday 17",
-    "Ferrara"
+    "terremoto Ferrara 1570",
+    "Ferrara earthquake 1570"
    ],
-   "latino_testo": "Virgilio, Eneide 4.653: «vixi et quem dederat cursum Fortuna peregi».",
-   "verifica_testi_locali": "Passo riscontrato (Latin Library): attesta «vixi» come parola di chi muore. L'anagramma XVII = VIXI e l'uso romano di «vixit/vixerunt» come annuncio di morte non sono in testi locali (Cicerone, Philippicae e Plutarco non scaricati): voce non verificata."
+   "sostituita": "Venerdì 17 e il VIXI: l'anagramma non è in una fonte aperta"
   }
  ]
 }

@@ -3448,37 +3448,53 @@
     },
     {
       "tappa": "5-16",
-      "voce": "i detti sul caffè",
-      "legame": "Seattle è la città del caffè.",
-      "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "voce": "i detti sull'albero caduto",
+      "legame": "Seattle crebbe intorno alla segheria di Henry Yesler, che trasformava in assi gli alberi dei boschi vicini.",
+      "curiosita": "I tronchi scivolavano giù per la collina fino al mare. La strada si chiamava Skid Road, la via dello scivolo.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://www.historylink.org/file/22715"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Seattle Pike Place",
-        "Caffè"
+        "Yesler mill Seattle",
+        "Skid Road"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Quand i dis: e Dai a cal càn, tut' i ghè drè",
+          "significato": "Sopra albero caduto ognuno corre a far legna (proverbio).",
+          "fonte": "Ferri 1889, s.v. Càn"
+        }
+      ],
+      "sostituita": "i detti sul caffè: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "5-17",
-      "voce": "i detti sul cinema e gli attori",
-      "legame": "Los Angeles è la città di Hollywood.",
-      "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "voce": "i detti sull'illusione",
+      "legame": "A Los Angeles gli studi di Hollywood creano illusioni: sullo schermo si vede ciò che non c'è.",
+      "curiosita": "Per anni bastò un fondale dipinto alle spalle degli attori. Era così la Città di Smeraldo del Mago di Oz.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://content.time.com/time/photogallery/0,29307,2055255_2247296,00.html"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Hollywood",
         "Los Angeles"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Far vedar la luna in tal pozz",
+          "significato": "Mostrare la luna nel pozzo, cioè far credere una cosa che non c'è.",
+          "fonte": "Ferri 1889, s.v. Luna"
+        }
+      ],
+      "sostituita": "i detti sul cinema e gli attori: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "5-18",

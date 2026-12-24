@@ -2513,20 +2513,22 @@
     },
     {
       "tappa": "5-20",
-      "voce": "l'innesto delle mele antiche",
-      "gesto": "inserire la marza nel portainnesto",
-      "legame": "Le mele antiche ferraresi si propagano per innesto, fatto a mano.",
-      "curiosita": "",
-      "segnalazione": "Agricoltura più che artigianato: voce debole come «artigianato».",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Treccani: innesto"
+      "voce": "le carte da gioco ferraresi",
+      "gesto": "stampare le figure sul cartoncino e colorarle",
+      "legame": "A Ferrara, sotto Alfonso II, mastro Alfonso Villani fabbricava carte da gioco e tarocchi.",
+      "curiosita": "Nel 1573 aveva comprato a credito stoffa bianca, un braccialetto d'oro e un diamante. Promise di pagare in carte: 25 dozzine a settimana.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/notizieamminist01cittgoog",
+        "L. N. Cittadella, Notizie relative a Ferrara, vol. 2, p. 159"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "grafting apple tree",
-        "innesto melo"
-      ]
+        "tarocchi Ferrara",
+        "Renaissance playing cards"
+      ],
+      "sostituita": "l'innesto delle mele antiche: agricoltura, non artigianato, e nessuna fonte ferrarese"
     },
     {
       "tappa": "5-21",
@@ -2700,20 +2702,22 @@
     },
     {
       "tappa": "5-30",
-      "voce": "il plastico in legno",
-      "gesto": "segare e incollare",
-      "legame": "Per progettare un edificio si costruisce un plastico in legno.",
-      "curiosita": "",
-      "segnalazione": "Nessun legame con Ferrara documentato: tappa da rivedere.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "-"
+      "voce": "il modello in legno del campanile",
+      "gesto": "segare e incollare il legno in scala",
+      "legame": "Nel 1492 a Ferrara un maestro costruì un modello in legno del campanile del Duomo, prima di finire quello vero.",
+      "curiosita": "Tre anni dopo gli chiesero di cambiarlo in vari modi, così il duca poteva scegliere il più bello. Lui protestò: voleva prima essere pagato.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/notizieamminist00cittgoog",
+        "L. N. Cittadella, Notizie amministrative, storiche, artistiche relative a Ferrara (1868), p. 101"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "architectural model",
-        "plastico"
-      ]
+        "campanile Duomo Ferrara",
+        "wooden architectural model Renaissance"
+      ],
+      "sostituita": "il plastico in legno: nessun legame con Ferrara"
     }
   ]
 }

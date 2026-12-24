@@ -2744,21 +2744,23 @@
   },
   {
    "tappa": "5-20",
-   "voce": "il succo di mela antica",
-   "legame": "Le mele antiche ferraresi sono varietà tradizionali recuperate.",
-   "curiosita": "Nel mito la mela di Eris causò la guerra di Troia.",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «mela»"
+   "voce": "lo sciroppo di mele",
+   "legame": "Michele Savonarola, medico degli Este a Ferrara, scriveva che lo sciroppo di mele tira su chi è triste.",
+   "curiosita": "Diffidava invece delle mele crude, soprattutto acerbe. Le voleva cotte, sbucciate e con un po' di zucchero.",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/librodellanatur00savogoog",
+    "M. Savonarola, Libro della natura et virtù delle cose che nutriscono, cap. «Dei pomi»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "apple juice",
-    "Ferrara"
+    "apple syrup",
+    "mele antiche"
    ],
-   "parola_greca": "ἔρις (éris)",
-   "legame_greco": "diretto: «contesa»; la mela d'oro della discordia"
+   "parola_greca": "μῆλον (mêlon)",
+   "legame_greco": "diretto: «mela»",
+   "sostituita": "il succo di mela antica: nessuna fonte ferrarese"
   },
   {
    "tappa": "5-21",
