@@ -26,209 +26,95 @@
   },
   {
    "tappa": "1-2",
-   "voce": "il vino dei monaci benedettini",
-   "legame": "Pomposa è un monastero benedettino; la Regola di san Benedetto (cap. 40) concede ai monaci una emina di vino al giorno, con l'ammonimento a non eccedere.",
-   "curiosita": "L'emina era una misura di circa un quarto di litro.",
-   "segnalazione": "Nessuna fonte su un vino prodotto a Pomposa: il legame è con la Regola benedettina. Da presentare come misura (emina) e moderazione, non come vino attraente.",
+   "voce": "lo sciroppo di more di gelso",
+   "legame": "La loggia ospitava gli «strazzaroli», mercanti di drappi e di seterie. La seta viene dal gelso, le cui foglie nutrono i bachi: il ferrarese Brasavola lo ricorda nel suo libro sugli sciroppi, dove dalle more del gelso ricava il diamoron, già noto ai medici greci.",
+   "curiosita": "Brasavola scrive che a Ferrara si allevavano i bachi da seta con le foglie del gelso.",
+   "segnalazione": "Il legame passa dalla seta venduta nella loggia.",
    "fonti": [
-    "https://pressbooks.palni.org/ruleofbenedict/?p=163",
-    "https://musei.emiliaromagna.beniculturali.it/en/our-museums/abbazia-di-pomposa"
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "https://archive.org/details/notizieamminist00cittgoog"
    ],
-   "fonti_da_controllare": [
-    "Regola di san Benedetto, cap. 40 (testo)",
-    "Treccani, voce «Pomposa»"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Abbazia di Pomposa",
-    "Pomposa abbey Codigoro"
+    "mulberry syrup",
+    "mulberry tree Ferrara",
+    "Brasavola Examen syruporum"
    ],
-   "parola_greca": "ἡμίνα (hemína)",
-   "legame_greco": "diretto: misura greca (da cui il latino hemina) citata dalla Regola"
+   "parola_greca": "διάμορον (diámoron)",
+   "legame_greco": "diretto: nome greco-medico del preparato di more, citato da Brasavola con Alessandro di Tralle",
+   "sostituita": "il succo di pera: generica, nessuna fonte ferrarese",
+   "passo": "Brasavola, Examen omnium syruporum (1540): «apud nos duo mororum genera reperiuntur, album et nigrum» e la ricetta del diamoron («recipe succi mororum sextarios quinque, decoquito donec mellis liquidi crassitudinem contrahat…»), con il rimando ad Alessandro di Tralle; «nutriuntur hi vermes apud nos mori foliis».",
+   "tappa_precedente": "1-23"
   },
   {
    "tappa": "1-3",
-   "voce": "il giulebbe dello speziale",
-   "legame": "Il giulebbe (sciroppo di zucchero) figura tra i preparati della spezieria dell'Arcispedale S. Anna di Ferrara nel 1801 (giulebbe pettorale, anodino, diuretico).",
-   "curiosita": "La parola giulebbe viene dal persiano e dall'arabo, e indicava l'acqua di rose zuccherata.",
-   "segnalazione": "Il legame è con la città (spezieria di S. Anna), non con la piazza in sé.",
+   "voce": "l'acqua di teriaca",
+   "legame": "Sulla piazza si esibivano cerretani e saltimbanchi: ancora nel 1742 i Savi di Ferrara diedero una patente a uno di loro, che vendeva il suo antidoto, l'Orvietano. L'antidoto antico era la teriaca, e la Farmacopea ferrarese ne ricava un'acqua da bere a once.",
+   "curiosita": "Il cerretano del 1742 inghiottiva davanti a tutti sangue e interiora di rospo, poi «guariva» con il suo Orvietano.",
+   "segnalazione": "L'atto del 1742 parla dell'Orvietano, non della teriaca, e non nomina la piazza: il luogo si ricava dagli spettacoli del 1502, tenuti lì.",
    "fonti": [
-    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
-    "https://archive.org/details/bub_gb_BATrAAAAMAAJ"
+    "https://archive.org/details/notizieamminist00cittgoog",
+    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
    ],
-   "fonti_da_controllare": [
-    "Treccani, voce «giulebbe»",
-    "Messisbugo, Banchetti (ricettario)"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Giulebbe pharmacy jar",
-    "Albarello Ferrara spezieria"
+    "Theriac jar",
+    "Charlatan selling medicine"
    ],
-   "parola_greca": "σάκχαρον (sákkharon)",
-   "legame_greco": "diretto: «zucchero», parola greca dell'antichità",
-   "sostituita": "il giulebbe di rose: giulebbe di rose non documentato a Ferrara; documentato il giulebbe in generale",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1825), sezione «Sciroppi»: «Giulebbe d'altea semplice» (radici d'altea cotte in acqua piovana, zucchero bianco), cioè il giulebbe come sciroppo di zucchero della farmacia ferrarese."
+   "parola_greca": "θηριακή (thēriakḗ)",
+   "legame_greco": "diretto: l'antidoto «contro le bestie velenose», da θηρίον, «animale selvatico»",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), «Acqua aromatica di teriaca»: sugo d'agresto libbre quattro, teriaca un'oncia, distillati a bagnomaria; «È creduta calmante e cordiale». Cittadella 1868, «Cerretani e Saltimbanchi».",
+   "sostituita": "«la tisana d'orzo e liquirizia»: non c'entrava con Piazza Trento e Trieste e Palazzo della Ragione (24/12/2026)."
   },
   {
    "tappa": "1-4",
-   "voce": "la tisana bianca",
-   "legame": "La «Tisana Bianca» è tra le tisane preparate dalla spezieria dell'Arcispedale S. Anna di Ferrara nel 1801; il termine tisana viene dal greco ptisánē, l'orzo mondato.",
-   "curiosita": "Ptisánē è l'orzo senza buccia: i medici greci davano l'acqua d'orzo ai malati.",
-   "segnalazione": "Il legame è con la città (spezieria di S. Anna), non con Piazza delle Erbe.",
+   "voce": "l'ossizzacchera",
+   "legame": "Il Museo della Cattedrale custodisce la Madonna della Melagrana di Jacopo della Quercia (1406). Con il succo di melagrana, aceto e zucchero gli speziali preparavano l'ossizzacchera, che il ferrarese Brasavola descrive come bevanda gradevole per i febbricitanti.",
+   "curiosita": "Brasavola racconta che la faceva anche con altri succhi: agresto, limone o arancia.",
+   "segnalazione": "Il legame passa dalla melagrana scolpita: nessuna fonte dice che la bevanda si facesse a San Romano.",
    "fonti": [
-    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
-    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26610"
    ],
-   "fonti_da_controllare": [
-    "Treccani, voce «tisana»",
-    "Ippocrate, Sul regime delle malattie acute"
-   ],
+   "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "Barley water",
-    "Piazza delle Erbe Ferrara"
+    "Jacopo della Quercia Madonna della Melagrana",
+    "Pomegranate juice"
    ],
-   "parola_greca": "πτισάνη (ptisánē)",
-   "legame_greco": "diretto: l'etimo di «tisana»",
-   "sostituita": "la tisana di erbe del mercato: voce generica, non documentata a Ferrara",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), voce «Orzo»: «Stimano in medicina per i decotti l'orzo nudo e mondo»; e, per l'altro orzo: «Il decotto dell'altro orzo si usa come Tisana nei mali catarrali». Riscontro dell'uso ferrarese della tisana d'orzo; il nome «tisana bianca» resta quello della spezieria di S. Anna (1801)."
+   "parola_greca": "ὀξύς + σάκχαρ (oxýs + sákchar)",
+   "legame_greco": "diretto: «acido» più «zucchero»; Brasavola nota che gli speziali storpiavano oxysachar in oxyzachra",
+   "passo": "Brasavola, Examen omnium syruporum (1540), sull'oxysachar di Nicolò: «sacchari libra una, succi malorum granatorum unciae octo, aceti unciae quatuor»; «Est potus suavis» (testo normalizzato dall'OCR).",
+   "sostituita": "«la limonata di tamarindi»: non c'entrava con Museo della Cattedrale (24/12/2026)."
   },
   {
    "tappa": "1-5",
-   "voce": "la tisana d'orzo e liquirizia",
-   "legame": "La «Tisana d'orzo e liquirizia» è nell'elenco della spezieria dell'Arcispedale S. Anna di Ferrara del 1801.",
-   "curiosita": "Il nome greco della liquirizia, glykýrrhiza, vuol dire «radice dolce».",
-   "segnalazione": "Il legame è con la città (spezieria di S. Anna), non con il monastero di Sant'Antonio in Polesine.",
+   "voce": "il vino sbarcato sulla riva del Po",
+   "legame": "Il Vicolo del Chiozzino si apre su via Ripagrande, la «Via Grande», l'antico argine del Po. Gli Statuti di Ferrara del 1567 (Libro VII) fissano le tariffe di carrettieri e facchini che portano vino e uva «a ripa Padi» fino alle case della città vecchia, e regolano i brentatori e i facchini del vino.",
+   "curiosita": "Gli Statuti prescrivono che sul carro del vino ci sia un tino di scorta, nel caso il vino «bulliret», cioè bolla. «Enologia» viene da οἶνος.",
+   "segnalazione": "Il legame è con la via su cui si apre il vicolo (via Ripagrande, antico argine del Po), non con il vicolo in sé. Letti gli Statuti nell'OCR di fonti/latino/: rubriche XXXII, XXXVIII e LXXXVIII del Libro VII, interpretate in modo sommario (testo latino, OCR rumoroso).",
    "fonti": [
-    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
-    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
+    "https://archive.org/details/bub_gb_8CUrDkzSc9UC",
+    "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
    ],
    "fonti_da_controllare": [
-    "Treccani, voce «liquirizia»",
-    "Dioscoride, De materia medica III"
+    "Statuti di Ferrara 1567, Libro VII, rubr. XXXII, XXXVIII, LXXXVIII (controllo su edizione migliore)"
    ],
    "verificata": true,
    "termini_immagine": [
-    "Liquorice root",
-    "Sant'Antonio in Polesine Ferrara"
+    "via Ripagrande Ferrara",
+    "vino carro botte"
    ],
-   "parola_greca": "γλυκύρριζα (glykýrrhiza)",
-   "legame_greco": "diretto: «radice dolce», da cui «liquirizia»",
-   "sostituita": "il decotto di liquirizia: generico; il decotto di liquirizia in sé non è documentato a Sant'Antonio in Polesine",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), voci «Orzo» (decotti d'orzo, «Tisana») e «Liquirizia» («Sono adoprate nelle tossi facendone decotto»): i due ingredienti sono nella farmacopea ferrarese; il nome «tisana d'orzo e liquirizia» resta quello della spezieria di S. Anna (1801)."
+   "parola_greca": "οἶνος (oînos)",
+   "legame_greco": "diretto: «vino», da cui «enologia»",
+   "sostituita": "l'acqua e aceto: non documentata a Ferrara né legata al vicolo; sostituita con il vino sbarcato a ripa Padi, documentato negli Statuti del 1567 per la via Ripagrande",
+   "tappa_precedente": "1-23"
   },
   {
    "tappa": "1-6",
-   "voce": "la limonata di tamarindi",
-   "legame": "La «Limonata di tamarindi» è tra le bevande medicinali della spezieria dell'Arcispedale S. Anna di Ferrara nel 1801.",
-   "curiosita": "Nell'Ottocento «limonata» indicava ogni bevanda acidula e rinfrescante data ai malati, anche senza limoni.",
-   "segnalazione": "Il legame è con la città (spezieria di S. Anna), non con il Palazzo della signoria. Parola greca moderna. Riscontro 09/12/2026: la «limonata di tamarindi» non compare in Campana 1808 e 1825, che hanno il tamarindo (polpa) e la «limonata minerale»; resta la fonte della spezieria di S. Anna.",
-   "fonti": [
-    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf"
-   ],
-   "fonti_da_controllare": [
-    "Savonarola, Libreto de tutte le cosse che se manzano (capitolo sul latte)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "Tamarind pods",
-    "Lemonade historic"
-   ],
-   "parola_greca": "λεμονάδα (lemonáda)",
-   "legame_greco": "indiretto, parola del greco moderno per «limonata»; il tamarindo non ha nome greco antico",
-   "sostituita": "il siero di latte: generico, non documentato a Ferrara"
-  },
-  {
-   "tappa": "1-7",
-   "voce": "l'acqua di fior d'arancio",
-   "legame": "Nel Ferrarese ottocentesco l'acqua stillata di fior d'arancio serviva a profumare sciroppi (Farmacopea ferrarese di Antonio Campana); l'«acqua di arancio» è nell'elenco della spezieria di S. Anna del 1801.",
-   "curiosita": "L'acqua di fior d'arancio si ottiene distillando i fiori: è uno dei profumi più antichi della farmacia.",
-   "segnalazione": "Il legame è con la città (farmacopea e spezieria di Ferrara), non con il Castello. Parola greca moderna.",
-   "fonti": [
-    "https://movio.beniculturali.it/regemiliaromagna/saporinbiblioteca/application/mediaArchive/Pdf/_sezione_02_SANITA_AGRICOLTURA_E_ALIMENTAZIONE.pdf",
-    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
-    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
-   ],
-   "fonti_da_controllare": [
-    "Archivio di Stato di Modena, fondo Camera ducale (spese di corte)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "Orange blossom water",
-    "Castello Estense Ferrara"
-   ],
-   "parola_greca": "νεράντζι (nerántzi)",
-   "legame_greco": "indiretto, parola greca (moderna) per «arancio amaro», dal persiano; nel mondo greco l'agrume era il kítron",
-   "sostituita": "l'acqua fresca di neve: pratica generica delle corti, non documentata per il Castello",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), indice: «Acqua di fiori aranci, p. 124»; nella preparazione dello sciroppo di viole: «coll'acqua stillata di cannella, di fior d'aranci»."
-  },
-  {
-   "tappa": "1-8",
-   "voce": "le bevande del Libreto di Savonarola",
-   "legame": "Michele Savonarola, medico di corte a Ferrara e docente dello Studio, scrisse per Borso il Libreto sulle cose «che se manzano» e «che se beveno»: un regime di salute che tratta anche i vini (rosso sottile, bianco giovane) e le acque.",
-   "curiosita": "Savonarola scriveva in volgare, non in latino, perché il suo libro fosse capito anche fuori dall'università.",
-   "segnalazione": "Riscontro del 09/12/2026 nel Trattato utilissimo (Venezia 1554), non nel Libreto stesso: di quest'ultimo non c'è un testo in pubblico dominio su archive.org (l'unica edizione, Nystedt 1982, è moderna). Resta da confermare che il Trattato del 1554 sia la stessa opera.",
-   "fonti": [
-    "https://movio.beniculturali.it/regemiliaromagna/saporinbiblioteca/application/mediaArchive/Pdf/_sezione_02_SANITA_AGRICOLTURA_E_ALIMENTAZIONE.pdf",
-    "https://iris.unife.it/handle/11392/2336586",
-    "https://archive.org/details/hin-wel-all-00002965-001"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Michele Savonarola Libreto",
-    "Studio ferrarese"
-   ],
-   "parola_greca": "δίαιτα (díaita)",
-   "legame_greco": "diretto: «modo di vivere», regime di salute, da cui «dieta»",
-   "passo": "Savonarola, Trattato utilissimo (1554), indice dei capitoli: «del latte, lattecini… e anche de aqua de latte che molto se usa in Ferrara», «del vino de uva, de pomi granati e de berberis ditto crespino, e de vino cotto ditto sapa», «de l'aqua fluviatile, cisternale, cotta, cruda», «del aceto». Trattato dietetico di Savonarola sulle cose che si mangiano e si bevono."
-  },
-  {
-   "tappa": "1-9",
-   "voce": "l'acquavite di Savonarola",
-   "legame": "Savonarola scrisse un trattato sull'arte di fare l'acqua di vita (aqua vitae) per uso medico, con la descrizione di un antico apparecchio di distillazione.",
-   "curiosita": "Nel Quattrocento l'acquavite era una medicina da distillare con l'alambicco; Savonarola ne distingue tre tipi: semplice, comune e quintessenza.",
-   "segnalazione": "Alcol: presentare solo come storia della medicina e della distillazione, non come bevanda.",
-   "fonti": [
-    "https://movio.beniculturali.it/regemiliaromagna/saporinbiblioteca/application/mediaArchive/Pdf/_sezione_02_SANITA_AGRICOLTURA_E_ALIMENTAZIONE.pdf",
-    "https://archive.org/details/bub_gb_JrJZSMEuVrMC"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "Libellus de arte conficiendi aquam vitae",
-    "alembic distillation"
-   ],
-   "parola_greca": "ἄμβιξ (ámbix)",
-   "legame_greco": "diretto: il recipiente, da cui «alambicco» (via l'arabo al-anbiq)",
-   "passo": "Savonarola, Libellus singularis de arte conficiendi aquam vitae simplicem et compositam (Hagenau 1532), frontespizio: «Michaelis Sauonarolae libellus singularis de arte conficiendi aquam vitae simplicem et compositam, et de eiusdem admirabili virtute ad conservandam sanitatem et ad diversas humani corporis aegritudines curandas»."
-  },
-  {
-   "tappa": "1-10",
-   "voce": "l'acqua di cannella",
-   "legame": "Nella Farmacopea ferrarese di Antonio Campana gli sciroppi si preparano anche con acqua stillata di cannella.",
-   "curiosita": "L'acqua stillata si ottiene facendo condensare il vapore dell'acqua in cui sono state messe a bagno le spezie.",
-   "segnalazione": "Il legame è con la città (Farmacopea ferrarese), non con il Palazzo di corte; la Farmacopea di Campana è ottocentesca.",
-   "fonti": [
-    "https://movio.beniculturali.it/regemiliaromagna/saporinbiblioteca/application/mediaArchive/Pdf/_sezione_02_SANITA_AGRICOLTURA_E_ALIMENTAZIONE.pdf",
-    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
-   ],
-   "fonti_da_controllare": [
-    "Messisbugo, Banchetti (ricettario)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "cinnamon water",
-    "Palazzo Ducale Ferrara"
-   ],
-   "parola_greca": "κιννάμωμον (kinnámōmon)",
-   "legame_greco": "diretto: «cannella», parola greca d'origine semitica",
-   "sostituita": "l'acqua di cannella: voce mantenuta, ma il legame «cucina di corte estense» non confermato; sostituito con la fonte della Farmacopea ferrarese",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), indice: «Acqua di cannella, p. 123»; e nella preparazione dello sciroppo di viole: «coll'acqua stillata di cannella»."
-  },
-  {
-   "tappa": "1-11",
    "voce": "il vino del kiddush",
    "legame": "Il kiddush è la benedizione che il capofamiglia dice sul vino all'inizio del sabato; Leon Modena, nella «Historia de' riti hebraici» (Venezia, 1638 e 1673), la descrive per gli ebrei italiani e ricorda il vino anche a Pasqua, con la lettura dell'Haggadà. A Ferrara gli ebrei abitavano via dei Sabbioni già dalla metà del Quattrocento, e la tappa è l'ex ghetto con il MEIS.",
    "curiosita": "Nella traduzione greca della Bibbia, la Settanta, il Salmo 115 dice «ποτήριον σωτηρίου», «la coppa della salvezza»: Modena riporta il versetto in latino («Calicem…») fra quelli che si dicevano con la coppa di vino in mano.",
@@ -253,182 +139,32 @@
    "parola_greca": "ποτήριον (potḗrion)",
    "legame_greco": "diretto: «coppa», la parola della Settanta nel Salmo 115,4 «ποτήριον σωτηρίου», la coppa della salvezza",
    "passo": "Swete, The Old Testament in Greek, vol. II (1896), Salmi 115 (ΡΙΕ΄), v. 4 (ebraico 116,13): «ποτήριον σωτηρίου» (nell'OCR: «“ποτήριον σωτηρίου. λήμψομαι,») e, subito dopo, «ὄνομα Κυρίου ἐπικαλέσομαι». Modena, Historia de' riti hebraici (1673), parte terza, capitolo del sabato: «Siedono à menfa» e il padrone di casa «piglia vna tazza di vino in mano» e «benedice il vino»; capitolo «Della Fefta della Pafqua»: «con ta*ze divino» (OCR; tazze di vino per l'Haggadà). Fra i versi detti con la coppa in mano Modena cita quello che comincia «Calicem» (Vulgata; OCR rumoroso). Cittadella 1868: gli ebrei «abitarono quasi sempre in via de' Sabbioni». Statuti di Ferrara 1567, rubrica «Defigno portando per» (OCR di «De signo portando per hebraeos et hebraeas»: segno distintivo per gli ebrei di Ferrara).",
-   "sostituita": "il succo d'uva del kiddush: nessuna fonte parla di succo d'uva, Modena descrive il vino (e il greco γλεῦκος, «mosto», non è il kiddush); rifatta con il vino del kiddush e il greco ποτήριον dalla Settanta"
+   "sostituita": "il succo d'uva del kiddush: nessuna fonte parla di succo d'uva, Modena descrive il vino (e il greco γλεῦκος, «mosto», non è il kiddush); rifatta con il vino del kiddush e il greco ποτήριον dalla Settanta",
+   "tappa_precedente": "1-11"
   },
   {
-   "tappa": "1-12",
-   "voce": "lo sciroppo di more di gelso",
-   "legame": "A Ferrara cresce il gelso, le cui foglie nutrono i bachi da seta; il ferrarese Antonio Musa Brasavola, nell'Examen omnium syruporum (1540), tratta il diamoron, lo sciroppo del succo di more che i medici greci conoscevano.",
-   "curiosita": "Brasavola scrive che a Ferrara si allevavano i bachi da seta con le foglie del gelso.",
-   "segnalazione": "Il legame è con la città, non con Schifanoia. Il nome greco diámoron è dedotto dal latino «diamorum» di Brasavola; da controllare su un lessico greco (Perseus non è raggiungibile).",
+   "tappa": "1-7",
+   "voce": "l'acquavite di Savonarola",
+   "legame": "Savonarola scrisse un trattato sull'arte di fare l'acqua di vita (aqua vitae) per uso medico, con la descrizione di un antico apparecchio di distillazione.",
+   "curiosita": "Nel Quattrocento l'acquavite era una medicina da distillare con l'alambicco; Savonarola ne distingue tre tipi: semplice, comune e quintessenza.",
+   "segnalazione": "Alcol: presentare solo come storia della medicina e della distillazione, non come bevanda.",
    "fonti": [
-    "https://archive.org/details/hin-wel-all-00000027-001"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "mulberry syrup",
-    "mulberry tree Ferrara",
-    "Brasavola Examen syruporum"
-   ],
-   "parola_greca": "διάμορον (diámoron)",
-   "legame_greco": "diretto: nome greco-medico del preparato di more, citato da Brasavola con Alessandro di Tralle",
-   "sostituita": "il succo di pera: generica, nessuna fonte ferrarese",
-   "passo": "Brasavola, Examen omnium syruporum (1540): «apud nos duo mororum genera reperiuntur, album et nigrum» e la ricetta del diamoron («recipe succi mororum sextarios quinque, decoquito donec mellis liquidi crassitudinem contrahat…»), con il rimando ad Alessandro di Tralle; «nutriuntur hi vermes apud nos mori foliis»."
-  },
-  {
-   "tappa": "1-13",
-   "voce": "l'infuso di salvia",
-   "legame": "I certosini, come tutti i monaci, coltivavano erbe medicinali negli orti dei chiostri; la Certosa di Ferrara fu fondata da Borso nel 1452.",
-   "curiosita": "",
-   "segnalazione": "Riscontro del 09/12/2026: l'infuso di salvia è nella farmacopea ferrarese. Il legame è con la città (Farmacopea ferrarese), non con il luogo della tappa. L'orto dei certosini non è documentato.",
-   "fonti": [
-    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
-   ],
-   "fonti_da_controllare": [
-    "Dioscoride, De materia medica III",
-    "Certosa di Ferrara (scheda museale)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "sage tea",
-    "Certosa di Ferrara chiostro"
-   ],
-   "parola_greca": "ἐλελίσφακον (elelísphakon)",
-   "legame_greco": "diretto: «salvia» in Dioscoride",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), voce «Salvia»: «Aromatica, cefalica, espettorante. Si preferisce la seconda [Salvia di Spagna] per le infusioni teiformi, perché più odorosa»."
-  },
-  {
-   "tappa": "1-14",
-   "voce": "l'acqua di rose",
-   "legame": "L'acqua di rose, ottenuta per distillazione, serviva in cucina, in medicina e nei profumi della corte; l'Addizione Erculea nasce dal gusto per i giardini di corte.",
-   "curiosita": "",
-   "segnalazione": "Riscontro del 09/12/2026: l'acqua di rose è nella farmacopea ferrarese. Il legame è con la città (Farmacopea ferrarese), non con il luogo della tappa.",
-   "fonti": [
-    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
-   ],
-   "fonti_da_controllare": [
-    "Messisbugo, Banchetti (ricettario)",
-    "Treccani, voce «acqua di rose»"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "rose water",
-    "Addizione Erculea"
-   ],
-   "parola_greca": "ῥόδον (rhódon)",
-   "legame_greco": "diretto: «rosa»",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), indice delle acque: «Acqua di rose, p. 124»."
-  },
-  {
-   "tappa": "1-15",
-   "voce": "lo sciroppo di viole",
-   "legame": "Il ferrarese Antonio Musa Brasavola, docente dello Studio, scrisse l'Examen omnium syruporum (1538); la Farmacopea ferrarese di Antonio Campana ha la ricetta dello sciroppo di viole mammole con acqua piovana.",
-   "curiosita": "Lo iodio è chiamato così da íon: i suoi vapori sono viola.",
-   "segnalazione": "",
-   "fonti": [
-    "https://storianaturale.comune.ferrara.it/modules/core/lib/d.php?c=istxN",
     "https://movio.beniculturali.it/regemiliaromagna/saporinbiblioteca/application/mediaArchive/Pdf/_sezione_02_SANITA_AGRICOLTURA_E_ALIMENTAZIONE.pdf",
-    "https://archive.org/details/hin-wel-all-00000027-001"
-   ],
-   "fonti_da_controllare": [
-    "Brasavola, Examen omnium syruporum (1540)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "violet syrup",
-    "Palazzo Paradiso Ferrara"
-   ],
-   "parola_greca": "ἴον (íon)",
-   "legame_greco": "diretto: «viola»",
-   "passo": "Brasavola, Examen omnium syruporum (1540), sul sciroppo di viole: «Nos Mesue imitamur, qui in hunc modum syrupum de violis parari iubet…» (viole, semi di cotogno, semi di malva, acqua di zucca, zucchero: «Hic est syrupus quo in publicis [officinis utimur]»); Campana 1808, voce «Viole mammole»."
-  },
-  {
-   "tappa": "1-16",
-   "voce": "l'acqua di malva",
-   "legame": "La Farmacopea ferrarese di Antonio Campana elenca fra le acque stillate l'acqua di malva, pianta da infermeria.",
-   "curiosita": "Antonio Campana fu professore di chimica, botanica e agricoltura nel Liceo di Ferrara (frontespizio della Farmacopea).",
-   "segnalazione": "Il legame è con la città (Farmacopea ferrarese, Ottocento), non con il Corpus Domini.",
-   "fonti": [
-    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
+    "https://archive.org/details/bub_gb_JrJZSMEuVrMC"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "mallow plant",
-    "malva officinalis",
-    "Farmacopea ferrarese Campana"
+    "Libellus de arte conficiendi aquam vitae",
+    "alembic distillation"
    ],
-   "parola_greca": "μαλάχη (maláchē)",
-   "legame_greco": "diretto: nome greco della malva",
-   "sostituita": "il decotto di malva: generica, nessuna fonte ferrarese",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), indice delle acque: «Acqua di malva, p. 123»."
+   "parola_greca": "ἄμβιξ (ámbix)",
+   "legame_greco": "diretto: il recipiente, da cui «alambicco» (via l'arabo al-anbiq)",
+   "passo": "Savonarola, Libellus singularis de arte conficiendi aquam vitae simplicem et compositam (Hagenau 1532), frontespizio: «Michaelis Sauonarolae libellus singularis de arte conficiendi aquam vitae simplicem et compositam, et de eiusdem admirabili virtute ad conservandam sanitatem et ad diversas humani corporis aegritudines curandas».",
+   "tappa_precedente": "1-9"
   },
   {
-   "tappa": "1-17",
-   "voce": "la sapa, il mosto cotto",
-   "legame": "Brasavola, ferrarese e contemporaneo di Ariosto, racconta che le donne di Ferrara conservavano la sapa, il succo d'uva cotto e ristretto, anche due o tre anni.",
-   "curiosita": "Per Brasavola la sapa si fa a Ferrara cuocendo il mosto, e le massaie ferraresi non badavano alla luna, che gli antichi invece rispettavano.",
-   "segnalazione": "Il legame con la Casa di Ariosto è l'epoca e la città (Brasavola 1500-1555, Ariosto 1474-1533), non la casa. La sapa è mosto ristretto, non alcolico; presentarla come sciroppo. Il greco ἕψημα è dedotto dal «hepsema» di Brasavola; da controllare su un lessico greco.",
-   "fonti": [
-    "https://archive.org/details/hin-wel-all-00000027-001"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "sapa mosto cotto",
-    "grape must boiled",
-    "saba Emilia"
-   ],
-   "parola_greca": "ἕψημα (hépsēma)",
-   "legame_greco": "diretto: nome greco del mosto cotto, citato da Brasavola («hepsema»)",
-   "sostituita": "l'acqua di fonte: poetica, non documentata",
-   "passo": "Brasavola, Examen omnium syruporum (1540), sul Rob o sapa: «Vnde Ferrarienses mulieres per duos et tres annos sapam integram servant»; e: «Sireum, quod alii hepsema, nostri sapam appellant»; «defrutum coquendi… a Ferrariensibus mulieribus nunquam observantur» (la luna)."
-  },
-  {
-   "tappa": "1-18",
-   "voce": "il siero di latte",
-   "legame": "Michele Savonarola, medico di corte a Ferrara, scrive nel suo trattato dietetico che l'«acqua del latte», il siero, «molto se usa in Ferrara», e che i ferraresi la considerano una medicina generale.",
-   "curiosita": "Savonarola cita i «ferraresi» che usavano il siero come rimedio, e discute se sia caldo o freddo.",
-   "segnalazione": "Riscontro nel Trattato utilissimo (1554), non nel Libreto. Il greco ὀρρός è da controllare su LSJ/Perseus (non raggiungibile). Il legame è con la corte (Savonarola medico degli Este), non con il Castello come edificio.",
-   "fonti": [
-    "https://archive.org/details/hin-wel-all-00002965-001"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "whey",
-    "Michele Savonarola",
-    "Castello Estense kitchen"
-   ],
-   "parola_greca": "ὀρρός (orrhós)",
-   "legame_greco": "diretto: parola greca per «siero di latte»",
-   "sostituita": "il latte di vacca: generica; Savonarola documenta più precisamente il siero ('acqua del latte') usato a Ferrara",
-   "passo": "Savonarola, Trattato utilissimo (1554), indice: «il decimo del latte, lattecini, corno e bottiero, caso, & anchora de aqua de latte che molto se usa in Ferrara»; capitolo «Secondo dubio del ferro caprino»: «l'acqua del latte medicina generale di tuoi Ferarexi»."
-  },
-  {
-   "tappa": "1-19",
-   "voce": "l'acqua di finocchio",
-   "legame": "La Farmacopea ferrarese di Antonio Campana, professore al Liceo di Ferrara, elenca fra le acque stillate l'acqua di finocchio.",
-   "curiosita": "Antonio Campana fu professore di chimica, botanica e agricoltura nel Liceo di Ferrara (frontespizio della Farmacopea).",
-   "segnalazione": "Il legame è con la città (Farmacopea ferrarese, Ottocento), non con Palazzo Paradiso.",
-   "fonti": [
-    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "fennel water",
-    "fennel plant",
-    "Farmacopea ferrarese Campana"
-   ],
-   "parola_greca": "μάραθον (márathon)",
-   "legame_greco": "diretto: nome greco del finocchio",
-   "sostituita": "l'infuso di finocchio: generica, nessuna fonte ferrarese",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), indice delle acque: «Acqua di finocchio, p. 123»."
-  },
-  {
-   "tappa": "1-20",
+   "tappa": "1-8",
    "voce": "l'acqua di cedro",
    "legame": "Il cedro è tra gli agrumi più antichi d'Europa; era usato nei confetti e nelle bevande rinfrescanti di corte.",
    "curiosita": "",
@@ -447,99 +183,11 @@
    ],
    "parola_greca": "κίτρον (kítron)",
    "legame_greco": "diretto: «cedro», agrume",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), indice delle acque: «Acqua di cedro, p. 123»."
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), indice delle acque: «Acqua di cedro, p. 123».",
+   "tappa_precedente": "1-20"
   },
   {
-   "tappa": "1-21",
-   "voce": "l'ossimiele dello speziale",
-   "legame": "L'ossimiele (aceto e miele, anche «scillitico») è nell'elenco dei medicamenti della spezieria dell'Arcispedale S. Anna, dove fu ricoverato Tasso.",
-   "curiosita": "Ossimiele vuol dire «acido-dolce»: i medici greci lo usavano già duemila anni fa.",
-   "segnalazione": "",
-   "fonti": [
-    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
-    "https://archive.org/details/hin-wel-all-00000027-001"
-   ],
-   "fonti_da_controllare": [
-    "Treccani, voce «Tasso»",
-    "Ospedale Sant'Anna di Ferrara (storia)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "Oxymel",
-    "Ospedale Sant'Anna Ferrara spezieria"
-   ],
-   "parola_greca": "ὀξύμελι (oxýmeli)",
-   "legame_greco": "diretto: «aceto e miele», parola greca da cui «ossimiele»",
-   "sostituita": "il decotto dello speziale: generico",
-   "passo": "Brasavola, Examen omnium syruporum (1540), sull'ossimiele: «oxymel simplex, oxymel compositum, oxyzachara, oxymel squilliticum… oxymel simplex… potus antiquissimus est, quo Hippocrates et Galenus utebantur»; Campana 1808: «Miele con aceto, Ossimiele semplice: aceto comune una libbra, miele depurato libbre due»."
-  },
-  {
-   "tappa": "1-22",
-   "voce": "l'infuso di tiglio",
-   "legame": "Il tiglio è una pianta d'ombra tipica dei viali e delle mura cittadine; l'infuso dei fiori è un calmante tradizionale.",
-   "curiosita": "Nel mito Filira, trasformata in tiglio, è la madre di Chirone, maestro di medicina.",
-   "segnalazione": "Riscontro del 09/12/2026: l'infuso di tiglio è nella farmacopea ferrarese. Il legame è con la città (Farmacopea ferrarese), non con il luogo della tappa. Le mura non sono documentate come luogo di tigli.",
-   "fonti": [
-    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
-   ],
-   "fonti_da_controllare": [
-    "Dioscoride, De materia medica I"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "linden tea",
-    "mura di Ferrara"
-   ],
-   "parola_greca": "φιλύρα (philýra)",
-   "legame_greco": "diretto: «tiglio»; Fílira è la madre del centauro Chirone",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), voce «Tiglio»: «I fiori di Tiglio sono stimati anodini, espettoranti, adoprati in infusione a forma di Thè»."
-  },
-  {
-   "tappa": "1-23",
-   "voce": "il vino sbarcato sulla riva del Po",
-   "legame": "Il Vicolo del Chiozzino si apre su via Ripagrande, la «Via Grande», l'antico argine del Po. Gli Statuti di Ferrara del 1567 (Libro VII) fissano le tariffe di carrettieri e facchini che portano vino e uva «a ripa Padi» fino alle case della città vecchia, e regolano i brentatori e i facchini del vino.",
-   "curiosita": "Gli Statuti prescrivono che sul carro del vino ci sia un tino di scorta, nel caso il vino «bulliret», cioè bolla. «Enologia» viene da οἶνος.",
-   "segnalazione": "Il legame è con la via su cui si apre il vicolo (via Ripagrande, antico argine del Po), non con il vicolo in sé. Letti gli Statuti nell'OCR di fonti/latino/: rubriche XXXII, XXXVIII e LXXXVIII del Libro VII, interpretate in modo sommario (testo latino, OCR rumoroso).",
-   "fonti": [
-    "https://archive.org/details/bub_gb_8CUrDkzSc9UC",
-    "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
-    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
-   ],
-   "fonti_da_controllare": [
-    "Statuti di Ferrara 1567, Libro VII, rubr. XXXII, XXXVIII, LXXXVIII (controllo su edizione migliore)"
-   ],
-   "verificata": true,
-   "termini_immagine": [
-    "via Ripagrande Ferrara",
-    "vino carro botte"
-   ],
-   "parola_greca": "οἶνος (oînos)",
-   "legame_greco": "diretto: «vino», da cui «enologia»",
-   "sostituita": "l'acqua e aceto: non documentata a Ferrara né legata al vicolo; sostituita con il vino sbarcato a ripa Padi, documentato negli Statuti del 1567 per la via Ripagrande"
-  },
-  {
-   "tappa": "1-24",
-   "voce": "lo sciroppo di more di rovo",
-   "legame": "Brasavola scrive che il rovo con le more piccole e nere (il «moro campagnola») cresce «ovunque» nei fossati del suolo ferrarese, e ne tratta lo sciroppo.",
-   "curiosita": "Per Brasavola nel suolo ferrarese si trovano «infiniti» rovi, anche senza spine.",
-   "segnalazione": "Il legame è con la campagna e i fossati ferraresi, non con la Certosa. Il greco βάτος è da controllare su un lessico (Perseus non è raggiungibile).",
-   "fonti": [
-    "https://archive.org/details/hin-wel-all-00000027-001"
-   ],
-   "fonti_da_controllare": [],
-   "verificata": true,
-   "termini_immagine": [
-    "blackberry bramble",
-    "fossato campagna ferrarese",
-    "Examen syruporum Brasavola"
-   ],
-   "parola_greca": "βάτος (bátos)",
-   "legame_greco": "diretto: nome greco del rovo (Teofrasto, Dioscoride; Brasavola cita il «cynosbatos»)",
-   "sostituita": "l'infuso di salice: generica, non documentata",
-   "passo": "Brasavola, Examen omnium syruporum (1540): «ille qui apud nos dicitur Routda, qui in Ferrariensibus fossis passim invenitur»; «Ferrariensi solo infiniti huius generis rubi inveniuntur»."
-  },
-  {
-   "tappa": "1-25",
+   "tappa": "1-9",
    "voce": "il caffè della Ferrara napoleonica",
    "legame": "Il Teatro Comunale, su progetto del Foschini, fu aperto il 2 settembre 1798, in piena età napoleonica, con l'opera «Orazi e Curiazi» (Gennari 1883), e aveva nel seminterrato sotto la platea una trattoria e botteghe. Il caffè è documentato nella Ferrara di quegli anni: la Farmacopea ferrarese del 1808 descrive «La bevanda del Caffè» come aiuto alla digestione e buon eccitante, e Cittadella 1868 cita i caffè fra i locali pubblici di Ferrara nel 1814, sotto il Regno Italico.",
    "curiosita": "Il caffè in greco moderno è καφές.",
@@ -559,33 +207,387 @@
    "parola_greca": "καφές (kafés)",
    "legame_greco": "indiretto: parola turca arrivata in greco moderno, poi in italiano «caffè»",
    "sostituita": "la limonata del ridotto: nessuna fonte su bevande nel ridotto; sostituita con il caffè, documentato per la Ferrara del 1808 (Campana)",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), voce «Caffè»: «La bevanda del Caffè ha molti in favore e molti contrarj» e «ajuta la digestione» (OCR). Cittadella 1868, sul 1814 sotto il Regno Italico: «osterie e trattorie, caffè, ecc.». Gennari, Il teatro di Ferrara (1883), nota: «Questo Teatro fu aperto per la prima volta il 2 Settembre 1798»."
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), voce «Caffè»: «La bevanda del Caffè ha molti in favore e molti contrarj» e «ajuta la digestione» (OCR). Cittadella 1868, sul 1814 sotto il Regno Italico: «osterie e trattorie, caffè, ecc.». Gennari, Il teatro di Ferrara (1883), nota: «Questo Teatro fu aperto per la prima volta il 2 Settembre 1798».",
+   "tappa_precedente": "1-25"
   },
   {
-   "tappa": "1-26",
-   "voce": "l'acqua acidulata con aria fissa",
-   "legame": "La Farmacopea ferrarese di Antonio Campana (1808) dà la ricetta dell'acqua «acidulata con aria fissa», cioè acqua con gas carbonico, l'antenata dell'acqua gassata.",
-   "curiosita": "«Aria fissa» era il nome che i chimici del Settecento davano al gas carbonico.",
-   "segnalazione": "Il legame è con l'epoca (primo Ottocento) e con la città, non con il Museo del Risorgimento. Il parallelo con la gazzosa è dell'autore delle bozze, non della fonte.",
+   "tappa": "1-10",
+   "voce": "le bevande del Libreto di Savonarola",
+   "legame": "Michele Savonarola, medico di corte a Ferrara e docente dello Studio, scrisse per Borso il Libreto sulle cose «che se manzano» e «che se beveno»: un regime di salute che tratta anche i vini (rosso sottile, bianco giovane) e le acque.",
+   "curiosita": "Savonarola scriveva in volgare, non in latino, perché il suo libro fosse capito anche fuori dall'università.",
+   "segnalazione": "Riscontro del 09/12/2026 nel Trattato utilissimo (Venezia 1554), non nel Libreto stesso: di quest'ultimo non c'è un testo in pubblico dominio su archive.org (l'unica edizione, Nystedt 1982, è moderna). Resta da confermare che il Trattato del 1554 sia la stessa opera.",
+   "fonti": [
+    "https://movio.beniculturali.it/regemiliaromagna/saporinbiblioteca/application/mediaArchive/Pdf/_sezione_02_SANITA_AGRICOLTURA_E_ALIMENTAZIONE.pdf",
+    "https://iris.unife.it/handle/11392/2336586",
+    "https://archive.org/details/hin-wel-all-00002965-001"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Michele Savonarola Libreto",
+    "Studio ferrarese"
+   ],
+   "parola_greca": "δίαιτα (díaita)",
+   "legame_greco": "diretto: «modo di vivere», regime di salute, da cui «dieta»",
+   "passo": "Savonarola, Trattato utilissimo (1554), indice dei capitoli: «del latte, lattecini… e anche de aqua de latte che molto se usa in Ferrara», «del vino de uva, de pomi granati e de berberis ditto crespino, e de vino cotto ditto sapa», «de l'aqua fluviatile, cisternale, cotta, cruda», «del aceto». Trattato dietetico di Savonarola sulle cose che si mangiano e si bevono.",
+   "tappa_precedente": "1-8"
+  },
+  {
+   "tappa": "1-11",
+   "voce": "lo sciroppo di stecade",
+   "legame": "Il palazzo fu la residenza di Renata di Francia, moglie di Ercole II. Brasavola, medico del duca, mette lo sciroppo di stecade, una lavanda selvatica, fra quelli che «usa il mio illustrissimo patrono Ercole, quarto duca di Ferrara».",
+   "curiosita": "Ercole II era il quarto duca di Ferrara, ma il secondo di nome Ercole: per questo nei libri lo si trova con numeri diversi.",
+   "segnalazione": "La fonte lega lo sciroppo al duca, non alla moglie né al palazzo.",
+   "fonti": [
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/196614"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Lavandula stoechas",
+    "Palazzo Renata di Francia Ferrara"
+   ],
+   "parola_greca": "στοιχάς (stoichás)",
+   "legame_greco": "diretto: il nome greco della lavanda selvatica, passato nel latino stoechas",
+   "passo": "Brasavola, Examen omnium syruporum (1540): «Syrupus de stoechade tertio loco habetur… quibus illustrissimus patronus meus Hercules quartus Ferrariae Dux utitur» (testo normalizzato dall'OCR).",
+   "sostituita": "«l'acqua di fior d'arancio»: non c'entrava con Palazzo Renata di Francia (24/12/2026)."
+  },
+  {
+   "tappa": "1-12",
+   "voce": "gli sciroppi di suor Eleonora",
+   "legame": "Casa Romei fu unita al monastero del Corpus Domini. Lì viveva suor Eleonora d'Este, figlia del duca Alfonso I: Brasavola le dedica il suo libro sugli sciroppi e la loda perché prepara lei stessa le medicine per le consorelle malate.",
+   "curiosita": "Secondo Brasavola Eleonora lavorava ai medicinali nelle ore in cui le altre dormivano.",
+   "segnalazione": "La dedica parla del monastero: non dice in quale stanza Eleonora lavorasse.",
+   "fonti": [
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "https://archive.org/details/compendiohistori00guar"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Casa Romei Ferrara cortile",
+    "Apothecary nun medicine"
+   ],
+   "parola_greca": "φάρμακον (phármakon)",
+   "legame_greco": "diretto: Brasavola chiama le medicine di Eleonora pharmaca, parola greca da cui «farmacia»",
+   "passo": "Brasavola, Examen omnium syruporum (1540), lettera dedicatoria a Eleonora d'Este: «tu apparandis ac concinnandis pharmacis diligentem operam praestas» (testo normalizzato dall'OCR). Guarini 1621: il duca Ercole I donò al Corpus Domini le case di Giovanni Romei.",
+   "sostituita": "«l'acqua di cannella»: non c'entrava con Casa Romei (24/12/2026)."
+  },
+  {
+   "tappa": "1-13",
+   "voce": "l'acqua di malva",
+   "legame": "La Farmacopea ferrarese di Antonio Campana elenca fra le acque stillate l'acqua di malva, pianta da infermeria.",
+   "curiosita": "Antonio Campana fu professore di chimica, botanica e agricoltura nel Liceo di Ferrara (frontespizio della Farmacopea).",
+   "segnalazione": "Il legame è con la città (Farmacopea ferrarese, Ottocento), non con il Corpus Domini.",
    "fonti": [
     "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
    ],
    "fonti_da_controllare": [],
    "verificata": true,
    "termini_immagine": [
-    "carbonated water",
-    "aria fissa",
+    "mallow plant",
+    "malva officinalis",
     "Farmacopea ferrarese Campana"
    ],
-   "parola_greca": "ἀήρ (aḗr)",
-   "legame_greco": "indiretto: «aria fissa» traduce il gas, in greco aḗr (aria)",
-   "sostituita": "la gazzosa: generica, nessuna fonte ferrarese",
-   "passo": "Campana, Farmacopea ferrarese (ed. 1808), «Acido carbonico»: «Acqua acidulata con aria fissa off. P.: carbonato di calce, acido solforico allungato… il gas acido carbonico… si unisce all'acqua fredda… e acquista un sapore…»."
+   "parola_greca": "μαλάχη (maláchē)",
+   "legame_greco": "diretto: nome greco della malva",
+   "sostituita": "il decotto di malva: generica, nessuna fonte ferrarese",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), indice delle acque: «Acqua di malva, p. 123».",
+   "tappa_precedente": "1-16"
+  },
+  {
+   "tappa": "1-14",
+   "voce": "il vino dei monaci benedettini",
+   "legame": "Sant'Antonio in Polesine è un monastero benedettino: la Regola di san Benedetto (cap. 40), scritta per i monaci e seguita anche dalle monache, concede una emina di vino al giorno, con l'ammonimento a non eccedere.",
+   "curiosita": "L'emina era una misura di circa un quarto di litro.",
+   "segnalazione": "Nessuna fonte su un vino prodotto a Pomposa: il legame è con la Regola benedettina. Da presentare come misura (emina) e moderazione, non come vino attraente.",
+   "fonti": [
+    "https://pressbooks.palni.org/ruleofbenedict/?p=163",
+    "https://musei.emiliaromagna.beniculturali.it/en/our-museums/abbazia-di-pomposa"
+   ],
+   "fonti_da_controllare": [
+    "Regola di san Benedetto, cap. 40 (testo)",
+    "Treccani, voce «Pomposa»"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Abbazia di Pomposa",
+    "Pomposa abbey Codigoro"
+   ],
+   "parola_greca": "ἡμίνα (hemína)",
+   "legame_greco": "diretto: misura greca (da cui il latino hemina) citata dalla Regola",
+   "tappa_precedente": "1-2"
+  },
+  {
+   "tappa": "1-15",
+   "voce": "lo sciroppo d'agresto",
+   "legame": "Schifanoia ha il Salone dei Mesi, dove ogni mese ha i suoi lavori. Anche gli sciroppi avevano il loro mese: per quello d'agresto, scrive Brasavola, l'uva acerba si coglie a metà luglio, prima che cominci a maturare.",
+   "curiosita": "I Greci usavano il miele al posto dello zucchero, che non avevano: il loro agresto dolce si chiamava omfacomele.",
+   "segnalazione": "Legame per il calendario dei lavori: lo sciroppo non è dipinto nel Salone.",
+   "fonti": [
+    "https://archive.org/details/hin-wel-all-00000027-001"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Verjuice unripe grapes",
+    "Salone dei Mesi luglio Schifanoia"
+   ],
+   "parola_greca": "ὀμφακόμελι (omphakómeli)",
+   "legame_greco": "diretto: «uva acerba» (ómphax) più «miele»",
+   "passo": "Brasavola, Examen omnium syruporum (1540): «In Iulii mensis medio colligenda est, antequam fiat initium maturitatis»; «Paulus… de omphacomelite tractat» (testo normalizzato dall'OCR).",
+   "sostituita": "«lo sciroppo di viole»: non c'entrava con Palazzo Schifanoia (24/12/2026)."
+  },
+  {
+   "tappa": "1-16",
+   "voce": "lo sciroppo di menta",
+   "legame": "I Bonacossi, che diedero il nome al palazzo, furono anche una famiglia di medici: Giacomo fu il primo medico di papa Paolo III. Il loro concittadino e contemporaneo Brasavola giudica lo sciroppo di menta ottimo per lo stomaco raffreddato e la nausea.",
+   "curiosita": "La ricetta non è solo menta: ci sono anche succo di mele cotogne e di melagrane, agri e dolci.",
+   "segnalazione": "Nessuna fonte dice che i medici Bonacossi prescrivessero proprio questo sciroppo.",
+   "fonti": [
+    "https://archive.org/details/bub_gb_SQ2_UNEH_DcC",
+    "https://archive.org/details/hin-wel-all-00000027-001"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Mentha syrup",
+    "Palazzo Bonacossi Ferrara"
+   ],
+   "parola_greca": "μίνθη (mínthē)",
+   "legame_greco": "diretto: il nome greco della menta, da cui il latino mentha",
+   "passo": "Brasavola, Examen omnium syruporum (1540): «Est autem optimus ad ventriculum, cum frigiditate peccaverit, et vomitus ac nauseas sanat» (testo normalizzato dall'OCR). Frizzi IV: «medico primario Giacomo Bonacossi nob. ferrarese».",
+   "sostituita": "«il siero di latte»: non c'entrava con Palazzo Bonacossi (24/12/2026)."
+  },
+  {
+   "tappa": "1-17",
+   "voce": "l'acqua di fior d'arancio",
+   "legame": "Accanto alla Palazzina di Marfisa si apre la Loggia degli Aranci, che dava sul giardino. Dai fiori d'arancio la Farmacopea ferrarese ricava un'acqua profumata, detta anche acqua lanfa, usata per aromatizzare gli sciroppi.",
+   "curiosita": "L'acqua di fior d'arancio si ottiene distillando i fiori: è uno dei profumi più antichi della farmacia.",
+   "segnalazione": "Il legame passa dal nome della loggia. Parola greca moderna.",
+   "fonti": [
+    "https://archive.org/details/bub_gb_iq8p4j3qxUAC",
+    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
+    "https://rivista.fondazioneestense.it/en/1996/item/417-antichi-splendori-e-trascorse-miserie-di-un-luogo-di-delizia.html"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Orange blossom water",
+    "Palazzina Marfisa d'Este loggia"
+   ],
+   "parola_greca": "νεράντζι (nerántzi)",
+   "legame_greco": "indiretto, parola greca (moderna) per «arancio amaro», dal persiano; nel mondo greco antico l'agrume era il kítron",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808): «Acqua aromatica di fiori aranci», «Acqua lanfa off.»",
+   "tappa_precedente": "1-11"
+  },
+  {
+   "tappa": "1-18",
+   "voce": "il giulebbe dello speziale",
+   "legame": "Il giulebbe (sciroppo di zucchero) figura tra i preparati della spezieria dell'Arcispedale S. Anna di Ferrara nel 1801 (giulebbe pettorale, anodino, diuretico).",
+   "curiosita": "La parola giulebbe viene dal persiano e dall'arabo, e indicava l'acqua di rose zuccherata.",
+   "segnalazione": "Il legame è con la città (spezieria di S. Anna), non con la piazza in sé.",
+   "fonti": [
+    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
+    "https://archive.org/details/bub_gb_BATrAAAAMAAJ"
+   ],
+   "fonti_da_controllare": [
+    "Treccani, voce «giulebbe»",
+    "Messisbugo, Banchetti (ricettario)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Giulebbe pharmacy jar",
+    "Albarello Ferrara spezieria"
+   ],
+   "parola_greca": "σάκχαρον (sákkharon)",
+   "legame_greco": "diretto: «zucchero», parola greca dell'antichità",
+   "sostituita": "il giulebbe di rose: giulebbe di rose non documentato a Ferrara; documentato il giulebbe in generale",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1825), sezione «Sciroppi»: «Giulebbe d'altea semplice» (radici d'altea cotte in acqua piovana, zucchero bianco), cioè il giulebbe come sciroppo di zucchero della farmacia ferrarese.",
+   "tappa_precedente": "1-3"
+  },
+  {
+   "tappa": "1-19",
+   "voce": "l'acqua delle fontane d'Ardenna",
+   "legame": "In cima alla colonna sta Ludovico Ariosto. Nel suo Orlando furioso chi beve a una fontana della selva d'Ardenna si innamora, chi beve all'altra, lì vicino, smette di amare: così Rinaldo insegue Angelica, che lo detesta.",
+   "curiosita": "I due si erano scambiati le parti: nel poema di Boiardo, scritto prima sempre per gli Este, era Angelica ad amare e Rinaldo a fuggire.",
+   "segnalazione": "Bevanda di fantasia. I versi sono citati a memoria: vanno riscontrati su un'edizione aperta prima di usarli.",
+   "fonti": [],
+   "fonti_da_controllare": [
+    "Ariosto, Orlando furioso I, 78",
+    "Boiardo, Orlando innamorato I, III"
+   ],
+   "verificata": false,
+   "termini_immagine": [
+    "Piazza Ariostea Ferrara",
+    "Orlando furioso Rinaldo Angelica fountain"
+   ],
+   "parola_greca": "ἔρως (érōs)",
+   "legame_greco": "indiretto: l'acqua che dà e toglie l'amore; érōs è la parola greca per l'amore-desiderio",
+   "passo": "Ariosto, Orlando furioso I, 78: «E questo hanno causato due fontane / che di diverso effetto hanno liquore, / ambe in Ardenna, e non sono lontane» (da riscontrare).",
+   "sostituita": "«l'ossimiele dello speziale»: non c'entrava con Piazza Ariostea e colonna (24/12/2026)."
+  },
+  {
+   "tappa": "1-20",
+   "voce": "lo sciroppo di mirto",
+   "legame": "Alla fine del Settecento il giardino del palazzo, oggi Parco Massari, aveva un'aranciera e un orto botanico, il posto giusto per piante mediterranee come il mirto. Brasavola invitava gli speziali a fare lo sciroppo col succo fresco: il mirto, diceva, si trova vicinissimo a Ferrara.",
+   "curiosita": "Lo speziale del dialogo si scusa dicendo che il succo di mirto non si trova; Brasavola gli risponde che è più facile averlo del rabarbaro, che viene da fuori d'Italia.",
+   "segnalazione": "Il mirto non è nominato fra le piante del giardino: il legame è con l'aranciera e l'orto botanico.",
+   "fonti": [
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/196613"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Myrtus communis berries",
+    "Parco Massari Ferrara"
+   ],
+   "parola_greca": "μύρτος (mýrtos)",
+   "legame_greco": "diretto: il nome greco della pianta",
+   "passo": "Brasavola, Examen omnium syruporum (1540): «in propinquissima parte huius nostrae almae Ferrariae et myrtus et myrti fructus haberi possunt» (testo normalizzato dall'OCR).",
+   "sostituita": "«lo sciroppo di more di rovo»: non c'entrava con Palazzo Massari (24/12/2026)."
+  },
+  {
+   "tappa": "1-21",
+   "voce": "l'acqua di rose",
+   "legame": "L'acqua di rose, ottenuta per distillazione, serviva in cucina, in medicina e nei profumi della corte; l'Addizione Erculea nasce dal gusto per i giardini di corte.",
+   "curiosita": "",
+   "segnalazione": "Riscontro del 09/12/2026: l'acqua di rose è nella farmacopea ferrarese. Il legame è con la città (Farmacopea ferrarese), non con il luogo della tappa.",
+   "fonti": [
+    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
+   ],
+   "fonti_da_controllare": [
+    "Messisbugo, Banchetti (ricettario)",
+    "Treccani, voce «acqua di rose»"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "rose water",
+    "Addizione Erculea"
+   ],
+   "parola_greca": "ῥόδον (rhódon)",
+   "legame_greco": "diretto: «rosa»",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), indice delle acque: «Acqua di rose, p. 124».",
+   "tappa_precedente": "1-14"
+  },
+  {
+   "tappa": "1-22",
+   "voce": "l'ossimele semplice",
+   "legame": "Uno dei palazzi del Quadrivio, oggi Prosperi Sacrati, fu costruito per Francesco Castelli, medico del duca. L'ossimele, aceto e miele, era la bevanda dei medici per eccellenza: la dava ai malati già Ippocrate, ricorda il ferrarese Brasavola.",
+   "curiosita": "Ossimele vuol dire «acido-miele»: i Romani lo traducevano alla lettera, «aceto mielato».",
+   "segnalazione": "La fonte lega il palazzo al medico, non alla bevanda.",
+   "fonti": [
+    "https://archive.org/details/bub_gb_SQ2_UNEH_DcC",
+    "https://archive.org/details/notizieamminist00cittgoog",
+    "https://archive.org/details/hin-wel-all-00000027-001"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Oxymel honey vinegar",
+    "Palazzo Prosperi Sacrati Ferrara"
+   ],
+   "parola_greca": "ὀξύμελι (oxýmeli)",
+   "legame_greco": "diretto: «aceto» (óxos) più «miele» (méli)",
+   "passo": "Brasavola, Examen omnium syruporum (1540): «oxymel… ante ipsum Hippocrates aegris propinavit»; «Latini appellant acetum mulsum» (testo normalizzato dall'OCR). Frizzi IV: nella via degli Angeli il palazzo «di Francesco Castelli Medico ducale».",
+   "sostituita": "«l'acqua acidulata con aria fissa»: non c'entrava con Quadrivio degli Angeli (24/12/2026)."
+  },
+  {
+   "tappa": "1-23",
+   "voce": "lo sciroppo di more di rovo",
+   "legame": "Nell'Orto Botanico si impara a distinguere le piante, e Brasavola lo faceva già con i rovi: quello dalle more piccole e nere, scrive, cresce ovunque nei fossati del suolo ferrarese. Delle more tratta anche lo sciroppo.",
+   "curiosita": "Per Brasavola nel suolo ferrarese si trovano «infiniti» rovi, anche senza spine.",
+   "segnalazione": "Che il rovo sia coltivato nell'Orto è da verificare.",
+   "fonti": [
+    "https://archive.org/details/hin-wel-all-00000027-001"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "blackberry bramble",
+    "fossato campagna ferrarese",
+    "Examen syruporum Brasavola"
+   ],
+   "parola_greca": "βάτος (bátos)",
+   "legame_greco": "diretto: nome greco del rovo (Teofrasto, Dioscoride; Brasavola cita il «cynosbatos»)",
+   "sostituita": "l'infuso di salice: generica, non documentata",
+   "passo": "Brasavola, Examen omnium syruporum (1540): «ille qui apud nos dicitur Routda, qui in Ferrariensibus fossis passim invenitur»; «Ferrariensi solo infiniti huius generis rubi inveniuntur».",
+   "tappa_precedente": "1-20"
+  },
+  {
+   "tappa": "1-24",
+   "voce": "la tisana bianca",
+   "legame": "Il museo racconta Ferrara dall'arrivo dei Francesi, nel 1796. Di quegli anni è l'elenco della spezieria dell'Arcispedale di Sant'Anna (1801), che comprende la «Tisana Bianca».",
+   "curiosita": "Ptisánē è l'orzo senza buccia: i medici greci davano l'acqua d'orzo ai malati.",
+   "segnalazione": "Il legame è con l'epoca del museo, non con la sede.",
+   "fonti": [
+    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
+    "https://archive.org/details/bub_gb_iq8p4j3qxUAC",
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26609"
+   ],
+   "fonti_da_controllare": [
+    "Treccani, voce «tisana»"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Barley water",
+    "Museo del Risorgimento Ferrara"
+   ],
+   "parola_greca": "πτισάνη (ptisánē)",
+   "legame_greco": "diretto: l'etimo di «tisana»",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), voce «Orzo»: «Il decotto dell'altro orzo si usa come Tisana nei mali catarrali». Il nome «tisana bianca» è quello della spezieria di S. Anna (1801).",
+   "tappa_precedente": "1-2"
+  },
+  {
+   "tappa": "1-25",
+   "voce": "la sapa, il mosto cotto",
+   "legame": "Nella casa di Ariosto c'era anche un orto, e negli stessi anni il ferrarese Brasavola racconta che le donne di Ferrara conservavano in casa la sapa, il succo d'uva cotto e ristretto, anche due o tre anni.",
+   "curiosita": "Per Brasavola la sapa si fa a Ferrara cuocendo il mosto, e le massaie ferraresi non badavano alla luna, che gli antichi invece rispettavano.",
+   "segnalazione": "Il legame con la Casa di Ariosto è l'epoca e la città (Brasavola 1500-1555, Ariosto 1474-1533), non la casa. La sapa è mosto ristretto, non alcolico; presentarla come sciroppo. Il greco ἕψημα è dedotto dal «hepsema» di Brasavola; da controllare su un lessico greco.",
+   "fonti": [
+    "https://archive.org/details/hin-wel-all-00000027-001"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "sapa mosto cotto",
+    "grape must boiled",
+    "saba Emilia"
+   ],
+   "parola_greca": "ἕψημα (hépsēma)",
+   "legame_greco": "diretto: nome greco del mosto cotto, citato da Brasavola («hepsema»)",
+   "sostituita": "l'acqua di fonte: poetica, non documentata",
+   "passo": "Brasavola, Examen omnium syruporum (1540), sul Rob o sapa: «Vnde Ferrarienses mulieres per duos et tres annos sapam integram servant»; e: «Sireum, quod alii hepsema, nostri sapam appellant»; «defrutum coquendi… a Ferrariensibus mulieribus nunquam observantur» (la luna).",
+   "tappa_precedente": "1-17"
+  },
+  {
+   "tappa": "1-26",
+   "voce": "l'infuso di tiglio",
+   "legame": "Il tiglio è una pianta d'ombra tipica dei viali e delle mura cittadine; l'infuso dei fiori è un calmante tradizionale.",
+   "curiosita": "Nel mito Filira, trasformata in tiglio, è la madre di Chirone, maestro di medicina.",
+   "segnalazione": "Riscontro del 09/12/2026: l'infuso di tiglio è nella farmacopea ferrarese. Il legame è con la città (Farmacopea ferrarese), non con il luogo della tappa. Le mura non sono documentate come luogo di tigli.",
+   "fonti": [
+    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
+   ],
+   "fonti_da_controllare": [
+    "Dioscoride, De materia medica I"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "linden tea",
+    "mura di Ferrara"
+   ],
+   "parola_greca": "φιλύρα (philýra)",
+   "legame_greco": "diretto: «tiglio»; Fílira è la madre del centauro Chirone",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), voce «Tiglio»: «I fiori di Tiglio sono stimati anodini, espettoranti, adoprati in infusione a forma di Thè».",
+   "tappa_precedente": "1-22"
   },
   {
    "tappa": "1-27",
    "voce": "il vino rosso di Codigoro",
-   "legame": "Codigoro, nel Delta, è terra di bonifica: i canali della Bonificazione scaricano nel Po di Volana presso Codigoro. Fra le specialità di Ferrara il viaggiatore Valéry ricordava «le vin rouge du Codigoro», il vino rosso di Codigoro.",
+   "legame": "Teodoro Bonati, ricordato qui da un monumento, fu l'ingegnere delle acque del Ferrarese. Codigoro, dove scaricano nel Po di Volana i canali della bonifica, era nota anche per il vino: il viaggiatore Valéry cita fra le specialità di Ferrara «le vin rouge du Codigoro».",
    "curiosita": "«Ampelografia», lo studio delle varietà di vite, viene da ἄμπελος.",
    "segnalazione": "Fonte indiretta: Cittadella 1868 (sezione «Gastronomia») riporta la citazione di Valéry; non è un disciplinare né una fonte sul vitigno. Il legame con le terre di bonifica è il toponimo Codigoro (Frizzi I).",
    "fonti": [
@@ -607,7 +609,7 @@
   {
    "tappa": "1-28",
    "voce": "le acque minerali della Farmacia Navarra",
-   "legame": "La Farmacia Navarra di Ferrara (attiva dal 1738) dava «acque minerali di tutte le fonti»; compare nel film La lunga notte del '43, tratto da Bassani.",
+   "legame": "Nel cimitero ebraico è sepolto Giorgio Bassani. Da un suo racconto viene il film La lunga notte del '43, dove compare la Farmacia Navarra di Ferrara, attiva dal 1738, che dava «acque minerali di tutte le fonti».",
    "curiosita": "Gli arredi settecenteschi della Farmacia Navarra sono oggi esposti nel Sistema museale dell'Università di Ferrara.",
    "segnalazione": "Il legame con Bassani è per il film; nessun legame diretto con il muretto del Castello o con il cimitero.",
    "fonti": [
@@ -628,44 +630,49 @@
   },
   {
    "tappa": "1-29",
-   "voce": "il vino venduto al minuto",
-   "legame": "Il Museo di Storia Naturale, in Largo Vancini, occupa un'ala dell'ex ospedale di S. Anna. Alla fine del Settecento il Legato card. Carafa ottenne una tassa permanente su terreni e «vino vendibile al minuto» a favore della Congregazione delle strade e dell'ospedale di S. Anna.",
-   "curiosita": "In greco antico κάπηλος è chi vende al minuto, il bottegaio o l'oste.",
-   "segnalazione": "Il legame è con l'ospedale di S. Anna (oggi parte del museo) e con la tassa sul vino al minuto, non con una bevanda tipica. Data della tassa: anni '80 del Settecento, dal contesto di Frizzi V (legazione Carafa).",
+   "voce": "l'infuso di salvia",
+   "legame": "I certosini, come tutti i monaci, coltivavano erbe medicinali negli orti dei chiostri; la Certosa di Ferrara fu fondata da Borso nel 1452.",
+   "curiosita": "",
+   "segnalazione": "Riscontro del 09/12/2026: l'infuso di salvia è nella farmacopea ferrarese. Il legame è con la città (Farmacopea ferrarese), non con il luogo della tappa. L'orto dei certosini non è documentato.",
    "fonti": [
-    "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
-    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26607"
+    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
    ],
-   "fonti_da_controllare": [],
+   "fonti_da_controllare": [
+    "Dioscoride, De materia medica III",
+    "Certosa di Ferrara (scheda museale)"
+   ],
    "verificata": true,
    "termini_immagine": [
-    "ospedale Sant'Anna Ferrara",
-    "osteria vino"
+    "sage tea",
+    "Certosa di Ferrara chiostro"
    ],
-   "parola_greca": "κάπηλος (kápēlos)",
-   "legame_greco": "diretto: «venditore al minuto, oste»",
-   "sostituita": "il succo di carota: nessuna fonte su un succo di carota a Ferrara; sostituita con il vino al minuto, documentato in Frizzi V per l'ospedale di S. Anna"
+   "parola_greca": "ἐλελίσφακον (elelísphakon)",
+   "legame_greco": "diretto: «salvia» in Dioscoride",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), voce «Salvia»: «Aromatica, cefalica, espettorante. Si preferisce la seconda [Salvia di Spagna] per le infusioni teiformi, perché più odorosa».",
+   "tappa_precedente": "1-13"
   },
   {
    "tappa": "1-30",
-   "voce": "il vino delle sabbie",
-   "legame": "Il vino del Bosco Eliceo (Fortana, DOC) cresce sulle dune sabbiose del Delta, vicino ai Lidi ferraresi.",
-   "curiosita": "Il Fortana, un vino rosso frizzante, è detto «vino delle sabbie» perché le viti crescono in terra sabbiosa; secondo la tradizione fu amato da Giuseppe Verdi.",
-   "segnalazione": "Alcol: solo come prodotto del luogo. Letta la sintesi turistica, non il disciplinare DOC (agricoltura.regione.emilia-romagna.it).",
+   "voce": "lo sciroppo d'issopo",
+   "legame": "Nella chiesa della Certosa i monaci cantavano i salmi, e nel Miserere si chiede a Dio: «aspergimi con l'issopo e sarò puro». L'issopo era anche una pianta da spezieria: Brasavola ne riporta lo sciroppo, con finocchio e liquirizia.",
+   "curiosita": "La parola ha viaggiato dall'ebraico al greco e poi al latino: forse all'inizio indicava un'altra pianta.",
+   "segnalazione": "Legame per tema (la pianta del salmo). Da riscontrare il versetto (Salmo 50 della Vulgata) su un'edizione aperta.",
    "fonti": [
-    "https://www.ferraraterraeacqua.it/en/flavours/typical-products/bosco-eliceo-wines-doc",
-    "https://atlasobscura.com/articles/ferrara-italy-renaissance-food"
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "https://archive.org/details/bub_gb_SQ2_UNEH_DcC"
    ],
    "fonti_da_controllare": [
-    "https://agricoltura.regione.emilia-romagna.it/dop-igp/temi/vini-dop-e-igp-emilia-romagna/disciplinari-produzione-vini-dop-e-igp/doc-bosco-eliceo"
+    "Vulgata, Salmo 50 (51), 9"
    ],
    "verificata": true,
    "termini_immagine": [
-    "Bosco Eliceo vineyards",
-    "Lido di Spina sand"
+    "Hyssopus officinalis",
+    "San Cristoforo alla Certosa Ferrara"
    ],
-   "parola_greca": "ἄμμος (ámmos)",
-   "legame_greco": "diretto: «sabbia», da cui «ammofila»"
+   "parola_greca": "ὕσσωπος (hýssōpos)",
+   "legame_greco": "diretto: il nome greco della pianta, di origine semitica",
+   "passo": "Brasavola, Examen omnium syruporum (1540), sciroppo «de hyssopo» secondo Mesue: «Recipe hyssopi siccae, radicum apii, foeniculi, liquiritiae…» (testo normalizzato dall'OCR).",
+   "sostituita": "«il vino delle sabbie»: non c'entrava con Certosa: chiesa di San Cristoforo (24/12/2026)."
   },
   {
    "tappa": "2-1",
@@ -1768,15 +1775,16 @@
   {
    "tappa": "4-1",
    "voce": "la birra di Ninkasi",
-   "legame": "Un inno sumerico alla dea Ninkasi è una ricetta della birra; Uruk è una delle prime città sumere.",
+   "legame": "Uruk era una città dei Sumeri. Su alcune tavolette d'argilla di quasi quattromila anni fa si legge un inno a Ninkasi, la dea della birra: descrive passo per passo, in poesia, come si preparava la bevanda.",
    "curiosita": "La parola greca sikera si trova nel Nuovo Testamento, per «bevanda forte».",
-   "segnalazione": "Alcol: solo come storia dell'agricoltura e della scrittura; il testo è sumerico.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Enciclopedia Britannica, «Ninkasi»",
-    "ETCSL, Hymn to Ninkasi"
+   "segnalazione": "Alcol: solo come storia dell'agricoltura e della scrittura. Una copia dell'inno viene da Nippur, non da Uruk.",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Ninkasi",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0031/tlg003/tlg0031.tlg003.perseus-grc2.xml",
+    "Vangelo di Luca 1.15"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Ninkasi hymn tablet",
     "Uruk ziggurat"
@@ -1786,123 +1794,142 @@
   },
   {
    "tappa": "4-2",
-   "voce": "il tamarindo del Cairo",
-   "legame": "Il tamarindo, bibita invernale del Cairo, arrivava con le carovane dall'India.",
+   "voce": "l'acqua negli otri di cammello",
+   "legame": "Per attraversare il deserto verso l'Egitto serviva acqua. Erodoto racconta che il re degli Arabi riempì d'acqua otri di pelle di cammello, li caricò sui cammelli e aspettò nel deserto l'esercito del re persiano Cambise.",
    "curiosita": "",
-   "segnalazione": "Da verificare il legame con le carovane del Cairo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «tamarindo»"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml",
+    "Erodoto, Storie 3.9"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "tamarind drink Cairo",
+    "goatskin water bag camel",
     "Cairo caravan"
    ],
-   "parola_greca": "φοῖνιξ (phoînix)",
-   "legame_greco": "indiretto: «dattero»; tamarindo viene dall'arabo tamr hindī, «dattero indiano»"
+   "parola_greca": "ἀσκός (askós)",
+   "legame_greco": "diretto: «otre»; Erodoto scrive ἀσκοὺς καμήλων πλήσας ὕδατος",
+   "sostituita": "«il tamarindo del Cairo»: nessuna fonte aperta lega il tamarindo alle carovane del Cairo."
   },
   {
    "tappa": "4-3",
-   "voce": "il tè Fuzhuan di Jingyang",
-   "legame": "Il tè Fuzhuan è un tè scuro compresso in mattoni, prodotto a Jingyang, nei dintorni di Xianyang.",
+   "voce": "il tè in mattoni di Jingyang",
+   "legame": "Il tè Fu, pressato in forma di mattone, viene da Jingyang, nella zona di Xianyang. Viaggiava lungo la via della seta fino all'Asia centrale.",
    "curiosita": "",
-   "segnalazione": "Da verificare l'origine a Jingyang.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO, tè e tradizioni cinesi"
+   "segnalazione": "Le fonti non concordano sull'età: una parla del Cinquecento, un'altra di quasi mille anni fa.",
+   "fonti": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9818934",
+    "https://en.shaanxi.gov.cn/tourism/aic/xy_2126/201712/t20171208_1595157.html"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Fuzhuan brick tea",
     "Xianyang"
    ],
    "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna dal cinese"
+   "legame_greco": "indiretto: parola greca moderna dal cinese",
+   "sostituita": "«il tè Fuzhuan di Jingyang»: solo nome semplificato, stessa bevanda."
   },
   {
    "tappa": "4-4",
    "voce": "la birra egizia",
-   "legame": "Nel villaggio degli artigiani di Deir el-Medina, a Tebe, gli operai erano pagati in pane e birra.",
-   "curiosita": "Gli antichi Egizi chiamavano la birra heneqet.",
-   "segnalazione": "Alcol leggero: solo come storia del lavoro. Da verificare che «Tebe» sia quella egizia.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica, «Deir el-Medina»"
+   "legame": "Gli antichi Egizi, anche a Tebe, bevevano ogni giorno birra d'orzo. Ne parlano due greci: Erodoto, che dice che in Egitto si beveva un vino fatto con l'orzo, e Strabone, che la chiama zythos.",
+   "curiosita": "",
+   "segnalazione": "Alcol: solo come storia dell'alimentazione antica.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml",
+    "Erodoto, Storie 2.77",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+    "Strabone, Geografia 17.2.5"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Deir el-Medina",
-    "Egyptian beer"
+    "Egyptian beer model tomb",
+    "Thebes Egypt"
    ],
    "parola_greca": "ζῦθος (zýthos)",
    "legame_greco": "diretto: nome greco della birra d'orzo egizia"
   },
   {
    "tappa": "4-5",
-   "voce": "il lassi",
-   "legame": "Il lassi, bibita di yogurt, è tipico dell'India del nord, compresa Agra.",
+   "voce": "l'acqua del Gange di Akbar",
+   "legame": "L'imperatore Akbar, che regnava da Agra, a ogni pasto beveva acqua del Gange, filtrata con cura. La chiamava «acqua dell'immortalità».",
    "curiosita": "",
-   "segnalazione": "Da verificare il legame con Agra su una fonte di riferimento.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «lassi»"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Akbar-Emperor-of-India--13-A-Picture-of-Life-and-Customs-from-the-Sixteenth-Century_14134/master/14134-8.txt",
+    "R. von Garbe, Akbar, Emperor of India"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "lassi Agra",
-    "Taj Mahal"
+    "Akbar portrait",
+    "Ganges water vessel"
    ],
-   "parola_greca": "ὀξύγαλα (oxýgala)",
-   "legame_greco": "indiretto: «latte acido»"
+   "parola_greca": "Γάγγης (Gángēs)",
+   "legame_greco": "diretto: nome greco del Gange",
+   "sostituita": "«il lassi»: nessuna fonte aperta lega il lassi ad Agra."
   },
   {
    "tappa": "4-6",
    "voce": "il kumis",
-   "legame": "Il kumis, latte di giumenta fermentato, era la bevanda dei Mongoli; Guglielmo di Rubruck lo bevve a Karakorum nel 1254.",
-   "curiosita": "Ippocrate cita gli Sciti che mungevano le giumente.",
-   "segnalazione": "Alcol leggero: solo come bevanda dei nomadi. Da verificare il passo di Rubruck.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Guglielmo di Rubruck, Itinerarium"
+   "legame": "Il kumis, latte di giumenta fermentato, era la bevanda dei Mongoli. Guglielmo di Rubruck, che arrivò fino a Karakorum, spiega come si faceva: si sbatteva il latte in un grande otre finché cominciava a frizzare.",
+   "curiosita": "",
+   "segnalazione": "Leggermente alcolico: solo come storia dei nomadi.",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Principal-Navigations-Voyages-Traffiques-and-Discoveries-of-the-English-Nation-Volume-02_7466/master/7466-8.txt",
+    "Guglielmo di Rubruck, Itinerario (ed. Hakluyt)",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-15-Slice-6-Justinian-II.--to--Kells-_40863/master/40863-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Karakorum»",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+    "Strabone, Geografia 7.3.7"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "kumis Mongolia",
     "Karakorum"
    ],
    "parola_greca": "ἱππάκη (hippákē)",
-   "legame_greco": "diretto: «formaggio di giumenta» in Ippocrate; da ἵππος «cavallo»"
+   "legame_greco": "diretto: cibo di latte di giumenta, che Eschilo (citato da Strabone 7.3.7) attribuisce agli Sciti; da ἵππος «cavallo»"
   },
   {
    "tappa": "4-7",
-   "voce": "la birra Broyhan",
-   "legame": "La Broyhan è la birra bianca inventata a Hannover da Cord Broyhan nel 1526.",
+   "voce": "il caffè ostacolato di Hannover",
+   "legame": "Nel Settecento il caffè entrò nelle case tedesche e a colazione prese il posto della zuppa di farina e della birra calda. In Prussia e a Hannover però trovò opposizione: comprarlo all'estero costava troppo.",
    "curiosita": "",
-   "segnalazione": "Alcol: solo come storia di Hannover. Da verificare data e luogo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Enciclopedia Britannica, «Hannover»"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/All-About-Coffee_28500/master/28500-8.txt",
+    "W. H. Ukers, All About Coffee (1922)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Broyhan beer",
+    "18th century coffee Germany",
     "Hannover Altes Rathaus"
    ],
-   "parola_greca": "ζῦθος (zýthos)",
-   "legame_greco": "diretto: «birra»"
+   "parola_greca": "καφές (kafés)",
+   "legame_greco": "indiretto: parola greca moderna, dal turco e dall'arabo",
+   "sostituita": "«la birra Broyhan»: nessuna fonte aperta sulla birra Broyhan."
   },
   {
    "tappa": "4-8",
    "voce": "la cioccolata di Linneo",
-   "legame": "Carlo Linneo, a Uppsala, chiamò il cacao Theobroma, «cibo degli dèi».",
-   "curiosita": "Il nome è del 1753.",
-   "segnalazione": "Da verificare l'anno nel testo di Linneo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Linneo, Species plantarum"
+   "legame": "Carlo Linneo, professore a Uppsala, diede alla pianta del cacao il nome Theobroma, «cibo degli dèi», perché apprezzava molto la cioccolata.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-6-Cockaigne--to--Columbus-Christopher-_31855/master/31855-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Cocoa»",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-16-Slice-6-Lightfoot-Joseph--to--Liquidation-_41472/master/41472-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Linnaeus»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Linnaeus Uppsala",
     "Theobroma cacao"
@@ -1912,21 +1939,23 @@
   },
   {
    "tappa": "4-9",
-   "voce": "il tè dei Tuareg",
-   "legame": "I Tuareg del Sahara offrono tre bicchieri di tè verde con la menta, uno amaro, uno dolce, uno dolcissimo.",
+   "voce": "il latte dei pasti di Timbuctù",
+   "legame": "Abd Salam Shabeeny, un viaggiatore marocchino del Settecento che visse a Timbuctù, racconta che durante i pasti la gente beveva solo acqua o latte.",
    "curiosita": "",
-   "segnalazione": "Da verificare il legame con Timbuctù.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica, «Tuareg»"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/An-Account-of-Timbuctoo-and-Housa-Territories-in-the-Interior-of-Africa_22631/master/22631-0.txt",
+    "Abd Salam Shabeeny, An Account of Timbuctoo and Housa (ed. J. G. Jackson)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Tuareg tea",
-    "Timbuktu"
+    "Timbuktu historic view",
+    "milk calabash Mali"
    ],
-   "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna"
+   "parola_greca": "γάλα (gála)",
+   "legame_greco": "diretto: «latte»; da qui «galassia», la Via Lattea",
+   "sostituita": "«il tè dei Tuareg»: nessuna fonte aperta sul tè dei Tuareg a Timbuctù."
   },
   {
    "tappa": "4-10",
@@ -1948,51 +1977,56 @@
   },
   {
    "tappa": "4-11",
-   "voce": "lo sherbet",
-   "legame": "Lo sherbet, dall'arabo sharba, «bevanda», era sciroppo di frutta e fiori nelle corti abbasidi; a Baghdad si traduceva dal greco.",
+   "voce": "l'acqua del Tigri",
+   "legame": "Baghdad è sul Tigri. Ancora nel 1911 l'acqua da bere si prendeva dal fiume e si portava in giro per la città in otri di pelle di capra, a spalla o a dorso d'asino.",
    "curiosita": "",
-   "segnalazione": "Da verificare la storia dello sherbet.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «sorbetto»"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Part-1-Slice-2-Baconthorpe--to--Bankruptcy-_27479/master/27479-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Bagdad»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "sherbet Baghdad",
-    "House of Wisdom"
+    "Baghdad water carrier",
+    "Tigris Baghdad"
    ],
-   "parola_greca": "ποτόν (potón)",
-   "legame_greco": "diretto: «bevanda», da πίνω «bere»"
+   "parola_greca": "Τίγρις (Tígris)",
+   "legame_greco": "diretto: nome greco del fiume",
+   "sostituita": "«lo sherbet»: nessuna fonte aperta sullo sherbet alla corte di Baghdad."
   },
   {
    "tappa": "4-12",
-   "voce": "il latte di soia",
-   "legame": "Il doujiang, latte di soia, è la bevanda della colazione cinese, anche con il jianbing.",
+   "voce": "l'acqua semplice di Confucio",
+   "legame": "Qufu è la città di Confucio. Nei Dialoghi (7.15) il maestro dice che si può essere felici anche con riso grezzo da mangiare, acqua da bere e il braccio piegato come cuscino.",
    "curiosita": "",
-   "segnalazione": "Da verificare il legame con Qufu.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica, «soybean»"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/The-Chinese-Classics---Volume-1--Confucian-Analects_4094/master/4094-0.txt",
+    "Confucio, Dialoghi 7.15 (trad. J. Legge)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "doujiang soy milk",
+    "Confucius portrait",
     "Qufu"
    ],
-   "parola_greca": "χυλός (chylós)",
-   "legame_greco": "diretto: «succo», da cui «chilo»"
+   "parola_greca": "εὐδαιμονία (eudaimonía)",
+   "legame_greco": "indiretto: «felicità»; anche i filosofi greci discutevano di quanto poco basti per essere felici",
+   "sostituita": "«il latte di soia»: nessuna fonte aperta lega il latte di soia a Qufu."
   },
   {
    "tappa": "4-13",
    "voce": "il vino di Mareotide",
-   "legame": "Ateneo loda il vino di Mareotide, nei pressi di Alessandria.",
+   "legame": "Ateneo, scrittore greco d'Egitto, racconta che il vino mareotico prendeva il nome dal lago Mareotide, vicino ad Alessandria, e ne loda l'uva.",
    "curiosita": "",
-   "segnalazione": "Alcol: solo come storia ellenistica. Da verificare Ateneo I,33.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Ateneo, Deipnosofisti I,33"
+   "segnalazione": "Alcol: solo come storia ellenistica.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0008/tlg001/tlg0008.tlg001.perseus-grc3.xml",
+    "Ateneo, Deipnosofisti 1.60 (33d)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Mareotic wine",
     "Alexandria Pharos"
@@ -2002,177 +2036,204 @@
   },
   {
    "tappa": "4-14",
-   "voce": "il xocolatl azteco",
-   "legame": "Gli Aztechi bevevano il xocolatl, cacao amaro con spezie, e usavano i semi come moneta.",
-   "curiosita": "",
-   "segnalazione": "Da verificare, ad esempio Sahagún, Historia general.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Sahagún, Historia general, libro VIII"
+   "voce": "la cioccolata di Montezuma",
+   "legame": "A Tenochtitlán gli Aztechi bevevano una bevanda di cacao. Si racconta che per l'imperatore Montezuma se ne preparassero cinquanta brocche al giorno.",
+   "curiosita": "I semi di cacao servivano anche come moneta.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-6-Cockaigne--to--Columbus-Christopher-_31855/master/31855-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Cocoa»",
+    "https://raw.githubusercontent.com/GITenberg/Anahuac---or-Mexico-and-the-Mexicans-Ancient-and-Modern_13115/master/13115-8.txt",
+    "E. B. Tylor, Anahuac, or Mexico and the Mexicans (1861)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "xocolatl Aztec",
     "Tenochtitlan"
    ],
    "parola_greca": "θεοβρῶμα (theobróma)",
-   "legame_greco": "indiretto: nome scientifico del cacao"
+   "legame_greco": "indiretto: nome scientifico del cacao",
+   "sostituita": "«il xocolatl azteco»: la fonte aperta dà il nome chocolath, non xocolatl."
   },
   {
    "tappa": "4-15",
-   "voce": "il mastice sciolto in acqua",
-   "legame": "In Grecia il mastice di Chio si serve come dolcetto in un bicchiere d'acqua fredda, detto ipovrichio.",
+   "voce": "il «sottomarino» di Chio",
+   "legame": "A Chio cresce l'albero del mastice, una resina profumata. In Grecia la si offre come crema dolce su un cucchiaio, immerso in un bicchiere alto d'acqua gelata: per questo si chiama «sottomarino». Si lecca il dolce e si beve l'acqua.",
    "curiosita": "«Masticare» viene da μαστιχάω.",
-   "segnalazione": "Da verificare l'ipovrichio con il mastice.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Associazione dei produttori di mastice di Chio"
+   "segnalazione": "",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Spoon_sweets",
+    "https://en.wikipedia.org/wiki/Mastic_(plant_resin)",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-2-Chicago-University-of--to--Chiton-_31329/master/31329-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Chios»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "mastic Chios",
     "Chios mastic tree"
    ],
    "parola_greca": "ὑποβρύχιον (hypobrýchion)",
-   "legame_greco": "diretto: «sommergibile»; nome greco dell'ipovrichio"
+   "legame_greco": "diretto: «sommergibile», cioè sottomarino, nome greco di questo dolce",
+   "sostituita": "«il mastice sciolto in acqua»: il mastice non si scioglie, è una crema su un cucchiaio immerso nell'acqua."
   },
   {
    "tappa": "4-16",
-   "voce": "lo sharbat di sattu",
-   "legame": "Lo sharbat di sattu è una bevanda del Bihar, la regione di Pataliputra.",
-   "curiosita": "Megastene, ambasciatore greco, visse a Pataliputra.",
-   "segnalazione": "Da verificare il legame con Pataliputra e il sattu antico.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Strabone, Geografia XV"
+   "voce": "la bevanda di riso di Megastene",
+   "legame": "Megastene, ambasciatore greco a Pataliputra, scrisse che gli Indiani non bevevano vino, se non nei sacrifici: la loro bevanda era fatta con il riso, non con l'orzo.",
+   "curiosita": "",
+   "segnalazione": "Bevanda probabilmente fermentata: solo come storia antica.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+    "Strabone, Geografia 2.1.9 e 15.1.53"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "sattu drink",
+    "rice India",
     "Pataliputra Megasthenes"
    ],
-   "parola_greca": "ἄλφιτον (álphiton)",
-   "legame_greco": "diretto: «farina d'orzo»"
+   "parola_greca": "ὄρυζα (óryza)",
+   "legame_greco": "diretto: «riso»; Strabone scrive πίνειν δʼ ἀπʼ ὀρύζης",
+   "sostituita": "«lo sharbat di sattu»: nessuna fonte aperta lega il sattu a Pataliputra; Megastene descrive invece una bevanda di riso."
   },
   {
    "tappa": "4-17",
-   "voce": "l'acqua di cocco",
-   "legame": "L'acqua di cocco si beve a Bombay.",
-   "curiosita": "Cosma Indicopleuste, greco di Alessandria, descrisse il cocco nel VI secolo.",
-   "segnalazione": "Da verificare il termine e il legame con Bombay.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Cosma Indicopleuste, Topografia cristiana XI"
+   "voce": "il caffè dei venditori di Bombay",
+   "legame": "Nella Bombay di inizio Novecento, di sera, i venditori arabi giravano con la caffettiera e le tazzine senza manico. I clienti si sedevano in gruppo per la strada a bere caffè.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/By-Ways-of-Bombay_10071/master/10071-8.txt",
+    "S. M. Edwardes, By-Ways of Bombay (1912)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "coconut water Mumbai",
-    "Cosmas Indicopleustes"
+    "Bombay street 1900",
+    "Arab coffee seller"
    ],
-   "parola_greca": "ἀργέλλιον (argéllion)",
-   "legame_greco": "diretto: «noce di cocco» in Cosma Indicopleuste"
+   "parola_greca": "καφές (kafés)",
+   "legame_greco": "indiretto: parola greca moderna, dal turco e dall'arabo",
+   "sostituita": "«l'acqua di cocco»: nessuna fonte aperta su Cosma Indicopleuste né sull'acqua di cocco a Bombay."
   },
   {
    "tappa": "4-18",
-   "voce": "la boza",
-   "legame": "La boza, bevanda di miglio fermentato, si vende a Istanbul dalla Vefa Bozacısı dal 1876.",
-   "curiosita": "Costantinopoli era una città greca.",
-   "segnalazione": "Da verificare data e luogo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «boza»"
+   "voce": "il caffè di Costantinopoli",
+   "legame": "Nel 1554 due uomini venuti da Damasco e da Aleppo aprirono a Costantinopoli le prime due botteghe del caffè. Ci si andava per bere, chiacchierare e discutere.",
+   "curiosita": "A Ferrara, in quegli anni, regnava Ercole II.",
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/All-About-Coffee_28500/master/28500-8.txt",
+    "W. H. Ukers, All About Coffee (1922)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "boza Istanbul",
-    "Vefa Bozacısı"
+    "Ottoman coffeehouse",
+    "Istanbul"
    ],
-   "parola_greca": "κέγχρος (kénchros)",
-   "legame_greco": "diretto: «miglio»"
+   "parola_greca": "καφενείο (kafeneío)",
+   "legame_greco": "diretto: greco moderno, «bottega del caffè»",
+   "sostituita": "«la boza»: nessuna fonte aperta sulla boza e sulla bottega di Vefa."
   },
   {
    "tappa": "4-19",
-   "voce": "il sobia",
-   "legame": "Il sobia, latte di riso e cocco, si beve in Egitto nel Ramadan.",
+   "voce": "l'acqua del Nilo",
+   "legame": "Il Cairo beve l'acqua del Nilo. Per gli antichi era fra le più dolci del mondo: il re Tolomeo Filadelfo la mandava fino in Siria alla figlia Berenice, perché non ne bevesse altra.",
    "curiosita": "",
-   "segnalazione": "Da verificare l'uso al Cairo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «riso»"
+   "segnalazione": "",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0008/tlg001/tlg0008.tlg001.perseus-eng2.xml",
+    "Ateneo, Deipnosofisti 2.23",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-4-Part-4-Bulgaria--to--Calgary-_19846/master/19846-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Cairo»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "sobia Egypt",
-    "Cairo Khan el-Khalili"
+    "Nile Cairo",
+    "Ptolemy II"
    ],
-   "parola_greca": "ὄρυζα (órysa)",
-   "legame_greco": "diretto: «riso»"
+   "parola_greca": "Νεῖλος (Neîlos)",
+   "legame_greco": "diretto: nome greco del Nilo",
+   "sostituita": "«il sobia»: nessuna fonte aperta sul sobia al Cairo."
   },
   {
    "tappa": "4-20",
-   "voce": "il succo d'arancia",
-   "legame": "Le arance sono tra gli agrumi coltivati nei giardini della corte estense.",
+   "voce": "lo sciroppo di scorze d'arancia",
+   "legame": "Il medico ferrarese Brasavola, amico di Ercole II, scrive nel 1540 che lo sciroppo si può fare anche con le scorze d'arancia, ma riescono amare e poco gradevoli: lui preferiva quelle di cedro.",
    "curiosita": "In greco moderno l'arancia si dice come il Portogallo, da cui arrivavano.",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «arancia»"
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/hin-wel-all-00000027-001",
+    "A. Musa Brasavola, Examen omnium syruporum (1540)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "orange juice",
-    "Ferrara corte"
+    "Antonio Musa Brasavola",
+    "orange peel syrup"
    ],
    "parola_greca": "πορτοκάλι (portokáli)",
-   "legame_greco": "diretto: greco moderno, «arancia», dal Portogallo"
+   "legame_greco": "diretto: greco moderno, «arancia», dal Portogallo",
+   "sostituita": "«il succo d'arancia»: nessuna bevanda ferrarese documentata con il succo; Brasavola parla però di uno sciroppo di scorze."
   },
   {
    "tappa": "4-21",
-   "voce": "l'agua de azahar",
-   "legame": "L'agua de azahar, acqua di fiori d'arancio, è un'eredità araba della Spagna, usata anche per il marzapane di Toledo.",
-   "curiosita": "Antologia significa «raccolta di fiori».",
-   "segnalazione": "Da verificare il legame con Toledo.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Real Academia Española, voce «azahar»"
+   "voce": "l'acqua del Tago",
+   "legame": "Toledo sta in alto, sopra il fiume Tago. Nel Cinquecento l'ingegnere Juanelo Turriano, nato in Italia, costruì una macchina che portava l'acqua dal fiume fino all'Alcázar, più in alto di quanto si fosse mai fatto.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Artificio_de_Juanelo",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+    "Strabone, Geografia 2.4.4"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "azahar water",
-    "Toledo Spain"
+    "Artificio de Juanelo Toledo",
+    "Tagus Toledo"
    ],
-   "parola_greca": "ἄνθος (ánthos)",
-   "legame_greco": "diretto: «fiore»; azahar viene dall'arabo az-zahr, «fiore»"
+   "parola_greca": "Τάγος (Tágos)",
+   "legame_greco": "diretto: nome greco del fiume, in Strabone",
+   "sostituita": "«l'agua de azahar»: nessuna fonte aperta lega l'acqua di fiori d'arancio a Toledo; l'acqua di fior d'arancio c'è già nella tappa 1-17."
   },
   {
    "tappa": "4-22",
-   "voce": "lo sciroppo di datteri",
-   "legame": "Erodoto scrive che a Babilonia le palme danno pane, vino e miele.",
+   "voce": "il vino e il miele di palma",
+   "legame": "Erodoto scrive che nella terra di Babilonia crescono palme dappertutto: dai loro frutti si ricavano cibo, vino e miele.",
    "curiosita": "",
-   "segnalazione": "Da verificare Erodoto I,193.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Erodoto, Storie I,193"
+   "segnalazione": "Vino di palma: solo come storia antica.",
+   "fonti": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml",
+    "Erodoto, Storie 1.193"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "date syrup",
+    "date palm Mesopotamia",
     "Babylon"
    ],
    "parola_greca": "φοῖνιξ (phoînix)",
-   "legame_greco": "diretto: «dattero»; Fenici"
+   "legame_greco": "diretto: «palma» e «dattero»; la stessa parola indica anche la fenice",
+   "sostituita": "«lo sciroppo di datteri»: Erodoto parla di vino e miele di palma, non di sciroppo."
   },
   {
    "tappa": "4-23",
    "voce": "il tè di Caterina di Braganza",
-   "legame": "Caterina di Braganza, nata a Lisbona, portò l'uso del tè in Inghilterra.",
-   "curiosita": "",
+   "legame": "La principessa portoghese Caterina di Braganza sposò il re d'Inghilterra nel 1662. Le si attribuisce il merito di aver reso popolare il tè in Gran Bretagna; in dote portò anche le isole di Bombay, sulla costa dell'India come Calicut.",
+   "curiosita": "Caterina non era nata a Lisbona ma a Vila Viçosa, nel sud del Portogallo.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Oxford DNB, «Catherine of Braganza»"
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Catherine_of_Braganza",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-5-Slice-5-Cat--to--Celt-_33239/master/33239-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Catherine of Braganza»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Catherine of Braganza",
     "Lisbon"
@@ -2182,33 +2243,36 @@
   },
   {
    "tappa": "4-24",
-   "voce": "il tè Yunwu del Lushan",
-   "legame": "Il Lushan Yunwu è un tè verde del Jiangxi, la provincia di Nanchang.",
+   "voce": "il tè nero del lago Poyang",
+   "legame": "Nanchang è il capoluogo del Jiangxi. Da qui venivano alcuni dei migliori tè neri della Cina: scendevano lungo i fiumi fino al lago Poyang e poi verso lo Yangzi.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "UNESCO, Monte Lushan"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-15-Slice-7-Kelly-Edward--to--Kite-_40769/master/40769-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Kiang-si»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "Lushan Yunwu tea",
-    "Nanchang"
+    "Poyang Lake",
+    "Jiangxi tea"
    ],
    "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna"
+   "legame_greco": "indiretto: parola greca moderna",
+   "sostituita": "«il tè Yunwu del Lushan»: nessuna fonte aperta sul tè del Lushan; la Britannica descrive invece i tè neri della provincia."
   },
   {
    "tappa": "4-25",
    "voce": "il tè del Peggy Stewart",
-   "legame": "Nel 1774, ad Annapolis, la nave Peggy Stewart con il suo carico di tè fu bruciata dai coloni.",
+   "legame": "Nell'ottobre del 1774 la nave Peggy Stewart arrivò ad Annapolis carica di tè tassato. La folla era così furiosa che i proprietari bruciarono la nave con tutto il carico.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Maryland State Archives, Peggy Stewart"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Tea-Leavesnotes-and-biographical-notices-of-the-Boston-Tea-Party-_24321/master/24321-8.txt",
+    "F. S. Drake, Tea Leaves (1884)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Peggy Stewart Annapolis",
     "tea"
@@ -2219,14 +2283,17 @@
   {
    "tappa": "4-26",
    "voce": "l'atole",
-   "legame": "L'atole è una bevanda calda di mais, usata dagli Aztechi.",
+   "legame": "L'atole è una crema calda e liquida di mais e acqua, addolcita con zucchero o miele. Gli Aztechi la chiamavano atolli, e gli spagnoli impararono da loro il nome e la ricetta.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Sahagún, Historia general"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Life-in-Mexico_9364/master/9364-8.txt",
+    "F. Calderón de la Barca, Life in Mexico (1843)",
+    "https://raw.githubusercontent.com/GITenberg/Anahuac---or-Mexico-and-the-Mexicans-Ancient-and-Modern_13115/master/13115-8.txt",
+    "E. B. Tylor, Anahuac, or Mexico and the Mexicans (1861)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "atole",
     "Tenochtitlan market"
@@ -2236,75 +2303,85 @@
   },
   {
    "tappa": "4-27",
-   "voce": "il sahlep",
-   "legame": "Il sahlep è la bevanda calda a base di bulbi di orchidea, tipica d'inverno a Istanbul.",
-   "curiosita": "L'orchidea si chiama così per la forma del bulbo.",
+   "voce": "l'acqua dell'acquedotto di Valente",
+   "legame": "Costantinopoli, di fronte a Scutari, beveva l'acqua portata da lontano con gli acquedotti e conservata in cisterne enormi. L'acquedotto di Valente attraversa ancora la città fra una collina e l'altra.",
+   "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «salep»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-7-Slice-2-Constantine-Pavlovich--to--Convention-_30935/master/30935-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Constantinople»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "salep drink",
-    "Istanbul"
+    "Valens Aqueduct Istanbul",
+    "Basilica Cistern"
    ],
-   "parola_greca": "ὄρχις (órchis)",
-   "legame_greco": "diretto: «testicolo», da cui «orchidea»"
+   "parola_greca": "ὑδραγωγεῖον (hydragōgeîon)",
+   "legame_greco": "diretto: «acquedotto», da ὕδωρ «acqua» e ἄγω «condurre»",
+   "sostituita": "«il sahlep»: nessuna fonte aperta sul salep a Istanbul."
   },
   {
    "tappa": "4-28",
-   "voce": "il masala chai",
-   "legame": "Il masala chai è il tè indiano alle spezie; a Motihari nacque George Orwell, autore di «Una bella tazza di tè».",
+   "voce": "lo sherbet di bael",
+   "legame": "Il bael è un albero indiano dal frutto dolce e profumato. James Inglis, che lavorò nelle piantagioni di indaco del Champaran, la zona di Motihari, scrive che con il frutto si fa un'ottima bevanda.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Orwell, A Nice Cup of Tea (1946)"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Sport-and-Work-on-the-Nepaul-FrontierTwelve-Years-Sporting-Reminiscences-of-an-Indigo-Planter_10818/master/10818-8.txt",
+    "J. Inglis, Sport and Work on the Nepaul Frontier",
+    "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-3-Part-1-Slice-2-Baconthorpe--to--Bankruptcy-_27479/master/27479-8.txt",
+    "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Bael fruit»"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "masala chai",
-    "Motihari"
+    "bael fruit",
+    "bael sherbet"
    ],
-   "parola_greca": "τσάι (tsái)",
-   "legame_greco": "indiretto: parola greca moderna"
+   "parola_greca": "Αἴγλη (Aíglē)",
+   "legame_greco": "diretto: «splendore», nome di una ninfa Esperide; da qui il nome scientifico Aegle marmelos",
+   "sostituita": "«il masala chai»: nessuna fonte aperta lega il masala chai a Motihari."
   },
   {
    "tappa": "4-29",
-   "voce": "il kompot",
-   "legame": "Il kompot di frutta secca è la bevanda della vigilia di Natale polacca.",
+   "voce": "il latte di Chopin",
+   "legame": "Chopin, cresciuto a Varsavia, visse a Parigi. Nel 1839, mentre si riprendeva da una malattia, scrisse a un amico rimasto a Parigi che non beveva più né caffè né vino, ma latte.",
    "curiosita": "",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «Polonia»"
+   "fonti": [
+    "https://raw.githubusercontent.com/GITenberg/Frederick-Chopin-as-a-Man-and-Musician---Complete_4973/master/4973-8.txt",
+    "F. Niecks, Frederick Chopin as a Man and Musician"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "kompot Poland",
-    "Warsaw"
+    "Chopin portrait",
+    "glass of milk"
    ],
-   "parola_greca": "ξηρός (xērós)",
-   "legame_greco": "diretto: «secco»"
+   "parola_greca": "γαλαξίας (galaxías)",
+   "legame_greco": "diretto: «Via Lattea», da γάλα «latte»",
+   "sostituita": "«il kompot»: nessuna fonte aperta sul kompot di Natale."
   },
   {
    "tappa": "4-30",
-   "voce": "il succo di susina",
-   "legame": "Le susine erano frutti della corte estense.",
+   "voce": "il decotto di prugne damaschine",
+   "legame": "Michele Savonarola, medico alla corte estense, distingue le varie specie di prugne e dice che il decotto delle damaschine, bevuto, calma le infiammazioni. Il suo libro si conserva ancora e si può sfogliare in digitale.",
    "curiosita": "",
-   "segnalazione": "Nessuna bevanda ferrarese documentata trovata per questa tappa: voce generica d'epoca, non legata a una fonte ferrarese; da sostituire se se ne trova una vera.",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Treccani, voce «susina»"
+   "segnalazione": "Rimedio antico, non un consiglio medico.",
+   "fonti": [
+    "https://archive.org/details/librodellanatur00savogoog",
+    "M. Savonarola, Libro della natura et virtù delle cose che nutriscono (Venezia 1576)"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
-    "plum juice",
-    "Ferrara archivio"
+    "damson plums",
+    "Michele Savonarola medico"
    ],
    "parola_greca": "κοκκύμηλον (kokkýmēlon)",
-   "legame_greco": "diretto: «susina»"
+   "legame_greco": "diretto: «susina»",
+   "sostituita": "«il succo di susina»: nessuna fonte ferrarese sul succo; Savonarola parla però del decotto di prugne."
   },
   {
    "tappa": "5-1",

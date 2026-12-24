@@ -493,7 +493,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-02",
+   "chiave": "IT-1-04",
    "lingua": "IT",
    "voce": "le vongole di Goro",
    "file": null,
@@ -509,7 +509,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-04",
+   "chiave": "IT-1-02",
    "lingua": "IT",
    "voce": "la zucca violina",
    "file": null,
@@ -517,7 +517,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-05",
+   "chiave": "IT-1-14",
    "lingua": "IT",
    "voce": "la torta di riso",
    "file": "File:Torta di riso.jpg",
@@ -525,7 +525,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-06",
+   "chiave": "IT-1-07",
    "lingua": "IT",
    "voce": "il pasticcio di maccheroni",
    "file": "File:Pasticcio di maccheroni alla ferrarese.jpg",
@@ -533,7 +533,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-07",
+   "chiave": "IT-1-08",
    "lingua": "IT",
    "voce": "la salama da sugo",
    "file": "File:Coppia di salame da sugo di Ferrara.jpg",
@@ -541,7 +541,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-08",
+   "chiave": "IT-1-10",
    "lingua": "IT",
    "voce": "i cappelletti",
    "file": "File:01 Cappelletti in brodo.jpg",
@@ -549,7 +549,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-09",
+   "chiave": "IT-1-11",
    "lingua": "IT",
    "voce": "la torta di tagliatelle",
    "file": "File:Torta di tagliatelle.jpg",
@@ -557,7 +557,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-10",
+   "chiave": "IT-1-12",
    "lingua": "IT",
    "voce": "i maccheroni romaneschi di Messisbugo",
    "file": null,
@@ -565,7 +565,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-11",
+   "chiave": "IT-1-06",
    "lingua": "IT",
    "voce": "il salame d'oca",
    "file": "File:IMG-20200730-WA0002.jpg",
@@ -573,7 +573,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-12",
+   "chiave": "IT-1-15",
    "lingua": "IT",
    "voce": "le pere",
    "file": null,
@@ -581,7 +581,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-13",
+   "chiave": "IT-1-29",
    "lingua": "IT",
    "voce": "la polenta",
    "file": "File:Polenta argentina con salsa de carne (plato gourmet).jpg",
@@ -589,7 +589,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-14",
+   "chiave": "IT-1-21",
    "lingua": "IT",
    "voce": "i cappellacci di zucca",
    "file": "File:Tortelloni.jpg",
@@ -597,7 +597,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-15",
+   "chiave": "IT-1-16",
    "lingua": "IT",
    "voce": "la ciambella ferrarese",
    "file": null,
@@ -605,7 +605,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-16",
+   "chiave": "IT-1-13",
    "lingua": "IT",
    "voce": "il pampepato",
    "file": "File:Panpepato-small.jpg",
@@ -613,7 +613,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-17",
+   "chiave": "IT-1-25",
    "lingua": "IT",
    "voce": "la rapa",
    "file": null,
@@ -621,7 +621,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-18",
+   "chiave": "IT-1-17",
    "lingua": "IT",
    "voce": "la zia ferrarese",
    "file": "File:Ferrarese snack.jpg",
@@ -645,7 +645,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-21",
+   "chiave": "IT-1-18",
    "lingua": "IT",
    "voce": "i mandorlini del ponte",
    "file": null,
@@ -653,7 +653,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-22",
+   "chiave": "IT-1-26",
    "lingua": "IT",
    "voce": "l'asparago verde di Mesola",
    "file": "File:Asparagus soup (spargelsuppe).jpg",
@@ -661,7 +661,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-23",
+   "chiave": "IT-1-05",
    "lingua": "IT",
    "voce": "le rane fritte",
    "file": "File:Rane fritte.jpg",
@@ -669,7 +669,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-24",
+   "chiave": "IT-1-30",
    "lingua": "IT",
    "voce": "lo storione del Po",
    "file": "File:Acipenser naccarii Wikipedia.jpg",
@@ -677,7 +677,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-25",
+   "chiave": "IT-1-09",
    "lingua": "IT",
    "voce": "il cocomero ferrarese",
    "file": "File:Citrullus lanatus (Thunb.) Cucurbitaceae (7174523558).jpg",
@@ -685,7 +685,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-26",
+   "chiave": "IT-1-24",
    "lingua": "IT",
    "voce": "le pesche ferraresi",
    "file": "File:Henri de fromantiou, natura morta con frutta e bicchiere, 1670 ca. 02 pesche, cedro, uva.jpg",
@@ -709,7 +709,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-29",
+   "chiave": "IT-1-22",
    "lingua": "IT",
    "voce": "la carota del Delta",
    "file": "File:Carote Pellerino.jpg",
@@ -717,7 +717,7 @@
    "scelta_il": "2026-10-08"
   },
   {
-   "chiave": "IT-1-30",
+   "chiave": "IT-1-23",
    "lingua": "IT",
    "voce": "l'anguilla di Comacchio",
    "file": null,

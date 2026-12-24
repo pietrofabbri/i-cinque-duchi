@@ -1,0 +1,1043 @@
+{
+ "nota": "Voci dell'anno 1 tolte il 24/12/2026 perché legate a un luogo che non è più nell'anno 1. Non sono cancellate: si possono riusare in un'altra tappa ferrarese.",
+ "voci": [
+  {
+   "lingua": "EL",
+   "tappa": "1-3",
+   "voce": "la tisana d'orzo e liquirizia",
+   "legame": "La «Tisana d'orzo e liquirizia» è nell'elenco della spezieria dell'Arcispedale S. Anna di Ferrara del 1801.",
+   "curiosita": "Il nome greco della liquirizia, glykýrrhiza, vuol dire «radice dolce».",
+   "segnalazione": "Il legame è con la città (spezieria di S. Anna), non con il monastero di Sant'Antonio in Polesine.",
+   "fonti": [
+    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
+    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
+   ],
+   "fonti_da_controllare": [
+    "Treccani, voce «liquirizia»",
+    "Dioscoride, De materia medica III"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Liquorice root",
+    "Sant'Antonio in Polesine Ferrara"
+   ],
+   "parola_greca": "γλυκύρριζα (glykýrrhiza)",
+   "legame_greco": "diretto: «radice dolce», da cui «liquirizia»",
+   "sostituita": "il decotto di liquirizia: generico; il decotto di liquirizia in sé non è documentato a Sant'Antonio in Polesine",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), voci «Orzo» (decotti d'orzo, «Tisana») e «Liquirizia» («Sono adoprate nelle tossi facendone decotto»): i due ingredienti sono nella farmacopea ferrarese; il nome «tisana d'orzo e liquirizia» resta quello della spezieria di S. Anna (1801).",
+   "tappa_precedente": "1-5"
+  },
+  {
+   "lingua": "EL",
+   "tappa": "1-4",
+   "voce": "la limonata di tamarindi",
+   "legame": "La «Limonata di tamarindi» è tra le bevande medicinali della spezieria dell'Arcispedale S. Anna di Ferrara nel 1801.",
+   "curiosita": "Nell'Ottocento «limonata» indicava ogni bevanda acidula e rinfrescante data ai malati, anche senza limoni.",
+   "segnalazione": "Il legame è con la città (spezieria di S. Anna), non con il Palazzo della signoria. Parola greca moderna. Riscontro 09/12/2026: la «limonata di tamarindi» non compare in Campana 1808 e 1825, che hanno il tamarindo (polpa) e la «limonata minerale»; resta la fonte della spezieria di S. Anna.",
+   "fonti": [
+    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf"
+   ],
+   "fonti_da_controllare": [
+    "Savonarola, Libreto de tutte le cosse che se manzano (capitolo sul latte)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Tamarind pods",
+    "Lemonade historic"
+   ],
+   "parola_greca": "λεμονάδα (lemonáda)",
+   "legame_greco": "indiretto, parola del greco moderno per «limonata»; il tamarindo non ha nome greco antico",
+   "sostituita": "il siero di latte: generico, non documentato a Ferrara",
+   "tappa_precedente": "1-6"
+  },
+  {
+   "lingua": "EL",
+   "tappa": "1-12",
+   "voce": "l'acqua di cannella",
+   "legame": "Nella Farmacopea ferrarese di Antonio Campana gli sciroppi si preparano anche con acqua stillata di cannella.",
+   "curiosita": "L'acqua stillata si ottiene facendo condensare il vapore dell'acqua in cui sono state messe a bagno le spezie.",
+   "segnalazione": "Il legame è con la città (Farmacopea ferrarese), non con il Palazzo di corte; la Farmacopea di Campana è ottocentesca.",
+   "fonti": [
+    "https://movio.beniculturali.it/regemiliaromagna/saporinbiblioteca/application/mediaArchive/Pdf/_sezione_02_SANITA_AGRICOLTURA_E_ALIMENTAZIONE.pdf",
+    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
+   ],
+   "fonti_da_controllare": [
+    "Messisbugo, Banchetti (ricettario)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "cinnamon water",
+    "Palazzo Ducale Ferrara"
+   ],
+   "parola_greca": "κιννάμωμον (kinnámōmon)",
+   "legame_greco": "diretto: «cannella», parola greca d'origine semitica",
+   "sostituita": "l'acqua di cannella: voce mantenuta, ma il legame «cucina di corte estense» non confermato; sostituito con la fonte della Farmacopea ferrarese",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), indice: «Acqua di cannella, p. 123»; e nella preparazione dello sciroppo di viole: «coll'acqua stillata di cannella».",
+   "tappa_precedente": "1-10"
+  },
+  {
+   "lingua": "EL",
+   "tappa": "1-15",
+   "voce": "lo sciroppo di viole",
+   "legame": "Il ferrarese Antonio Musa Brasavola, docente dello Studio, scrisse l'Examen omnium syruporum (1538); la Farmacopea ferrarese di Antonio Campana ha la ricetta dello sciroppo di viole mammole con acqua piovana.",
+   "curiosita": "Lo iodio è chiamato così da íon: i suoi vapori sono viola.",
+   "segnalazione": "",
+   "fonti": [
+    "https://storianaturale.comune.ferrara.it/modules/core/lib/d.php?c=istxN",
+    "https://movio.beniculturali.it/regemiliaromagna/saporinbiblioteca/application/mediaArchive/Pdf/_sezione_02_SANITA_AGRICOLTURA_E_ALIMENTAZIONE.pdf",
+    "https://archive.org/details/hin-wel-all-00000027-001"
+   ],
+   "fonti_da_controllare": [
+    "Brasavola, Examen omnium syruporum (1540)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "violet syrup",
+    "Palazzo Paradiso Ferrara"
+   ],
+   "parola_greca": "ἴον (íon)",
+   "legame_greco": "diretto: «viola»",
+   "passo": "Brasavola, Examen omnium syruporum (1540), sul sciroppo di viole: «Nos Mesue imitamur, qui in hunc modum syrupum de violis parari iubet…» (viole, semi di cotogno, semi di malva, acqua di zucca, zucchero: «Hic est syrupus quo in publicis [officinis utimur]»); Campana 1808, voce «Viole mammole»."
+  },
+  {
+   "lingua": "EL",
+   "tappa": "1-16",
+   "voce": "il siero di latte",
+   "legame": "Michele Savonarola, medico di corte a Ferrara, scrive nel suo trattato dietetico che l'«acqua del latte», il siero, «molto se usa in Ferrara», e che i ferraresi la considerano una medicina generale.",
+   "curiosita": "Savonarola cita i «ferraresi» che usavano il siero come rimedio, e discute se sia caldo o freddo.",
+   "segnalazione": "Riscontro nel Trattato utilissimo (1554), non nel Libreto. Il greco ὀρρός è da controllare su LSJ/Perseus (non raggiungibile). Il legame è con la corte (Savonarola medico degli Este), non con il Castello come edificio.",
+   "fonti": [
+    "https://archive.org/details/hin-wel-all-00002965-001"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "whey",
+    "Michele Savonarola",
+    "Castello Estense kitchen"
+   ],
+   "parola_greca": "ὀρρός (orrhós)",
+   "legame_greco": "diretto: parola greca per «siero di latte»",
+   "sostituita": "il latte di vacca: generica; Savonarola documenta più precisamente il siero ('acqua del latte') usato a Ferrara",
+   "passo": "Savonarola, Trattato utilissimo (1554), indice: «il decimo del latte, lattecini, corno e bottiero, caso, & anchora de aqua de latte che molto se usa in Ferrara»; capitolo «Secondo dubio del ferro caprino»: «l'acqua del latte medicina generale di tuoi Ferarexi».",
+   "tappa_precedente": "1-18"
+  },
+  {
+   "lingua": "EL",
+   "tappa": "1-22",
+   "voce": "l'acqua acidulata con aria fissa",
+   "legame": "La Farmacopea ferrarese di Antonio Campana (1808) dà la ricetta dell'acqua «acidulata con aria fissa», cioè acqua con gas carbonico, l'antenata dell'acqua gassata.",
+   "curiosita": "«Aria fissa» era il nome che i chimici del Settecento davano al gas carbonico.",
+   "segnalazione": "Il legame è con l'epoca (primo Ottocento) e con la città, non con il Museo del Risorgimento. Il parallelo con la gazzosa è dell'autore delle bozze, non della fonte.",
+   "fonti": [
+    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "carbonated water",
+    "aria fissa",
+    "Farmacopea ferrarese Campana"
+   ],
+   "parola_greca": "ἀήρ (aḗr)",
+   "legame_greco": "indiretto: «aria fissa» traduce il gas, in greco aḗr (aria)",
+   "sostituita": "la gazzosa: generica, nessuna fonte ferrarese",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), «Acido carbonico»: «Acqua acidulata con aria fissa off. P.: carbonato di calce, acido solforico allungato… il gas acido carbonico… si unisce all'acqua fredda… e acquista un sapore…».",
+   "tappa_precedente": "1-26"
+  },
+  {
+   "lingua": "EL",
+   "tappa": "1-24",
+   "voce": "il vino venduto al minuto",
+   "legame": "Il Museo di Storia Naturale, in Largo Vancini, occupa un'ala dell'ex ospedale di S. Anna. Alla fine del Settecento il Legato card. Carafa ottenne una tassa permanente su terreni e «vino vendibile al minuto» a favore della Congregazione delle strade e dell'ospedale di S. Anna.",
+   "curiosita": "In greco antico κάπηλος è chi vende al minuto, il bottegaio o l'oste.",
+   "segnalazione": "Il legame è con l'ospedale di S. Anna (oggi parte del museo) e con la tassa sul vino al minuto, non con una bevanda tipica. Data della tassa: anni '80 del Settecento, dal contesto di Frizzi V (legazione Carafa).",
+   "fonti": [
+    "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26607"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "ospedale Sant'Anna Ferrara",
+    "osteria vino"
+   ],
+   "parola_greca": "κάπηλος (kápēlos)",
+   "legame_greco": "diretto: «venditore al minuto, oste»",
+   "sostituita": "il succo di carota: nessuna fonte su un succo di carota a Ferrara; sostituita con il vino al minuto, documentato in Frizzi V per l'ospedale di S. Anna",
+   "tappa_precedente": "1-29"
+  },
+  {
+   "lingua": "EL",
+   "tappa": "1-17",
+   "voce": "l'acqua di finocchio",
+   "legame": "La Farmacopea ferrarese di Antonio Campana, professore al Liceo di Ferrara, elenca fra le acque stillate l'acqua di finocchio.",
+   "curiosita": "Antonio Campana fu professore di chimica, botanica e agricoltura nel Liceo di Ferrara (frontespizio della Farmacopea).",
+   "segnalazione": "Il legame è con la città (Farmacopea ferrarese, Ottocento), non con Palazzo Paradiso.",
+   "fonti": [
+    "https://archive.org/details/bub_gb_iq8p4j3qxUAC"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "fennel water",
+    "fennel plant",
+    "Farmacopea ferrarese Campana"
+   ],
+   "parola_greca": "μάραθον (márathon)",
+   "legame_greco": "diretto: nome greco del finocchio",
+   "sostituita": "l'infuso di finocchio: generica, nessuna fonte ferrarese",
+   "passo": "Campana, Farmacopea ferrarese (ed. 1808), indice delle acque: «Acqua di finocchio, p. 123».",
+   "tappa_precedente": "1-19"
+  },
+  {
+   "lingua": "EL",
+   "tappa": "1-30",
+   "voce": "il vino delle sabbie",
+   "legame": "Il vino del Bosco Eliceo (Fortana, DOC) cresce sulle dune sabbiose del Delta, vicino ai Lidi ferraresi.",
+   "curiosita": "Il Fortana, un vino rosso frizzante, è detto «vino delle sabbie» perché le viti crescono in terra sabbiosa; secondo la tradizione fu amato da Giuseppe Verdi.",
+   "segnalazione": "Alcol: solo come prodotto del luogo. Letta la sintesi turistica, non il disciplinare DOC (agricoltura.regione.emilia-romagna.it).",
+   "fonti": [
+    "https://www.ferraraterraeacqua.it/en/flavours/typical-products/bosco-eliceo-wines-doc",
+    "https://atlasobscura.com/articles/ferrara-italy-renaissance-food"
+   ],
+   "fonti_da_controllare": [
+    "https://agricoltura.regione.emilia-romagna.it/dop-igp/temi/vini-dop-e-igp-emilia-romagna/disciplinari-produzione-vini-dop-e-igp/doc-bosco-eliceo"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Bosco Eliceo vineyards",
+    "Lido di Spina sand"
+   ],
+   "parola_greca": "ἄμμος (ámmos)",
+   "legame_greco": "diretto: «sabbia», da cui «ammofila»"
+  },
+  {
+   "lingua": "EN",
+   "tappa": "1-2",
+   "voce": "il pentagramma di Guido d'Arezzo",
+   "legame": "Guido, monaco benedettino, si formò nell'abbazia di Pomposa, dove mise a punto i principi della notazione su rigo, base della scrittura musicale moderna.",
+   "curiosita": "Lasciò Pomposa intorno al 1025 perché i confratelli resistevano alle sue novità.",
+   "segnalazione": "Valutato 11/12/2026: Lockwood non nomina Guido. Su Pomposa ha però Robertus de Anglia (Lockwood 1987, pp. 97, 141-144): un atto notarile del 19 agosto 1454 lo dice «cantore» al servizio di Rinaldo Maria d'Este, commendatario dell'abbazia di Pomposa (titolare dal 1451 al 1469); dal 1460 al 1467 è maestro di canto alla cattedrale di Ferrara, poi a San Petronio a Bologna, e due sue composizioni aprono e chiudono il manoscritto Porto 714. Non rafforza né migliora la voce attuale: il legame è con l'abate commendatario, non con il luogo (l'atto non dice che Robertus vivesse a Pomposa). Resta un'idea per una curiosità a parte; Guido rimane la voce giusta per Pomposa.",
+   "fonti": [
+    "https://www.britannica.com/biography/Guido-dArezzo-Italian-musician"
+   ],
+   "fonti_da_controllare": [
+    "Grove: «Guido of Arezzo» (sillabe ut-re-mi: la pagina Britannica non le cita)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Guido d'Arezzo",
+    "Abbazia di Pomposa"
+   ],
+   "aggancio_inglese": "In inglese il rigo musicale è «staff» (o «stave»): la «staff notation» di Guido."
+  },
+  {
+   "lingua": "EN",
+   "tappa": "1-5",
+   "voce": "la cantoria della Cattedrale",
+   "legame": "Sulla piazza dà la Cattedrale (un atto del 1412 pone la piazza e la Cattedrale a confine di una bottega, Frizzi II). Nella Cattedrale il Capitolo teneva cantori e suonatori salariati: Cittadella riporta l'ordine di pagamento del 3 agosto 1577 «de' denari della Cantoria» ai cantori, con soprani e un «cantarino».",
+   "curiosita": "Nel 1688 uscì a stampa, presso Bernardino Pomatelli, una «Tabella e norma dei giorni nei quali devono venire a cantare in Duomo i Musici della Cattedrale di Ferrara».",
+   "segnalazione": "Il legame con la piazza passa dalla Cattedrale, che vi si affaccia (atto del 1412 in Frizzi II); la musica è quella della Cattedrale, non della piazza in sé. Voce precedente (Obrecht) senza alcun legame con il luogo.",
+   "fonti": [
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
+    "https://archive.org/stream/bub_gb_6IoKAAAAIAAJ/bub_gb_6IoKAAAAIAAJ_djvu.txt"
+   ],
+   "fonti_da_controllare": [
+    "Lockwood, «Music in Renaissance Ferrara» (accesso ristretto, non usato)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Cattedrale di Ferrara",
+    "Piazza Trento Trieste Ferrara",
+    "choir loft"
+   ],
+   "aggancio_inglese": "",
+   "sostituita": "la musica di Jacob Obrecht: Obrecht lavorò per Ercole I e morì a Ferrara nel 1505 (fatti confermati), ma nessuna fonte lo lega alla Piazza delle Erbe; sostituita con la cantoria della Cattedrale, documentata da Cittadella",
+   "tappa_precedente": "1-4"
+  },
+  {
+   "lingua": "EN",
+   "tappa": "1-11",
+   "voce": "il liuto di Pietrobono",
+   "legame": "Pietrobono dal Chitarrino (Pietrobono de' Burzelli o Bruzelli), nato a Ferrara, è pagato dalla corte dal 1441 (Lockwood, p. 131) e riceve una medaglia nel 1447 (p. 133); un rogito del 1452 citato da Cittadella lo dice «supremo chitarista» e la sua fama «diffusa per tutto il mondo». Nel 1484 Caleffini lo chiama «meiore maestro de sonare leuto de Christiani» (Lockwood, p. 133). Morì nel 1497 (registrato il 20 settembre nel Libro della Compagnia della Morte, p. 135).",
+   "curiosita": "Era anche il barbiere di Borso e già ricco negli anni Quaranta; Borso gli aveva dato il dazio sui facchini (Lockwood, p. 133); la «Cronaca Caleffini» dice che «non ha briga de sbarbirare».",
+   "segnalazione": "Lockwood (p. 131, n. 46) giudica incerto l'anno di nascita tradizionale (1417). La sepoltura a San Domenico è solo in Cittadella; Lockwood non la dice. Correzione: «documentato dal 1452» era sbagliato, il 1452 è solo l'atto notarile di Cittadella. Proposta 11/12/2026: nel 1370 Petrarca lasciò in eredità il suo liuto a un «magister Tommaso Bombasi di Ferrara», esortandolo a suonarlo non per la vanagloria del mondo ma a lode di Dio (Lockwood 1987, p. 39, nota 3 al cap. I, richiamata a p. 18). Precedente di un secolo prima di Pietrobono: adatto come curiosità di questa tappa (liuto; Corte e Studio), oppure di 1-8 (Studio); non adatto a 1-26, 1-27, 1-28, dove manca ogni legame con i luoghi.",
+   "fonti": [
+    "https://archive.org/stream/notizieamminist01cittgoog/notizieamminist01cittgoog_djvu.txt",
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
+    "Lockwood 1987, pp. 129-135, 153 (n. 49)"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Pietrobono dal Chitarrino",
+    "Rinascimento liuto"
+   ],
+   "aggancio_inglese": "«Lute» (liuto): vedi anche l'origine araba al-ʿūd.",
+   "tappa_precedente": "1-9"
+  },
+  {
+   "lingua": "EN",
+   "tappa": "1-12",
+   "voce": "la Missa Hercules Dux Ferrariae",
+   "legame": "Josquin Desprez scrisse la «Missa Hercules dux Ferrariae», il cui titolo significa «Ercole duca di Ferrara», cioè Ercole I d'Este (duca dal 1471 al 1505); fu stampata da Petrucci nel giugno 1505 nel secondo libro di messe di Josquin (Lockwood, p. 297).",
+   "curiosita": "Il tema è un «soggetto cavato» dalle vocali del titolo (Zarlino, p. 159); Lockwood (p. 299) la crede probabilmente la prima messa di questo tipo, con dodici esposizioni triple, forse un'eco delle dodici fatiche di Ercole.",
+   "segnalazione": "Correzione: la data «1503-04» non è sostenuta. Lockwood (p. 297) dice che la data di composizione non si può stabilire (proposte dal 1487 al 1503; estremi 1471-1505) e a p. 253 la crede composta molto prima, intorno al 1480-81. Certa è solo la stampa del 1505. Alcune copie furono ribattezzate per Filippo il Bello e Federico di Sassonia (p. 306). La cappella di Ercole è nel palazzo presso la piazza, non nel Castel Vecchio (p. 105, n. 53).",
+   "fonti": [
+    "https://imslp.org/wiki/Missa_Hercules_dux_Ferrariae,_NJE_11.1_(Josquin_Desprez)",
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt",
+    "Lockwood 1987, pp. 105 (n. 53), 159, 253, 297, 299, 306"
+   ],
+   "fonti_da_controllare": [
+    "Grove: «Josquin des Prez»"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Josquin des Prez",
+    "Missa Hercules Dux Ferrariae",
+    "Ercole I d'Este"
+   ],
+   "aggancio_inglese": "",
+   "tappa_precedente": "1-10"
+  },
+  {
+   "lingua": "EN",
+   "tappa": "1-16",
+   "voce": "il Lauro verde del 1583",
+   "legame": "«Il Lauro verde, madrigali à sei voci di diversi autori» fu stampato a Ferrara da Vittorio Baldini nel 1583 e raccoglie 31 madrigali di Marenzio, Wert, Luzzaschi e di ferraresi; il catalogo della Biblioteca comunale (Ariostea, a Palazzo Paradiso) ne registra un esemplare, e Cittadella ricorda che nel 1583 Vittorio Baldini e Alfonso Bianchi, che copiavano musica, pagarono due copisti «di avere lavorato nella musica del Lauro Verde».",
+   "curiosita": "Nei titoli dei madrigali ricorre di continuo il lauro o l'alloro: «Ecco il bel Lauro verde», «Cresci, bel verde Alloro», «Dal mio Lauro novello».",
+   "segnalazione": "Nessuna fonte letta dice per quale occasione fu stampata (si pensa a un omaggio a una Laura, ma non è confermato). Il catalogo del 1917 segnala che dell'esemplare dell'Ariostea resta «il solo Quinto» (una sola parte).",
+   "fonti": [
+    "https://imslp.org/wiki/Il_Lauro_verde_(Baldini,_Vittorio)",
+    "https://archive.org/stream/cittdiferrarabib00bibl/cittdiferrarabib00bibl_djvu.txt",
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
+   ],
+   "fonti_da_controllare": [
+    "Grove: «Marenzio» e «Luzzaschi» (occasione del Lauro verde)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Il Lauro verde 1583",
+    "Vittorio Baldini Ferrara",
+    "Biblioteca Ariostea Palazzo Paradiso"
+   ],
+   "aggancio_inglese": "«Laurel» (alloro) viene dal latino laurus: la corona di alloro, per poeti e vincitori, in inglese si dice «laurel wreath».",
+   "sostituita": "«l'aria di Ruggiero»: schema di basso nato «probabilmente» dalla recitazione del Furioso, ma solo Wikipedia lo dice e la scheda IMSLP delle «Partite sopra Ruggiero» di Pasquini non ha data né dedica. [Sostituzione precedente: «i madrigali sull'Orlando furioso»: nessun titolo preciso di madrigale era verificabile; sostituita con una musica concreta legata al poema.]",
+   "tappa_precedente": "1-15"
+  },
+  {
+   "lingua": "EN",
+   "tappa": "1-17",
+   "voce": "la rassegna Ferrara sotto le stelle",
+   "legame": "Dal cortile del Castello estense (Largo Castello) si tiene ogni estate la rassegna di concerti di musica contemporanea.",
+   "curiosita": "Nel 2026 è alla trentesima edizione.",
+   "segnalazione": "",
+   "fonti": [
+    "https://emiliaromagnaturismo.it/en/events/ferrara-sotto-le-stelle"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Ferrara sotto le stelle",
+    "Castello Estense cortile"
+   ],
+   "aggancio_inglese": "",
+   "tappa_precedente": "1-18"
+  },
+  {
+   "lingua": "EN",
+   "tappa": "1-19",
+   "voce": "gli enigmi musicali di Agostini",
+   "legame": "Lodovico Agostini (1534 circa–1590), ferrarese, pubblicò «L'echo, et enigmi musicali a sei voci» (Venezia, Gardano 1581, libro secondo): il catalogo della Biblioteca comunale ferrarese (Ariostea, a Palazzo Paradiso) lo registra fra i «maestri ferraresi» e Frizzi lo elenca fra i musicisti ferraresi di gran rinomanza dell'età di Alfonso II.",
+   "curiosita": "Un «enigma musicale» è di solito un brano scritto in modo che il cantore debba indovinare come leggerlo, per esempio al contrario.",
+   "segnalazione": "Il catalogo registra del libro «il solo Quinto» (una parte su sei). Che cosa sia un «enigma musicale» è detto dal genere, non letto nel libro; il legame con Alfonso II come datore di lavoro non è nelle fonti aperte lette (il catalogo lo dice «ferrarese» e protonotario apostolico). Lockwood (che si ferma al 1505) non nomina Lodovico Agostini; per la metà del Cinquecento rimanda a Newcomb e a J. A. Owens (p. 7): il dubbio su Alfonso II resta aperto.",
+   "fonti": [
+    "https://archive.org/stream/cittdiferrarabib00bibl/cittdiferrarabib00bibl_djvu.txt",
+    "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt",
+    "https://imslp.org/wiki/Category:Agostini,_Lodovico"
+   ],
+   "fonti_da_controllare": [
+    "Grove / Dizionario Biografico degli Italiani: «Agostini, Lodovico»",
+    "Newcomb, «The Madrigal at Ferrara 1579-1597» (indicato da Lockwood, p. 7)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Lodovico Agostini",
+    "musical enigma canon Renaissance",
+    "Biblioteca Ariostea Palazzo Paradiso"
+   ],
+   "aggancio_inglese": "",
+   "sostituita": "«i madrigali di Lodovico Agostini»: il legame con Palazzo Paradiso era generico; ora la voce è un'opera precisa, con l'esemplare registrato nella biblioteca che ha sede nel palazzo."
+  },
+  {
+   "lingua": "EN",
+   "tappa": "1-20",
+   "voce": "i madrigali di Luzzaschi",
+   "legame": "Luzzasco Luzzaschi, organista di corte, scrisse madrigali per il concerto delle dame, cantato al Castello.",
+   "curiosita": "Pubblicò i madrigali per soprani nel 1601 (data da confermare).",
+   "segnalazione": "",
+   "fonti": [
+    "https://britannica.com/topic/concerto-delle-donne"
+   ],
+   "fonti_da_controllare": [
+    "Grove: «Luzzasco Luzzaschi»"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Luzzasco Luzzaschi",
+    "Madrigali per cantare et sonare"
+   ],
+   "aggancio_inglese": ""
+  },
+  {
+   "lingua": "EN",
+   "tappa": "1-21",
+   "voce": "il trattato musicale di Ugolino da Orvieto",
+   "legame": "Ugolino da Orvieto fu arciprete del capitolo della cattedrale dal 1431 alla morte (1457); la sua «Declaratio musicae disciplinae», in cinque libri, è l'unica e più grande opera di teoria musicale prodotta a Ferrara (Lockwood, pp. 94-98): ne restano dieci copie, almeno due fatte a Ferrara, e un inventario della cattedrale del 1466 ne elenca una rilegata. La cattedrale dista circa 350 m dal vicolo.",
+   "curiosita": "Nel 1431 Traversari lo chiamava «il mio amico di antica data e musicalmente il più erudito» (Lockwood, p. 94); nel 1443 si progettò una schola cantorum (p. 97).",
+   "segnalazione": "Largo Vancini non ha alcun legame musicale: il legame è con la cattedrale, a circa 350 m (coordinate del repository).",
+   "fonti": [
+    "Lockwood 1987, pp. 94-98, 115 (n. 169)"
+   ],
+   "fonti_da_controllare": [
+    "Seay (a cura di), «Ugolini Urbevetanis Declaratio Musicae Disciplinae», Roma 1959"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Ugolino da Orvieto",
+    "Declaratio musicae disciplinae",
+    "Cattedrale di Ferrara"
+   ],
+   "aggancio_inglese": "",
+   "sostituita": "i madrigali di Gesualdo: spostati su 1-14, dove Frizzi e Cittadella li legano alla via degli Angeli; qui non c'era alcun legame con il luogo Poi «la musica stampata a Ferrara da Vittorio Baldini»: nessuna fonte la lega al Vicolo del Chiozzino o a Largo Vancini.",
+   "tappa_precedente": "1-29"
+  },
+  {
+   "lingua": "EN",
+   "tappa": "1-23",
+   "voce": "il Miserere di Josquin per Ercole",
+   "legame": "Josquin scrisse il «Miserere» (salmo 50) a cinque voci per Ercole I «su esplicita richiesta» (Lockwood, pp. 168, 253, 318; Folengo); una sesta voce fu aggiunta da Bidon (p. 253). Macey lo lega alla meditazione di Savonarola sul salmo 50, stampata per prima a Ferrara (p. 322); Savonarola nacque a Ferrara nel 1452 (Britannica).",
+   "curiosita": "Un sermone di Savonarola paragona un cantore a «uno vitello» per la voce grossa (Lockwood, p. 314); Ercole simpatizzava per Savonarola (p. 242).",
+   "segnalazione": "Il legame con Savonarola è un'ipotesi di Macey; il legame con «tutta la mappa» è generico.",
+   "fonti": [
+    "https://www.britannica.com:443/biography/Girolamo-Savonarola",
+    "Lockwood 1987, pp. 168, 242, 253, 314, 316, 318, 322"
+   ],
+   "fonti_da_controllare": [
+    "Treccani: «Savonarola, Girolamo»",
+    "Grove: «Lauda»"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Josquin des Prez",
+    "Miserere Josquin",
+    "Savonarola"
+   ],
+   "aggancio_inglese": "",
+   "sostituita": "«le laude di Savonarola»: nessun passo su laude in Lockwood né in Britannica.",
+   "tappa_precedente": "1-30"
+  },
+  {
+   "lingua": "FE",
+   "tappa": "1-12",
+   "voce": "i detti sui maestri e i dotti",
+   "legame": "Corte e Studio riuniscono letterati e maestri; il campo guarda a come il popolo ne parla.",
+   "curiosita": "",
+   "segnalazione": "La forma citata dalla Biblioteca Ariostea («èsar un libar strazà») è confermata da Ferri nella forma «Libar strazza»; il significato «dotto, eloquente» è quello di Ferri.",
+   "fonti": [
+    "https://archibiblio.comune.ferrara.it/modules/core/lib/d.php?c=swQSX",
+    "https://archibiblio.comune.fe.it/2290/qual-la",
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
+   "fonti_da_controllare": [
+    "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Ferrara corte estense",
+    "Studio ferrarese"
+   ],
+   "esempio_noto": [
+    {
+     "detto": "Libar strazza",
+     "significato": "Detto di uomo istruito, molto franco nel dire: eloquente, facondo (letteralmente: libro strappato).",
+     "fonte": "Ferri 1889, s.v. Libar"
+    },
+    {
+     "detto": "Far al dutor",
+     "significato": "Ostentare dottrina: dottoreggiare.",
+     "fonte": "Ferri 1889, s.v. Dutòr"
+    }
+   ],
+   "tappa_precedente": "1-9"
+  },
+  {
+   "lingua": "FE",
+   "tappa": "1-16",
+   "voce": "i detti sulla tavola e il banchetto",
+   "legame": "La corte estense è famosa per i banchetti; sulla cucina estense c'è uno studio di Guidetti sul dialetto ferrarese.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
+   "fonti_da_controllare": [
+    "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili",
+    "Wikiquote, Modi di dire ferraresi (https://it.wikiquote.org/wiki/Modi_di_dire_ferraresi): «Ligar i can con la salzzizza» (grande abbondanza), che cita Ferri 1889, p. 337; aprire Ferri per confermare"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Banchetto rinascimentale",
+    "cucina estense"
+   ],
+   "esempio_noto": [
+    {
+     "detto": "Tròp fùm e poch arost",
+     "significato": "Per indicare che ci vuole meno apparenza e più sostanza: Manco fumo e più brace.",
+     "fonte": "Ferri 1889, s.v. Fum"
+    },
+    {
+     "detto": "Magnar fin che an s'in pòi più",
+     "significato": "Mangiare a crepapelle, a crepapancia.",
+     "fonte": "Ferri 1889, s.v. Magnar"
+    }
+   ],
+   "tappa_precedente": "1-10"
+  },
+  {
+   "lingua": "FE",
+   "tappa": "1-17",
+   "voce": "i detti sul sapere e l'ignoranza",
+   "legame": "Palazzo Paradiso, costruito da Alberto d'Este nel Trecento, dal 1567 è la sede dell'Università di Ferrara: il luogo dove si va per sapere (Frizzi, V; Cittadella 1868, voce «Università»). Il vocabolario di Ferri registra i modi di dire ferraresi sul sapere e sul non sapere.",
+   "curiosita": "Il nome «Paradiso» è molto più antico dell'Università: Frizzi osserva che il palazzo aveva questo nome «molto prima, né si sa il perché».",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog",
+    "https://archive.org/stream/bub_gb_1lXHfCKgUw8C/bub_gb_1lXHfCKgUw8C_djvu.txt",
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
+   ],
+   "fonti_da_controllare": [
+    "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Palazzo Paradiso Ferrara",
+    "Università di Ferrara Palazzo Paradiso"
+   ],
+   "esempio_noto": [
+    {
+     "detto": "An saver un'aca",
+     "significato": "Essere ignorante, non saper nemmeno un'acca (la lettera H, che non si pronuncia).",
+     "fonte": "Ferri 1889, s.v. Aca"
+    },
+    {
+     "detto": "A 'n saver una cosa",
+     "significato": "Ignorare una cosa, esserne all'oscuro.",
+     "fonte": "Ferri 1889, s.v. Savèr"
+    }
+   ],
+   "sostituita": "i detti sulla lettura e la carta: l'unico detto su carta e lettura, «Carta canta e vilàn dorm» (Ferri 1889, s.v. Carta), è già usato per 4-30; nei vocabolari non c'è nessun detto su libri, lettura o biblioteca.",
+   "tappa_precedente": "1-15"
+  },
+  {
+   "lingua": "FE",
+   "tappa": "1-19",
+   "voce": "i detti sulla musica e il ballo",
+   "legame": "Alla corte estense la musica e il ballo erano parte della vita di corte.",
+   "curiosita": "",
+   "segnalazione": "Il legame con la musica passa dai pifferi (suonatori) della traduzione italiana.",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
+   "fonti_da_controllare": [
+    "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Musica estense",
+    "Castello Estense"
+   ],
+   "esempio_noto": {
+    "detto": "Ciapàrli invèzz ad darli",
+    "significato": "Far come i pifferi di montagna che andarono per suonare e furono sonati.",
+    "fonte": "Ferri 1889, s.v. Ciapàr"
+   },
+   "tappa_precedente": "1-18"
+  },
+  {
+   "lingua": "FE",
+   "tappa": "1-20",
+   "voce": "i detti sugli studenti e gli esami",
+   "legame": "Palazzo Paradiso fu legato allo Studio ferrarese, l'università: il campo copre i detti su studio ed esami.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
+   "fonti_da_controllare": [
+    "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Palazzo Paradiso",
+    "Università di Ferrara"
+   ],
+   "esempio_noto": {
+    "detto": "Chi nn'à testa, ha gamb",
+    "significato": "Chi non ha cervello abbia gambe.",
+    "fonte": "Ferri 1889, s.v. Gàmba"
+   },
+   "tappa_precedente": "1-19"
+  },
+  {
+   "lingua": "FE",
+   "tappa": "1-30",
+   "voce": "i detti sul calcio e il tifo",
+   "legame": "Lo stadio di Ferrara è lo stadio della SPAL: il campo raccoglie i detti del tifo.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/details/vocabolarioferr00ferrgoog"
+   ],
+   "fonti_da_controllare": [
+    "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "SPAL stadio Paolo Mazza",
+    "Lido di Spina"
+   ],
+   "esempio_noto": {
+    "detto": "An s'dis gat fin che al n'è in t'al sàch",
+    "significato": "Non cantar vittoria fin che non ne sei sicuro; non dir quattro se non l'hai nel sacco (proverbio).",
+    "fonte": "Ferri 1889, s.v. Gàt"
+   }
+  },
+  {
+   "lingua": "LA",
+   "tappa": "1-2",
+   "voce": "L'aria cattiva delle paludi",
+   "latino": "animalia minuta",
+   "legame": "Pomposa, nel delta del Po, si spopolò anche per i focolai di malaria (Musei dell'Emilia-Romagna); Varrone (Rerum rusticarum 1.12.2) spiegava già le febbri delle zone palustri con minuscoli animali invisibili che entrano nel corpo con l'aria.",
+   "curiosita": "Il nome «malaria» viene da «mala aria», l'aria cattiva; l'idea di Varrone anticipa di duemila anni i microbi.",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.musei.emiliaromagna.beniculturali.it/images/The_Pomposa_building_complex_1.pdf",
+    "https://thelatinlibrary.com/varro.rr1.html",
+    "https://thelatinlibrary.com/pliny.nh3.html"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Abbazia di Pomposa",
+    "Pomposa abbey Codigoro"
+   ],
+   "latino_testo": "Varrone, Rerum rusticarum 1.12.2: «crescunt animalia quaedam minuta, quae non possunt oculi consequi, et per aera intus in corpus per os ac nares perveniunt atque efficiunt difficilis morbos»; Plinio il Vecchio, NH 3.120 (le paludi del delta): «in Atrianorum paludes quae Septem Maria appellantur».",
+   "verifica_testi_locali": "Passi riscontrati nei testi locali (Latin Library: varrone-res-rusticae.txt, libro 1 cap. 12; plinio-il-vecchio-naturalis-historia-praef-1-5.txt, libro 3 par. 120). Legame confermato il 09/12/2026 dal documento «The Pomposa building complex» dei Musei dell'Emilia-Romagna (aperto): colloca Pomposa nel «Po river Delta» e scrive «Outbreaks of malaria further contributed to the depopulation». Varrone non nomina Pomposa: il nesso è fra paludi e febbri."
+  },
+  {
+   "lingua": "LA",
+   "tappa": "1-3",
+   "voce": "L'assaggiatore contro i veleni",
+   "latino": "praegustator",
+   "legame": "Alla corte di Ferrara la paura del veleno era concreta: nella congiura del 1506 contro Alfonso I il cantore Gianni «tentò, ma non gli riuscì, di avvelenare il Duca», e si raccontava che il re di Napoli avesse voluto avvelenare Ercole I (Frizzi). Contro questo pericolo i principi romani avevano il praegustator, che assaggiava i cibi; Tacito ricorda quello di Claudio, Aloto, complice proprio di un avvelenamento.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/tacitus/tac.ann12.shtml",
+    "https://thelatinlibrary.com/suetonius/suet.claudius.html",
+    "https://archive.org/stream/bub_gb_SQ2_UNEH_DcC/bub_gb_SQ2_UNEH_DcC_djvu.txt"
+   ],
+   "fonti_da_controllare": [
+    "Messisbugo, Banchetti (1549): un passo sull'assaggio delle vivande alla corte estense renderebbe il legame più diretto (l'OCR dell'edizione 1626 su archive.org è illeggibile)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "credenza Este banchetto",
+    "Roman praegustator poison"
+   ],
+   "latino_testo": "Tacito, Annales 12.66: «cuius minister e spadonibus fuit Halotus, inferre epulas et explorare gustu solitus»; Svetonio, Claudio 44.2: «per Halotum spadonem praegustatorem».",
+   "verifica_testi_locali": "Passi riscontrati (Latin Library: Tacito, Annales 12.66; Svetonio, Claudio 44.2). Legame col luogo riscontrato in fonti/inglese/bub_gb_SQ2_UNEH_DcC.txt (Frizzi IV).",
+   "nota_verifica": "Riaperta il 09/12/2026. Legame col luogo: Frizzi, Memorie, vol. IV (OCR, riga 11022, congiura di don Giulio e don Ferrante, 1506): «Intanto Gianni il Cantore tentò, ma non gli riuscì, di avvelenare il Duca»; e (riga 5497) il Diario parmense riferisce «l'intenzione del Re di avvelenare il Duca» Ercole. Il legame è la paura del veleno a corte, documentata; l'uso dell'assaggiatore alla corte estense non è attestato nelle fonti aperte (vedi fonti_da_controllare).",
+   "tappa_precedente": "1-10"
+  },
+  {
+   "lingua": "LA",
+   "tappa": "1-11",
+   "voce": "I decani del Salone dei Mesi",
+   "latino": "decani",
+   "legame": "Nel Salone dei Mesi di Schifanoia ogni mese ha il suo segno zodiacale e tre decani (36 in tutto), figure astrologiche di origine egizia; il programma deriva soprattutto dall'«Introductorium» di Abu Ma'shar e da Manilio, e lo si collega a Borso e a Prisciani.",
+   "curiosita": "I decani, scrive uno studio, sono «enigmatiche e spesso spaventose figure»; Aby Warburg li studiò nel 1912.",
+   "segnalazione": "",
+   "fonti": [
+    "https://iris.unife.it/retrieve/94391c48-03cb-4ba9-af5b-0816121289d2/2021schifanoia.pdf",
+    "https://iris.unito.it/retrieve/f1763aa6-cdf7-4b8d-a28e-7ec847d02008/Casolari_Panero%20%281%29.pdf",
+    "https://smarthistory.org/?p=70214"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Salone dei Mesi Schifanoia",
+    "Schifanoia decans"
+   ],
+   "verifica_testi_locali": "Passo non trovato: i decani si descrivono in Manilio (Astronomica 4) e in Firmico Materno (Mathesis 2.4), non scaricati; nessun testo locale li nomina.",
+   "tappa_precedente": "1-12"
+  },
+  {
+   "lingua": "LA",
+   "tappa": "1-12",
+   "voce": "Le insegne del dottorato",
+   "latino": "librum clausum, mox apertum",
+   "legame": "Palazzo Paradiso fu dal 1567 la sede delle scuole dello Studio di Ferrara (Borsetti 1735). Al nuovo dottore si consegnavano insegne con un significato quasi magico: il libro prima chiuso e poi aperto, l'anello, il berretto e il bacio; Celio Calcagnini, professore dello Studio, ne spiega il senso nel discorso per il dottorato di Ruben, un medico ebreo.",
+   "curiosita": "L'anello voleva dire che il dottore diventava «nobile» non per nascita ma per gli studi; il berretto, che era arrivato al «colophon», alla cima.",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/stream/historiaalmifer00barugoog/historiaalmifer00barugoog_djvu.txt",
+    "https://archive.org/stream/bub_gb_HErTCJrgVJ0C/bub_gb_HErTCJrgVJ0C_djvu.txt"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Palazzo Paradiso Ferrara",
+    "Renaissance doctoral insignia book ring biretta"
+   ],
+   "nota_verifica": "Sede: Borsetti, Historia almi Ferrariae gymnasii (1735), OCR righe 11590-11592 (la sede costruita da Alberto d'Este, «quamque nos Paradisi Palatium appellamus») e riga 12006-12007 («de Aede Paradisi, ad quam Scholae, ut diximus anno 1567. fuerant translatae»). Rito: Calcagnini, Opera aliquot (1544), «In doctoratu Ruben Hebraei oratio», p. 556 dell'indice.",
+   "latino_testo": "Calcagnini, In doctoratu Ruben Hebraei oratio (Opera aliquot, 1544): «nos tibi recepta a maioribus consuetudine haec insignia tradimus. Imprimis librum clausum, mox apertum, ut intelligas tibi nihil esse praecipitandum ... Exornamus et te hoc annulo ... Capitium etiam capiti tuo imponimus» (forma normalizzata; OCR: «Imprimis libru c!aufum,mox aper/ tum, ut intelligas tibi nihil efle prxeipitandum»).",
+   "verifica_testi_locali": "Passo trovato in fonti/latino/calcagnini-opera-aliquot-1544.txt (righe 35834-35842); sede dello Studio in fonti/latino/borsetti-historia-almi-ferrariae-gymnasii-1735.txt. Calcagnini morì nel 1541, prima del trasferimento a Palazzo Paradiso: il legame è con lo Studio, di cui il palazzo è la sede storica.",
+   "sostituita": "Vecchia voce: «La maledizione contro i ladri di libri» (anathema sit). Sostituita perché non c'è nessuna fonte su maledizioni contro i ladri di libri nei codici dell'Ariostea; la nuova voce usa un rito dello Studio di Ferrara, la cui sede storica è Palazzo Paradiso, descritto in latino da un professore ferrarese.",
+   "tappa_precedente": "1-15"
+  },
+  {
+   "lingua": "LA",
+   "tappa": "1-13",
+   "voce": "Il mito degli Atii, antenati degli Este",
+   "latino": "genus unde Atii duxere",
+   "legame": "Nel cortile del Castello Alfonso II fece dipingere nel 1577 i ritratti dei principi estensi con un'iscrizione latina che fa discendere la famiglia da «C. Atius» (Guarini 1621); era il mito che legava gli Este agli Atii romani e, attraverso Virgilio, al piccolo Ati, compagno di Iulo figlio di Enea.",
+   "curiosita": "Virgilio racconta che il piccolo Ati, da cui avrebbero preso il nome gli Atii, era l'amico del cuore di Iulo, il figlio di Enea.",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/stream/compendiohistori00guar/compendiohistori00guar_djvu.txt",
+    "https://thelatinlibrary.com/vergil/aen5.shtml"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Castello Estense Ferrara cortile",
+    "Este family tree genealogy"
+   ],
+   "nota_verifica": "Guarini 1621, lib. III, Castello (OCR, righe 9768-9775): sopra la loggia all'ingresso dalla porta di San Giuliano si legge l'iscrizione «che racconta l'origine della detta Serenissima Famiglia». La lettura della prima riga è guasta nell'OCR: si citano solo le parole sicure.",
+   "latino_testo": "Iscrizione di Alfonso II nel cortile del Castello (Guarini 1621): «... gentis Principum a C. Atio ... genus ducentium ... has etiam Imagines una cum insignibus ... in hoc Arcis a se instauratae Atrio suspiciendas proposuit Serenissimus Alfonsus II Ferrariae Dux. Anno Domini MDLXXVII» (forma normalizzata delle parti leggibili; OCR: «K.AÙ& gentis Trindpum x C. Atio Vob.genus ducentium», «bcts etiam Imagines , vna cum infignibus», «in hoc /Ircis a [e instaurata .Atrio fujpicienda-s propofuit Sereniffimns lAlfonfits II- Ferraria Dux . Anno Domini M D LXXFIT»: l'anno è letto LXXVII ma è incerto). Virgilio, Eneide 5.568-569: «alter Atys, genus unde Atii duxere Latini, / paruus Atys pueroque puer dilectus Iulo».",
+   "verifica_testi_locali": "Iscrizione trovata in fonti/inglese/compendiohistori00guar.txt (riga 9772 e seguenti); Virgilio riscontrato in fonti/latino/virgilio-aeneis.txt (Eneide 5.568-569). Che l'iscrizione si riferisca a Virgilio è un'interpretazione: l'iscrizione nomina solo «C. Atius».",
+   "sostituita": "Vecchia voce: «Il giuramento di fedeltà» (sacramentum). Sostituita perché nessuna fonte dice che nel Castello si prestasse il giuramento di fedeltà (il «sacramentum» era un'analogia romana); la nuova voce è un'iscrizione latina che sta davvero nel cortile del Castello.",
+   "tappa_precedente": "1-18"
+  },
+  {
+   "lingua": "LA",
+   "tappa": "1-17",
+   "voce": "La cattedra di astrologia dello Studio",
+   "latino": "Doctor legens Astrologiam",
+   "legame": "Allo Studio di Ferrara, la cui sede fu dal 1567 Palazzo Paradiso (Borsetti 1735), l'astrologia era materia d'insegnamento: gli statuti dell'Università degli artisti e dei medici fissano l'ora della lezione del dottore che «legge Astrologia» e vietano agli altri di fargli concorrenza.",
+   "curiosita": "Le lezioni del mattino cominciavano «subito dopo il suono della Messa di San Giorgio» della Cattedrale: l'orario dello Studio lo davano le campane.",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/stream/historiaalmifer00barugoog/historiaalmifer00barugoog_djvu.txt"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Palazzo Paradiso Ferrara",
+    "Renaissance astrology lecture"
+   ],
+   "nota_verifica": "Borsetti 1735, libro IV, statuti dell'Università degli artisti e dei medici, Statutum XLVI «De hora qua debeant legere Doctores» (OCR, righe 22375-22400, p. 415). Sede a Palazzo Paradiso dal 1567: stesso volume, righe 11590-11592 e 12006-12007. Il tema astrologico è vicino alle tappe 1-6 e 1-12, ma qui la voce è l'insegnamento universitario.",
+   "latino_testo": "Borsetti 1735, Statutum XLVI: «Et quod legens Astronomiam legat omni die Festivo ... Item statuerunt, quod nullus possit concurrere cum Doctore legente Astrologiam, nec in legendo, nec in disputando, nisi legeret in eadem scientia easdem lectiones» (forma normalizzata; OCR: «nullus poflit. concurare càm Doélore legente Aftrolog)am , nèc in legéndo y nèc in difputando»). Inizio delle lezioni: «statim post pulsationem Missae S. Georgii Episcopatus».",
+   "verifica_testi_locali": "Passo trovato in fonti/latino/borsetti-historia-almi-ferrariae-gymnasii-1735.txt (righe 22375-22399).",
+   "sostituita": "Vecchia voce: «Il gufo, uccello di cattivo augurio» (bubo). Sostituita perché il gufo di cattivo augurio (Virgilio, Plinio) non ha legame con Palazzo Paradiso se non d'autore; la nuova voce è una norma latina dello Studio di Ferrara, la cui sede storica è Palazzo Paradiso.",
+   "tappa_precedente": "1-19"
+  },
+  {
+   "lingua": "LA",
+   "tappa": "1-19",
+   "voce": "La moneta d'oro nelle fondamenta",
+   "latino": "iniectae fundamentis stipes",
+   "legame": "Alla fondazione del Castello, nel 1385, il marchese Alberto d'Este «solennemente vi pose la prima pietra con un ducato d'oro» e ne regalò un altro al muratore (Frizzi; anche Guarini 1621): un gesto di buon augurio antichissimo, che Tacito descrive alla rifondazione del tempio di Giove sul Campidoglio, quando nelle fondamenta si gettarono monete d'argento e d'oro come avevano ordinato gli aruspici.",
+   "curiosita": "Il secondo ducato d'oro fu regalato al muratore, Giovanni Naselli, che costruì il Castello sul disegno dell'architetto Bartolino da Novara (Guarini 1621).",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/stream/bub_gb_mTIIuxgOJ4EC/bub_gb_mTIIuxgOJ4EC_djvu.txt",
+    "https://archive.org/stream/compendiohistori00guar/compendiohistori00guar_djvu.txt",
+    "https://thelatinlibrary.com/tacitus/tac.hist4.shtml"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Castello Estense Ferrara",
+    "foundation stone coin"
+   ],
+   "nota_verifica": "Frizzi, Memorie, vol. III, anno 1385 (OCR, righe 18440-18442): «Solennemente vi pose la prima pietra con un ducato d'oro il March. Alberto, che un altra simile moneta regalò al muratore». Guarini 1621, lib. III (OCR, righe 9728-9729): «ponendovi la pietra fondamentale il Marchese Alberto suo fratello, insieme con un ducato d'oro, donandone un'altro al muratore».",
+   "latino_testo": "Tacito, Historiae 4.53: «saxum ingens traxere. passimque iniectae fundamentis argenti aurique stipes et metallorum primitiae, nullis fornacibus victae, sed ut gignuntur: praedixere haruspices ne temeraretur opus saxo aurove in aliud destinato».",
+   "verifica_testi_locali": "Passo riscontrato in fonti/latino/tacito-historiae.txt (libro IV, [53]). Legame riscontrato in fonti/inglese/bub_gb_mTIIuxgOJ4EC.txt (Frizzi III) e compendiohistori00guar.txt.",
+   "sostituita": "Vecchia voce: «Le campane contro il temporale» (fulgura frango). Sostituita perché nessuna fonte attesta campane con «fulgura frango» nel Castello né l'uso di suonarle contro il temporale; la nuova voce è un rito di buon augurio documentato proprio alla fondazione del Castello.",
+   "tappa_precedente": "1-20"
+  },
+  {
+   "lingua": "LA",
+   "tappa": "1-20",
+   "voce": "La bestemmia che ricade sul bestemmiatore",
+   "latino": "in caput maledicum",
+   "legame": "Le leggi del Comune di Ferrara, gli Statuti riformati nel 1567, puniscono con multe chi bestemmia Dio, la Vergine e i santi, ma premettono che le bestemmie, per giusto giudizio di Dio, si rivolgono piuttosto contro il capo di chi le pronuncia: una credenza antica sulla parola che torna indietro come una maledizione.",
+   "curiosita": "Chi denunciava un bestemmiatore riceveva un terzo della multa e poteva restare segreto; un altro terzo andava alla fabbrica dei pellicciai.",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/stream/bub_gb_8CUrDkzSc9UC/bub_gb_8CUrDkzSc9UC_djvu.txt"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Palazzo Municipale Ferrara",
+    "Statuta urbis Ferrariae 1567"
+   ],
+   "nota_verifica": "Statuta urbis Ferrariae (1567), libro delle pene, rubrica LXIII «De poena eius, qui vituperaverit Deum, et beatam Virginem, alios sanctos, et sanctas Dei» (OCR, righe 14783-14820). Legame col luogo: gli Statuti sono la legge del Comune, che ha sede nel Palazzo Municipale; il passaggio dal palazzo ducale al municipio non è documentato nelle fonti locali qui citate.",
+   "latino_testo": "Statuta urbis Ferrariae 1567, rub. LXIII: «contra eos, qui divini numinis contemptores verbis, aut factis verendam omnipotentis Dei maiestatem, et Sanctorum suorum temerarie vituperare conantur, quamvis existimemus has horrendas blasphemias potius in caput maledicum iusto Dei iudicio convertendas» (forma normalizzata; OCR: «quamuisexilb'memushashoiTc- dasblafphcmias potius in caput maledicum iuilo Dei iudicioconuer rendas»).",
+   "verifica_testi_locali": "Passo trovato in fonti/latino/statuta-urbis-ferrariae-1567.txt (righe 14786-14792).",
+   "sostituita": "Vecchia voce: «La porta maledetta di Roma» (porta scelerata). Sostituita perché la «porta scelerata» dei Fabi (Livio) era un'analogia romana senza legame con Ferrara; la nuova voce è una credenza scritta nelle leggi latine del Comune di Ferrara.",
+   "tappa_precedente": "1-22"
+  },
+  {
+   "lingua": "LA",
+   "tappa": "1-23",
+   "voce": "L'apologo della Magia di Calcagnini",
+   "latino": "Credulitatem peperit",
+   "legame": "Il livello torna al vicolo del «Mago» Chiozzino per chiedersi come si distingue un fatto da una leggenda; l'umanista ferrarese Celio Calcagnini lo racconta con una favola latina: la Vanità, unita al Meraviglioso, generò la Magia, nemica della Verità, che volò nelle teste degli sciocchi e lì partorì la Credulità.",
+   "curiosita": "Calcagnini dice di avere sentito la favola da una vecchia «esperta di queste cose», appoggiata al gomito e al bastone, che gliela disse «come un oracolo».",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/stream/bub_gb_HErTCJrgVJ0C/bub_gb_HErTCJrgVJ0C_djvu.txt"
+   ],
+   "fonti_da_controllare": [
+    "Come per la tappa 1-23: una fonte esterna aperta sul soprannome «Mago Chiozzino»"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Vicolo del Chiozzino Ferrara",
+    "Celio Calcagnini portrait"
+   ],
+   "nota_verifica": "Decisione presa il 09/12/2026 su delega di Pietro: il candidato Calcagnini sullo starnuto (Opera aliquot, «hinc sternutamentis salutamus») aveva con il vicolo un legame solo d'autore; il nuovo passo, dello stesso umanista ferrarese, riguarda la magia e la credulità, che sono il tema del «Mago» Chiozzino e della missione sulle fonti (docs/videogioco-5-duchi-anno1-ferrara.md, §7.2).",
+   "latino_testo": "Calcagnini, Amatoriae magiae compendium, Apologus Magiae (Opera aliquot, 1544): «Vanitas olim iuncta Miraculo furtivo concubitu progenuit Magiam ... reformidansque ne forte Veritas, cum qua perpetuas inimicitias gerit ... suum partum enecaret ... Quae mox in grandiorem aetatem adulta ... evolavit in fatuorum arces: ibique nidulans Credulitatem peperit» (forma normalizzata; OCR: «Vanitas olim iunefla Miraculo furtiuo concubitu progenuit Magiam», «Veritas cu qua perpetuas inimicitiasgerit», «euolauit in fatuorum arccs:ibi<p nidulans Credulitate peperit»).",
+   "verifica_testi_locali": "Passo trovato in fonti/latino/calcagnini-opera-aliquot-1544.txt (righe 32618-32626). L'OCR ha «Credulitate» (con il segno di abbreviazione perso): la forma è «Credulitatem».",
+   "sostituita": "Vecchia voce: «Lo starnuto che porta bene» (sternumentum). Sostituita su delega di Pietro (decisione dell'08/12/2026 lasciata aperta, chiusa il 09/12/2026): lo starnuto (Plinio, NH 28.23, e il candidato Calcagnini) non aveva legame col vicolo; il nuovo passo, dello stesso umanista ferrarese, parla di magia e credulità, il tema del Mago Chiozzino e della verifica delle fonti.",
+   "tappa_precedente": "1-29"
+  },
+  {
+   "lingua": "LA",
+   "tappa": "1-29",
+   "voce": "La disciplina etrusca di Spina",
+   "latino": "Etrusca disciplina",
+   "legame": "Spina sorgeva presso la foce del Po (Plinio, NH 3.120), in un delta dove Plinio e Livio mettono gli Etruschi: i Tusci scavarono la fossa Flavia e Atria era «oppidum Tuscorum». Gli Etruschi avevano la disciplina per leggere fulmini e interiora, di cui parla Cicerone.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://thelatinlibrary.com/pliny.nh3.html",
+    "https://thelatinlibrary.com/livy/liv.5.shtml",
+    "https://thelatinlibrary.com/cicero/divinatione1.shtml"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Spina Etruscan city",
+    "Lido di Spina"
+   ],
+   "latino_testo": "Plinio il Vecchio, NH 3.120: «ab aliis Spineticum ab urbe Spina, quae fuit iuxta, praevalens, ut Delphicis creditum est thesauris, condita a Diomede»; «fossa Flavia, quam primi a Sagi fecere Tusci ... nobili portu oppidi Tuscorum Atriae». Livio 5.33 (il file locale non numera i paragrafi): «Tuscorum ante Romanum imperium late terra marique opes patuere»; «quae trans Padum omnia loca ... usque ad Alpes tenuere». Cicerone, De divinatione 1.93: «Etrusci autem, quod religione imbuti studiosius et crebrius hostias immolabant, extorum cognitioni se maxume dediderunt»; 1.72: «quod Etruscorum declarant, et haruspicini et fulgurales et rituales libri».",
+   "verifica_testi_locali": "Passi riscontrati nei testi locali (Latin Library). Nessun testo latino locale dice in una frase «Spina era etrusca»: il carattere etrusco dell'area viene da Plinio (Tusci nel delta, Atria «oppidum Tuscorum») e da Livio (Etruschi oltre il Po fino alle Alpi); la pratica della disciplina a Spina non è attestata dai testi. Livio: il passo è nella pagina liv.5 del file locale, cap. 33 (confermato dal contesto sui Galli di Clusium).",
+   "tappa_precedente": "1-30"
+  },
+  {
+   "lingua": "SI",
+   "tappa": "1-3",
+   "voce": "il pavimento della basilica di Pomposa",
+   "gesto": "incastrare tessere di marmo e pietra colorata come in un puzzle",
+   "legame": "Nella basilica dell'abbazia di Pomposa il pavimento è lavorato a mosaico e intarsio di pietre e marmi.",
+   "curiosita": "",
+   "segnalazione": "Datazione discordante fra le fonti (Wikipedia: intarsio di tipo cosmatesco XI-XII sec.; scheda regionale IBC: mosaico attribuito a maestranze ravennati del tardo VI sec., forse reimpiego): nel gioco non indicare una data finché non è chiarita.",
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Pomposa_Abbey",
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/162043"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Pomposa Abbey floor",
+    "Abbazia di Pomposa pavimento"
+   ],
+   "tappa_precedente": "1-2"
+  },
+  {
+   "lingua": "SI",
+   "tappa": "1-4",
+   "voce": "la scultura romanica del Duomo",
+   "gesto": "battere lo scalpello con il mazzuolo per far uscire le figure dalla pietra",
+   "legame": "La facciata del Duomo (cattedrale di San Giorgio) ha il protiro e il portale con sculture di Nicholaus, allievo forse di Wiligelmo (XII secolo): il San Giorgio e le Scene del Nuovo Testamento.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.museionline.info/emilia-romagna-musei-monumenti/cattedrale-di-san-giorgio-ferrara",
+    "https://en.wikipedia.org/wiki/Ferrara_Cathedral"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Ferrara Cathedral portal Nicholaus",
+    "Cattedrale di Ferrara facciata"
+   ],
+   "tappa_precedente": "1-3"
+  },
+  {
+   "lingua": "SI",
+   "tappa": "1-12",
+   "voce": "la stampa del Furioso",
+   "gesto": "inchiostrare i caratteri e abbassare il torchio sul foglio",
+   "legame": "L'Orlando furioso fu stampato a Ferrara il 22 aprile 1516 da Giovanni Mazzocchi (Mazocco dal Bondeno), come dice il colophon: la Biblioteca Ariostea ne conserva l'editio princeps.",
+   "curiosita": "Il libro fu finito di stampare a Ferrara il 22 aprile 1516.",
+   "segnalazione": "",
+   "fonti": [
+    "https://rivista.fondazioneestense.it/en/2006/item/21-orlando-a-ferrara",
+    "https://www.museoferrara.it/en/view/s/bc8c1079988541cfbed1bddaf0ad6930"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Orlando Furioso 1516 first edition",
+    "Furioso 1516 Ferrara"
+   ],
+   "tappa_precedente": "1-17"
+  },
+  {
+   "lingua": "SI",
+   "tappa": "1-17",
+   "voce": "la polvere da artiglieria del Castello",
+   "gesto": "dosare e macinare salnitro, zolfo e carbone",
+   "legame": "Cittadella ricorda da una cronaca che il 7 aprile 1482, in una delle torri del Castello, si lavorava la polvere da artiglieria («pestavano la polvere» con un mortaio di bronzo), e che Alfonso I aveva «inventata una fabbrica idraulica per meglio fabbricarla e granirla».",
+   "curiosita": "Il cronista modenese Lancillotti racconta che nel 1494 il Duca gli ordinò di preparare quattrocento libbre di polvere da bombarda: fece macinare salnitro, zolfo e carbone nei mulini (Cittadella).",
+   "segnalazione": "",
+   "fonti": [
+    "https://archive.org/stream/notizieamminist00cittgoog/notizieamminist00cittgoog_djvu.txt"
+   ],
+   "fonti_da_controllare": [
+    "Archivio di Stato di Modena e di Ferrara: spese per la polveriera del Castello"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Castello Estense Ferrara",
+    "gunpowder mill medieval"
+   ],
+   "sostituita": "la liuteria estense: nessuna fonte aperta documenta liutai al Castello (Cittadella 1868 registra nel 1475 «Maestro Antonio dai liuti» e fabbricatori di organi non legati al Castello; Lockwood è ad accesso ristretto); sostituita con il mestiere documentato nel Castello stesso.",
+   "tappa_precedente": "1-18"
+  },
+  {
+   "lingua": "SI",
+   "tappa": "1-19",
+   "voce": "la poltrona di noce di Ariosto",
+   "gesto": "piallare e incastrare le assi di noce",
+   "legame": "La Biblioteca Ariostea, a Palazzo Paradiso, conserva la poltrona di noce del poeta, semplice, accanto al calamaio di bronzo.",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://www.museoferrara.it/en/view/s/bc8c1079988541cfbed1bddaf0ad6930"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Ariosto armchair Biblioteca Ariostea",
+    "poltrona Ariosto Ferrara"
+   ],
+   "sostituita": "la scrittura dell'autografo ariostesco: la fonte aperta sulla Biblioteca Ariostea non cita autografi dell'Orlando furioso (i manoscritti autografi nominati sono di Bassani)."
+  },
+  {
+   "lingua": "SI",
+   "tappa": "1-20",
+   "voce": "la bottega dell'orafo del Castello",
+   "gesto": "cesellare il metallo con martelletti e punzoni",
+   "legame": "Sotto Alfonso I nel Castello Estense c'era una bottega d'orafo, accanto alla dispensa.",
+   "curiosita": "",
+   "segnalazione": "L'epoca è quella di Alfonso I (1505-34), posteriore a Borso.",
+   "fonti": [
+    "https://www.castelloestense.it/en/the-castle/the-monument/the-palace/the-castle-under-alfonso-i"
+   ],
+   "fonti_da_controllare": [],
+   "verificata": true,
+   "termini_immagine": [
+    "Renaissance goldsmith chasing",
+    "oreficeria rinascimentale"
+   ]
+  },
+  {
+   "lingua": "SI",
+   "tappa": "1-22",
+   "voce": "i calchi del Museo di Storia Naturale",
+   "gesto": "colare il materiale liquido nello stampo del fossile e lasciarlo indurire",
+   "legame": "Il Museo civico di Storia Naturale ha sede in Largo Florestano Vancini, 2, in un'ala dell'ex ospedale di Sant'Anna: fra i pezzi più rilevanti dell'itinerario di visita il Catalogo del patrimonio culturale dell'Emilia-Romagna elenca «i calchi di plesiosauro e di tirannosauro», e fra le tipologie di oggetti «Calchi» e «Diorami».",
+   "curiosita": "",
+   "segnalazione": "",
+   "fonti": [
+    "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26607"
+   ],
+   "fonti_da_controllare": [
+    "Museo civico di Storia Naturale di Ferrara: scheda sul laboratorio di preparazione dei calchi"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Museo di Storia Naturale Ferrara",
+    "fossil cast plaster"
+   ],
+   "sostituita": "la lavorazione del cuoio: mestiere generico senza fonte né legame con il vicolo del Chiozzino o con Largo Vancini (Cittadella documenta a Ferrara i «coramari d'oro», ma non in questo luogo).",
+   "tappa_precedente": "1-29"
+  },
+  {
+   "lingua": "SI",
+   "tappa": "1-23",
+   "voce": "il lavoriero delle valli",
+   "gesto": "disporre e controllare le reti nei recinti a V",
+   "legame": "A Comacchio, vicino al Lido di Spina, il lavoriero è l'impianto di pesca tipico delle valli.",
+   "curiosita": "",
+   "segnalazione": "Che Lido di Spina sia parte di Comacchio non è stato riletto in questa verifica.",
+   "fonti": [
+    "https://www.ferraraterraeacqua.it/en/comacchio/discover-the-area/nature-and-environment/parks-and-natural-reserves/the-valli-di-comacchio-po-delta-park/lavoriero"
+   ],
+   "fonti_da_controllare": [
+    "Comune di Comacchio: Lido di Spina"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "lavoriero Comacchio",
+    "Valli di Comacchio fishing"
+   ],
+   "tappa_precedente": "1-30"
+  },
+  {
+   "lingua": "EL",
+   "tappa": "1-19",
+   "voce": "l'ossimiele dello speziale",
+   "legame": "L'ossimiele (aceto e miele, anche «scillitico») è nell'elenco dei medicamenti della spezieria dell'Arcispedale S. Anna, dove fu ricoverato Tasso.",
+   "curiosita": "Ossimiele vuol dire «acido-dolce»: i medici greci lo usavano già duemila anni fa.",
+   "segnalazione": "",
+   "fonti": [
+    "https://iris.unife.it/retrieve/0ba23763-12c7-4660-bfa6-1e3d294a628e/rivfarm_dic_2021_vicentini_giusto.pdf",
+    "https://archive.org/details/hin-wel-all-00000027-001"
+   ],
+   "fonti_da_controllare": [
+    "Treccani, voce «Tasso»",
+    "Ospedale Sant'Anna di Ferrara (storia)"
+   ],
+   "verificata": true,
+   "termini_immagine": [
+    "Oxymel",
+    "Ospedale Sant'Anna Ferrara spezieria"
+   ],
+   "parola_greca": "ὀξύμελι (oxýmeli)",
+   "legame_greco": "diretto: «aceto e miele», parola greca da cui «ossimiele»",
+   "sostituita": "il decotto dello speziale: generico",
+   "passo": "Brasavola, Examen omnium syruporum (1540), sull'ossimiele: «oxymel simplex, oxymel compositum, oxyzachara, oxymel squilliticum… oxymel simplex… potus antiquissimus est, quo Hippocrates et Galenus utebantur»; Campana 1808: «Miele con aceto, Ossimiele semplice: aceto comune una libbra, miele depurato libbre due».",
+   "tappa_precedente": "1-21"
+  }
+ ]
+}
