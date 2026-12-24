@@ -3038,20 +3038,29 @@
     },
     {
       "tappa": "5-1",
-      "voce": "i detti sul grattacielo e l'altezza",
-      "legame": "Chicago è la città dei primi grattacieli.",
-      "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "voce": "i detti sull'alto e il basso",
+      "legame": "Chicago è considerata la patria del grattacielo con lo scheletro d'acciaio.",
+      "curiosita": "Sotto Chicago il terreno è molle: per tenere su i palazzi le fondamenta scendono anche fino alla roccia, a decine di metri.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://raw.githubusercontent.com/GITenberg/Encyclopaedia-Britannica-11th-Edition-Volume-6-Slice-1-Ch-telet--to--Chicago-_31156/master/31156-8.txt",
+        "Encyclopaedia Britannica, 11a ed. (1911), s.v. «Chicago»"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Chicago skyline",
         "Home Insurance Building"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Far alt e bass d'na cosa",
+          "significato": "Malmenare, guastare, rovinare una cosa.",
+          "fonte": "Ferri 1889, s.v. Alt"
+        }
+      ],
+      "sostituita": "i detti sul grattacielo e l'altezza: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "5-2",
@@ -3390,20 +3399,29 @@
     },
     {
       "tappa": "5-14",
-      "voce": "i detti sul fermarsi e il ricominciare",
-      "legame": "Princeton e il problema della fermata: il campo gioca sul fermarsi.",
-      "curiosita": "",
-      "segnalazione": "Cercato nei vocabolari di Ferri (1889), Azzi (1857) e Nannini (1805) (08/12/2026): nessun detto o modo di dire legato a questo campo, né in un campo vicino utilizzabile.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Guidetti, A tavola con gli Este e col dialetto ferrarese (dialettiromagnoli.it), pagina aperta: contiene modi di dire ma senza numeri di pagina utilizzabili"
+      "voce": "i detti sul fermarsi",
+      "legame": "A Princeton, nel 1936, Church dimostrò che certi problemi nessun procedimento li può risolvere: bisogna sapersi fermare.",
+      "curiosita": "Nello stesso anno arrivò a Princeton un giovane studente, Alan Turing, che aveva trovato da solo lo stesso risultato.",
+      "segnalazione": "",
+      "fonti": [
+        "https://archive.org/details/vocabolarioferr00ferrgoog",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Church",
+        "https://plato.stanford.edu/ENTRIES/church-turing/decision-problem.html"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Princeton",
         "Halting problem"
       ],
-      "esempio_noto": ""
+      "esempio_noto": [
+        {
+          "detto": "Far alt",
+          "significato": "Fermarsi, sostare.",
+          "fonte": "Ferri 1889, s.v. Alt"
+        }
+      ],
+      "sostituita": "i detti sul fermarsi e il ricominciare: nei vocabolari di Ferri, Azzi e Nannini non c'è alcun detto su questo campo."
     },
     {
       "tappa": "5-15",

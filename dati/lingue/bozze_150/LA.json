@@ -2440,20 +2440,19 @@
   {
    "tappa": "5-1",
    "voce": "La capra dei Cubs",
-   "latino": "caper emissarius",
-   "legame": "La maledizione della capra del 1945.",
-   "curiosita": "",
+   "latino": "caper",
+   "legame": "Nel 1945 un tifoso non poté entrare con la sua capra nello stadio dei Cubs, a Chicago, e maledisse la squadra.",
+   "curiosita": "La capra si chiamava Murphy. I Cubs aspettarono fino al 2016 per vincere il campionato, ma i giornali parlarono della maledizione solo dagli anni Sessanta.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Britannica"
+   "fonti": [
+    "https://sabr.org/research/article/the-curse-of-the-billy-goat/"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Wrigley Field",
     "Billy goat"
-   ],
-   "verifica_testi_locali": "Passo non trovato: «caper emissarius» è il capro espiatorio della Vulgata (Levitico 16), non in fonti/latino."
+   ]
   },
   {
    "tappa": "5-2",
@@ -2683,21 +2682,21 @@
   },
   {
    "tappa": "5-14",
-   "voce": "L'ignorabimus smentito",
+   "voce": "L'ignorabimus",
    "latino": "ignorabimus",
-   "legame": "Hilbert contro l'ignorabimus.",
-   "curiosita": "",
+   "legame": "Hilbert non accettava che in matematica ci fosse un «ignorabimus», un «non lo sapremo mai». A Princeton, nel 1936, Church gli diede torto.",
+   "curiosita": "Church dimostrò in due pagine che nessun procedimento automatico può decidere tutte le questioni di logica.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Hilbert 1930"
+   "fonti": [
+    "https://plato.stanford.edu/ENTRIES/church-turing/decision-problem.html",
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Church"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Hilbert",
     "Princeton IAS"
-   ],
-   "verifica_testi_locali": "Passo non trovato: l'«ignorabimus» di Du Bois-Reymond e Hilbert è moderno, non in fonti/latino."
+   ]
   },
   {
    "tappa": "5-15",

@@ -2559,14 +2559,14 @@
   {
    "tappa": "5-10",
    "voce": "il lingonsaft",
-   "legame": "Il lingonsaft è lo sciroppo di mirtillo rosso svedese.",
-   "curiosita": "",
+   "legame": "Il lingonsaft è la bevanda svedese fatta con i mirtilli rossi, che a fine estate si raccolgono anche nei boschi intorno a Stoccolma.",
+   "curiosita": "Una volta si conservavano le bacche semplicemente nell'acqua, e quell'acqua si beveva. In Svezia chiunque può raccogliere bacche nei boschi.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Nordiska museet, saft"
+   "fonti": [
+    "https://stockholmmuseum.com/stockholm-unveiled/food-drink/lingon.htm"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "lingonberry saft",
     "Stockholm"
@@ -2895,14 +2895,14 @@
   {
    "tappa": "5-28",
    "voce": "il caffè di Seattle",
-   "legame": "Starbucks nacque a Pike Place Market nel 1971.",
-   "curiosita": "",
+   "legame": "Il primo negozio Starbucks aprì a Seattle nel 1971, vicino al mercato di Pike Place.",
+   "curiosita": "All'inizio non vendeva tazze di caffè, ma solo chicchi, tè e spezie. Il nome viene da un marinaio del romanzo Moby Dick.",
    "segnalazione": "",
-   "fonti": [],
-   "fonti_da_controllare": [
-    "Starbucks Company, storia"
+   "fonti": [
+    "https://historylink.org/file/20292"
    ],
-   "verificata": false,
+   "fonti_da_controllare": [],
+   "verificata": true,
    "termini_immagine": [
     "Pike Place Starbucks",
     "Seattle"

@@ -2228,15 +2228,16 @@
     {
       "tappa": "5-4",
       "voce": "le protesi su misura",
-      "gesto": "modellare il calco di gesso",
-      "legame": "A Bethesda sorge il Walter Reed National Military Medical Center, dove si costruiscono protesi su misura.",
-      "curiosita": "",
-      "segnalazione": "Legame plausibile ma non letto in una fonte; voce debole.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Walter Reed"
+      "gesto": "prendere il calco con il mastice e adattare il pezzo",
+      "legame": "A Bethesda, nell'ospedale militare Walter Reed, si costruiscono protesi su misura per ogni paziente.",
+      "curiosita": "Un paziente voleva tornare a pattinare: per lui hanno costruito protesi che si agganciano alle lame dei pattini da ghiaccio.",
+      "segnalazione": "",
+      "fonti": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5954798/",
+        "P. Liacouras e altri, 3D Printing in Medicine 3 (2017), doi.org/10.1186/s41205-017-0016-1 (PubMed 29782612)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "prosthetic making",
         "protesi artigianale"
@@ -2302,14 +2303,14 @@
       "tappa": "5-8",
       "voce": "il feltro kazako",
       "gesto": "arrotolare e pressare la lana inumidita",
-      "legame": "In Kazakistan, il paese di Bajkonur, il feltro (kyiz) è la base di tende e tappeti tradizionali.",
-      "curiosita": "",
-      "segnalazione": "Legame con Bajkonur solo nazionale: nessun mestiere locale della città.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "UNESCO: Kazakh felt"
+      "legame": "In Kazakistan, il Paese di Bajkonur, con il feltro si copre la yurta, la tenda dei nomadi.",
+      "curiosita": "Di solito gli uomini fanno lo scheletro di legno, e le donne lavorano in gruppo per coperture e decorazioni. Quest'arte è patrimonio immateriale UNESCO.",
+      "segnalazione": "",
+      "fonti": [
+        "https://ich.unesco.org/en/RL/traditional-knowledge-and-skills-in-making-kyrgyz-kazakh-and-karakalpak-yurts-turkic-nomadic-dwellings-02284"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Kazakh felt",
         "kyiz"
@@ -2353,20 +2354,22 @@
     },
     {
       "tappa": "5-11",
-      "voce": "la porcellana di Trenton",
-      "gesto": "colare la barbottina nello stampo",
-      "legame": "Trenton, a pochi chilometri da Princeton, fu un centro americano della porcellana.",
-      "curiosita": "",
-      "segnalazione": "Trenton non è Princeton: legame solo di vicinanza; da confermare.",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Trenton"
+      "voce": "la ceramica di Trenton",
+      "gesto": "colare l'argilla liquida nello stampo",
+      "legame": "Trenton, la capitale del New Jersey, è vicina a Princeton ed era un grande centro americano della ceramica.",
+      "curiosita": "Intorno al 1920 aveva 48 fabbriche di ceramica, nate perché lì vicino c'era l'argilla giusta.",
+      "segnalazione": "",
+      "fonti": [
+        "https://raw.githubusercontent.com/GITenberg/The-Geography-of-New-Jersey_66218/master/66218-0.txt",
+        "The Geography of New Jersey (1921)"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
-        "Lenox Trenton porcelain",
-        "porcellana Trenton"
-      ]
+        "Trenton pottery New Jersey",
+        "ceramica Trenton"
+      ],
+      "sostituita": "la porcellana di Trenton: la fonte aperta parla di ceramica"
     },
     {
       "tappa": "5-12",
@@ -2389,14 +2392,14 @@
       "tappa": "5-13",
       "voce": "gli strumenti scientifici di Cambridge",
       "gesto": "limare e tornire pezzi di precisione",
-      "legame": "Cambridge ebbe la Cambridge Scientific Instrument Company.",
-      "curiosita": "",
+      "legame": "La Cambridge Scientific Instrument Company costruiva strumenti di precisione per gli scienziati di Cambridge.",
+      "curiosita": "La fondò nel 1881 Horace Darwin, ingegnere. Il suo microtomo tagliava fettine sottilissime da guardare al microscopio, e rimase quasi uguale per novant'anni.",
       "segnalazione": "",
-      "fonti": [],
-      "fonti_da_controllare": [
-        "Whipple Museum"
+      "fonti": [
+        "https://cudl.lib.cam.ac.uk/collections/csic"
       ],
-      "verificata": false,
+      "fonti_da_controllare": [],
+      "verificata": true,
       "termini_immagine": [
         "Cambridge Scientific Instrument Company",
         "strumenti scientifici Cambridge"
