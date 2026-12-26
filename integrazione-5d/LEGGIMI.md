@@ -1,7 +1,7 @@
 ---
 titolo: "I cinque duchi 5d: sorgenti della versione nuova, da integrare"
 tipo: piano
-versione: 0.2
+versione: 0.3
 data: 2026-12-26
 autore: Pietro Fabbri (con Claude)
 documenti collegati: AGENTS.md, FONTI-E-LICENZE.md
@@ -15,30 +15,46 @@ documenti collegati: AGENTS.md, FONTI-E-LICENZE.md
 
 | cartella | contenuto | stato |
 |---|---|---|
-| `cinque-duchi-livello-1/sorgenti/` | il gioco nuovo: tutorial, tappe 1-1 e 1-2, personaggi 3D | versione corrente |
-| `video-ritocchi/` | `apertura.mp4` (105,8 s) e `loggia.mp4` (68,8 s, dalla tappa 1 alla 2), sottotitoli, sorgenti dei ritocchi | versione corrente |
-| `video-apertura/versione-2/` | sorgenti dell'apertura e personaggi per il gioco | il filmato finito è `video-ritocchi/apertura.mp4` |
-| `video-apertura/sorgenti/` | sorgenti della prima versione dell'apertura: la seconda ne usa cartelli, testi e audio | superata, serve per ricostruire |
-| `video-tappa-1-2/sorgenti/` | sorgenti di «loggia», il passaggio dalla tappa 1 alla 2 | base dei ritocchi |
-| `video-testi-nuovi/` | i due script che cambiano i testi, usati prima dei ritocchi | base dei ritocchi |
-| `video-tappa-2-3/` | film del capitolo 3 (69 s), sottotitoli, sorgenti | **bozza, NON ANCORA APPROVATA** |
+| `cinque-duchi-livello-1/sorgenti/` | il gioco nuovo: tutorial, tappe 1-1 e 1-2, personaggi 3D | corrente, con le correzioni del 26/12 |
+| `video-correzioni/` | **i film da usare**: `apertura.mp4` (105,8 s) e `loggia.mp4` (68,8 s, dalla tappa 1 alla 2), con sottotitoli e script cambiati | correnti |
+| `video-correzioni/`, «dalla tappa 2 alla 3» | film del capitolo 3 (76,2 s) e `tappa-3.vtt` | **bozza, NON ANCORA APPROVATA** |
+| `video-apertura/versione-2/intermedi/` | cartelle di lavoro `film` e `film2`: sala, personaggi, piazza | per ricostruire |
+| `video-tappa-1-2/intermedi/` | cartella di lavoro `film3`: bottega, cantiere, testi e cartelli in uso per tutti e due i film | per ricostruire |
+| `video-tappa-2-3/sorgenti/` | sorgenti del capitolo 3; le versioni nuove di `scena4.js`, `suono4.py`, `monta4.py` sono in `video-correzioni/sorgenti/` | per ricostruire |
+| `video-apertura/versione-2/personaggi-per-il-gioco/` | personaggi alleggeriti per il gioco | corrente |
+| film e `.vtt` in `video-ritocchi/` e `video-tappa-2-3/` | versioni di prima delle correzioni: Maurelio senza Voghenza, la Macchia che vola | **superati, non usare** |
+| `video-apertura/sorgenti/`, `video-tappa-1-2/sorgenti/`, `video-testi-nuovi/`, `video-ritocchi/sorgenti/` | script delle stesure precedenti | storico |
 
 ## Voci
 
-Nei tre film **non c'è nessuna voce**, né registrata né sintetica. Le battute sono solo scritte, a schermo e nei `.vtt`. L'audio è musica ed effetti generati dagli script `suono.py`, `suono_r.py` e `suono4.py`. Controllo del 26/12/2026: la colonna sonora rigenerata dagli script coincide con quella dei tre film (correlazione 0,99; mai sotto 0,95 in nessun secondo).
-Anche il gioco non ha voci: in `loggia.js` l'elenco `VOCI` è vuoto e aspetta una registrazione vera in ferrarese.
+Nei tre film **non c'è nessuna voce**, né registrata né sintetica. Le battute sono solo scritte, a schermo e nei `.vtt`. L'audio è musica ed effetti generati dagli script. Controllo del 26/12/2026: la colonna sonora rigenerata dagli script coincide con quella dei tre film corretti (correlazione 0,99; mai sotto 0,95 in nessun secondo).
+Nei sorgenti del gioco l'elenco `VOCI` di `loggia.js` è vuoto e aspetta una registrazione vera in ferrarese. `tutorial.js` richiama però `maurelio.mp4`, un film doppiato che non è stato fatto qui e che non è nel ramo.
 
-## Che cosa è rimasto fuori
+## Che cosa manca
 
-- **Filmati LIS originali** (`sorgenti/segni/` e `sorgenti/src/segni/filmati/`). La licenza, CC BY-NC-SA 4.0, ne permetterebbe la copia con attribuzione, ma mostrano persone vere e il gioco non li usa. Qui ci sono solo i disegni ricavati, che il gioco usa. Dove `FONTI.md` parla di `filmati/`, si riferisce a questa cartella assente.
-- **I due film uniti** («film fin qui», 42 e 58 MB): sono i film di questo ramo messi in fila.
-- **Il filmato dell'apertura versione 2** (26 MB): superato da `video-ritocchi/apertura.mp4`.
+- **Filmati LIS originali**. La licenza, CC BY-NC-SA 4.0, ne permetterebbe la copia con attribuzione, ma mostrano persone vere e il gioco non li usa. Qui ci sono solo i disegni ricavati. Dove `FONTI.md` parla di `filmati/`, si riferisce a una cartella assente. Anche in `film3/gioco_r.html` i filmati sono stati sostituiti con i disegni: nei film non si vedono.
+- **`maurelio.mp4`** e la sua copertina, richiamati dal gioco.
+- **`film2/figure.pkl`** (34 MB compresso): si rifà in pochi secondi con `figure.py` (numpy, scipy, scikit-image). Il risultato è identico all'originale.
+- **File .blend e sfondi della sala**: non sono mai esistiti. La scena nasce ogni volta da `sala.py` e `bottega24.py`, con Blender come modulo Python (`bpy`).
+- **Fotogrammi e audio .wav**: si rigenerano.
+- **I film uniti** («film fin qui») e il primo filmato dell'apertura versione 2: doppioni o superati.
+- **three.js e i caratteri** per ricostruire il gioco (Jost, Grenze Gotisch, Atkinson Hyperlegible, Alegreya).
 
 ## Per ricostruire
 
-- **Gioco**: da `cinque-duchi-livello-1/sorgenti/`, `python3 costruisci.py <three.min.js> <cartella font>`. three.js e i caratteri (Jost, Grenze Gotisch, Atkinson Hyperlegible, Alegreya) non sono nel ramo.
-- **Film**: gli script si possono leggere e riusare, ma da soli non bastano. Hanno percorsi fissi della macchina su cui sono nati (`/home/user/film…`) e usano file intermedi che non sono qui (fotogrammi, `figure.pkl`, `testi.json`). L'ordine dei passaggi è: `video-apertura/sorgenti`, `video-apertura/versione-2/sorgenti` e `video-tappa-1-2/sorgenti`, `video-testi-nuovi`, `video-ritocchi/sorgenti`.
-- `figure_dati.js` e `figure_dati_gioco.js` sono lo stesso file, tenuto in tutte e due le cartelle per non cambiare i percorsi.
+**Gioco**: da `cinque-duchi-livello-1/sorgenti/`, `python3 costruisci.py <three.min.js> <cartella font>`.
+
+**Apertura e loggia**:
+1. Copiare `film` e `film2` (da `video-apertura/versione-2/intermedi/`) e `film3` (da `video-tappa-1-2/intermedi/`) in `/home/user/`: gli script usano quei percorsi.
+2. In `film2`: `python3 figure.py` crea `figure.pkl`. **I volti si cambiano in `figure.py`**; poi si rifà `figure_dati.js` con `esporta.py`.
+3. Scene in Blender: `film2/sala_tutto.sh` e `film2/inter.sh` per la sala, `film3/bottega24.py` per la bottega.
+4. Scene disegnate: `film2/monta2.py` e `film3/monta3m.py` creano le pagine, `gira.js` e `gira3m.js` i fotogrammi. Gli script cercano Playwright e Chrome in percorsi fissi, da adattare.
+5. Audio: `film/suono.py` (il percorso di `musica.js` va adattato) e `film3/suono_r.py`.
+6. Montaggio: `film3/rimonta_r.py A` per l'apertura, `B` per la loggia.
+
+La Macchia che striscia è già in questi file. `video-correzioni/sorgenti/nuovo_mostro.py` è lo script che l'ha messa: per il capitolo 3 va applicato anche a `video-tappa-2-3/sorgenti/base.js`, che è ancora quello vecchio.
+
+**Provato il 26/12/2026** con i soli file del ramo: `figure.py`, il montaggio delle due pagine e tre fotogrammi di scene disegnate. **Non provati**: le scene in Blender e il rifacimento completo di un film.
 
 ## Licenze e attribuzioni
 
@@ -54,5 +70,6 @@ Anche il gioco non ha voci: in `loggia.js` l'elenco `VOCI` è vuoto e aspetta un
 
 ## Registro delle modifiche
 
+- **0.3** (26/12/2026): aggiunti i film corretti, le correzioni ai testi del gioco e i file intermedi; segnate le versioni superate.
 - **0.2** (26/12/2026): aggiunti i sorgenti del passaggio 1-2, della prima apertura e gli script dei testi nuovi.
 - **0.1** (26/12/2026): prima consegna.
