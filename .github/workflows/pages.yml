@@ -1,8 +1,7 @@
-# Pubblica il prototipo su GitHub Pages a ogni push sul ramo main.
-# 1) rigenera prototipo/index.html dai sorgenti (Python, nessuna dipendenza esterna)
-# 2) pubblica la cartella prototipo/ su https://<utente>.github.io/i-cinque-duchi/
+# Pubblica il gioco su GitHub Pages a ogni push sul ramo main.
+# Pubblica la cartella gioco/ (pagina costruita da sorgenti/gioco/ e film) su https://<utente>.github.io/i-cinque-duchi/
 # Prerequisito (una volta sola): Settings → Pages → Build and deployment → Source: "GitHub Actions".
-name: Pubblica il prototipo
+name: Pubblica il gioco
 
 on:
   push:
@@ -23,16 +22,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Rigenera il prototipo
-        working-directory: sorgenti
-        run: python3 build_mappa_html.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: prototipo
+          path: gioco
 
   deploy:
     needs: build

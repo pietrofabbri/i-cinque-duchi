@@ -34,6 +34,14 @@ La misura del 01/10/2026 resta valida e va ricordata accanto ai file: **le sagom
 
 - **Terrarium tiles**, derivati da SRTM, da AWS Open Data: **nessuna registrazione**, una richiesta HTTP per tassello. Usati solo per la quota, la pendenza, l'esposizione e il rilievo locale di ogni città: `sorgenti/gis/rilievo.py`, che verifica i numeri su 14 punti ad altitudine nota e riporta un errore medio assoluto di 12,6 m. Formato e uso in `docs/videogioco-5-duchi-luoghi-edifici.md` §4.
 
+## Il gioco nuovo e i film (26/12/2026)
+
+- **Segni LIS disegnati** (`sorgenti/gioco/src/segni/*.mp4`, incorporati in `gioco/index.html`): opera derivata dai filmati della «Grammatica della lingua dei segni italiana (LIS)», a cura di C. Branchini e L. Mantovan, Edizioni Ca' Foscari 2022, **CC BY-NC-SA 4.0**. Citare la fonte, niente uso commerciale, stessa licenza. Dettagli in `sorgenti/gioco/src/segni/FONTI.md`.
+- **Musica**: balli di Domenico da Piacenza (pubblico dominio), dalla trascrizione ABC di Monica Cellio (`rendance_abc`). **La licenza della trascrizione non è annotata: da verificare.**
+- **Loggia dei Merciai**: ricavata dal disegno di J. Ruskin, 1849 (pubblico dominio).
+- **Codice e caratteri**: three.js (MIT); Jost, Grenze Gotisch, Atkinson Hyperlegible, Alegreya (SIL OFL).
+- **Voci di `gioco/maurelio.mp4`**: sintetiche, prodotte con Qwen3-TTS (Apache 2.0). Non imitano nessuna persona.
+
 ## Immagini usate come riferimento o come base
 
 Wikimedia Commons, file consultati il 30/09/2026.

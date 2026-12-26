@@ -1,0 +1,163 @@
+{
+"dur": [
+7.6,
+4.2,
+6,
+7.5,
+6.5,
+8.2,
+7.8,
+2.7,
+5.4
+],
+"parla": [
+[
+0.9,
+5.2
+],
+[
+5.3,
+7.08
+],
+[
+0.5,
+3.92
+],
+[
+0.6,
+5.6
+],
+[
+0.6,
+7.0
+],
+[
+0.6,
+2.48
+],
+[
+3.4,
+6.11
+],
+[
+0.6,
+4.8
+],
+[
+5.3,
+7.79
+],
+[
+0.6,
+4.16
+],
+[
+4.7,
+7.4
+],
+[
+0.4,
+2.2
+]
+],
+"pani": 0.62,
+"metri": 0.84,
+"testi": [
+[
+0,
+0.85,
+5.5,
+"fantasia",
+"Ecco, adesso sai muoverti. Andiamo da Maurelio.",
+"Il paggio"
+],
+[
+0,
+5.25,
+7.38,
+"fantasia",
+"Il santo? E dov’è?",
+"Borso"
+],
+[
+1,
+0.45,
+4.15,
+"fantasia",
+"È lì. Ma la Macchia gli ha portato via quasi tutto.",
+"Il paggio"
+],
+[
+2,
+0.5499999999999999,
+5.9,
+"fantasia",
+"Sono Maurelio. Di me si racconta molto, ma si sa poco.",
+"San Maurelio"
+],
+[
+3,
+0.5499999999999999,
+7.3,
+"racconta",
+"Si dice che fui vescovo della Chiesa nata a Voghenza, poi passata sul Po.",
+"San Maurelio"
+],
+[
+4,
+0.5499999999999999,
+2.78,
+"fantasia",
+"La mia festa è il 7…",
+"San Maurelio"
+],
+[
+4,
+3.35,
+6.41,
+"fantasia",
+"Eccola! Si è mangiata la parola!",
+"Il paggio"
+],
+[
+5,
+0.5499999999999999,
+5.1,
+"fantasia",
+"Sette. Sette che cosa? Sette pani? Sette metri?",
+"Borso"
+],
+[
+5,
+5.25,
+8.09,
+"fantasia",
+"È proprio quello che ci manca.",
+"Il paggio"
+],
+[
+6,
+0.5499999999999999,
+4.46,
+"fantasia",
+"Una traccia, da sola, non parla.",
+"San Maurelio"
+],
+[
+6,
+4.65,
+7.7,
+"fantasia",
+"Vuoi imparare a farla parlare?",
+"San Maurelio"
+],
+[
+7,
+0.35000000000000003,
+2.5,
+"fantasia",
+"Sì. Proviamo.",
+"Borso"
+]
+]
+}

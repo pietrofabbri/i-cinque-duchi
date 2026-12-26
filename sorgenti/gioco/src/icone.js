@@ -1,0 +1,55 @@
+// ===== ICONE: figure semplici a tratto, usate sugli stendardi e nelle prove =====
+const N_ = '#2b1a10', svg = (s, w = 64) => `<svg viewBox="0 0 ${w} 64" fill="none" stroke="${N_}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${s}</svg>`;
+const testo_ = (t, s = 34, y = 44, c = N_, x = 32) => `<text x="${x}" y="${y}" font-family="Alegreya,serif" font-weight="700" font-size="${s}" text-anchor="middle" fill="${c}" stroke="none">${t}</text>`;
+const PENT = '<path d="M10 30h44l-4 24q-18 6-36 0z" fill="#8a7f86"/><path d="M6 34h5M53 34h5"/>', AGL = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M0-14q-1 7-8 11-6 5-3 11 11 7 22 0 3-6-3-11-7-4-8-11z" fill="#fff6e6"/><path d="M0-6v15M-5 0q-2 5-1 9M5 0q2 5 1 9"/></g>`;
+const TESTA = (x, y, r, c = '#eec3a0') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+const ICO = {
+  dato: svg('<rect x="9" y="12" width="46" height="40" rx="4" fill="#ffffff"/>' + testo_('7', 38, 45)),
+  calendario: svg('<rect x="9" y="12" width="46" height="42" rx="3" fill="#ffffff"/><path d="M9 24h46" /><path d="M9 24v-9q0-3 3-3h40q3 0 3 3v9z" fill="#d8452a"/><path d="M20 7v9M44 7v9"/>' + testo_('7', 27, 49)),
+  pani: svg([[17, 24], [32, 17], [47, 24], [14, 38], [32, 34], [50, 38], [32, 50]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="9" ry="6" fill="#d79a3a"/>`).join('')),
+  metro: svg('<rect x="5" y="24" width="54" height="17" fill="#f3cf62"/><path d="M12 24v7M19 24v10M26 24v7M33 24v10M40 24v7M47 24v10M54 24v7"/>'),
+  mitra: svg('<path d="M14 46q-3-22 18-38 21 16 18 38z" fill="#ffffff"/><path d="M14 46h36v8H14z" fill="#d9a53a"/><path d="M32 12v34M24 28h16"/>'),
+  cattedrale: svg('<path d="M6 56V28l9-14 9 14 8-18 8 18 9-14 9 14v28z" fill="#e9edf5"/><path d="M27 56V44q5-8 10 0v12z" fill="#6b4a36"/><circle cx="32" cy="28" r="4" fill="#4c86c2"/><path d="M12 38v8M18 38v8M46 38v8M52 38v8"/>'),
+  lega: svg('<circle cx="15" cy="32" r="9" fill="#4c86c2"/><circle cx="49" cy="32" r="9" fill="#d8452a"/><path d="M24 32q8-14 16 0" stroke="#b07a10" stroke-width="4"/>'),
+  aglio: svg(AGL(32, 34, 1.7)),
+  pienoAglio: svg(PENT + AGL(20, 25, .8) + AGL(33, 21, .85) + AGL(46, 25, .8)), pocoAglio: svg(PENT + AGL(32, 23, .8)), senzaAglio: svg(PENT + '<path d="M20 22q3-5 0-10M32 22q3-5 0-10M44 22q3-5 0-10"/>'),
+  cuoco: svg('<path d="M18 30q-10-2-8-11 3-8 11-6 4-8 11-8t11 8q8-2 11 6 2 9-8 11v10H18z" fill="#ffffff"/>' + TESTA(32, 47, 11) + '<path d="M22 47q10 8 20 0"/>'),
+  popolo: svg(TESTA(14, 26, 7) + TESTA(50, 26, 7) + '<path d="M4 54q0-18 10-18t10 18M40 54q0-18 10-18t10 18" fill="#a98458"/>' + TESTA(32, 20, 8) + '<path d="M19 56q0-24 13-24t13 24z" fill="#8fa86a"/>'),
+  corona: svg('<path d="M9 48 6 20l14 12 12-20 12 20 14-12-3 28z" fill="#d9a53a"/><path d="M9 54h46"/>'),
+  fumo: svg('<path d="M8 46h38l12-8" /><path d="M8 46q0 8 10 8h18q10 0 10-8z" fill="#c0653a"/><path d="M18 36q6-6 0-13t2-14M32 36q6-6 0-13t2-14"/>'),
+  mulino: svg('<circle cx="32" cy="30" r="19" fill="#e9edf5"/><circle cx="32" cy="30" r="4" fill="#8a5636"/><path d="M32 11v38M13 30h38M19 17l26 26M45 17 19 43"/><path d="M4 56q7-6 14 0t14 0 14 0 14 0" stroke="#2f6fae" stroke-width="4"/>'),
+  ognuno: svg('<circle cx="16" cy="18" r="10" fill="#d79a3a"/><path d="M16 8v20M6 18h20"/><circle cx="48" cy="18" r="10" fill="#8fa86a"/><path d="M48 8v20M38 18h20"/><path d="M31 58q-14-8-15-26" stroke="#2f6fae" stroke-width="5"/><path d="M33 58q14-8 15-26" stroke="#2f6fae" stroke-width="5"/>'),
+  rotto: svg('<circle cx="32" cy="32" r="21" fill="#d9c3a0"/><path d="M32 11v13M32 53V40M11 32h11M53 32H42M22 18l8 9 -5 6 11 5-3 10" stroke-width="3.4"/>'),
+  insieme: svg('<circle cx="32" cy="24" r="16" fill="#d79a3a"/><path d="M32 8v32M16 24h32"/>' + TESTA(12, 48, 6) + TESTA(32, 52, 6) + TESTA(52, 48, 6)),
+  ambra: svg('<path d="M12 18q20 18 40 0" />' + [[14, 24, 5], [21, 32, 7], [32, 37, 9], [43, 32, 7], [50, 24, 5]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#e8922a"/>`).join('')),
+  vino: svg('<path d="M18 8h28q2 24-14 26Q16 32 18 8z" fill="#ffffff"/><path d="M18 18h28q-2 14-14 16-12-2-14-16z" fill="#8e2440"/><path d="M32 34v18M20 55h24"/>'),
+  vento: svg('<path d="M6 24h34q9 0 8-8-3-7-10-3M6 34h46q8 1 6 9-4 6-10 2M6 44h24q8 1 6 8-3 5-8 2" stroke="#2f6fae" stroke-width="3.6"/>'),
+  luna: svg('<path d="M42 8A26 26 0 1 0 54 46 21 21 0 0 1 42 8z" fill="#f3cf62"/>'),
+  vena: svg('<path d="M6 30q14-14 26 0t26-4" stroke="#8c2320" stroke-width="6"/><path d="M32 30q4 14 14 20" stroke="#8c2320" stroke-width="4"/>'),
+  sole: svg('<circle cx="32" cy="32" r="13" fill="#f3cf62"/><path d="M32 6v8M32 50v8M6 32h8M50 32h8M14 14l5 5M45 45l5 5M50 14l-5 5M19 45l-5 5"/>'),
+  figlio: svg(TESTA(23, 16, 8) + '<path d="M11 56q0-28 12-28t12 28z" fill="#4c86c2"/>' + TESTA(46, 32, 6) + '<path d="M38 56q0-16 8-16t8 16z" fill="#d8452a"/><path d="M34 42l5 4"/>'),
+  cucchiaio: svg('<ellipse cx="22" cy="20" rx="11" ry="13" transform="rotate(-40 22 20)" fill="#d5d2ca"/><path d="M30 30l24 26" stroke-width="5"/>'), presto: svg('<circle cx="32" cy="34" r="21" fill="#ffffff"/><path d="M32 34V20M32 34l9 6M26 6h12"/>'),
+  cuculo: svg('<path d="M8 40q8-20 26-20 2-10 11-9 8 1 8 9l7 3-8 3q-2 20-24 20-8 0-20 10z" fill="#8fa3b8"/><circle cx="46" cy="20" r="1.6" fill="#2b1a10"/><path d="M22 36q10 8 18-2"/>'),
+  liuto: svg('<path d="M32 26q17 8 17 20 0 13-17 13T15 46q0-12 17-20z" fill="#c98a45"/><path d="M29 28V9h6v19" fill="#6b4a36"/><path d="M28 9l3-6h9l-5 6z" fill="#8a5636"/><circle cx="32" cy="41" r="5" fill="#2b1a10"/><path d="M26 52h12"/>'),
+  fornace: svg('<path d="M7 57V40q3-20 18-23V6h14v11q15 3 18 23v17z" fill="#c0573a"/><path d="M21 57V46q11-13 22 0v11z" fill="#2b1a10"/><path d="M32 57q-9-4-3-10 2-2 2-6 9 6 6 12-1 3-5 4z" fill="#f2a030"/>'),
+  brocca: svg('<path d="M22 6h20l-4 9q13 8 13 24 0 13-9 19H22q-9-6-9-19 0-16 13-24z" fill="#c96a35"/><path d="M41 14q16 0 12 18"/><path d="M15 36q6-6 11 0t11 0 13 0" stroke="#5fa3d6" stroke-width="4.4"/>'),
+  gola: svg('<path d="M20 6q0 14-2 20L6 34v24h52V34L46 26q-2-6-2-20" fill="#eec3a0"/><path d="M25 30l7 8 7-8M32 38v9" stroke="#a3202f" stroke-width="4"/>'),
+  mani: svg('<path d="M14 56V34L8 22q0-4 4-3l6 9V9q3-4 6 0v15-18q3-4 6 0v18-15q3-4 6 0v18-11q3-4 6 0v22q0 14-8 18v2z" transform="translate(4 2)" fill="#eec3a0"/>'),
+  viso: svg('<path d="M14 28q0-20 18-20t18 20q0 28-18 28T14 28z" fill="#eec3a0"/><path d="M21 24q4-4 8 0M35 24q4-4 8 0M25 42q7 7 14 0M32 28v8l-3 1"/><circle cx="25" cy="29" r="1.6" fill="#2b1a10"/><circle cx="39" cy="29" r="1.6" fill="#2b1a10"/>'),
+  spazio: svg('<path d="M10 22 32 10l22 12v22L32 56 10 44z" fill="#dcebf5"/><path d="M10 22l22 12 22-12M32 34v22"/>'),
+  voce: svg('<path d="M10 24h10l14-12v40L20 40H10z" fill="#f3cf62"/><path d="M42 24q6 8 0 16M49 17q12 15 0 30"/>'),
+  fiume: svg('<path d="M4 20q8-8 16 0t16 0 16 0 8-3M4 34q8-8 16 0t16 0 16 0 8-3M4 48q8-8 16 0t16 0 16 0 8-3" stroke="#2f6fae" stroke-width="4.4"/>'),
+  teatro: svg('<path d="M10 12q22 8 44 0 2 34-22 42Q8 46 10 12z" fill="#ffffff"/><path d="M19 27q5-5 9 0M36 27q5-5 9 0M22 44q10-9 20 0"/>'),
+  mappa: svg('<path d="M6 14l17-5 18 5 17-5v41l-17 5-18-5-17 5z" fill="#e9edf5"/><path d="M23 9v41M41 14v41"/><path d="M10 34q14-10 26 0t20-6" stroke="#2f6fae" stroke-width="4"/>'),
+  gatto: svg('<path d="M14 56V26l-2-16 11 8h18l11-8-2 16v30z" fill="#8a8f9c"/><circle cx="24" cy="30" r="2.4" fill="#2b1a10"/><circle cx="40" cy="30" r="2.4" fill="#2b1a10"/><path d="M29 37h6l-3 4zM32 41v4M10 36l11 2M54 36l-11 2M10 44l11-2M54 44l-11-2"/>'),
+  topo: svg('<circle cx="17" cy="18" r="11" fill="#e2a596"/><circle cx="47" cy="18" r="11" fill="#e2a596"/><path d="M14 34q0-16 18-16t18 16q-2 18-18 24-16-6-18-24z" fill="#b9bfca"/><circle cx="25" cy="34" r="2.6" fill="#2b1a10"/><circle cx="39" cy="34" r="2.6" fill="#2b1a10"/><circle cx="32" cy="52" r="4" fill="#d8452a"/>'),
+  albero: svg('<path d="M28 58V38h8v20z" fill="#8a5636"/><circle cx="32" cy="24" r="18" fill="#5fae7a"/><path d="M24 20q4 5 8 0M34 29q4 4 7 0"/>'),
+  casetta: svg('<path d="M12 30v26h40V30" fill="#fff"/><path d="M5 32 32 9l27 23z" fill="#d8452a"/><path d="M27 56V41h10v15z" fill="#8a5636"/>'),
+  ponte: svg('<path d="M4 26h56v10H4z" fill="#c9ced8"/><path d="M8 36v18M56 36v18M8 54q4-18 24-18t24 18" /><path d="M4 58h56" stroke="#2f6fae" stroke-width="4"/>'),
+  libro: svg('<path d="M32 16q-12-8-26-4v38q14-4 26 4 12-8 26-4V12q-14-4-26 4z" fill="#fff"/><path d="M32 16v38M12 22q8-1 14 3M12 31q8-1 14 3M52 22q-8-1-14 3M52 31q-8-1-14 3"/>'),
+  sIT: svg(testo_('IT', 44, 47)), sFE: svg(testo_('FE', 44, 47)), sLA: svg(testo_('LA', 44, 47)), sEN: svg(testo_('EN', 42, 47)), sLIS: null, sEL: svg(testo_('Αα', 42, 47)),
+  pi: svg(testo_('Π', 54, 51)), vv: svg(testo_('V', 54, 51)), aa: svg(testo_('Aa', 44, 47)), acca: svg(testo_('38', 38, 45)),
+};
+ICO.sLIS = ICO.mani;
+// immagine a solo inchiostro per le stoffe dello stendardo
+const icoInchiostro = (k, poi) => { const im = new Image(); im.onload = () => poi(im); im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(ICO[k].replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" ').replace(/fill="#(?!2b1a10)[0-9a-f]{6}"/g, 'fill="#fff"').replace(/stroke="#[0-9a-f]{6}"/g, 'stroke="#000"')); };
