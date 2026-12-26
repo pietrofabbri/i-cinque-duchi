@@ -2,8 +2,9 @@
 // Servono FIG_DATI (figure_dati.js) e i ritocchi agli shader elencati in monta2.py (#ifdef FIG).
 const FIG_MOT = { value: null }, FIG_GEO = {};
 { const im = new Image(); const t = new THREE.Texture(im); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; t.generateMipmaps = true; t.minFilter = THREE.LinearMipmapLinearFilter; im.onload = () => { t.needsUpdate = true; FIG_MOT.pronto = true; }; im.src = FIG_DATI.mot; FIG_MOT.value = t; }
+const FIG_TV = { value: null }; { const im = new Image(), t = new THREE.Texture(im); t.anisotropy = 8; t.generateMipmaps = true; t.minFilter = THREE.LinearMipmapLinearFilter; im.onload = () => { t.needsUpdate = true; FIG_TV.pronto = true; }; im.src = FIG_VOLTI; FIG_TV.value = t; }
 const FIG_BUF = Uint8Array.from(atob(FIG_DATI.b), c => c.charCodeAt(0)).buffer;
-function figMat(onda) { return new THREE.ShaderMaterial({ glslVersion: THREE.GLSL3, vertexShader: VERT, fragmentShader: FRAG, defines: { FIG: 1 }, uniforms: Object.assign({ uMot: FIG_MOT, uOnda: onda }, U), side: THREE.DoubleSide }); }
+function figMat(onda) { return new THREE.ShaderMaterial({ glslVersion: THREE.GLSL3, vertexShader: VERT, fragmentShader: FRAG, defines: { FIG: 1 }, uniforms: Object.assign({ uMot: FIG_MOT, uVolti: FIG_TV, uOnda: onda }, U), side: THREE.DoubleSide }); }
 function figGeo(nome, i) {
   const k = nome + i; if (FIG_GEO[k]) return FIG_GEO[k];
   let [, o, nv, ni] = FIG_DATI.g[nome][i]; const g = new THREE.BufferGeometry(), al = n => n + (4 - n % 4) % 4, P = new Int16Array(FIG_BUF, o, nv * 3), p = new Float32Array(nv * 3); for (let j = 0; j < nv; j++) { p[j * 3] = P[j * 3] / 8000; p[j * 3 + 1] = P[j * 3 + 1] / 8000 + 2; p[j * 3 + 2] = P[j * 3 + 2] / 8000; } o += al(nv * 6);

@@ -42,7 +42,7 @@ layout(location=0) out vec4 g0; layout(location=1) out vec4 g1; layout(location=
 in vec3 vW,vN,vCol; in vec4 vAux; in vec2 vUv,vExt; in float vZ;
 uniform float uT,uDraw,uGold,uAspect; uniform vec3 uSun,uPlayer; uniform vec4 uSpot[11]; uniform sampler2D uShadow; uniform mat4 uShadowM; uniform mat4 projectionMatrix;
 #ifdef FIG
-uniform sampler2D uMot;
+uniform sampler2D uMot;uniform sampler2D uVolti;
 #endif
 #ifdef TEX
 uniform sampler2D uTex; uniform float uTint;
@@ -57,7 +57,8 @@ void main(){
 
 #ifdef FIG
   {float mt=floor(vExt.x+.5),ao=vAux.w;vec3 b=vCol*vCol;vec3 V=normalize(cameraPosition-vW);float met=0.,ru=.6,sheen=0.,sss=0.,co=0.;
-   if(mt>8.5){vec2 q=mt<9.5?vUv*vec2(9.,2.6):vUv*vec2(1.,3.4);float f=texture(uMot,q).r;if(mt<9.5){b=mix(b,vec3(.80,.47,.13),f);met=f*.8;}else{b=mix(vec3(.72,.42,.12),vec3(.32,.03,.035),f);met=.6*(1.-f);}ru=.42;
+   if(mt>10.5){b=texture(uVolti,vec2(vUv.x*.25,vUv.y)).rgb;b=mix(b,b*b,.5)*b;ru=.52;sss=1.;}
+   else if(mt>8.5){vec2 q=mt<9.5?vUv*vec2(9.,2.6):vUv*vec2(1.,3.4);float f=texture(uMot,q).r;if(mt<9.5){b=mix(b,vec3(.80,.47,.13),f);met=f*.8;}else{b=mix(vec3(.72,.42,.12),vec3(.32,.03,.035),f);met=.6*(1.-f);}ru=.42;
      vec2 dq=vec2(dFdx(f),dFdy(f));vec3 X=dFdx(vW),Y=dFdy(vW);vec3 gr=cross(Y,N)*dq.x+cross(N,X)*dq.y;float de=dot(X,cross(Y,N));N=normalize(N-gr/(abs(de)+1e-7)*sign(de)*.010*clamp(1.-vZ/40.,0.,1.));sheen=.15;}
    else if(mt<.5){ru=.45;sss=1.;} else if(mt<1.5){ru=.07;co=1.;} else if(mt<2.5){ru=.5;sheen=.2;} else if(mt<3.5){ru=.85;sheen=.7;} else if(mt<4.5){ru=.8;sheen=.1;} else if(mt<5.5)ru=.45; else if(mt<6.5){met=1.;ru=.25;} else {ru=.12;co=1.;}
    float nl=dot(N,uSun),sh=ombra(vW,N);float w=sss*.35+.08;float dif=clamp((nl+w)/(1.+w),0.,1.)*mix(sh,1.,sss*.12);vec3 L=vec3(1.62,1.42,1.16)*dif;L=mix(L,L*vec3(1.12,.93,.84),sss*(1.-dif));

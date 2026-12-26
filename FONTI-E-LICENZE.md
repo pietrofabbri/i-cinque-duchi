@@ -87,6 +87,18 @@ Sono state **respinte** otto immagini perché non ritraevano la persona (tra cui
   - L'edizione del 1928 **modernizza la grafia** (sciolto, né, v'è) e conserva la *rima extranea* (sette versi invece di otto). Le **parafrasi, i temi, i moti e le emozioni sono di questo progetto**, non del testo: non sono una traduzione e non possono essere citate come versi dell'Ariosto.
   - **Non è la princeps del 1516.** Il riscontro con l'edizione di Project Gutenberg (che contiene i soli canti 1-16) ha trovato tre differenze sulle 23 citazioni confrontabili: un verso in più nel canto 5 ottava 23, l'apostrofo eliso in 1,9 e una variante di accordo in 5,18. Nessuna cambia l'insegnamento della tappa.
 
+## Volti delle figure e voci dei film
+
+I dipinti sono in pubblico dominio. Le fotografie vengono da Wikimedia Commons e sono in `sorgenti/figure/ritratti/`; i volti del gioco e dei film ne sono opere derivate.
+
+- **Borso d'Este e il paggio**: Francesco del Cossa, *Aprile*, Palazzo Schifanoia, particolare. Foto di Nicola Quirico, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Borso_d%27Este,_April,_Palazzo_Schifanoia_(Ferrara)_-_detail.jpg). Le tessere di colore ricavate da questa foto (`FIG_VOLTI` in `figure_dati.js`) hanno la stessa licenza.
+- **San Maurelio**: Cosmè Tura, *Santi Paolo e Maurelio con Bartolomeo Roverella*. Wikimedia Commons lo dichiara in pubblico dominio (riproduzione fedele di un'opera bidimensionale).
+- **Papa Paolo II** (solo film di apertura): *Portrait of Paolo II*, Wikimedia Commons. **Licenza da controllare** sulla pagina del file.
+- **Cortigiani** (solo film di apertura): Palazzo Schifanoia, Salone dei Mesi, marzo e aprile, Wikimedia Commons. **Autore e licenza delle foto da controllare** sulle pagine dei file.
+- **Punti del volto**: MediaPipe Face Landmarker, Apache 2.0. Serve solo a costruire i volti, non è nel gioco.
+- **Voci**: sintetiche, fatte con VoxCPM2 (Apache 2.0). Non imitano nessuna persona reale.
+- **Musica**: balli di Domenico da Piacenza (pubblico dominio), dalla trascrizione ABC di Monica Cellio (`rendance_abc`). **Licenza della trascrizione da verificare.**
+
 ## Testi di riferimento scaricati (`fonti/`)
 
 Testi in pubblico dominio, scaricati in OCR per verificare le voci delle lingue (`docs/videogioco-5-duchi-fonti-di-verita.md`). Ogni cartella ha un `README.md` con l'elenco dei file, la provenienza e il modo di citare.

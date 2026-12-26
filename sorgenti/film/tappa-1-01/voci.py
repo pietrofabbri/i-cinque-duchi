@@ -1,15 +1,16 @@
-import torch,soundfile as sf,sys,time
-from qwen_tts import Qwen3TTSModel
-torch.set_num_threads(4)
-m=Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",device_map="cpu",dtype=torch.bfloat16 if len(sys.argv)>9 else torch.float32)
-P={
-'paggio':("Ecco, adesso sai muoverti. Andiamo da Maurelio.\n\nÈ lì. Ma la Macchia gli ha portato via quasi tutto.\n\nEccola! Si è mangiata la parola!\n\nÈ proprio quello che ci manca.",
- "Voce italiana di un ragazzo di quattordici anni, chiara e svelta, sveglia e un po' ironica. Italiano nativo senza accento straniero. Recitazione naturale da film d'animazione, tono complice, mai infantile."),
-'maurelio':("Sono Maurelio. Di me si racconta molto, ma si sa poco.\n\nSi dice che fui vescovo della Chiesa nata a Voghenza, poi passata sul Po.\n\nLa mia festa è il sette...\n\nUna traccia, da sola, non parla.\n\nVuoi imparare a farla parlare?",
- "Voce italiana di un uomo anziano, un vecchio vescovo. Timbro grave, caldo e un po' ruvido, ritmo lento, parole ben scandite, gentile e un poco stanco. Italiano nativo. Recitazione naturale da film, non da predica."),
-'borso':("Il santo? E dov'è?\n\nSette. Sette che cosa? Sette pani? Sette metri?\n\nSì. Proviamo.",
- "Voce italiana di un uomo di cinquantasette anni, un duca vanitoso e generoso. Baritono pieno, sicuro di sé, leggermente comico quando non capisce qualcosa. Italiano nativo. Recitazione naturale da film d'animazione.")}
-for k,(t,i) in P.items():
-  for s in (1,2):
-    torch.manual_seed(s*11); a=time.time(); w,sr=m.generate_voice_design(text=t,language="Italian",instruct=i,max_new_tokens=700)
-    sf.write(f'voci/{k}{s}.wav',w[0],sr); print(k,s,len(w[0])/sr,round(time.time()-a),flush=True)
+"""Le battute: ogni personaggio parla con la voce della sua prova lunga (vr/), che fa da riferimento.
+Per ogni battuta quattro prove; si tiene quella che si capisce meglio e col ritmo più vicino al parlato."""
+import torch,soundfile as sf,time,os,sys
+from voxcpm import VoxCPM
+torch.set_num_threads(4);os.makedirs("prove",exist_ok=True)
+RIF={'maurelio':("voci/maurelio.wav","Buongiorno a tutti. Io abitavo in un paese qui vicino, si chiama Voghenza. Se avete un momento, vi racconto com'era."),
+'borso':("voci/borso.wav","Ma guarda un po' chi si vede! Questa piazza la conosco bene, ci passavo ogni mattina. E adesso, che cosa facciamo?"),
+'paggio':("voci/paggio.wav","Vieni, ti faccio vedere una cosa. L'ho scritta ieri sul registro, ma adesso non si legge più. Secondo te che cosa c'era?")}
+B={'paggio0':"Vieni, duca. Maurèlio è laggiù.",'borso0':"Dove? Non lo vedo.",'paggio1':"Lì! La Macchia lo sta cancellando.",'maurelio0':"Sono Maurèlio, uno dei patroni di Ferrara.",'maurelio1':"Dicono che fossi vescovo di Voghenza.",'maurelio3':"La mia festa è il sette...",'paggio2':"Ha mangiato la parola!",'borso1':"Sette pani? Sette metri?",'maurelio4':"Un numero da solo non dice niente.",'maurelio5':"Mi aiutate?",'borso2':"Certo!"}
+if __name__=='__main__':
+    m=VoxCPM.from_pretrained("openbmb/VoxCPM2",load_denoiser=False,optimize=False);r=m.tts_model.sample_rate
+    for s in range(1,5):
+        for k,t in B.items():
+            w,p=RIF[k.rstrip('0123456789')];f=f'prove/{k}_{s}.wav'
+            if os.path.exists(f):continue
+            torch.manual_seed(100*s+7);a=time.time();x=m.generate(text=t,prompt_wav_path=w,prompt_text=p,reference_wav_path=w,cfg_value=2.0,inference_timesteps=10,max_len=60,retry_badcase=False);sf.write(f,x,r);print(f,round(len(x)/r,2),round(time.time()-a),flush=True)

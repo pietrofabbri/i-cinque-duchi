@@ -1,8 +1,8 @@
 import json,numpy as np,soundfile as sf
 import librosa
-s=open('../apertura/suono.py').read()
-musica='../../gioco/src/musica.js'
-a=s.index("S=[0,6");exec(s[:a].replace("D=105.8","D=60.1").replace('/mnt/project-files/cinque-duchi-livello-1/sorgenti/src/musica.js',musica).replace("json.loads(src[src.index('const BRANI = ')+14:].rsplit(';',1)[0])","json.JSONDecoder().raw_decode(src[src.index('const BRANI = ')+14:])[0]"))
+s=open('/root/s5d/integrazione-5d/video-apertura/versione-2/sorgenti/suono.py').read()
+musica='/root/s5d/integrazione-5d/cinque-duchi-livello-1/sorgenti/src/musica.js'
+a=s.index("S=[0,6");exec(s[:a].replace("D=105.8","D=55.0").replace('/mnt/project-files/cinque-duchi-livello-1/sorgenti/src/musica.js',musica).replace("json.loads(src[src.index('const BRANI = ')+14:].rsplit(';',1)[0])","json.JSONDecoder().raw_decode(src[src.index('const BRANI = ')+14:])[0]"))
 T=json.load(open('tempi.json'));S=[0];[S.append(S[-1]+d) for d in T['dur']];PA=T['parla']
 # 1 si cammina: il ballo del tutorial, leggero
 brano('Belreguardo',.3,S[1]+.5,1,.07,.19,0,.15,.08);passi(.4,S[1]-1,.38,.09)
@@ -11,8 +11,8 @@ for i,n in enumerate([3,-2,0,-5,-9]):put(mus,S[1]+.3+i*1.9,corda(n,3),.2)
 melma(S[1]+1.0,S[2]+.4,.10,60)
 # 4 il teatrino
 put(eff,S[3],fruscio(.9,250,2200),.18);brano('Anello',S[3]+.35,S[4]-.1,1.0,.08,.18,0,.14,.12);put(eff,S[3]+4.3,rum(2.6,250,1100)*inv(int(2.6*SR),.5,.5),.07)
-# 5 il salto della Macchia
-scala(S[4]+1.75,[10,15,19],.06,.2);m=S[4]+PA[5][1]+.1;melma(m-.2,m+2.0,.38,50);put(eff,m+.45,fruscio(.6,250,1700),.28);put(eff,m+.95,goccia(),.6);put(eff,m+1.75,tonfo(),.5)
+# 5 la Macchia striscia, si allunga fino alla parola, la inghiotte e ricade (stessi tempi di mangia() in scena1.js)
+scala(S[4]+PA[5][0]+1.0,[10,15,19],.06,.2);m=S[4]+PA[5][1]-.35;melma(m,m+1.3,.34,40);put(eff,m+1.62,fruscio(.42,250,1900),.26);put(eff,m+2.08,goccia(),.6);put(eff,m+2.79,tonfo(),.5);melma(m+3.6,m+5.1,.26,40)
 for i in range(6):put(mus,m+i*.27,corda([-12,-11,-9,-11][i%4],2),.2)
 # 6 sette che cosa
 b,e=PA[7]
@@ -29,7 +29,7 @@ i=s.index("# riverbero corto");exec(s[i:s.index("o=np.stack")])
 fondo=np.stack([L,R],1)
 # voci: allineate, stesso volume, poca aria attorno; la musica si abbassa sotto
 def carica(f,a,b):
-    x,r=sf.read(f'../voci/{f}.wav');x=x[int(a*r):int(b*r)];x=librosa.resample(x,orig_sr=r,target_sr=SR);n=int(.03*SR);x[:n]*=np.linspace(0,1,n);x[-n:]*=np.linspace(1,0,n)
+    x,r=sf.read(f'../v5s/{f}.wav');x=x[int(a*r):int(b*r)];x=librosa.resample(x,orig_sr=r,target_sr=SR);n=int(.03*SR);x[:n]*=np.linspace(0,1,n);x[-n:]*=np.linspace(1,0,n)
     F=np.fft.rfft(x);q=np.fft.rfftfreq(len(x),1/SR);F*=q**4/(q**4+75.**4);x=np.fft.irfft(F,len(x));e=np.abs(x);g=x[e>e.max()*.05];return x*(.13/np.sqrt((g**2).mean()))
 V=np.zeros(N)
 for f,a,b,t in json.load(open('battute.json')):

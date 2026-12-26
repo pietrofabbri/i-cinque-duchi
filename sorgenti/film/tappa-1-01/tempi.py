@@ -1,21 +1,23 @@
 import json,numpy as np,soundfile as sf
 P,S,B='Il paggio','San Maurelio','Borso'
 # battuta: file, da, a (nel file), inquadratura, quando comincia lì, segno, testo, chi
-x,r=sf.read('../voci/maurelio3.wav');sf.write('../voci/maurelio3b.wav',np.concatenate([x[int(19.5*r):int(20.88*r)],np.zeros(int(.06*r)),x[int(21.3*r):int(22.6*r)]]),r)
-L=[('paggio1',0,4.3,0,.9,'fantasia','Ecco, adesso sai muoverti. Andiamo da Maurelio.',P),
-('borso4',0,1.78,0,5.3,'fantasia','Il santo? E dov’è?',B),
-('paggio1',4.68,8.1,1,.5,'fantasia','È lì. Ma la Macchia gli ha portato via quasi tutto.',P),
-('maurelio3',.2,5.2,2,.6,'fantasia','Sono Maurelio. Di me si racconta molto, ma si sa poco.',S),
-('maurelio3',5.55,11.95,3,.6,'racconta','Si dice che fui vescovo della Chiesa nata a Voghenza, poi passata sul Po.',S),
-('maurelio3',12.62,14.5,4,.6,'fantasia','La mia festa è il 7…',S),
-('paggio1',8.74,11.45,4,3.4,'fantasia','Eccola! Si è mangiata la parola!',P),
-('borso4',2.3,6.5,5,.6,'fantasia','Sette. Sette che cosa? Sette pani? Sette metri?',B),
-('paggio1',11.86,14.35,5,5.3,'fantasia','È proprio quello che ci manca.',P),
-('maurelio3',15.2,18.76,6,.6,'fantasia','Una traccia, da sola, non parla.',S),
-('maurelio3b',0,2.7,6,4.7,'fantasia','Vuoi imparare a farla parlare?',S),
-('borso4',7.28,9.08,7,.4,'fantasia','Sì. Proviamo.',B)]
-D=[7.6,4.2,6,7.5,6.5,8.2,7.8,2.7,5.4];I=np.cumsum([0]+D)
+# le voci sono in voci/v4: un file per battuta; il silenzio in testa e in coda si taglia da solo
+def bordi(f):
+    x,r=sf.read(f'../v4/{f}.wav');e=np.convolve(np.abs(x),np.ones(int(.02*r))/int(.02*r),'same');q=np.where(e>e.max()*.04)[0];return round(max(0,q[0]/r-.04),2),round(min(len(x)/r,q[-1]/r+.10),2)
+L=[('paggio0_1',0,.9,'fantasia','Vieni, duca. Maurelio è laggiù.',P),
+('borso0_1',0,4.0,'fantasia','Dove? Non lo vedo.',B),
+('paggio1_1',1,.5,'fantasia','Lì. La Macchia lo sta cancellando.',P),
+('maurelio0_1',2,.6,'fantasia','Sono Maurelio, uno dei patroni di Ferrara.',S),
+('maurelio1_1',3,.6,'racconta','Dicono che fossi vescovo di Voghenza.',S),
+('maurelio3_1',4,.6,'fantasia','La mia festa è il 7…',S),
+('paggio2_1',4,5.5,'fantasia','Ha mangiato la parola!',P),
+('borso1_1',5,.8,'fantasia','Sette pani? Sette metri?',B),
+('maurelio4_1',6,.6,'fantasia','Un numero da solo non dice niente.',S),
+('maurelio5_1',6,4.4,'fantasia','Mi aiutate?',S),
+('borso2_1',7,.5,'fantasia','Certo.',B)]
+L=[(f,*bordi(f),*o) for f,*o in L]
+D=[7.2,4.2,5.4,5.6,8.2,5.6,6.6,2.6,5.4];I=np.cumsum([0]+D)
 R=json.dump;parla=[[t,round(t+b-a,2)] for _,a,b,_,t,*_ in L]
-R(dict(dur=D,parla=parla,pani=.62,metri=.84,testi=[[q,t-.05,round(min(t+b-a+.3,D[q]-.05),2),sg,tx,ch] for (_,a,b,q,t,sg,tx,ch) in L]),open('tempi.json','w'),ensure_ascii=False,indent=0)
+R(dict(dur=D,parla=parla,pani=.1,metri=.6,testi=[[q,t-.05,round(min(max(t+b-a+.5,t+1.2+.062*len(tx)),D[q]-.05,min([o[4]-.1 for o in L if o[3]==q and o[4]>t]+[99])),2),sg,tx,ch] for (_,a,b,q,t,sg,tx,ch) in L]),open('tempi.json','w'),ensure_ascii=False,indent=0)
 R([[f,a,b,round(float(I[q]+t),3)] for f,a,b,q,t,*_ in L],open('battute.json','w'))
 print(float(I[-1])+4.2)
