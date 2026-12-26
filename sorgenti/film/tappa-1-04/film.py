@@ -8,8 +8,8 @@ B={'salinguerra0':"Devo uscire a trattare.",'borso0':"E se è una trappola?",'sa
 F,V='fantasia','vero'
 v=lambda k,p=.45,t=None:(k,F,t or B[k],p)
 QUADRI=[
-('strada',0,[v('salinguerra0',.9),v('borso0',.5),v('salinguerra1',.5)]),
-('canzone',0,[v('salinguerra2',.5),v('salinguerra3',.6)]),
+('strada',0,[v('salinguerra0',.9),v('borso0',1.0),v('salinguerra1',1.1)]),
+('canzone',0,[v('salinguerra2',.5),v('salinguerra3',.9)]),
 ('parte',0,[(None,V,'Nel 1240 Salinguerra uscì davvero a trattare. Lo fecero prigioniero.',.4)]),
 ('indietro',0,[v('paggio0',.5)]),
 ('pagina',4.4,[]),
@@ -21,7 +21,7 @@ QUADRI=[
 ('riga',0,[v('guido2',.5)]),
 ('sale',7.0,[v('guido3',.5)]),
 ('anni',0,[(None,V,'Prima per imparare i canti servivano anche dieci anni.',.3),(None,V,'Guido scrisse che con il suo metodo ne bastavano uno o due.',.3)]),
-('posto',0,[v('borso1',.4),v('guido4',.5),v('borso2',.5)]),
+('posto',0,[v('borso1',.4),v('guido4',1.0),v('borso2',1.2)]),
 ('titolo',4.2,[])]
 
 TENERE={'guido4':1}  # prova scelta a mano: e' una domanda, il tono deve salire
