@@ -16,10 +16,10 @@
  "film": [
   {
    "livello": 4,
-   "stato": "libero",
+   "stato": "in lavorazione",
    "passo_fatto": null,
-   "chi": null,
-   "da": null,
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T00:01+01:00",
    "note": ""
   },
   {
