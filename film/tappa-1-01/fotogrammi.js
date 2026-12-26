@@ -2,7 +2,7 @@
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 (async () => {
   const [modo, ...a] = process.argv.slice(2), T = JSON.parse(fs.readFileSync(path.join(__dirname, 'tempi.json')));
-  const dur = JSON.parse(fs.readFileSync('/tmp/film/durate.json')); T.voci.forEach(v => v.d = dur[v.id]);
+  const dur = JSON.parse(fs.readFileSync('/tmp/film/durate.json')); const bocca = JSON.parse(fs.readFileSync('/tmp/film/bocca.json')); T.voci.forEach(v => { v.d = dur[v.id]; v.bocca = bocca[v.id]; });
   const b = await chromium.launch(), p = await b.newPage(); p.on('pageerror', e => console.log('ERRORE', e.message));
   await p.goto('file://' + path.join(__dirname, '../../prototipo/index.html')); await p.addScriptTag({ path: path.join(__dirname, 'scena.js') });
   await p.evaluate(T => F.prepara(T), T);

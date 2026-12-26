@@ -55,7 +55,7 @@ window.F = (() => {
 
   // ---------- il Po: sponda di Voghenza e sponda di San Giorgio (schema, non carta) ----------
   let acqua;
-  const CIELO = ['#33454f', '#465a60', '#64726d', '#8d8a72', '#b99c70', '#d3ab72'];
+  const CIELO = ['#6f7d80', '#7f8b8a', '#909a94', '#a1a79c', '#b1b2a4', '#bfbcab']; // nebbia di pianura, non un tramonto
   function fondoPo() {
     const k = document.createElement('canvas'); k.width = W; k.height = 170; const x = k.getContext('2d');
     for (let j = 0; j < 170; j++) for (let i = 0; i < W; i++) { const f = Math.pow(j / 170, 1.25) * 5.2, n = Math.floor(f), r = f - n;
@@ -72,15 +72,15 @@ window.F = (() => {
     c.save(); c.imageSmoothingEnabled = false; const pan = Math.round(mix(0, 250, ease(cl((k - .22) / .56))));
     c.drawImage(acqua, 0, 0);
     const P = p => -Math.round(pan * p);
-    c.fillStyle = '#4a5450'; for (let i = -10; i < 960; i++) { const h = 5 + rnd(Math.floor(i / 7)) * 5 + rnd(Math.floor(i / 23)) * 7; c.fillRect(i + P(.35), 170 - h, 1, h + 1); }
-    for (let j = 170; j < H; j++) { const q = (j - 170) / 190; c.fillStyle = ['#8f8767', '#76795f', '#5f6c5e', '#4b5d58', '#3c4f50', '#314347'][Math.min(5, Math.floor(q * 6 + rnd(j) * .7))]; c.fillRect(0, j, W, 1); }
+    c.fillStyle = '#97a097'; for (let i = -10; i < 960; i++) { const h = 5 + rnd(Math.floor(i / 7)) * 5 + rnd(Math.floor(i / 23)) * 7; c.fillRect(i + P(.35), 170 - h, 1, h + 1); }
+    for (let j = 170; j < H; j++) { const q = (j - 170) / 190; c.fillStyle = ['#a9ab9d', '#979d93', '#848d86', '#717d79', '#5f6d6b', '#4f5e5e'][Math.min(5, Math.floor(q * 6 + rnd(j) * .7))]; c.fillRect(0, j, W, 1); }
     for (let i = 0; i < 330; i++) { const j = 172 + Math.pow(rnd(i * 3.3), 1.6) * 186, q = (j - 170) / 190, l = 4 + q * 26 * rnd(i * 1.7);
-      const x = ((rnd(i * 8.1) * 1100 + t * (3 + q * 9) - pan * (.45 + q * .6)) % 1100 + 1100) % 1100 - 100; c.fillStyle = i % 3 ? 'rgba(211,171,114,.34)' : 'rgba(30,45,50,.35)'; c.fillRect(Math.round(x), Math.round(j), Math.round(l), 1); }
+      const x = ((rnd(i * 8.1) * 1100 + t * (3 + q * 9) - pan * (.45 + q * .6)) % 1100 + 1100) % 1100 - 100; c.fillStyle = i % 3 ? 'rgba(205,208,194,.34)' : 'rgba(45,58,60,.30)'; c.fillRect(Math.round(x), Math.round(j), Math.round(l), 1); }
     // sponda sinistra: Voghenza
-    const X1 = P(.7); c.fillStyle = '#3f4636'; for (let i = 0; i < 270; i++) { const h = 12 * Math.pow(1 - i / 270, .5) + 2 * rnd(Math.floor(i / 5)); c.fillRect(X1 + i, Math.round(214 - h), 1, Math.round(h + 6 * (1 - i / 270)) + 1); }
+    const X1 = P(.7); c.fillStyle = '#6d7565'; for (let i = 0; i < 270; i++) { const h = 12 * Math.pow(1 - i / 270, .5) + 2 * rnd(Math.floor(i / 5)); c.fillRect(X1 + i, Math.round(214 - h), 1, Math.round(h + 6 * (1 - i / 270)) + 1); }
     chiesa(X1 + 92, 206, 1 - fra(k, .42, .56), ['#a98d68', '#86704f', '#6d4636']);
     // sponda destra: San Giorgio, oltre il Po
-    const X2 = 560 + P(.95); c.fillStyle = '#4a4f3a'; for (let i = 0; i < 420; i++) { const h = 15 * Math.pow(i / 420, .4) + 2 * rnd(Math.floor(i / 6) + 90); c.fillRect(X2 + i, Math.round(226 - h), 1, Math.round(h + 8 * Math.pow(i / 420, .5)) + 1); }
+    const X2 = 560 + P(.95); c.fillStyle = '#626b58'; for (let i = 0; i < 420; i++) { const h = 15 * Math.pow(i / 420, .4) + 2 * rnd(Math.floor(i / 6) + 90); c.fillRect(X2 + i, Math.round(226 - h), 1, Math.round(h + 8 * Math.pow(i / 420, .5)) + 1); }
     chiesa(X2 + 132, 216, fra(k, .60, .76), ['#b8674b', '#8f4d39', '#5c3429']);
     // barca
     const bx = Math.round(mix(230, 392, k)), by = 236 + Math.round(Math.sin(t * 1.6)); c.fillStyle = '#231d1a'; c.fillRect(bx, by, 46, 4); c.fillRect(bx + 3, by + 4, 40, 2); c.fillRect(bx - 4, by - 2, 6, 3); c.fillRect(bx + 44, by - 2, 6, 3);
@@ -97,6 +97,8 @@ window.F = (() => {
   function ritratto(k, img, x0, x1, y0, y1, zoom) { c.save(); c.imageSmoothingEnabled = false; c.fillStyle = img === 'r_borso' ? '#20262a' : '#1b1c20'; c.fillRect(0, 0, W, H);
     c.drawImage(por[img], Math.round(mix(x0, x1, k)), Math.round(mix(y0, y1, k)), Math.round(48 * zoom), Math.round(54 * zoom)); c.restore(); }
   function palpebre(x, y, zoom, col) { c.fillStyle = col; [[18, 25], [27, 25]].forEach(([i, j]) => c.fillRect(Math.round(x + i * zoom), Math.round(y + j * zoom), Math.round(4 * zoom), Math.round(2 * zoom))); }
+
+  function parla(t, x, y, z) { const v = cue.voci.find(v => t >= v.t && t < v.t + v.d); if (v && v.bocca[Math.floor((t - v.t) * 12)]) { c.fillStyle = '#5e332e'; c.fillRect(Math.round(x + 23 * z), Math.round(y + 31 * z) - 1, Math.round(3 * z), Math.round(z)); } }
 
   // ---------- pagina vuota, moneta, data ----------
   function pagina(k) { c.fillStyle = '#17130f'; c.fillRect(0, 0, W, H); const x = 175, y = Math.round(mix(44, 30, k)), w = 290, h = 400;
@@ -129,21 +131,23 @@ window.F = (() => {
     const alto = Z.Y(1) - 372, basso = Z.Y(6) - 210;
     if (dentro('arrivo')) { const k = fra(t, 1.0, 6.8); piazza(t, mix(Z.X(-7) - 320, Z.X(-.8) - 320, k), mix(alto, basso, k)); nero = 1 - fra(t, .3, 1.6); }
     else if (dentro('incontro')) { const s = 3; piazza(t, Z.X(-2.8) - W / 2 / s, Z.Y(2.7) - H / 2 / s - 6, s); }
-    else if (dentro('volto')) { const k = K('volto'), z = mix(13.5, 14, k), x = 320 - 24 * z, y = -mix(150, 166, k); ritratto(k, 'r_maurelio', x, x, y, y, z); if (Math.abs(t - q.volto[0] - 2.6) < .09) palpebre(x, y, z, '#c99f82'); }
+    else if (dentro('volto')) { const k = K('volto'), z = mix(13.5, 14, k), x = 320 - 24 * z, y = -mix(150, 166, k); ritratto(k, 'r_maurelio', x, x, y, y, z); parla(t, x, y, z); if (Math.abs(t - q.volto[0] - 2.6) < .09) palpebre(x, y, z, '#c99f82'); }
     else if (dentro('po')) { po(t, K('po')); nero = Math.max(1 - fra(t, q.po[0], q.po[0] + .5), fra(t, q.po[1] - .5, q.po[1])); }
     else if (dentro('pagina')) { pagina(K('pagina')); nero = 1 - fra(t, q.pagina[0], q.pagina[0] + .4); }
     else if (dentro('moneta')) moneta(t, K('moneta'));
     else if (dentro('data')) cifre();
     else if (dentro('domanda')) { const s = 2; piazza(t, Z.X(-2.8) - W / 2 / s - 20 + 24 * K('domanda'), Z.Y(2.4) - H / 2 / s - 26, s); }
+    else if (dentro('domanda2')) { const k = K('domanda2'), z = mix(14.6, 15, k), x = 320 - 24 * z, y = -mix(182, 192, k); ritratto(k, 'r_maurelio', x, x, y, y, z); parla(t, x, y, z); if (Math.abs(t - q.domanda2[0] - 3) < .09) palpebre(x, y, z, '#c99f82'); }
     else if (dentro('risposta')) ritratto(K('risposta'), 'r_borso', 60, 48, -128, -134, 10.5);
-    else { const k = K('fine'); piazza(t, Z.X(-2.8) - 320, mix(basso, alto + 60, ease(k)), 1, { u: -2.2, v: 5, va: false }); nero = fra(t, q.fine[1] - 1.1, q.fine[1] - .1); }
+    else if (dentro('titoli')) { c.fillStyle = '#17130f'; c.fillRect(0, 0, W, H); }
+    else { const k = K('fine'); piazza(t, Z.X(-2.8) - 320, mix(basso, alto + 60, ease(k)), 1, { u: -2.2, v: 5, va: false }); nero = 0; }
     o.imageSmoothingEnabled = false; o.globalAlpha = 1; o.drawImage(buf, 0, 0, W * S, H * S);
     if (nero > 0) { o.fillStyle = `rgba(0,0,0,${nero})`; o.fillRect(0, 0, W * S, H * S); }
     if (dentro('arrivo')) scritta('Ferrara, piazza della Cattedrale', 96, 984, 54, fra(t, 1.4, 2.0) * (1 - fra(t, 4.4, 5.0)));
     if (dentro('data')) { const d = t - q.data[0]; if (d > 1.1 && d < 2.3) scritta('le sette e cinque?', 960, 800, 66, 1, 'italic', 'center', '#a89f8c'); else if (d > 2.4 && d < 3.6) scritta('sette a cinque?', 960, 800, 66, 1, 'italic', 'center', '#a89f8c'); else if (d > 4) scritta('7 maggio, festa di san Maurelio', 960, 800, 72, fra(d, 4, 4.4), '', 'center'); }
-    if (dentro('moneta')) ['disegno: solo la scritta', 'viene dalle fonti'].forEach((r, i) => scritta(r, 1870, 70 + i * 38, 30, .8, '', 'right'));
-    if (dentro('po')) scritta('schema, non una veduta', 1870, 70, 30, .8 * (1 - nero), '', 'right');
-    if (dentro('fine')) { const a = fra(t, q.fine[0] + .9, q.fine[0] + 1.5) * (1 - fra(t, q.fine[1] - .8, q.fine[1] - .3)); scritta('I cinque duchi, tappa 1', 1824, 950, 54, a, '', 'right'); scritta('Voci sintetiche. Fonti: Guarini 1621, Frizzi 1847.', 1824, 1006, 32, a, '', 'right'); }
+    if (dentro('moneta')) ['scritta dalle fonti,', 'disegno nostro'].forEach((r, i) => scritta(r, 1870, 70 + i * 38, 30, .8, '', 'right'));
+    if (dentro('po')) scritta('disegno schematico', 1870, 70, 30, .8 * (1 - nero), '', 'right');
+    if (dentro('titoli')) { const a = 1 - fra(t, q.titoli[1] - .5, q.titoli[1] - .1); scritta('I cinque duchi', 240, 500, 92, a); scritta('Tappa 1, piazza della Cattedrale', 240, 580, 44, a); scritta('Voci sintetiche. Fonti: Guarini 1621, Frizzi 1847.', 240, 900, 32, a, '', 'left', '#a89f8c'); }
     sottotitolo(t); return out;
   }
   return { prepara, disegna, out };

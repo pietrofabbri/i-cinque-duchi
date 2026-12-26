@@ -9,9 +9,12 @@ for l in open(D+'tokens.txt',encoding='utf8'):
 V=np.fromfile(D+'voices.bin',dtype=np.float32).reshape(-1,510,256)
 S=ort.InferenceSession(D+'model.onnx'); IN=[i.name for i in S.get_inputs()]
 be=B('it',preserve_punctuation=True,with_stress=True,tie='^')
+# espeak dà dittonghi all'inglese e due parole che si capiscono male: corrette dopo averle riascoltate con un riconoscitore vocale
+GIUSTE=(('maʊrˈɛlio','mawrˈɛljo'),('trˈaʧːa','trˈatʧa'),('vʊˈɔi','vuˈɔi'),('fˌʊi','fˈui'),('ʊ','u'),('ɪ','i'))
 def fon(t):
     p=be.phonemize([t],strip=True)[0]
     for a,b in (('t^ʃ','ʧ'),('d^ʒ','ʤ'),('t^s','ʦ'),('d^z','ʣ'),('^','')): p=p.replace(a,b)
+    for a,b in GIUSTE: p=p.replace(a,b)
     return p
 def di(t,sid,v,fonemi=None):
     p=fonemi or fon(t); x=[tk[c] for c in p if c in tk]; m=[c for c in p if c not in tk]
