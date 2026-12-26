@@ -17,6 +17,7 @@ documenti collegati: AGENTS.md, FONTI-E-LICENZE.md, docs/videogioco-5-duchi-tapp
 | fra tutorial e livello 1 | `maurelio.mp4` | 1:00 | san Maurelio sbiadito; la Macchia si mangia «maggio» e resta il 7 | da approvare |
 | fra livello 1 e livello 2 | `loggia.mp4` | 1:09 | Maurelio torna, la fuga nella nebbia, i merciai | visto da Vittoria |
 | fra livello 2 e livello 3 | non ancora nel gioco | 1:09 | Salinguerra | da approvare, sul branch `integrazione/sorgenti-5d` |
+| prima del livello 4 | `guido.mp4`, si guarda da `gioco/film.html` | in lavorazione | Salinguerra affida una canzone; Guido Monaco; la Macchia sposta le note | sul branch `cantiere/film-anno1` |
 
 Ogni film finisce con la domanda da cui comincia la prova seguente. Quello di Maurelio lascia un 7 senza parole: la prima domanda della tappa 1-1 è «Che cosa indica questo numero?».
 
@@ -32,6 +33,20 @@ Le scene sono disegnate dal gioco stesso: stessa piazza, stesse figure, stessa M
 4. `unisci.py` mette la scena dentro la pagina del gioco e crea `film1.html`.
 5. `node gira.js prova 2,10,30` disegna qualche istante da guardare. `node gira.js cart cart` fa i sottotitoli. `node gira.js f 24 0 4` fa un quarto dei fotogrammi; gli altri con 1, 2 e 3.
 6. `suono1.py` fa musica, effetti e voci. `monta1.py` fa mp4 e sottotitoli.
+
+### Dal film 4 in poi: gli attrezzi comuni
+
+Gli script che non cambiano da un film all'altro sono in `attrezzi/`. Un film nuovo ha bisogno solo di tre file nella sua cartella: `film.py` (battute e scaletta), `scena.js` (inquadrature), `suono.py` (musica ed effetti). I luoghi nuovi vanno in `luoghi/`, le voci in `voci/`.
+
+Dalla cartella del film, con `LAVORO` = cartella di lavoro:
+
+1. `../attrezzi/insisti.sh python ../attrezzi/voci.py`, poi `python ../attrezzi/scegli.py`
+2. `python ../attrezzi/tempi.py` (scrive `tempi.json` e `battute.json` nella cartella di lavoro)
+3. `python ../attrezzi/unisci.py gioco/index.html figure_dati.js sorgenti/film/tappa-1-NN film.html luogo…`
+4. `node ../attrezzi/gira.js prova 2,10,30`, poi `cart cart`, poi `f 24 0 4` … `f 24 3 4`
+5. `python suono.py`, `python ../attrezzi/monta.py uscita`
+
+Tutti riprendono da dove erano: i pezzi gia' fatti non si rifanno. Le voci occupano fino a 10 GB di memoria, quindi non vanno insieme ai fotogrammi.
 
 ## Testi
 
@@ -56,7 +71,9 @@ Chi fa le voci non le sente, quindi ogni passaggio ha una misura.
    | Borso | 116 Hz | 0,74 |
    | San Maurelio | 143 Hz | 0,90 |
    | Il paggio | 241 Hz | 1,30 |
-   Le tre voci sono in `tappa-1-01/voci/`: **vanno riusate**, così i personaggi restano gli stessi in ogni film.
+   | Salinguerra | 94 Hz | 0,58 |
+   | Guido | 184 Hz | 0,88 |
+   Le voci sono in `sorgenti/film/voci/`: **vanno riusate**, così i personaggi restano gli stessi in ogni film.
 3. **Le battute** in `voci.py`: ogni battuta riprende dal riferimento (`prompt_wav_path`, `prompt_text`, `reference_wav_path`), in più prove con semi diversi.
 4. **La scelta** in `scegli.py`: un riconoscitore vocale controlla che si capiscano le parole, poi contano ritmo (circa 13 lettere al secondo) e naturalezza.
 5. Gli accenti difficili si scrivono: «Maurèlio». Tempi: su questa macchina circa 25 secondi per ogni secondo di voce, senza altri lavori pesanti in corso.

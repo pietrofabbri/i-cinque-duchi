@@ -1,7 +1,7 @@
 ---
 titolo: "Le figure in tre dimensioni: come si ricava un volto da un ritratto"
 tipo: piano
-versione: 0.1
+versione: 0.2
 data: 2026-12-26
 autore: Pietro Fabbri (con Claude)
 documenti collegati: AGENTS.md, FONTI-E-LICENZE.md, sorgenti/film/LEGGIMI.md
@@ -20,6 +20,8 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Papa Paolo II | dipinto di profilo con la scritta «PAVLVS II VENETVS PONT MAX» | `paolo-ii.jpg` |
 | Il paggio e un cortigiano | uomo accanto a Borso, stesso affresco di aprile. Il paggio è un personaggio inventato: ha preso in prestito il volto | `schifanoia-aprile-dettaglio.jpg` |
 | Gli altri cortigiani | persone del corteo di marzo e di aprile, senza nome | `schifanoia-marzo.jpg`, `schifanoia-aprile-palio.jpg`, `schifanoia-aprile-dettaglio-960.jpg` |
+| Salinguerra Torelli (film 4) | **Volto immaginato.** Non si conosce un suo ritratto dal vero. Il viso è quello del san Paolo di Cosmè Tura, invecchiato: nel 1240 aveva più di settant'anni. Nessuno stemma addosso | `tura-maurelio.jpg` |
+| Guido Monaco (film 4) | **Volto immaginato.** Tonsura, viso senza barba e tonaca vengono dalla miniatura del XII secolo con Guido e il vescovo Teodaldo (Vienna, Codex Lat. 51). I tratti del viso sono presi da un giovane senza nome dell'affresco di aprile | `schifanoia-aprile-dettaglio.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
@@ -39,4 +41,5 @@ Servono `mediapipe`, `numpy`, `scipy`, `scikit-image`, `pillow` e `bpy`. Il mode
 
 ## Registro delle modifiche
 
+- **0.2** (27/12/2026): Salinguerra e Guido, in `figure4.py`.
 - **0.1** (26/12/2026): prima stesura.

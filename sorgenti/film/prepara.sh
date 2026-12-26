@@ -7,11 +7,15 @@ mkdir -p "$D"
 export HF_HUB_DISABLE_XET=1
 [ -x "$D/v/bin/python" ] || python3 -m venv "$D/v"
 . "$D/v/bin/activate"
-python -c "import qwen_tts, faster_whisper, librosa, skimage, PIL, bpy" 2>/dev/null ||
-  pip install -q qwen-tts soundfile faster-whisper librosa pillow scipy scikit-image bpy
+# torch e torchaudio con versione fissa: con torch 2.16 VoxCPM non parte.
+python -c "import voxcpm, faster_whisper, librosa, speechmos, skimage, PIL, mediapipe, torchaudio" 2>/dev/null ||
+  pip install -q torch==2.12.1 torchaudio==2.11.0 voxcpm==2.0.3 mediapipe==1.5.0 speechmos onnxruntime soundfile faster-whisper librosa pillow scipy scikit-image bpy
+# servono solo a leggere un ritratto nuovo (sorgenti/figure/leggi.py)
+ldconfig -p | grep -q libEGL.so.1 || { apt-get update -qq; apt-get install -y -qq libegl1 libgles2; } >/dev/null 2>&1
+[ -s "$D/face_landmarker.task" ] || curl -sfo "$D/face_landmarker.task" https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
 python - <<'P'
 from huggingface_hub import snapshot_download
-for m in ("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", "Systran/faster-whisper-small"):
+for m in ("openbmb/VoxCPM2", "Systran/faster-whisper-small"):
     for prova in range(4):
         try:
             snapshot_download(m); print("pronto", m); break

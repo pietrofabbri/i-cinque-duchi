@@ -8,7 +8,7 @@ RIF={
 'guido':"Buongiorno, accomodatevi pure. Stavo insegnando un canto ai ragazzi, ma sono andati tutti a mangiare. Voi sapete cantare?",
 }
 DESC={
-'salinguerra':"Uomo italiano molto anziano, voce grave e roca, asciutto, calmo, ironico, accento italiano nativo, parlato naturale da film",
+'salinguerra':"Uomo italiano anziano, voce di basso profondo, molto grave, lenta e ruvida, calmo, accento italiano nativo, parlato naturale da film",
 'guido':"Uomo italiano sui trentacinque anni, voce chiara da tenore, gentile, vivace, un insegnante appassionato, accento italiano nativo, parlato naturale da film",
 }
 NOMI={'borso':'Borso','paggio':'Il paggio','maurelio':'San Maurelio','salinguerra':'Salinguerra','guido':'Guido'}
