@@ -1,0 +1,234 @@
+{
+ "nota": "Stato dei film del primo anno. Si legge e si aggiorna a ogni passo: supervisione/prompt/turno-video.md. Una prenotazione senza salvataggi da 9 ore e' libera.",
+ "passi": [
+  "scheda e fonti",
+  "ritratti",
+  "testi",
+  "voci",
+  "inquadrature",
+  "fotogrammi di prova",
+  "fotogrammi",
+  "montaggio",
+  "otto revisioni",
+  "nel gioco"
+ ],
+ "limite_esaurito_fino_a": null,
+ "film": [
+  {
+   "livello": 4,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 5,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 6,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 7,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 8,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 9,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 10,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 11,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 12,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 13,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 14,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 15,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 16,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 17,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 18,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 19,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 20,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 21,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 22,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 23,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 24,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 25,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 26,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 27,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 28,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 29,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  },
+  {
+   "livello": 30,
+   "stato": "libero",
+   "passo_fatto": null,
+   "chi": null,
+   "da": null,
+   "note": ""
+  }
+ ]
+}
