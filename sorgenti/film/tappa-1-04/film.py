@@ -17,7 +17,7 @@ QUADRI=[
 ('foglio',0,[v('guido0',.9)]),
 ('macchia',7.6,[v('paggio1',2.0)]),
 ('storta',7.2,[v('guido1',.4)]),
-('memoria',0,[v('paggio2',.4)]),
+('memoria',8.0,[v('paggio2',.4)]),
 ('riga',0,[v('guido2',.5)]),
 ('sale',7.0,[v('guido3',.5)]),
 ('anni',0,[(None,V,'Prima per imparare i canti servivano anche dieci anni.',.3),(None,V,'Guido scrisse che con il suo metodo ne bastavano uno o due.',.3)]),
