@@ -1,0 +1,113 @@
+{
+ "durata": 60,
+ "fps": 24,
+ "scene": {
+  "arrivo": [
+   0,
+   9.8
+  ],
+  "incontro": [
+   9.8,
+   12.4
+  ],
+  "volto": [
+   12.4,
+   16.8
+  ],
+  "po": [
+   16.8,
+   26.2
+  ],
+  "pagina": [
+   26.2,
+   30.4
+  ],
+  "moneta": [
+   30.4,
+   34.0
+  ],
+  "data": [
+   34.0,
+   41.2
+  ],
+  "domanda": [
+   41.2,
+   49.0
+  ],
+  "risposta": [
+   49.0,
+   51.6
+  ],
+  "fine": [
+   51.6,
+   60
+  ]
+ },
+ "voci": [
+  {
+   "id": "m1",
+   "t": 10.6,
+   "chi": "maurelio",
+   "righe": [
+    "Sono Maurelio."
+   ]
+  },
+  {
+   "id": "m2",
+   "t": 13.2,
+   "chi": "maurelio",
+   "righe": [
+    "Di me si racconta molto, ma si sa poco."
+   ]
+  },
+  {
+   "id": "m3",
+   "t": 18.4,
+   "chi": "maurelio",
+   "righe": [
+    "Si dice che fui vescovo della Chiesa nata a Voghenza,",
+    "poi passata sul Po."
+   ]
+  },
+  {
+   "id": "m4",
+   "t": 26.9,
+   "chi": "maurelio",
+   "righe": [
+    "Nessuno scritto del mio tempo parla di me."
+   ]
+  },
+  {
+   "id": "m5",
+   "t": 31.0,
+   "chi": "maurelio",
+   "righe": [
+    "Restano un nome e una festa."
+   ]
+  },
+  {
+   "id": "m6",
+   "t": 42.1,
+   "chi": "maurelio",
+   "righe": [
+    "Una traccia, da sola, non parla."
+   ]
+  },
+  {
+   "id": "m7",
+   "t": 45.6,
+   "chi": "maurelio",
+   "righe": [
+    "Vuoi imparare a farla parlare?"
+   ]
+  },
+  {
+   "id": "b1",
+   "t": 49.7,
+   "chi": "borso",
+   "righe": [
+    "Sì, proviamo."
+   ]
+  }
+ ]
+}
