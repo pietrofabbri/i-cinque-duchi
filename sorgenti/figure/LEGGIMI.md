@@ -1,0 +1,42 @@
+---
+titolo: "Le figure in tre dimensioni: come si ricava un volto da un ritratto"
+tipo: piano
+versione: 0.1
+data: 2026-12-26
+autore: Pietro Fabbri (con Claude)
+documenti collegati: AGENTS.md, FONTI-E-LICENZE.md, sorgenti/film/LEGGIMI.md
+---
+
+# Le figure e i loro volti
+
+La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capelli sono modellati negli script.
+
+## Da quale ritratto viene ogni volto
+
+| Figura | Ritratto | File in `ritratti/` |
+|---|---|---|
+| Borso d'Este | Francesco del Cossa, Salone dei Mesi, aprile, Palazzo Schifanoia. Berretta e capelli dal ritratto di profilo attribuito a Baldassarre Estense | `schifanoia-aprile-dettaglio.jpg` |
+| San Maurelio | Cosmè Tura, Santi Paolo e Maurelio con Bartolomeo Roverella. È un volto immaginato da Tura: di Maurelio non esiste un ritratto dal vero | `tura-maurelio.jpg` |
+| Papa Paolo II | dipinto di profilo con la scritta «PAVLVS II VENETVS PONT MAX» | `paolo-ii.jpg` |
+| Il paggio e un cortigiano | uomo accanto a Borso, stesso affresco di aprile. Il paggio è un personaggio inventato: ha preso in prestito il volto | `schifanoia-aprile-dettaglio.jpg` |
+| Gli altri cortigiani | persone del corteo di marzo e di aprile, senza nome | `schifanoia-marzo.jpg`, `schifanoia-aprile-palio.jpg`, `schifanoia-aprile-dettaglio-960.jpg` |
+
+Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
+
+## Un volto nuovo, passo per passo
+
+Servono `mediapipe`, `numpy`, `scipy`, `scikit-image`, `pillow` e `bpy`. Il modello `face_landmarker.task` si scarica dal sito di MediaPipe.
+
+1. **Scegliere il ritratto.** Meglio di tre quarti, con il volto largo almeno 150 pixel. Annotare autore e licenza della foto.
+2. **Trovare i punti.** `python3 leggi.py ritratto.jpg x0 y0 x1 y1 punti/nome`: il rettangolo contiene la testa con un po' di margine. Guardare `punti/nome.jpg`: i puntini verdi devono seguire occhi, naso e bocca.
+3. **Se è di profilo** il riconoscitore non trova niente. Si segnano a mano una quarantina di punti: esempio completo in `profilo.py`.
+4. **Usarlo.** In `figure.py`: `testa_vera(F, posizione, 'nome', 'ritratto.jpg', colore_capelli, colore_occhi, carne=…, taglio=…)`. `volto.py` raddrizza il viso, completa la metà nascosta con quella visibile e ne ricava superficie e colori.
+5. **Correggere i colori** se serve: `uniforme` (0-1) toglie le ombre larghe del dipinto, `naso` toglie l'ombra dipinta sul naso, `luce` appiattisce il chiaroscuro, `collo` e `largo` regolano mento e collo.
+6. **Costruire.** `python3 figure.py solo` fa le tre figure del gioco, senza `solo` le fa tutte. Poi `python3 esporta.py borso paggio maurelio` scrive `figure_dati.js`, che va in `sorgenti/gioco/src/`.
+7. **Guardare** la figura di fronte, di tre quarti, di profilo e intera, accanto al dipinto.
+
+`applica.py` porta i volti in una pagina del gioco già costruita e più vecchia.
+
+## Registro delle modifiche
+
+- **0.1** (26/12/2026): prima stesura.
