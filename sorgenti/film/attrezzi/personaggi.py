@@ -12,3 +12,4 @@ DESC={
 'guido':"Uomo italiano sui trentacinque anni, voce chiara da tenore, gentile, vivace, un insegnante appassionato, accento italiano nativo, parlato naturale da film",
 }
 NOMI={'borso':'Borso','paggio':'Il paggio','maurelio':'San Maurelio','salinguerra':'Salinguerra','guido':'Guido'}
+ALT={'borso':116,'paggio':241,'maurelio':143,'salinguerra':94,'guido':184}  # altezza mediana in Hz: la prova che se ne allontana perde punti
