@@ -122,3 +122,8 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 ## Film 29, Michelangelo Antonioni
 
 - Le righe della tabella delle fonti (1848, 1275, 1470) sono esempi: solo il Lettore resta senza fonte, apposta
+
+## Film 28, Giorgio Bassani
+
+- È il film più delicato: niente scherzi e quasi tutto racconto vero. Da leggere con attenzione prima di mostrarlo in classe
+- Ultima battuta riscritta, perché la voce metteva una sillaba di troppo

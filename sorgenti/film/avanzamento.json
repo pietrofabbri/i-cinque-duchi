@@ -208,11 +208,11 @@
   },
   {
    "livello": 28,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T05:14+01:00",
-   "note": "Giorgio Bassani, solo fatti DA FARE: notte.sh 28 /root/f28, prova.sh, disegna.sh."
+   "da": "2026-12-27T18:48+01:00",
+   "note": "69 secondi, volume -15.4 LUFS, picchi -2.6 dB. Fotogrammi con le scritte guardati. In gioco/bassani.mp4."
   },
   {
    "livello": 29,
