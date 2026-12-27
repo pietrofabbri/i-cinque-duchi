@@ -26,6 +26,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Obizzo II d'Este (film 7) | Tondo in una genealogia miniata degli Este, con cappuccio azzurro e rosso, collare a pieghe e bastone. È un'immagine ufficiale, dipinta quasi due secoli dopo di lui: non è dal vero. Data e codice da verificare | `obizzo-genealogia.jpg` |
 | Alfonso I d'Este (film 8) | Ritratto della Fondazione Bemberg di Tolosa, legato a Tiziano, con la mano sul cannone | `alfonso-bemberg.jpg` |
 | Antonio Foschini (film 9) | **Volto in parte immaginato.** Fronte alta, capelli e profilo vengono dal tondo di marmo di Gaetano Davia sul palazzo di San Crispino. Il colore e il viso di fronte sono di un cortigiano dell'affresco di aprile | `schifanoia-aprile-palio.jpg` |
+| Guarino Veronese (film 10) | **Volto in parte immaginato.** Ricci corti, fronte stempiata e manto annodato sulla spalla vengono dalla medaglia di Matteo de' Pasti, verso il 1446, che lo mostra di profilo. Il viso di fronte e il colore sono di un cortigiano dell'affresco di aprile | `schifanoia-aprile-palio.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 

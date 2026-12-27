@@ -64,11 +64,11 @@
   },
   {
    "livello": 10,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T03:55+01:00",
+   "note": "Ritratto: medaglia di Matteo de' Pasti, di profilo; viso di fronte e colore presi in prestito. Fonti: Wikipedia (Biblioteca Ariostea, Guarino, Cifrario di Cesare con la frase di Svetonio). figure10.py, biblioteca.js visti e corretti con tempi finti. Luoghi: comune vicolo biblioteca. DA FARE: notte.sh 10 /root/f10, prova.sh, disegna.sh."
   },
   {
    "livello": 11,
