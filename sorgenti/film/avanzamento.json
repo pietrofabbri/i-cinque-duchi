@@ -28,7 +28,7 @@
    "passo_fatto": "testi",
    "chi": "thread Pianificare i due account",
    "da": "2026-12-27T01:10+01:00",
-   "note": "Nessun ritratto dal vero di Chiozzi (due ricerche): volto da inventare. Luogo: vicolo di notte, due volti ad arco (foto 0_Vicolo_del_Ghiozzino_-_Ferrara_-_01 e _03 su Commons). I pesi 1-2-4-8 sono invenzione del racconto."
+   "note": "Nessun ritratto dal vero di Chiozzi (due ricerche): volto da inventare. Luogo: vicolo di notte, due volti ad arco (foto 0_Vicolo_del_Ghiozzino_-_Ferrara_-_01 e _03 su Commons). I pesi 1-2-4-8 sono invenzione del racconto. FATTO: riferimento della voce (voci/chiozzi.wav), figura in figure5.py (viso 'corte'), luoghi vicolo.js e studio.js scritti ma mai visti a schermo. DA FARE: battute con voci.py, figure_dati.js, tappa-1-05/scena.js e suono.py."
   },
   {
    "livello": 6,
