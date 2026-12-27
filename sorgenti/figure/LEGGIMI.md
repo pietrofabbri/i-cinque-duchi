@@ -69,6 +69,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Dante (film 214) | affresco di Andrea del Castagno, Uffizi, verso il 1450, Wikimedia Commons (DanteFresco.jpg) | `dante-castagno.jpg` |
 | Federico II (film 215) | busto di Barletta, XIII secolo, attribuzione non sicura, Wikimedia Commons (Busto_di_Federico_II_di_Svevia.jpg) | `federico-barletta.jpg` |
 | Archita (film 216) | busto di bronzo di Napoli, identificazione discussa, Wikimedia Commons (Archytas_of_Taras.jpg) | `archita-napoli.jpg` |
+| Tiberio Gracco (film 217) | bronzo di Eugene Guillaume, Ottocento, volto immaginato, Wikimedia Commons (Eugene_Guillaume_-_the_Gracchi_(cropped).jpg) | `gracco-guillaume.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
