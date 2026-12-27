@@ -4,6 +4,7 @@ const dice = (k, t) => { const [a, b] = PARLA[k]; return sm(a, a + .15, t) * (1 
 const parla = (k, t) => { const d = dice(k, t); return { testa: .05 * d * Math.sin(t * 7.3) * Math.sin(t * 2.1), gira: .04 * d * Math.sin(t * 2.7), cigli: .012 * d * Math.sin(t * 5) }; };
 const somma = (...o) => o.reduce((a, b) => { for (const k in b) a[k] = (a[k] || 0) + b[k]; return a; }, {});
 // una figura che non sia Borso o il paggio: const guido = persona('guido'); guido(scena, x, z, ry, {bs, bd, ls, ld, testa, gira})
+const ombreggia = m => { m.traverse(o => { o.frustumCulled = false; }); return m; };
 const PERSONE = []; function persona(nome) { let F = null; const p_ = (S_, x, z, ry, o = {}) => { if (!F) { F = ombreggia(figura(nome)); PERSONE.push(F); } S_.add(F); vivi(F, U.uT.value + nome.length * .37, 0, 0, o); const p = F.userData.p; F.visible = true; F.position.set(x, o.y || 0, z); F.rotation.set(0, ry, .008 * Math.sin(U.uT.value * 1.2)); p.braccio_s.rotation.set(-(o.bs || 0), 0, -(o.ls || 0)); p.braccio_d.rotation.set(-(o.bd || 0), 0, o.ld || 0); return F; }; return p_; }
 const viaTutti = () => PERSONE.forEach(f => f.visible = false);
 function tavolo() { X.globalAlpha = 1; const g = X.createRadialGradient(FW / 2, 330, 80, FW / 2, 360, 850); g.addColorStop(0, '#96603c'); g.addColorStop(1, '#3a2219'); X.fillStyle = g; X.fillRect(0, 0, FW, FH); X.strokeStyle = 'rgba(30,14,8,.35)'; X.lineWidth = 3; for (let i = 0; i < 8; i++) { X.beginPath(); X.moveTo(0, i * 100 + 30); X.bezierCurveTo(400, i * 100 + 50, 800, i * 100, FW, i * 100 + 36); X.stroke(); } }

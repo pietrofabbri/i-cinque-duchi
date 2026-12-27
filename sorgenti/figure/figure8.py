@@ -5,6 +5,9 @@ import sys;sys.argv=sys.argv[:1]
 import figure as f
 from figure import *
 from figure4 import scarpe
+def pelo_(P,r,seme=0,piatto=.62):   # pelliccia a ciuffi larghi: resta leggibile anche alleggerita
+    P=np.asarray(P,float);s=np.r_[0,np.cumsum(ln(np.diff(P,axis=0)))];m=int(s[-1]/.02)+2;q=np.linspace(0,s[-1],m);P=np.stack([np.interp(q,s,P[:,i]) for i in range(3)],-1);v,t=tubo(P,r,28);n=normali(v,t);a=v[:,0]*38+3*np.sin(v[:,1]*23+seme);b=v[:,1]*46+4*np.sin(v[:,0]*31+seme*2)
+    return v+n*(r*(.20*np.abs(np.sin(a)*np.sin(b))+.16*np.abs(np.sin(b*.53+v[:,2]*20+seme))-.10))[:,None],t
 def alfonso():
     F=Fig();O=V(0,2.47,.03);cp='#4d4038';ba='#6b5a4a';ro='#8f2430';pe='#3a2a22';og='#b98d3a'
     testa_vera(F,tuple(O),'alfonso','alfonso-bemberg.jpg',cp,'#4a3826',carne='#dba985',taglio='corto',collo=.09,largo=.140,uniforme=.45,luce=.55)
@@ -17,9 +20,9 @@ def alfonso():
     u=np.linspace(0,2*np.pi,100);F.add('cintura',tubo(np.stack([.435*np.sin(u),1.34-.03*np.cos(u),.435*.9*np.cos(u)],-1),.026,8),'#2a1a16','cuoio');F.add('fibbia',tubo([(np.sin(a)*.05,1.31+np.cos(a)*.05,.415) for a in np.linspace(0,6.283,20)],.012),'#c9b070','oro')
     # sopravveste con la pelliccia: due bande davanti e il bavero attorno al collo
     for s in(-1,1):
-        yy=np.linspace(1.98,.30,54);x=np.linspace(0,1,9);R=np.interp(yy,[.3,.74,1.0,1.28,1.6,1.82,1.98],[.72,.66,.62,.54,.52,.50,.36]);ce=np.interp(yy,[.3,1.3,1.75,1.98],[.20,.17,.15,.13]);la=np.interp(yy,[.3,1.3,1.8,1.98],[.40,.30,.30,.17]);S=np.stack([np.stack([s*np.minimum(c+x*l,r*.98),np.full(9,y),np.sqrt(np.maximum(.004,r*r-np.minimum(c+x*l,r*.98)**2))*.90+.015],-1) for y,r,c,l in zip(yy,R,ce,la)]);vv,tt=griglia(S,False);tt=tt if s<0 else tt[:,::-1];F.add('banda_'+('s' if s<0 else 'd'),unisci((vv,tt),(vv-V(0,0,.02),tt[:,::-1])),'#5e1a24','broccato','corpo');F.add('pelo_'+('s' if s<0 else 'd'),pelliccia(np.stack([s*ce,yy,np.sqrt(np.maximum(.004,R**2-ce**2))*.90+.03],-1),.082,s+5),pe,'pelo','corpo')
-    w=np.linspace(-2.35,2.35,60);F.add('bavero',pelliccia(np.stack([.30*np.sin(w+np.pi),1.985+.05*np.cos(w)-0.0*w,-.02+.26*np.cos(w+np.pi)],-1),.085,8),pe,'pelo','corpo')
-    v2,uv2=veste([(1.95,.36,0),(1.80,.475,.0),(1.4,.50,.03),(1.0,.60,.07),(.30,.70,.12)],12,seme=52,nv=80,nu=300,sz=.9);n=v2[0];a=np.arctan2(n[:,0],n[:,2]);ok=np.abs(a)>1.0;t=v2[1][ok[v2[1]].all(1)];F.add('dietro',(n,t),'#5e1a24','broccato','corpo',uv2)
+        yy=np.linspace(1.98,.30,54);x=np.linspace(0,1,9);R=np.interp(yy,[.3,.74,1.0,1.28,1.6,1.82,1.98],[.72,.66,.62,.54,.52,.50,.36]);ce=np.interp(yy,[.3,1.3,1.75,1.98],[.20,.17,.15,.13]);la=np.interp(yy,[.3,1.3,1.8,1.98],[.40,.30,.30,.17]);S=np.stack([np.stack([s*np.minimum(c+x*l,r*.98),np.full(9,y),np.sqrt(np.maximum(.004,r*r-np.minimum(c+x*l,r*.98)**2))*.90+.015],-1) for y,r,c,l in zip(yy,R,ce,la)]);vv,tt=griglia(S,False);tt=tt if s<0 else tt[:,::-1];F.add('banda_'+('s' if s<0 else 'd'),unisci((vv,tt),(vv-V(0,0,.02),tt[:,::-1])),'#5e1a24','lino','corpo');F.add('pelo_'+('s' if s<0 else 'd'),pelo_(np.stack([s*ce,yy,np.sqrt(np.maximum(.004,R**2-ce**2))*.90+.03],-1),.098,s+5),pe,'pelo','corpo')
+    w=np.linspace(-2.35,2.35,60);F.add('bavero',pelo_(np.stack([.30*np.sin(w+np.pi),1.985+.05*np.cos(w)-0.0*w,-.02+.26*np.cos(w+np.pi)],-1),.098,8),pe,'pelo','corpo')
+    v2,uv2=veste([(1.95,.36,0),(1.80,.475,.0),(1.4,.50,.03),(1.0,.60,.07),(.30,.70,.12)],12,seme=52,nv=80,nu=300,sz=.9);n=v2[0];a=np.arctan2(n[:,0],n[:,2]);ok=np.abs(a)>1.0;t=v2[1][ok[v2[1]].all(1)];F.add('dietro',(n,t),'#5e1a24','lino','corpo',uv2)
     for s in(-1,1):braccio(F,s,(s*.38,1.92,0),(s*.57,1.52,.06),(s*.44,1.24,.34),r=(.185,.165,.115),col=ro if s<0 else ro,mat='broccato',polso=(og,'oro'),seme=s+101,manica=1.15,presa=.15,ms=1.08,carne='#d8a582')
     for s in(-1,1):   # calze
         F.add('calza_'+('s' if s<0 else 'd'),tubo([(s*.2,.86,.0),(s*.2,.45,.01),(s*.2,.12,-.01)],np.array([.17,.135,.085]),16),'#5e1a24','lino','piede_'+('s' if s<0 else 'd'));F.piv['piede_'+('s' if s<0 else 'd')]=V(s*.2,0,0)
