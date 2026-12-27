@@ -464,11 +464,11 @@
   },
   {
    "livello": 230,
-   "stato": "da fare",
-   "passo_fatto": "",
-   "chi": "",
-   "da": "",
-   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T12:13+01:00",
+   "note": "Il consiglio, il muratore, il contadino e la lettera sono inventati. La carta non segna tutte le città: il duca esagera. DA FARE: notte.sh 230 /root/f230, prova.sh, disegna.sh."
   }
  ]
 }

@@ -52,3 +52,4 @@
 227 giustiniano 8 comune lettore carta2 vitale
 228 corriere 8 comune lettore carta2 posta
 229 vespucci 3 comune lettore carta2 spiaggia
+230 consiglio 3 comune lettore carta2 castello

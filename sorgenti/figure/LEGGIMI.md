@@ -82,6 +82,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Giustiniano (film 227) | mosaico di San Vitale a Ravenna, fatto mentre era vivo, Wikimedia Commons (Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg), sfocato per togliere le tessere | `giustiniano-vitale.jpg` |
 | Il corriere (film 228) | volto inventato, rappresenta tutti i messaggeri | — |
 | Amerigo Vespucci (film 229) | incisione di fine Cinquecento, fatta dopo la morte | `vespucci-incisione.jpg` |
+| Il muratore e il contadino (film 230) | volti inventati, rappresentano chi ha costruito strade e mura | — |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
