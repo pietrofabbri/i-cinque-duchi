@@ -32,6 +32,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Giovanni Romei e la monaca (film 12) | **Volti immaginati.** Di Romei non ho trovato ritratti: il viso è di un cortigiano dell'affresco di marzo, invecchiato. La monaca è un personaggio inventato | `schifanoia-marzo.jpg`, `schifanoia-aprile-dettaglio-960.jpg` |
 | Lucrezia Borgia (film 13) | Ritratto della National Gallery of Victoria di Melbourne, attribuito a Dosso Dossi, verso il 1518. Gli studiosi discutono ancora se sia lei | `lucrezia-dossi.jpg` |
 | Beatrice d'Este | `beatrice-bartolomeo.jpg` | Bartolomeo Veneto, dipinto circa 250 anni dopo: non è dal vero |
+| Francesco del Cossa (film 15) | Nessun ritratto sicuro. Il volto è di un cortigiano senza nome, dipinto da lui dietro a Borso nel mese di aprile | `schifanoia-aprile-dettaglio-960.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
