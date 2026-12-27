@@ -14,7 +14,7 @@ documenti collegati: AGENTS.md, FONTI-E-LICENZE.md, docs/videogioco-5-duchi-tapp
 | Quando | File in `gioco/` | Durata | Che cosa racconta | Stato |
 |---|---|---|---|---|
 | prima del tutorial | `apertura.mp4` | 1:46 | la morte di Borso, il Libro, la Macchia | visto da Vittoria |
-| fra tutorial e livello 1 | `maurelio.mp4` | 1:00 | san Maurelio sbiadito; la Macchia si mangia «maggio» e resta il 7 | da approvare |
+| fra tutorial e livello 1 | `maurelio.mp4` | 0:55 | san Maurelio sbiadito; la Macchia si mangia «maggio» e resta il 7 | da approvare |
 | fra livello 1 e livello 2 | `loggia.mp4` | 1:09 | Maurelio torna, la fuga nella nebbia, i merciai | visto da Vittoria |
 | fra livello 2 e livello 3 | non ancora nel gioco | 1:09 | Salinguerra | da approvare, sul branch `integrazione/sorgenti-5d` |
 
@@ -24,7 +24,7 @@ Un film parte da solo una volta e si può sempre saltare. `maurelio.mp4` è chia
 
 ## Come si monta una scena
 
-Le scene sono disegnate dal gioco stesso: stessa piazza, stesse figure, stessa Macchia. Ogni fotogramma dipende solo dal tempo, quindi si disegnano in qualsiasi ordine. Esempio completo: `tappa-1-01/`. Servono Playwright, ffmpeg e, per le voci, `voxcpm`, `faster-whisper`, `speechmos` e `librosa`. Le cartelle di lavoro sono in cima agli script.
+Le scene sono disegnate dal gioco stesso: stessa piazza, stesse figure, stessa Macchia. Ogni fotogramma dipende solo dal tempo, quindi si disegnano in qualsiasi ordine. Esempio completo: `tappa-1-01/`. Per le scene in Blender: `apertura-e-loggia/`. Servono Playwright, ffmpeg e, per le voci, `voxcpm`, `faster-whisper`, `speechmos` e `librosa`. Le cartelle di lavoro sono in cima agli script.
 
 1. **Battute** in `voci.py`, una voce per personaggio (vedi sotto).
 2. **Tempi** in `tempi.py`: per ogni battuta il pezzo di audio, l'inquadratura, il momento, il segno (`vero`, `racconta`, `fantasia`), il testo a schermo.

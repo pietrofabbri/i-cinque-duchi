@@ -3,8 +3,8 @@ P,S,B='Il paggio','San Maurelio','Borso'
 # battuta: file, da, a (nel file), inquadratura, quando comincia lì, segno, testo, chi
 # le voci sono in voci/v4: un file per battuta; il silenzio in testa e in coda si taglia da solo
 def bordi(f):
-    x,r=sf.read(f'../v4/{f}.wav');e=np.convolve(np.abs(x),np.ones(int(.02*r))/int(.02*r),'same');q=np.where(e>e.max()*.04)[0];return round(max(0,q[0]/r-.04),2),round(min(len(x)/r,q[-1]/r+.10),2)
-L=[('paggio0_1',0,.9,'fantasia','Vieni, duca. Maurelio è laggiù.',P),
+    x,r=sf.read(f'../v5s/{f}.wav');e=np.convolve(np.abs(x),np.ones(int(.02*r))/int(.02*r),'same');q=np.where(e>e.max()*.04)[0];return round(max(0,q[0]/r-.04),2),round(min(len(x)/r,q[-1]/r+.10),2)
+L=[('paggio0_1',0,.9,'fantasia','Vieni! Maurelio è là in fondo.',P),
 ('borso0_1',0,4.0,'fantasia','Dove? Non lo vedo.',B),
 ('paggio1_1',1,.5,'fantasia','Lì. La Macchia lo sta cancellando.',P),
 ('maurelio0_1',2,.6,'fantasia','Sono Maurelio, uno dei patroni di Ferrara.',S),
