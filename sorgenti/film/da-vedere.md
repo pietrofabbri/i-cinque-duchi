@@ -41,3 +41,8 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 ## Film 10, Guarino Veronese
 
 - L'ultima battuta, «Riportala a chi l'ha scritta», lega le parole: il programma sente «chila». Si capisce, ma va ascoltata.
+
+## Film 11, Ercole II d'Este
+
+- La gonna di Renata e il tavolo sono coperti in parte dalla scritta: dire se spostare la scritta.
+- La voce è controllata solo con le misure.
