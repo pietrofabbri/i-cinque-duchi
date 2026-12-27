@@ -12,83 +12,83 @@
 ],
 "parla": [
 [
-0.9,
-2.97
+0.6,
+3.87
 ],
 [
-4.0,
-5.47
+4.6,
+6.34
 ],
 [
 0.5,
-2.45
+2.96
 ],
 [
 0.6,
-3.05
+3.88
 ],
 [
 0.6,
-2.84
+2.7
 ],
 [
 0.6,
-2.26
+2.24
 ],
 [
 5.5,
-6.62
-],
-[
-0.8,
-2.91
-],
-[
-0.6,
-2.42
-],
-[
-4.4,
-5.16
+6.85
 ],
 [
 0.5,
-1.04
+4.6
+],
+[
+0.6,
+2.55
+],
+[
+4.4,
+5.28
+],
+[
+0.35,
+1.62
 ]
 ],
-"pani": 0.1,
-"metri": 0.6,
+"pani": 0.63,
+"metri": 0.84,
 "testi": [
 [
 0,
-0.85,
-3.9,
+0.5499999999999999,
+4.5,
 "fantasia",
-"Vieni! Maurelio è là in fondo.",
+"Vieni, dico al duca. Maurelio è là in fondo.",
 "Il paggio"
 ],
 [
 0,
-3.95,
-6.32,
+4.55,
+7.15,
 "fantasia",
-"Dove? Non lo vedo.",
+"Io guardo, ma non lo vedo.",
 "Borso"
 ],
 [
 1,
 0.45,
-3.81,
+3.93,
 "fantasia",
-"Lì. La Macchia lo sta cancellando.",
+"È lì. La Macchia lo sta cancellando.",
 "Il paggio"
 ],
 [
 2,
 0.5499999999999999,
-4.4,
+5.02,
 "fantasia",
-"Sono Maurelio, uno dei patroni di Ferrara.",
+"Mi chiamo Maurelio. Sono uno dei patroni di Ferrara.",
 "San Maurelio"
 ],
 [
@@ -117,10 +117,10 @@
 ],
 [
 5,
-0.75,
-3.49,
+0.45,
+5.1,
 "fantasia",
-"Sette pani? Sette metri?",
+"Sette che cosa, chiedo io? Pani? Metri?",
 "Borso"
 ],
 [
@@ -141,10 +141,10 @@
 ],
 [
 7,
-0.45,
-2.07,
+0.3,
+2.55,
 "fantasia",
-"Certo.",
+"Certo che lo aiuto.",
 "Borso"
 ]
 ]

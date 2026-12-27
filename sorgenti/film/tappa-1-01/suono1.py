@@ -29,13 +29,13 @@ i=s.index("# riverbero corto");exec(s[i:s.index("o=np.stack")])
 fondo=np.stack([L,R],1)
 # voci: allineate, stesso volume, poca aria attorno; la musica si abbassa sotto
 def carica(f,a,b):
-    x,r=sf.read(f'../v5s/{f}.wav');x=x[int(a*r):int(b*r)];x=librosa.resample(x,orig_sr=r,target_sr=SR);n=int(.03*SR);x[:n]*=np.linspace(0,1,n);x[-n:]*=np.linspace(1,0,n)
+    x,r=sf.read(f'scelte/{f}.wav');x=x[int(a*r):int(b*r)];x=librosa.resample(x,orig_sr=r,target_sr=SR);n=int(.03*SR);x[:n]*=np.linspace(0,1,n);x[-n:]*=np.linspace(1,0,n)
     F=np.fft.rfft(x);q=np.fft.rfftfreq(len(x),1/SR);F*=q**4/(q**4+75.**4);x=np.fft.irfft(F,len(x));e=np.abs(x);g=x[e>e.max()*.05];return x*(.13/np.sqrt((g**2).mean()))
 V=np.zeros(N)
 for f,a,b,t in json.load(open('battute.json')):
     x=carica(f,a,b);i=int(t*SR);V[i:i+len(x)]+=x[:N-i]
 amb=riv(V,.35);env=np.convolve((np.abs(V)>.01).astype(float),np.ones(int(.45*SR))/int(.45*SR),'same');duck=1-.62*np.clip(env*1.6,0,1)
 fondo*=.42/np.abs(fondo).max();vs=np.stack([V+.22*(amb-V),V+.22*np.roll(amb-V,200)],1)
-o=fondo*duck[:,None]+vs*1.35;o=np.tanh(o*1.5);o*=.89/np.abs(o).max();o*=np.clip((D-np.arange(N)/SR)/1.0,0,1)[:,None]
+o=fondo*duck[:,None]+vs*1.35;o=np.tanh(o*1.6);o*=.89/np.abs(o).max();o*=np.clip((D-np.arange(N)/SR)/1.0,0,1)[:,None]
 sf.write('audio.wav',o,SR,subtype='PCM_16')
 m=V!=0;print('voce/fondo dB',round(20*np.log10(np.sqrt((vs[m]**2).mean())*1.35/np.sqrt(((fondo*duck[:,None])[m]**2).mean())),1))
