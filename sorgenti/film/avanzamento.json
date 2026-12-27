@@ -352,11 +352,11 @@
   },
   {
    "livello": 216,
-   "stato": "da fare",
-   "passo_fatto": "",
-   "chi": "",
-   "da": "",
-   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T06:50+01:00",
+   "note": "Archita: volto e copricapo da un busto di bronzo di Napoli, identificazione discussa (Archita o Pitagora). La colomba la racconta Aulo Gellio, la forma segue la ricostruzione del museo Kotsanas. Tempio dalle due colonne rimaste, completato da noi. Le due corde sono inventate. DA FARE: notte.sh 216 /root/f216, prova.sh, disegna.sh."
   },
   {
    "livello": 217,

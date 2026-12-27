@@ -38,3 +38,4 @@
 213 catone 10 comune lettore carta2 foro
 214 dante 12 comune lettore carta2 battistero
 215 federico 8 comune lettore carta2 normanni
+216 archita 5 comune lettore carta2 taranto
