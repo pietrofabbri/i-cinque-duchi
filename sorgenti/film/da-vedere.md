@@ -60,3 +60,8 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 
 - Nel cartello degli orari mancano Prima e Nona, per tenere la tabella corta: dire se aggiungerle.
 - «Un altro pittore no?» è corta: ascoltare se suona come una domanda.
+
+## Film 15, Francesco del Cossa
+
+- La lettera del 25 marzo 1470 è vera, ma qui le righe sono scarabocchi: dire se mettere una frase leggibile.
+- La voce è controllata solo con le misure.

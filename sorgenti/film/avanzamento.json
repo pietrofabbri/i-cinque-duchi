@@ -104,11 +104,11 @@
   },
   {
    "livello": 15,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T04:20+01:00",
-   "note": "Sala con le fotografie degli affreschi veri; volto di Cossa da un cortigiano dipinto da lui. DA FARE: notte.sh 15 /root/f15, prova.sh, disegna.sh."
+   "da": "2026-12-27T11:22+01:00",
+   "note": "61 secondi, volume -18.0 LUFS, picchi -2.9 dB. Fotogrammi con le scritte guardati. In gioco/cossa.mp4."
   },
   {
    "livello": 16,
