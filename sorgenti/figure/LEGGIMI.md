@@ -64,6 +64,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Cicerone (film 209) | busto di Bertel Thorvaldsen (1799-1800), copia di un originale romano, Thorvaldsens Museum, Wikimedia Commons | `cicerone-thorvaldsen.jpg` |
 | Cornelia (film 210) | ritratto funebre romano di donna, II secolo, persona sconosciuta: il volto e vero ma non e il suo, Wikimedia Commons | `cornelia-fayum.jpg` |
 | Zenone (film 211) | incisione di un erma con la scritta ZENON, identita non sicura, Rijksmuseum RP-P-1907-4495, Wikimedia Commons | `zenone-incisione.jpg` |
+| Annibale (film 212) | busto di marmo trovato a Capua, attribuzione discussa, da una vecchia fotografia, Wikimedia Commons | `annibale-capua.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
