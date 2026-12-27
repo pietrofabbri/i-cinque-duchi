@@ -35,6 +35,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 ## Film 7, Obizzo II d'Este
 
+- «Da quando avevo diciassette anni»: la data di nascita di Obizzo è incerta, fra il 1247 e il 1252. Nel gioco è detto «forse»; la battuta è segnata come fantasia.
 - La battuta «Un chilo» è molto breve: controllare che il tono convinca.
 - Il volto di Obizzo viene da una miniatura dipinta quasi due secoli dopo di lui: non è un ritratto dal vero.
 - La voce è controllata solo con le misure.
