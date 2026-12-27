@@ -17,10 +17,10 @@
   {
    "livello": 4,
    "stato": "in lavorazione",
-   "passo_fatto": null,
+   "passo_fatto": "montaggio",
    "chi": "thread Pianificare i due account",
    "da": "2026-12-27T00:01+01:00",
-   "note": ""
+   "note": "mp4 in gioco/, si guarda da gioco/film.html; mancano le otto revisioni"
   },
   {
    "livello": 5,
