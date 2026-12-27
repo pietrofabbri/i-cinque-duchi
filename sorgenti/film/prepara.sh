@@ -8,8 +8,8 @@ export HF_HUB_DISABLE_XET=1
 [ -x "$D/v/bin/python" ] || python3 -m venv "$D/v"
 . "$D/v/bin/activate"
 # torch e torchaudio con versione fissa: con torch 2.16 VoxCPM non parte.
-python -c "import voxcpm, faster_whisper, librosa, speechmos, skimage, PIL, mediapipe, torchaudio" 2>/dev/null ||
-  pip install -q torch==2.12.1 torchaudio==2.11.0 voxcpm==2.0.3 mediapipe==1.5.0 speechmos onnxruntime soundfile faster-whisper librosa pillow scipy scikit-image bpy
+python -c "import voxcpm, faster_whisper, librosa, speechmos, num2words, skimage, PIL, mediapipe, torchaudio" 2>/dev/null ||
+  pip install -q torch==2.12.1 torchaudio==2.11.0 voxcpm==2.0.3 mediapipe==1.5.0 speechmos onnxruntime soundfile faster-whisper librosa num2words pillow scipy scikit-image bpy
 # servono solo a leggere un ritratto nuovo (sorgenti/figure/leggi.py)
 ldconfig -p | grep -q libEGL.so.1 || { apt-get update -qq; apt-get install -y -qq libegl1 libgles2; } >/dev/null 2>&1
 [ -s "$D/face_landmarker.task" ] || curl -sfo "$D/face_landmarker.task" https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task

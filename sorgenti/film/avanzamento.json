@@ -51,8 +51,8 @@
    "stato": "in lavorazione",
    "passo_fatto": "fotogrammi di prova",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T06:14+01:00",
-   "note": "Leonardo da Vinci: volto, capelli e barba dal disegno di Torino, che la tradizione chiama autoritratto e che molti studiosi mettono in dubbio; a Milano era piu giovane, quindi barba castana. La torre del castello e quella di oggi, ricostruita nel 1905. DA FARE: notte.sh 08 /root/f8, prova.sh, disegna.sh."
+   "da": "2026-12-27T03:40+01:00",
+   "note": "Ritratto: Fondazione Bemberg, legato a Tiziano. Figura in figure8.py. castello.js, scena.js, suono.py scritti, visti e corretti con tempi finti. DA FARE: notte.sh 08 /root/f8, prova.sh, disegna.sh."
   },
   {
    "livello": 9,
@@ -288,11 +288,11 @@
   },
   {
    "livello": 208,
-   "stato": "da fare",
-   "passo_fatto": "",
-   "chi": "",
-   "da": "",
-   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T06:14+01:00",
+   "note": "Leonardo da Vinci: volto, capelli e barba dal disegno di Torino, che la tradizione chiama autoritratto e che molti studiosi mettono in dubbio; a Milano era piu giovane, quindi barba castana. La torre del castello e quella di oggi, ricostruita nel 1905. DA FARE: notte.sh 208 /root/f208, prova.sh, disegna.sh."
   },
   {
    "livello": 209,
