@@ -37,3 +37,8 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 
 - La Macchia nel palco: il muso è deformato apposta, dire se piace.
 - La voce è controllata solo con le misure.
+
+## Film 10, Guarino Veronese
+
+- Le prove 1 e 3 delle battute sono buone.
+- L'ultima battuta, «Riportala a chi l'ha scritta», lega le parole: il programma sente «chila». Si capisce, ma va ascoltata.
