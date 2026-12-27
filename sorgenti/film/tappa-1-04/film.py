@@ -1,10 +1,19 @@
 """Il film prima della tappa 1-4: Salinguerra affida una canzone a Borso; Guido la legge, ma la Macchia sposta le note."""
-B={'salinguerra0':"Devo uscire a trattare.",'borso0':"E se è una trappola?",'salinguerra1':"Può darsi. Ma vado lo stesso.",
-'salinguerra2':"La mia gente ha una canzone. Nessuno la canta più giusta.",'salinguerra3':"C'è un monaco, si chiama Guido. Portala a lui.",
-'paggio0':"Ma Guido sta duecento anni più indietro!",'guido0':"Fatemi vedere.",'paggio1':"La Macchia! Sta spostando le note!",
-'guido1':"Adesso suona così.",'paggio2':"No! Io la so a memoria, e non è così.",
-'guido2':"Le note ci sono tutte. Hanno solo cambiato riga.",'guido3':"Se la nota sale, il suono sale. Se scende, scende.",
-'borso1':"Quindi conta il posto.",'guido4':"Sì. La rimettiamo a posto?",'borso2':"Da dove comincio?"}
+B={'salinguerra0':'Mi chiamo Salinguerra, e devo uscire a trattare.',
+'borso0':'Io sono Borso. E se fosse una trappola?',
+'salinguerra1':'Può darsi. Ma vado lo stesso.',
+'salinguerra2':'La mia gente ha una canzone. Nessuno la canta più giusta.',
+'salinguerra3':"C'è un monaco, si chiama Guido. Portala a lui.",
+'paggio0':'Ma Guido sta duecento anni più indietro!',
+'guido0':'Sono Guido. Fatemi vedere.',
+'paggio1':'La Macchia! Sta spostando le note!',
+'guido1':'Adesso suona così.',
+'paggio2':'No! Io la so a memoria, e non è così.',
+'guido2':'Le note ci sono tutte. Hanno solo cambiato riga.',
+'guido3':'Se la nota sale, il suono sale. Se scende, scende.',
+'borso1':'Allora è il posto che conta.',
+'guido4':'Sì. La rimettiamo a posto?',
+'borso2':'Da dove comincio?'}
 F,V='fantasia','vero'
 v=lambda k,p=.45,t=None:(k,F,t or B[k],p)
 QUADRI=[
@@ -24,4 +33,4 @@ QUADRI=[
 ('posto',0,[v('borso1',.4),v('guido4',1.0),v('borso2',1.2)]),
 ('titolo',4.2,[])]
 
-TENERE={'guido4':1}  # prova scelta a mano: e' una domanda, il tono deve salire
+TENERE={'guido2':2}  # nelle altre si capiva «notte»

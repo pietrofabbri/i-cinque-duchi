@@ -1,8 +1,8 @@
 """Il film prima della tappa 1-5: Guido manda Borso da Chiozzi, che pesa tutto con quattro pesi; la Macchia ha mischiato le sue carte con quelle del mago."""
-B={'guido0':"A Pomposa la gente si ammala. È colpa della palude.",'borso0':"Chi se ne intende, di acque?",
+B={'guido0':"Io, Guido, sono preoccupato. A Pomposa la gente si ammala, è colpa della palude.",'borso0':"Chi se ne intende, di acque?",
 'guido1':"Un ingegnere. Però tutti lo chiamano mago.",
 'borso1':"Vai avanti tu.",'paggio0':"Perché io?",'borso2':"Perché ci vedi meglio.",
-'chiozzi0':"Chi è? Sto lavorando!",
+'chiozzi0':"Chi è? Sono Chiozzi, e sto lavorando!",
 'paggio1':"Solo quattro pesi?",'chiozzi1':"Uno, due, quattro, otto. Bastano.",'borso3':"E per fare cinque?",'chiozzi2':"Quattro più uno.",
 'chiozzi3':"Le mie carte! Sono finite in mezzo a quelle del mago.",'borso4':"Come si riconoscono?",
 'chiozzi4':"Uno, se il peso c'è. Zero, se non c'è.",'borso5':"Allora questa quanto fa?"}
