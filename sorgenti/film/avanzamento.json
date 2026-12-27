@@ -80,11 +80,11 @@
   },
   {
    "livello": 12,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T04:01+01:00",
-   "note": "Romei: nessun ritratto trovato, volto immaginato. Cortile e sala delle Sibille dalle foto di Commons. figure12.py, luogo romei.js, visti e corretti con tempi finti. Luoghi: comune romei. DA FARE: notte.sh 12 /root/f12, prova.sh, disegna.sh."
+   "da": "2026-12-27T09:50+01:00",
+   "note": "59 secondi, volume -16.8 LUFS, picchi -2.5 dB. Fotogrammi con le scritte guardati. In gioco/romei.mp4."
   },
   {
    "livello": 13,

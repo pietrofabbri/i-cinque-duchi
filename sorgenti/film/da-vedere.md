@@ -46,3 +46,8 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 
 - La gonna di Renata e il tavolo sono coperti in parte dalla scritta: dire se spostare la scritta.
 - La voce è controllata solo con le misure.
+
+## Film 12, Giovanni Romei
+
+- Il programma sente «ducca» al posto di «duca» nella battuta di Romei sul pittore: ascoltarla.
+- Il volto della monaca e la luce colorata nelle mani di Romei: dire se piacciono.
