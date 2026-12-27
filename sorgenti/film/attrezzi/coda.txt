@@ -47,3 +47,4 @@
 222 polo 6 comune lettore carta2 milion
 223 copisti 5 comune lettore carta2 scrittorio
 224 alberti 5 comune lettore carta2 novella
+225 rossetti2 21 comune lettore carta2 piazzanuova
