@@ -25,42 +25,42 @@
   {
    "livello": 5,
    "stato": "in lavorazione",
-   "passo_fatto": "testi",
+   "passo_fatto": "fotogrammi di prova",
    "chi": "thread Pianificare i due account",
    "da": "2026-12-27T01:10+01:00",
-   "note": "Nessun ritratto dal vero di Chiozzi (due ricerche): volto da inventare. Luogo: vicolo di notte, due volti ad arco (foto 0_Vicolo_del_Ghiozzino_-_Ferrara_-_01 e _03 su Commons). I pesi 1-2-4-8 sono invenzione del racconto. FATTO: figura, luoghi, scena.js, suono.py, battute per il narratore. DA FARE: attrezzi/notte.sh 05 /root/f5, poi guardare a schermo per la prima volta con /root/f5/prova.sh."
+   "note": "Nessun ritratto dal vero di Chiozzi (due ricerche): volto da inventare. Luogo: vicolo di notte, due volti ad arco (foto 0_Vicolo_del_Ghiozzino_-_Ferrara_-_01 e _03 su Commons). I pesi 1-2-4-8 sono invenzione del racconto. FATTO: figura, luoghi, scena.js, suono.py, battute per il narratore. DA FARE: notte.sh 05 /root/f5, prova.sh, disegna.sh."
   },
   {
    "livello": 6,
    "stato": "in lavorazione",
-   "passo_fatto": "testi",
+   "passo_fatto": "fotogrammi di prova",
    "chi": "thread Pianificare i due account",
    "da": "2026-12-27T03:25+01:00",
-   "note": "Solo fatti, tono sobrio. Decreto 1275, invito del 1492 e cancelli in via Mazzini controllati su MuseoFerrara e Wikipedia. meis.js, scena.js, suono.py scritti, MAI visti a schermo. DA FARE: figure (bastano borso e paggio), notte.sh 06 /root/f6, prova, disegna.sh."
+   "note": "Solo fatti, tono sobrio. Decreto 1275, invito del 1492 e cancelli in via Mazzini controllati su MuseoFerrara e Wikipedia. meis.js, scena.js, suono.py scritti, visti e corretti con tempi finti. DA FARE: notte.sh 06 /root/f6, prova.sh, disegna.sh."
   },
   {
    "livello": 7,
    "stato": "in lavorazione",
-   "passo_fatto": "testi",
+   "passo_fatto": "fotogrammi di prova",
    "chi": "thread Pianificare i due account",
    "da": "2026-12-27T03:30+01:00",
-   "note": "Ritratto: Obizzo nella genealogia miniata degli Este (Commons, Obizzo_II_d'Este3.jpg). Figura in figure7.py. Luoghi volto.js e registri.js, scena.js, suono.py scritti, MAI visti a schermo. DA FARE: notte.sh 07 /root/f7, prova, disegna.sh."
+   "note": "Ritratto: Obizzo nella genealogia miniata degli Este (Commons, Obizzo_II_d'Este3.jpg). Figura in figure7.py. Luoghi volto.js e registri.js, scena.js, suono.py scritti, visti e corretti con tempi finti. DA FARE: notte.sh 07 /root/f7, prova.sh, disegna.sh."
   },
   {
    "livello": 8,
    "stato": "in lavorazione",
-   "passo_fatto": "testi",
+   "passo_fatto": "fotogrammi di prova",
    "chi": "thread Pianificare i due account",
    "da": "2026-12-27T03:40+01:00",
-   "note": "Ritratto: Fondazione Bemberg, legato a Tiziano. Figura in figure8.py. castello.js, scena.js, suono.py scritti, MAI visti a schermo. DA FARE: notte.sh 08 /root/f8, prova, disegna.sh."
+   "note": "Ritratto: Fondazione Bemberg, legato a Tiziano. Figura in figure8.py. castello.js, scena.js, suono.py scritti, visti e corretti con tempi finti. DA FARE: notte.sh 08 /root/f8, prova.sh, disegna.sh."
   },
   {
    "livello": 9,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T03:50+01:00",
+   "note": "Ritratto: tondo di marmo di Gaetano Davia, di profilo; colore e viso di fronte immaginati. figure9.py, teatro.js, scena.js, suono.py visti e corretti con tempi finti. DA FARE: notte.sh 09 /root/f9, prova.sh, disegna.sh."
   },
   {
    "livello": 10,
