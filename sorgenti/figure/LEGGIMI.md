@@ -71,6 +71,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Archita (film 216) | busto di bronzo di Napoli, identificazione discussa, Wikimedia Commons (Archytas_of_Taras.jpg) | `archita-napoli.jpg` |
 | Tiberio Gracco (film 217) | bronzo di Eugene Guillaume, Ottocento, volto immaginato, Wikimedia Commons (Eugene_Guillaume_-_the_Gracchi_(cropped).jpg) | `gracco-guillaume.jpg` |
 | Giulio Cesare (film 218) | busto di Tuscolo, museo di Torino, forse dal vero, Wikimedia Commons (César_(13667960455).jpg) | `cesare-tuscolo.jpg` |
+| Porsenna (film 219) | sposo del Sarcofago degli Sposi, Louvre, 520-510 a.C.: è un altro etrusco dei suoi anni, Wikimedia Commons | `porsenna-sposi.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
