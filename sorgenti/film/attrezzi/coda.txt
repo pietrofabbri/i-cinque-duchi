@@ -45,3 +45,4 @@
 220 augusto 5 comune lettore carta2 arapacis
 221 carlo 7 comune lettore carta2 palatina
 222 polo 6 comune lettore carta2 milion
+223 copisti 5 comune lettore carta2 scrittorio
