@@ -22,6 +22,8 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Gli altri cortigiani | persone del corteo di marzo e di aprile, senza nome | `schifanoia-marzo.jpg`, `schifanoia-aprile-palio.jpg`, `schifanoia-aprile-dettaglio-960.jpg` |
 | Salinguerra Torelli (film 4) | **Volto immaginato.** Non si conosce un suo ritratto dal vero. Il viso è quello del san Paolo di Cosmè Tura, invecchiato: nel 1240 aveva più di settant'anni. Nessuno stemma addosso | `tura-maurelio.jpg` |
 | Guido Monaco (film 4) | **Volto immaginato.** Tonsura, viso senza barba e tonaca vengono dalla miniatura del XII secolo con Guido e il vescovo Teodaldo (Vienna, Codex Lat. 51). I tratti del viso sono presi da un giovane senza nome dell'affresco di aprile | `schifanoia-aprile-dettaglio.jpg` |
+| Bartolomeo Chiozzi (film 5) | **Volto immaginato.** Non si conosce un suo ritratto. I tratti sono presi da un cortigiano dell'affresco di aprile, invecchiato | `schifanoia-aprile-dettaglio.jpg` |
+| Obizzo II d'Este (film 7) | Tondo in una genealogia miniata degli Este, con cappuccio azzurro e rosso, collare a pieghe e bastone. È un'immagine ufficiale, dipinta quasi due secoli dopo di lui: non è dal vero. Data e codice da verificare | `obizzo-genealogia.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
@@ -41,5 +43,6 @@ Servono `mediapipe`, `numpy`, `scipy`, `scikit-image`, `pillow` e `bpy`. Il mode
 
 ## Registro delle modifiche
 
+- **0.3** (27/12/2026): Chiozzi e Obizzo, in `figure5.py` e `figure7.py`.
 - **0.2** (27/12/2026): Salinguerra e Guido, in `figure4.py`.
 - **0.1** (26/12/2026): prima stesura.

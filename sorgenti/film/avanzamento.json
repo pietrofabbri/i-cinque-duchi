@@ -36,15 +36,15 @@
    "passo_fatto": "testi",
    "chi": "thread Pianificare i due account",
    "da": "2026-12-27T03:25+01:00",
-   "note": "Solo fatti, tono sobrio. Lapide di via Mazzini e famiglie del 1492: controllare la fonte nella prima revisione."
+   "note": "Solo fatti, tono sobrio. Decreto 1275, invito del 1492 e cancelli in via Mazzini controllati su MuseoFerrara e Wikipedia. meis.js, scena.js, suono.py scritti, MAI visti a schermo. DA FARE: figure (bastano borso e paggio), notte.sh 06 /root/f6, prova, disegna.sh."
   },
   {
    "livello": 7,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "testi",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T03:30+01:00",
+   "note": "Ritratto: Obizzo nella genealogia miniata degli Este (Commons, Obizzo_II_d'Este3.jpg). Figura in figure7.py. Luoghi volto.js e registri.js, scena.js, suono.py scritti, MAI visti a schermo. DA FARE: notte.sh 07 /root/f7, prova, disegna.sh."
   },
   {
    "livello": 8,
