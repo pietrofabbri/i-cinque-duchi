@@ -27,3 +27,8 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 - La battuta «Un chilo» è molto breve: controllare che il tono convinca.
 - Il volto di Obizzo viene da una miniatura dipinta quasi due secoli dopo di lui: non è un ritratto dal vero.
 - La voce è controllata solo con le misure.
+
+## Film 8, Alfonso I d'Este
+
+- La battuta finale «Tu.» dura un quarto di secondo ed è la meno riuscita secondo le misure: se suona male, si può allungare in «Vacci tu».
+- La voce è controllata solo con le misure.
