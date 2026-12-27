@@ -50,6 +50,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Giulio Natta (film 26) | Fotografia degli anni Sessanta (Commons, Giulio_Natta_1960s2.jpg). Colori immaginati | `figure26.py` |
 | Teodoro Bonati (film 27) | Incisione del 1813 di Dalla Valle e Dolcetti (Commons). Colori immaginati | `figure27.py` |
 | Giorgio Bassani (film 28) | Fotografia vera, Archivi Mondadori (Commons, AA207101). Non diventa una figura animata | `film/luoghi/bassani.js` |
+| Michelangelo Antonioni (film 29) | Fotografia degli anni Sessanta (Commons, Michelangelo_Antonioni_portrait_(cropped).jpg). Colori immaginati | `figure29.py` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
