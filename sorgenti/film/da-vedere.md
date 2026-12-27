@@ -21,3 +21,9 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 - La voce legge gli anni e i nomi delle lettere ebraiche: riascoltare alef, ghimel, iod
 - La lapide di via Mazzini ha righe senza nomi: i nomi veri non sono riprodotti
 - Il ghetto, la scuola e il carcere sono ricostruiti senza persone
+
+## Film 7, Obizzo II d'Este
+
+- La battuta «Un chilo» è molto breve: controllare che il tono convinca.
+- Il volto di Obizzo è di fantasia dove il ritratto non è sicuro: vedi la tabella dei volti.
+- La voce è controllata solo con le misure.

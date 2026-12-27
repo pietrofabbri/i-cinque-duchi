@@ -40,11 +40,11 @@
   },
   {
    "livello": 7,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T03:30+01:00",
-   "note": "Ritratto: Obizzo nella genealogia miniata degli Este (Commons, Obizzo_II_d'Este3.jpg). Figura in figure7.py. Luoghi volto.js e registri.js, scena.js, suono.py scritti, visti e corretti con tempi finti. DA FARE: notte.sh 07 /root/f7, prova.sh, disegna.sh."
+   "da": "2026-12-27T07:04+01:00",
+   "note": "80 secondi, volume -16.9 LUFS, picchi -2.9 dB. Fotogrammi con le scritte guardati. In gioco/obizzo.mp4."
   },
   {
    "livello": 8,
