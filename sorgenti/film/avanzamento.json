@@ -184,11 +184,11 @@
   },
   {
    "livello": 25,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T05:04+01:00",
+   "note": "Ariosto, i canti falsi, le tre edizioni DA FARE: notte.sh 25 /root/f25, prova.sh, disegna.sh."
   },
   {
    "livello": 26,
