@@ -69,3 +69,8 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 ## Film 16, Pellegrino Prisciani
 
 - Le battute cortissime («Parti!», «Si muove!») sono le più deboli nelle misure: ascoltarle per prime.
+
+## Film 17, Marfisa d'Este
+
+- Marfisa dice che Tasso è ancora chiuso a Sant'Anna: nella storia vera uscì nel 1586, prima del 1598 citato all'inizio. È segnato come fantasia, da tenere solo se va bene
+- Mentre Marfisa dice «Fategli leggere questo verso» il foglio è ancora vuoto: il verso compare subito dopo

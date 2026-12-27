@@ -120,11 +120,11 @@
   },
   {
    "livello": 17,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T04:30+01:00",
-   "note": "Sala della Palazzina di notte e all alba, foglio col verso di Tasso. DA FARE: notte.sh 17 /root/f17, prova.sh, disegna.sh."
+   "da": "2026-12-27T12:27+01:00",
+   "note": "56 secondi, volume -17.5 LUFS, picchi -2.7 dB. Fotogrammi con le scritte guardati. In gioco/marfisa.mp4."
   },
   {
    "livello": 18,
