@@ -168,11 +168,11 @@
   },
   {
    "livello": 23,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T04:57+01:00",
+   "note": "Brasavola, la pianta sbagliata, gli indirizzi della memoria. DA FARE: notte.sh 23 /root/f23, prova.sh, disegna.sh."
   },
   {
    "livello": 24,
