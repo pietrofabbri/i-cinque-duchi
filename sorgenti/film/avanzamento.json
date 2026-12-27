@@ -416,11 +416,11 @@
   },
   {
    "livello": 224,
-   "stato": "da fare",
-   "passo_fatto": "",
-   "chi": "",
-   "da": "",
-   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T08:29+01:00",
+   "note": "Il ritratto degli Uffizi e dipinto oltre un secolo dopo Alberti. Il messaggio della cena e inventato; i dischi veri hanno anche i numeri da 1 a 4 e lettere in ordine sparso, qui tutto e semplificato. DA FARE: notte.sh 224 /root/f224, prova.sh, disegna.sh."
   },
   {
    "livello": 225,

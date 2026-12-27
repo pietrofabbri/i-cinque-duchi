@@ -76,6 +76,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Carlo Magno (film 221) | busto reliquiario del tesoro di Aquisgrana, verso il 1350, non dal vero, Wikimedia Commons (Aachen_Domschatz_Bueste1.jpg) | `carlo-aquisgrana.jpg` |
 | Marco Polo (film 222) | incisione ottocentesca da un quadro del Cinquecento, non dal vero, Wikimedia Commons (Marco_Polo_portrait.jpg) | `polo-incisione.jpg` |
 | I due copisti (film 223) | volti inventati; vestiti dalla miniatura dello scrittorio di Echternach, verso il 1040, Wikimedia Commons (Scriptorium_at_Echternach.jpg) | nessuna foto |
+| Leon Battista Alberti (film 224) | ritratto degli Uffizi, dipinto dopo la sua morte, Wikimedia Commons (Leone_Batista_Alberti.jpg) | `alberti-uffizi.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
