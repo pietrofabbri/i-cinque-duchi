@@ -61,6 +61,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Parmenide (film 206) | testa di marmo trovata a Velia e montata sulla sua erma; secondo altri studiosi e il filosofo Metrodoro | `parmenide-velia.jpg` |
 | Cincinnato (film 207) | nessun ritratto dal vero: statua del Settecento nel parco di Schonbrunn | `cincinnato-schonbrunn.jpg` |
 | Leonardo da Vinci (film 208) | disegno di Torino, verso il 1515, detto autoritratto (attribuzione del soggetto discussa), Wikimedia Commons | `leonardo-torino.jpg` |
+| Cicerone (film 209) | busto di Bertel Thorvaldsen (1799-1800), copia di un originale romano, Thorvaldsens Museum, Wikimedia Commons | `cicerone-thorvaldsen.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 

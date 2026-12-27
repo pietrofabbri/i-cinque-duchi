@@ -296,11 +296,11 @@
   },
   {
    "livello": 209,
-   "stato": "da fare",
-   "passo_fatto": "",
-   "chi": "",
-   "da": "",
-   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T06:18+01:00",
+   "note": "Cicerone: volto dal busto di Thorvaldsen, copia di un originale romano dei Musei Capitolini; una copia di Cavaceppi sta a Ferrara, a Palazzo Schifanoia. Foro ricostruito in modo semplificato. La consegna sbagliata ad Attio e inventata; Cicerone dice davvero nel Brutus di aver letto le lettere di Cornelia. DA FARE: notte.sh 209 /root/f209, prova.sh, disegna.sh."
   },
   {
    "livello": 210,
