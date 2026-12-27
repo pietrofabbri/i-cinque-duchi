@@ -55,6 +55,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Isabella d'Este bambina (film 201 e secondo anno) | Affresco del soffitto di Palazzo Costabili a Ferrara (Commons, Beatrice_e_Isabella_d'Este_in_Palazzo_Costabili_a_Ferrara.jpg): che la ragazza bionda sia Isabella è una tradizione, non una certezza. Volto reso più infantile | `figure201.py` |
 | Ötzi (film 201) | Volto immaginato: pelle scura e pochi capelli dallo studio genetico del 2023, vestiti dalla copia dell'Archeoparc | `figure201.py` |
 | Pitagora (film 202) | Busto romano dei Musei Capitolini (Commons, Pythagoras_in_the_Roman_Forum,_Colosseum.jpg): fatto secoli dopo, quindi il volto è già immaginato. Colori nostri | `figure202.py` |
+| Romolo (film 203) | leggenda, volto inventato: lineamenti da un ritratto dipinto del II secolo trovato in Egitto, barba e corona dalla moneta di Gaio Memmio | `romolo-fayum-spada.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 

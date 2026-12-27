@@ -1,3 +1,8 @@
+06 meis 6 comune vicolo meis
+07 obizzo 6 comune volto registri
+08 alfonso 6 comune castello
+09 foschini 6 comune teatro
+10 guarino 9 comune vicolo biblioteca
 11 ercole 7 comune renata
 12 romei 3 comune romei
 13 lucrezia 8 comune ritratto13 coro
@@ -20,3 +25,4 @@
 30 sancristoforo 9 comune lettore schifanoia cristoforo
 201 otzi 8 comune lettore carta2 alpi
 202 pitagora 27 comune lettore carta2 crotone
+203 romolo 8 comune lettore carta2 campidoglio
