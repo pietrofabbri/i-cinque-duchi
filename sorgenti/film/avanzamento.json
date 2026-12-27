@@ -120,11 +120,11 @@
   },
   {
    "livello": 17,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T04:30+01:00",
+   "note": "Sala della Palazzina di notte e all alba, foglio col verso di Tasso. DA FARE: notte.sh 17 /root/f17, prova.sh, disegna.sh."
   },
   {
    "livello": 18,
