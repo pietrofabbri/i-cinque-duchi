@@ -80,6 +80,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Biagio Rossetti (film 225) | volto inventato, lo stesso del film 21 | — |
 | Lucrezia Borgia (film 226) | lo stesso volto del film 13: ritratto di Dosso Dossi, su cui gli studiosi discutono | `lucrezia-dossi.jpg` |
 | Giustiniano (film 227) | mosaico di San Vitale a Ravenna, fatto mentre era vivo, Wikimedia Commons (Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg), sfocato per togliere le tessere | `giustiniano-vitale.jpg` |
+| Il corriere (film 228) | volto inventato, rappresenta tutti i messaggeri | — |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 

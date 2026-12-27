@@ -50,3 +50,4 @@
 225 rossetti2 21 comune lettore carta2 piazzanuova
 226 lucrezia2 10 comune lettore carta2
 227 giustiniano 8 comune lettore carta2 vitale
+228 corriere 8 comune lettore carta2 posta
