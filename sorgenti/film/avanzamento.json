@@ -192,11 +192,11 @@
   },
   {
    "livello": 26,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T05:10+01:00",
-   "note": "Natta, la tabella e le formule DA FARE: notte.sh 26 /root/f26, prova.sh, disegna.sh."
+   "da": "2026-12-27T16:58+01:00",
+   "note": "58 secondi, volume -17.3 LUFS, picchi -2.3 dB. Fotogrammi con le scritte guardati. In gioco/natta.mp4."
   },
   {
    "livello": 27,

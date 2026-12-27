@@ -109,3 +109,8 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 ## Film 25, Ludovico Ariosto
 
 - La prima prova di «Questi canti non li ho scritti io» aveva parole in più: nel film c'è la seconda, giusta
+
+## Film 26, Giulio Natta
+
+- «Le lascio aperto il registro»: al programma «il» suona come «in», da ascoltare
+- I numeri delle quattro prove sono inventati
