@@ -62,6 +62,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Cincinnato (film 207) | nessun ritratto dal vero: statua del Settecento nel parco di Schonbrunn | `cincinnato-schonbrunn.jpg` |
 | Leonardo da Vinci (film 208) | disegno di Torino, verso il 1515, detto autoritratto (attribuzione del soggetto discussa), Wikimedia Commons | `leonardo-torino.jpg` |
 | Cicerone (film 209) | busto di Bertel Thorvaldsen (1799-1800), copia di un originale romano, Thorvaldsens Museum, Wikimedia Commons | `cicerone-thorvaldsen.jpg` |
+| Cornelia (film 210) | ritratto funebre romano di donna, II secolo, persona sconosciuta: il volto e vero ma non e il suo, Wikimedia Commons | `cornelia-fayum.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
