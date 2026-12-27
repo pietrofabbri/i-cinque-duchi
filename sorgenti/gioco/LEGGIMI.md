@@ -1,5 +1,5 @@
 ---
-titolo: "Sorgenti del gioco nuovo (tutorial, tappe 1-1, 1-2 e 1-4)"
+titolo: "Sorgenti del gioco nuovo (tutorial, tappe 1-1, 1-2, 1-4 e 1-5)"
 tipo: piano
 versione: 0.2
 data: 2026-12-27
@@ -34,6 +34,6 @@ Nelle prove di scrittura (`t: 'scrivi'`) la tappa dice che cosa controllare, con
 
 ## Registro delle modifiche
 
-- **0.2** (27/12/2026): le tappe nuove stanno in file separati; aggiunta la tappa 1-4, il chiostro di San Romano.
+- **0.2** (27/12/2026): le tappe nuove stanno in file separati; aggiunte la tappa 1-4, il chiostro di San Romano, e la 1-5, il vicolo del Chiozzino.
 
 - **0.1** (26/12/2026): sorgenti portati da «5d grafica e giochi»; aggiunto il film della tappa 1-1.
