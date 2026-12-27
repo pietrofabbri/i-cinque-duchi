@@ -456,11 +456,11 @@
   },
   {
    "livello": 229,
-   "stato": "da fare",
-   "passo_fatto": "",
-   "chi": "",
-   "da": "",
-   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T12:07+01:00",
+   "note": "La spiaggia, le capanne e la caravella sono inventate. Il volto di Vespucci viene da un’incisione fatta dopo la sua morte. DA FARE: notte.sh 229 /root/f229, prova.sh, disegna.sh."
   },
   {
    "livello": 230,
