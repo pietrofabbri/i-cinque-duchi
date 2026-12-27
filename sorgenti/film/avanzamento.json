@@ -184,11 +184,11 @@
   },
   {
    "livello": 25,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T05:04+01:00",
-   "note": "Ariosto, i canti falsi, le tre edizioni DA FARE: notte.sh 25 /root/f25, prova.sh, disegna.sh."
+   "da": "2026-12-27T16:31+01:00",
+   "note": "62 secondi, volume -18.2 LUFS, picchi -2.7 dB. Fotogrammi con le scritte guardati. In gioco/ariosto.mp4."
   },
   {
    "livello": 26,
