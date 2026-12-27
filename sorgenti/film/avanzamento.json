@@ -112,11 +112,11 @@
   },
   {
    "livello": 16,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T04:26+01:00",
-   "note": "Prima versione del Lettore in luoghi/lettore.js, da riusare nei film 17-30. DA FARE: notte.sh 16 /root/f16, prova.sh, disegna.sh."
+   "da": "2026-12-27T11:55+01:00",
+   "note": "54 secondi, volume -18.2 LUFS, picchi -2.8 dB. Fotogrammi con le scritte guardati. In gioco/prisciani.mp4."
   },
   {
    "livello": 17,

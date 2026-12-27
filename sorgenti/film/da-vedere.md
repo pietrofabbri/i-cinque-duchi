@@ -65,3 +65,7 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 
 - La lettera del 25 marzo 1470 è vera, ma qui le righe sono scarabocchi: dire se mettere una frase leggibile.
 - La voce è controllata solo con le misure.
+
+## Film 16, Pellegrino Prisciani
+
+- Le battute cortissime («Parti!», «Si muove!») sono le più deboli nelle misure: ascoltarle per prime.
