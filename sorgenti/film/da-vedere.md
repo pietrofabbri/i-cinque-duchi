@@ -87,3 +87,7 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 ## Film 20, Giovanni Boldini
 
 - Il Lettore dice «duca» con una c che al programma sembra doppia: da ascoltare
+
+## Film 21, Biagio Rossetti
+
+- Anche qui «duca» al programma sembra con la c doppia: da ascoltare

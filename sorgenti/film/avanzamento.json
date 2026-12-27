@@ -152,11 +152,11 @@
   },
   {
    "livello": 21,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T04:52+01:00",
-   "note": "Rossetti, le strade false, il sistema operativo. DA FARE: notte.sh 21 /root/f21, prova.sh, disegna.sh."
+   "da": "2026-12-27T14:24+01:00",
+   "note": "53 secondi, volume -17.8 LUFS, picchi -2.8 dB. Fotogrammi con le scritte guardati. In gioco/rossetti.mp4."
   },
   {
    "livello": 22,
