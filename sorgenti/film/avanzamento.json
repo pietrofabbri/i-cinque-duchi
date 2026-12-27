@@ -96,11 +96,11 @@
   },
   {
    "livello": 14,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T04:15+01:00",
-   "note": "Beatrice monaca, volto dal quadro di Bartolomeo Veneto. DA FARE: notte.sh 14 /root/f14, prova.sh, disegna.sh."
+   "da": "2026-12-27T10:50+01:00",
+   "note": "54 secondi, volume -17.6 LUFS, picchi -2.2 dB. Fotogrammi con le scritte guardati. In gioco/beatrice.mp4."
   },
   {
    "livello": 15,

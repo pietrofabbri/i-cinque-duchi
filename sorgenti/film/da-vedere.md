@@ -55,3 +55,8 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 ## Film 13, Lucrezia Borgia
 
 - L'ultima battuta, «Ha un letto?», è molto corta e può sembrare poco una domanda: ascoltarla.
+
+## Film 14, Beatrice d'Este
+
+- Nel cartello degli orari mancano Prima e Nona, per tenere la tabella corta: dire se aggiungerle.
+- «Un altro pittore no?» è corta: ascoltare se suona come una domanda.
