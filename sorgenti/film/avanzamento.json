@@ -16,11 +16,11 @@
  "film": [
   {
    "livello": 4,
-   "stato": "in lavorazione",
-   "passo_fatto": "voci",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
    "da": "2026-12-27T01:40+01:00",
-   "note": "Si rifa' con la voce narrante unica: il gioco/guido.mp4 attuale ha ancora le voci vecchie. DA FARE: attrezzi/notte.sh 04 /root/f4, poi fotogrammi in /root/f4/vera (tempi cambiati: tutti da rifare), cart, monta.py, copia in gioco/ e in /mnt/project-files/cinque-duchi-film/film-04-guido.mp4."
+   "note": "Rifatto con la voce narrante unica il 27/12, 107,6 secondi. Controllati fotogrammi con le scritte, volume (-17,8 LUFS) e picchi (-2,8 dB). In gioco/guido.mp4."
   },
   {
    "livello": 5,
