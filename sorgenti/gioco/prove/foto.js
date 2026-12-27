@@ -1,0 +1,6 @@
+const {chromium}=require('/opt/node22/lib/node_modules/playwright');(async()=>{const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage({viewport:{width:1280,height:720}});p.on('pageerror',e=>console.log('ERR',e.message.slice(0,300),(e.stack||'').split('\n')[1]?.slice(0,120)));p.on('console',m=>m.type()==='error'&&!/ERR_FILE/.test(m.text())&&console.log('C',m.text().slice(0,300)));
+await p.addInitScript(()=>{window.__fermo=true});await p.goto('file:///tmp/gioco/sito/index.html#'+(process.argv[2]||'chiostro'));await p.waitForFunction(()=>window.__g,null,{timeout:25000});await p.waitForTimeout(1500);
+const s=async(n,f)=>{await p.evaluate(f||(()=>{}));await p.evaluate(()=>{const g=__g;for(let i=0;i<70;i++)g.passo(.05);g.st.disegna(g.scena,g.cam)});await p.screenshot({path:`/tmp/gioco/${n}.png`,timeout:60000})};
+await s('1');await s('2',()=>{const g=__g;g.comincia();g.S.intro=0;g.U.uDraw.value=420;});
+await s('3',()=>{const g=__g;g.ING.forEach(e=>{e.riv||0});g.comincia(['INF','IT','FE','LA','EN','LIS','EL']);g.S.intro=0;g.PL.x=-9;g.PL.z=15});
+await s('4',()=>{const g=__g;g.PL.x=15;g.PL.z=16});await s('5',()=>__g.facciata(-1));await s('6',()=>{__g.esciFacciata();__g.apri('INF')});await b.close()})()

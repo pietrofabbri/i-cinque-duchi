@@ -1,6 +1,6 @@
 #!/bin/bash
 # fogli.sh NN file.mp4: un fotogramma a meta' di ogni scritta, con le scritte del film, in /root/fNN/rivedi.jpg
-source /root/film-lavoro/v/bin/activate; n=$1; W=/root/f$n; mkdir -p $W/riv; rm -f $W/riv/*
+source /root/film-lavoro/v/bin/activate; n=$1; W=/root/f${n#0}; mkdir -p $W/riv; rm -f $W/riv/*
 python - $W "$2" <<'P'
 import json,sys,subprocess
 W,F=sys.argv[1:];d=json.load(open(W+'/vera/tempi.json'));T=d['testi'];print(str(T)[:200])
