@@ -1,5 +1,5 @@
 {
- "nota": "Stato dei film del primo anno. Si legge e si aggiorna a ogni passo: supervisione/prompt/turno-video.md. Una prenotazione senza salvataggi da 9 ore e' libera.",
+ "nota": "Stato dei film del primo anno. Si legge e si aggiorna a ogni passo: supervisione/prompt/turno-video.md. Una prenotazione senza salvataggi da 9 ore e' libera. I film del secondo anno hanno livello 201-230 e stanno in tappa-2-NN.",
  "passi": [
   "scheda e fonti",
   "ritratti",
@@ -229,6 +229,246 @@
    "chi": "thread Pianificare i due account",
    "da": "2026-12-27T05:20+01:00",
    "note": "San Cristoforo, la pagina di Borso DA FARE: notte.sh 30 /root/f30, prova.sh, disegna.sh."
+  },
+  {
+   "livello": 201,
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T05:34+01:00",
+   "note": "Anno 2: Ötzi e la carta bianca DA FARE: notte.sh 201 /root/f201, prova.sh, disegna.sh."
+  },
+  {
+   "livello": 202,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 203,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 204,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 205,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 206,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 207,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 208,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 209,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 210,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 211,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 212,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 213,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 214,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 215,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 216,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 217,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 218,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 219,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 220,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 221,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 222,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 223,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 224,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 225,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 226,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 227,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 228,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 229,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+  },
+  {
+   "livello": 230,
+   "stato": "da fare",
+   "passo_fatto": "",
+   "chi": "",
+   "da": "",
+   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
   }
  ]
 }

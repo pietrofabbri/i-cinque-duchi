@@ -52,6 +52,8 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Giorgio Bassani (film 28) | Fotografia vera, Archivi Mondadori (Commons, AA207101). Non diventa una figura animata | `film/luoghi/bassani.js` |
 | Michelangelo Antonioni (film 29) | Fotografia degli anni Sessanta (Commons, Michelangelo_Antonioni_portrait_(cropped).jpg). Colori immaginati | `figure29.py` |
 | Film 30 | Nessun volto nuovo: riusa quelli dei film precedenti. L'interno e la facciata di San Cristoforo vengono dalle foto di Commons; tavolo e registro sono inventati | `figure30.py` |
+| Isabella d'Este bambina (film 201 e secondo anno) | Affresco del soffitto di Palazzo Costabili a Ferrara (Commons, Beatrice_e_Isabella_d'Este_in_Palazzo_Costabili_a_Ferrara.jpg): che la ragazza bionda sia Isabella è una tradizione, non una certezza. Volto reso più infantile | `figure201.py` |
+| Ötzi (film 201) | Volto immaginato: pelle scura e pochi capelli dallo studio genetico del 2023, vestiti dalla copia dell'Archeoparc | `figure201.py` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
