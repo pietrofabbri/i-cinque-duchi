@@ -114,3 +114,7 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 
 - «Le lascio aperto il registro»: al programma «il» suona come «in», da ascoltare
 - I numeri delle quattro prove sono inventati
+
+## Film 27, Teodoro Bonati
+
+- Le misure del Po nella tabella sono inventate per spiegare i dati anomali
