@@ -51,3 +51,7 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 
 - Il programma sente «ducca» al posto di «duca» nella battuta di Romei sul pittore: ascoltarla.
 - Il volto della monaca e la luce colorata nelle mani di Romei: dire se piacciono.
+
+## Film 13, Lucrezia Borgia
+
+- L'ultima battuta, «Ha un letto?», è molto corta e può sembrare poco una domanda: ascoltarla.
