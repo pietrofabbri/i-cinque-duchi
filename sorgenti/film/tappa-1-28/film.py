@@ -7,7 +7,7 @@ B={'borso0':"Il registro resta fuori. Entro da solo.",
 'narra4':"Nel 1943 lo chiudono in carcere, perché è antifascista.",
 'narra5':"Nel 1962 pubblica «Il giardino dei Finzi-Contini». È la storia di una famiglia ebrea di Ferrara, che non torna dai campi.",
 'narra6':"Nel 1970 diventa un film. A Bassani non piace come racconta la storia, e chiede di togliere il suo nome.",
-'borso1':"Antonioni è diventato regista. Gli chiederò come si capisce se una storia è raccontata bene."}
+'borso1':"Antonioni è diventato regista. Mi dirà lui quando una storia è raccontata bene."}
 F,V='fantasia','vero'
 v=lambda k,p=.5,t=None:(k,F if k[0]=='b' else V,t or B[k],p)
 QUADRI=[

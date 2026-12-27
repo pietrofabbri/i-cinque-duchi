@@ -118,3 +118,7 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 ## Film 27, Teodoro Bonati
 
 - Le misure del Po nella tabella sono inventate per spiegare i dati anomali
+
+## Film 29, Michelangelo Antonioni
+
+- Le righe della tabella delle fonti (1848, 1275, 1470) sono esempi: solo il Lettore resta senza fonte, apposta

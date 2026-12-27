@@ -216,11 +216,11 @@
   },
   {
    "livello": 29,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T05:19+01:00",
-   "note": "Antonioni, la fonte che manca DA FARE: notte.sh 29 /root/f29, prova.sh, disegna.sh."
+   "da": "2026-12-27T18:42+01:00",
+   "note": "63 secondi, volume -17.2 LUFS, picchi -2.8 dB. Fotogrammi con le scritte guardati. In gioco/antonioni.mp4."
   },
   {
    "livello": 30,
