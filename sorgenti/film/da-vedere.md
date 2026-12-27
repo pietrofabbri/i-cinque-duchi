@@ -91,3 +91,8 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 ## Film 21, Biagio Rossetti
 
 - Anche qui «duca» al programma sembra con la c doppia: da ascoltare
+
+## Film 22, Ercole I d'Este
+
+- In «Tocca a voi» la «a» si sente poco, e «Fratello mio!» è molto breve: da ascoltare
+- Il processore serve un programma per volta: vale per un processore semplice, quelli di oggi ne seguono più d'uno insieme

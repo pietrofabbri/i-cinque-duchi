@@ -160,11 +160,11 @@
   },
   {
    "livello": 22,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T04:52+01:00",
-   "note": "Ercole I nei cantieri, i processi e i turni. DA FARE: notte.sh 22 /root/f22, prova.sh, disegna.sh."
+   "da": "2026-12-27T15:01+01:00",
+   "note": "60 secondi, volume -17.3 LUFS, picchi -2.9 dB. Fotogrammi con le scritte guardati. In gioco/ercoleprimo.mp4."
   },
   {
    "livello": 23,
