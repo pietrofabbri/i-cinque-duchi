@@ -24,9 +24,9 @@ def romei():
     for s in(-1,1):braccio(F,s,(s*.36,1.92,0),(s*.54,1.50,.08),(s*.38,1.28,.38),r=(.165,.16,.14),col=bl,mat='velluto',polso=(pe,'pelo'),seme=s+151,manica=1.35,presa=.2,ms=1.04,carne=ca)
     scarpe(F,'#2a1d18');return F
 def ell_mesh(c,r):return mesh(lambda p:ell(p,c,r),V(*c)-V(*r)-.02,V(*c)+V(*r)+.02,.0095)
-def monaca(viso='giov',foto='schifanoia-aprile-dettaglio-960.jpg',gr='#8b8680',ca='#eec4a8'):
+def monaca(viso='giov',foto='schifanoia-aprile-dettaglio-960.jpg',gr='#8b8680',ca='#eec4a8',naso=0):
     F=Fig();O=V(0,2.36,.03);bi='#f3efe4';ne='#2a272c'
-    testa_vera(F,tuple(O),viso,foto,'#6b4a30','#5a4632',carne=ca,taglio='niente',collo=.045,largo=.108,occhi_=1.14,uniforme=.92,luce=.85)
+    testa_vera(F,tuple(O),viso,foto,'#6b4a30','#5a4632',carne=ca,taglio='niente',collo=.045,largo=.108,occhi_=1.14,uniforme=.92,luce=.85,naso=naso)
     def soggolo(p):   # tela bianca attorno al viso, giu' fino al petto
         d=ell(p,(0,.02,-.03),(.292,.310,.300));vi=ell(p,(0,.018,.26),(.196,.222,.26));d=ss(d,vi,.02);d=np.maximum(d,-ell(p,(0,.03,-.045),(.250,.265,.250)));g=np.maximum(ell(p,(0,-.30,.02),(.335,.17,.29)),-ell(p,(0,-.12,0),(.16,.20,.16)));return su(d,g,.05)+.004*np.sin(np.arctan2(p[...,0],p[...,2])*22)*np.clip(-(p[...,1]+.18)*8,0,1)
     attacca(F,'soggolo',soggolo,(-.38,-.50,-.36),(.38,.36,.33),.0095,O,bi,'lino')
@@ -34,7 +34,7 @@ def monaca(viso='giov',foto='schifanoia-aprile-dettaglio-960.jpg',gr='#8b8680',c
         y=p[...,1];a=np.arctan2(p[...,0],p[...,2]);d=ell(p,(0,.045,-.06),(.325,.335,.325));e=np.sqrt((p[...,0]/1.08)**2+((p[...,2]+.06)/.98)**2)-(.318+.22*np.clip(-y-.05,0,1));e=np.maximum(e,np.maximum(y-.06,-.80-y));d=su(d,e,.04);d=np.maximum(d,p[...,2]-(.02+.13*np.clip(y,0,1)*2));d=np.maximum(d,-np.maximum(ell(p,(0,.02,-.045),(.295,.312,.30)),-9));d=np.maximum(d,-np.maximum(np.sqrt(p[...,0]**2+(p[...,2]+.045)**2)-(.300+.20*np.clip(-y-.05,0,1)),y));return d+.009*np.sin(a*14)*np.clip(-y*3,0,1)
     attacca(F,'velo',velo,(-.56,-.84,-.62),(.56,.42,.20),.0110,O,ne,'lino')
     v,uv=veste([(2.00,.17,0),(1.90,.32,0),(1.78,.40,.01),(1.55,.41,.03),(1.33,.39,.06),(1.05,.46,.10),(.55,.56,.15),(.05,.64,.18)],15,seme=122,nv=140,nu=300,sz=.88);F.add('veste',v,gr,'lino','corpo',uv)
-    u=np.linspace(0,2*np.pi,100);F.add('cordone',unisci(tubo(np.stack([.402*np.sin(u),1.33-.03*np.cos(u),.402*.9*np.cos(u)],-1),.024,8),tubo([(.11,.72,.495),(.12,1.0,.435),(.10,1.30,.38)],.020,8),*[palla((.12-.003*k,1.0-.11*k,.432+.02*k),.032,9) for k in range(3)]),'#e8dcc0','lino')
+    u=np.linspace(0,2*np.pi,100);F.add('cordone',unisci(tubo(np.stack([.402*np.sin(u),1.33-.03*np.cos(u),.402*.9*np.cos(u)],-1),.024,8),*[palla((.11,1.30-.02*k,.388+.0040*k),.020,8) for k in range(30)],*[palla((.12-.003*k,1.0-.11*k,.432+.02*k),.032,9) for k in range(3)]),'#e8dcc0','lino')
     for s in(-1,1):braccio(F,s,(s*.33,1.84,0),(s*.49,1.46,.08),(s*.32,1.24,.38),r=(.145,.155,.150),col=gr,mat='lino',seme=s+161,manica=1.4,presa=.2,ms=.92,carne=ca)
     scarpe(F,'#4a3a30');return F
 if __name__=='__main__':
