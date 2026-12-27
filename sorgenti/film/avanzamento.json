@@ -168,11 +168,11 @@
   },
   {
    "livello": 23,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T04:57+01:00",
-   "note": "Brasavola, la pianta sbagliata, gli indirizzi della memoria. DA FARE: notte.sh 23 /root/f23, prova.sh, disegna.sh."
+   "da": "2026-12-27T15:34+01:00",
+   "note": "60 secondi, volume -18.3 LUFS, picchi -2.7 dB. Fotogrammi con le scritte guardati. In gioco/brasavola.mp4."
   },
   {
    "livello": 24,

@@ -96,3 +96,8 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 
 - In «Tocca a voi» la «a» si sente poco, e «Fratello mio!» è molto breve: da ascoltare
 - Il processore serve un programma per volta: vale per un processore semplice, quelli di oggi ne seguono più d'uno insieme
+
+## Film 23, Antonio Musa Brasavola
+
+- «Questa.» del Lettore è una parola sola: scelta la seconda prova, ma è la battuta meno sicura del film
+- La pianta velenosa non ha nome apposta, perché nessuno la provi
