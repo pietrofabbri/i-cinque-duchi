@@ -73,6 +73,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Giulio Cesare (film 218) | busto di Tuscolo, museo di Torino, forse dal vero, Wikimedia Commons (César_(13667960455).jpg) | `cesare-tuscolo.jpg` |
 | Porsenna (film 219) | sposo del Sarcofago degli Sposi, Louvre, 520-510 a.C.: è un altro etrusco dei suoi anni, Wikimedia Commons | `porsenna-sposi.jpg` |
 | Augusto (film 220) | busto Bevilacqua, Gliptoteca di Monaco, primo secolo, Wikimedia Commons (Augustus_Bevilacqua_Glyptothek_Munich_317.jpg) | `augusto-bevilacqua.jpg` |
+| Carlo Magno (film 221) | busto reliquiario del tesoro di Aquisgrana, verso il 1350, non dal vero, Wikimedia Commons (Aachen_Domschatz_Bueste1.jpg) | `carlo-aquisgrana.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
