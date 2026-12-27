@@ -1,7 +1,7 @@
 import json,subprocess as sp,sys
 A=sys.argv[1]=='A'
 T=json.load(open('testiA_r.json' if A else 'testi_r.json'));o=0 if A else 20
-v='/home/user/film2/tutti/%05d.jpg' if A else 'tutti_r/%05d.jpg';w='/home/user/film/audio.wav' if A else 'audio_r.wav'
+v='/home/user/film2/tutti/%05d.jpg' if A else 'tutti_r/%05d.jpg';w='narrA.wav' if A else 'narrB.wav'
 fc="[0:v]scale=1280:720,format=yuv420p"+(",eq=gamma=1.14:saturation=1.04:enable='lt(t,17.8)',fade=in:st=0:d=0.8:enable='lt(t,1)',fade=out:st=22.3:d=1.2:color=0x0c0a14:enable='between(t,22.2,23.79)'" if A else "")+"[v0];"
 cmd=['ffmpeg','-v','error','-y','-framerate','24','-i',v,'-i',w]
 for i,(a,b,*_) in enumerate(T):
