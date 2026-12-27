@@ -59,6 +59,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Cassiodoro (film 204) | miniatura dei Gesta Theodorici, XII secolo: ritratto immaginato sei secoli dopo; barba resa grigia | `cassiodoro-gesta.jpg` |
 | Appio Claudio (film 205) | busto romano dei Musei Vaticani che di solito si mostra come suo; attribuzione non sicura | `appio-chiaramonti.jpg` |
 | Parmenide (film 206) | testa di marmo trovata a Velia e montata sulla sua erma; secondo altri studiosi e il filosofo Metrodoro | `parmenide-velia.jpg` |
+| Cincinnato (film 207) | nessun ritratto dal vero: statua del Settecento nel parco di Schonbrunn | `cincinnato-schonbrunn.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
