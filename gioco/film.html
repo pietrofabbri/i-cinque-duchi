@@ -24,12 +24,12 @@ a{color:#f0b840}
 <h1 id="t"></h1>
 <video id="v" controls playsinline preload="metadata"></video>
 <ol id="l"></ol>
-<p><a href="index.html">Torna al gioco</a></p>
+<p><a id="g" href="index.html">Torna al gioco</a></p>
 </main>
 <script>
 // Un film nuovo: una riga qui, piu' nome.mp4, nome.vtt e copertina-nome.jpg in questa cartella.
 const FILM = [
-  { id: 'guido', titolo: 'Quarta tappa: Guido Monaco', dove: 'Museo della Cattedrale' },
+  { id: 'guido', titolo: 'Quarta tappa: Guido Monaco', dove: 'Museo della Cattedrale', gioco: 'chiostro' },
   { id: 'chiozzi', titolo: "Quinta tappa: Bartolomeo Chiozzi", dove: "Vicolo del Chiozzino" },
   { id: 'meis', titolo: "Sesta tappa: Il MEIS", dove: "Via Piangipane" },
   { id: 'obizzo', titolo: "Settima tappa: Obizzo II d'Este", dove: "Palazzo Municipale" },
@@ -61,6 +61,7 @@ const v = document.getElementById('v'), l = document.getElementById('l'), t = do
 function scegli(f, parti) {
   v.replaceChildren(); v.poster = `copertina-${f.id}.jpg`; v.src = f.id + '.mp4';
   t.textContent = f.titolo; history.replaceState(null, '', '#' + f.id);
+  const g = document.getElementById('g'); g.href = 'index.html' + (f.gioco ? '#' + f.gioco : ''); g.textContent = f.gioco ? 'Gioca questa tappa' : 'Torna al gioco';
   for (const b of l.querySelectorAll('button')) b.setAttribute('aria-current', b.dataset.id === f.id);
   if (parti) { v.play(); v.scrollIntoView({ block: 'nearest' }); }
 }

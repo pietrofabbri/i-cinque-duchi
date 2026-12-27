@@ -125,6 +125,9 @@ const TAPPE = { 1: { sigla: '1-1', nome: 'la piazza della Cattedrale', PRV: { ..
     { t: 'scegli', d: 'I leoni davanti alla porta sono…', o: [[null, 'copie', 1], [null, 'quelli del 1135', 0, 'Gli originali sono al riparo, nell’atrio.'], [null, 'di bronzo', 0, 'Sono di marmo.']], si: 'Sono copie del 1829. Gli originali sono nell’atrio.' }]
     : [...{ INF: [1, 2], IT: [1, 2], FE: [0, 2], LA: [0, 2], EN: [1, 2], LIS: [0, 2], EL: [0, 1], COST: [1, 3, 4] }[k].map(i => r.P[k].passi[i]), ...(r.R[k] ? [{ t: 'scegli', ...r.R[k] }] : [])])({ P: { ...PRV }, R: { ...RIC } }) } };
 if (TAP === 2) { Object.assign(PRV, PRV2); Object.assign(RIC, RIC2); FACCIATA.splice(0, FACCIATA.length, ...FACCIATA2); CARTE.splice(0, CARTE.length, ...CARTE2); }
+// le tappe dalla 1-4: il file della tappa riceve gli attrezzi per costruire e restituisce prove, luogo ed elementi
+const LUOGO = NT && NT.crea({ THREE, V3, Impasto, M4, box, cil, sfe, cono, tornio, asta, estr, rnd, P, OST, svg, TESTA, volto, figurina, figura, lampione, casa });
+if (LUOGO) { Object.assign(GLO, LUOGO.GLO); Object.assign(ICO, LUOGO.ICO); Object.assign(PRV, LUOGO.PRV); Object.assign(RIC, LUOGO.RIC); FACCIATA.splice(0, FACCIATA.length, ...LUOGO.FACCIATA); CARTE.splice(0, CARTE.length, ...LUOGO.CARTE); }
 
 // ---- voci in ferrarese: nessuna voce finta. Quando c'è una registrazione vera si mette qui il nome del file e nelle prove compare «Ascolta» ----
 const VOCI = { /* camisa: 'voci/camisa.mp3' */ };
@@ -205,7 +208,7 @@ function arredo2(B) {
 function piazzaLoggia(mat) { const B = new Impasto(), col = [];
   VICINI.forEach((v, i) => { const r = []; for (let j = 2; j < v.length; j += 2) r.push([v[j] / 10, v[j + 1] / 10]); const cz = r.reduce((s, q) => s + q[1], 0) / r.length, zM = Math.max(...r.map(q => q[1])); if (v[0]) return; if (zM < 1.5 && zM > -1.5 && cz < 0 && Math.min(...r.map(q => q[0])) < 0) return; casa(B, r, Math.min(v[1] / 10, 19), { seed: i + 1 }); col.push(r); });
   LONTANI.forEach((v, i) => { const r = []; for (let j = 0; j < v.length; j += 2) r.push([v[j] / 2, v[j + 1] / 2]); casa(B, r, 7 + rnd(i + 40) * 8, { seed: i + 300, lontano: 1 }); });
-  const g = new THREE.RingGeometry(0, 460, 90, 90); g.rotateX(-Math.PI / 2); B.add(g, M4(0, 0, 14), P.calce, { k: 3, id: .5 }); loggia(B); arredo2(B); return { mesh: B.mesh(mat), col }; }
+  const g = new THREE.RingGeometry(0, 460, 90, 90); g.rotateX(-Math.PI / 2); B.add(g, M4(0, 0, 14), P.calce, { k: 3, id: .5 }); if (LUOGO) LUOGO.costruisci(B); else { loggia(B); arredo2(B); } return { mesh: B.mesh(mat), col }; }
 
 // ---- i merciai (un emblema, non un volto: bilancia, staio e stoffe) e i sei elementi ----
 const modello = f => mat => { const g = new THREE.Group(), B = new Impasto(1); f(B); g.add(B.mesh(mat)); return g; };

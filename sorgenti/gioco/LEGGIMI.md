@@ -1,8 +1,8 @@
 ---
-titolo: "Sorgenti del gioco nuovo (tutorial, tappe 1-1 e 1-2)"
+titolo: "Sorgenti del gioco nuovo (tutorial, tappe 1-1, 1-2 e 1-4)"
 tipo: piano
-versione: 0.1
-data: 2026-12-26
+versione: 0.2
+data: 2026-12-27
 autore: Pietro Fabbri (con Claude)
 documenti collegati: AGENTS.md, sorgenti/film/LEGGIMI.md
 ---
@@ -19,6 +19,21 @@ Si estrae ogni carattere in `<cartella font>/<nome>/package`, poi da `sorgenti/g
 
     python3 costruisci.py <three.min.js> <cartella font>
 
+La pagina costruita si mette in `gioco/` con `python3 pubblica.py <pagina> "I cinque duchi: tappe …"`.
+
+## Aggiungere una tappa
+
+Dalla 1-4 in poi ogni tappa è un file a parte, `gioco/tappe/1-NN.js`, che il gioco carica solo quando serve. Così la pagina principale non cresce.
+
+1. **I testi:** `dati/tappe-nuove/tappa-1-NN.js`. Prove, parole spiegate, carte e dialoghi. Fonti e dubbi in `docs/tappe-nuove/tappa-1-NN.md`.
+2. **Il luogo:** `src/tappe/luogo-1-NN.js`. Edifici, oggetti, personaggi e la visita da vicino. Il modello è `luogo-1-04.js`.
+3. **Il nome del luogo:** una voce in `LUOGHI`, in `src/citta.js`, e una in `vie`, in `src/gioco.js`.
+4. **Il file:** `python3 tappa.py NN <figure_dati.js> <personaggio>`.
+
+Nelle prove di scrittura (`t: 'scrivi'`) la tappa dice che cosa controllare, con `chiede: [[espressione, che cosa dire se manca], …]`. Il gioco guarda se la frase è completa, non lo stile.
+
 ## Registro delle modifiche
+
+- **0.2** (27/12/2026): le tappe nuove stanno in file separati; aggiunta la tappa 1-4, il chiostro di San Romano.
 
 - **0.1** (26/12/2026): sorgenti portati da «5d grafica e giochi»; aggiunto il film della tappa 1-1.

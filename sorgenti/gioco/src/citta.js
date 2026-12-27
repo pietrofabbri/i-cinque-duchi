@@ -2,8 +2,11 @@
 // Ogni tappa è un mondo a sé (creaTappa) con la sua copia della pagina. Se ne muove uno solo per volta; l'altro resta fermo, com'era.
 // Il cambio avviene quando la nebbia copre tutto lo schermo: non si ricarica niente e Borso continua a camminare.
 // «Prova i sogni»: la seconda tappa quasi finita e la prima senza card, in una memoria a parte. I progressi veri non si toccano.
-const PROVA = (() => { if (location.hash === '#loggia' || location.hash === '#piazza') return false; if (location.hash === '#sogni') return true; try { return sessionStorage.getItem('duchi-prova') === '1'; } catch (e) { return false; } })();
-const RADICE = PROVA ? 'prova-1-' : 'duchi-1-', LUOGHI = { 1: 'piazza', 2: 'loggia' };
+const PROVA = (() => { if (['#loggia', '#piazza', '#chiostro'].includes(location.hash)) return false; if (location.hash === '#sogni') return true; try { return sessionStorage.getItem('duchi-prova') === '1'; } catch (e) { return false; } })();
+const RADICE = PROVA ? 'prova-1-' : 'duchi-1-', LUOGHI = { 1: 'piazza', 2: 'loggia', 4: 'chiostro' };
+// Le tappe dalla 1-4 in poi stanno ognuna in un file suo, tappe/1-NN.js, caricato solo quando serve: figure, prove e luogo. Il file chiama DUCHI_TAPPE[n] = { ... }.
+const DUCHI_TAPPE = window.DUCHI_TAPPE = {};
+const caricaTappa = n => n < 4 || DUCHI_TAPPE[n] ? Promise.resolve() : new Promise((si, no) => { const s = document.createElement('script'); s.src = `tappe/1-${String(n).padStart(2, '0')}.js`; s.onload = si; s.onerror = no; document.head.append(s); });
 function vaiProva() { try { sessionStorage.setItem('duchi-prova', '1'); } catch (e) { } location.hash = 'sogni'; location.reload(); }
 if (PROVA) try { for (const n of [1, 2]) for (const c of ['v4', 'carte', 'sogni']) localStorage.removeItem(RADICE + n + '-' + c); localStorage.setItem(RADICE + '2-carte', '{"extra":{"COST":1,"CAT":1},"argento":{},"visti":{}}'); } catch (e) { }
 // dal titolo si sceglie la tappa ricaricando la pagina; camminando no
@@ -21,4 +24,4 @@ const CITTA = {
   racconta(storia, poi) { storia(() => { this.segnaVisto(); poi(); }, 'loggia.mp4', 'copertina-loggia.jpg'); },
   passa(n, o) { const da = this.mondi[this.ora]; da.esci(); if (this.ora === 2 && !PROVA) this.segnaVisto(); if (n === 2 && !PROVA && !this.vista()) return this.racconta(da.storia, () => this.arriva(n, { ...o, K: {} })); this.arriva(n, o); },
   arriva(n, o) { const da = this.mondi[this.ora], a = this.crea(n); da.r.hidden = true; a.r.hidden = false; this.ora = n; a.entra(o); try { localStorage.setItem('duchi-tappa', n); history.replaceState(null, '', '#' + LUOGHI[n]); } catch (e) { } },
-  avvia() { let n = PROVA ? 2 : +Object.keys(LUOGHI).find(k => '#' + LUOGHI[k] === location.hash); if (!n) try { n = +localStorage.getItem('duchi-tappa') === 2 ? 2 : 1; } catch (e) { n = 1; } const m = this.crea(n); this.ora = n; m.sveglia(); } };
+  avvia() { let n = PROVA ? 2 : +Object.keys(LUOGHI).find(k => '#' + LUOGHI[k] === location.hash); if (!n) try { n = +localStorage.getItem('duchi-tappa'); if (!LUOGHI[n]) n = 1; } catch (e) { n = 1; } const via = k => { const m = this.crea(k); this.ora = k; m.sveglia(); }; caricaTappa(n).then(() => via(n), () => via(1)); } };

@@ -5,7 +5,7 @@
 const leggiM = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } };
 const sogni = n => leggiM(`${RADICE}${n}-sogni`, {});
 const haCarta = (n, k) => !!(leggiM(`${RADICE}${n}-v4`, []).includes(k) || (leggiM(`${RADICE}${n}-carte`, {}).extra || {})[k] || sogni(n)[k]);
-const mancano = k => { const r = []; if (k !== 'PAG') for (let n = TAP - 1; n > 0; n--) if (!haCarta(n, k)) r.push(n); return r; }; // dalla più vicina alla più lontana
+const mancano = k => { const r = []; if (k !== 'PAG') for (let n = TAP - 1; n > 0; n--) if (TAPPE[n] && !haCarta(n, k)) r.push(n); return r; }; // dalla più vicina alla più lontana
 const fatta = c => !!(S.fatti[c.k] || S.extra[c.k] || sogni(TAP)[c.k]), inAttesa = c => fatta(c) && mancano(c.k).length > 0;
 const nomeC = (n, k) => TAPPE[n].CARTE.find(c => c.k === k).n;
 const chiede = k => { const m = mancano(k); return m.length === 1 ? `Prima serve la card «${nomeC(m[0], k)}», della tappa ${TAPPE[m[0]].sigla}.` : `Prima servono ${m.length} card delle tappe precedenti.`; };

@@ -1,7 +1,7 @@
 // ===== CAMMINO: la nebbia che si dirada, e il passaggio a piedi nella tappa vicina =====
 // Dalla piazza si va a destra, verso la Loggia, quando l'informatica è superata. Dalla Loggia si torna a sinistra quando si vuole.
-const VERSO = TAP === 1 ? { n: 2, lato: 1 } : { n: 1, lato: -1 }, NOME = TAP === 1 ? 'Piazza della Cattedrale' : 'Loggia dei Merciai, 1473';
-const aperto = () => !PROVA && !T && (TAP === 2 || !!S.fatti.INF);
+const VERSO = TAP === 1 ? { n: 2, lato: 1 } : { n: 1, lato: -1 }, NOME = LUOGO ? LUOGO.nome : TAP === 1 ? 'Piazza della Cattedrale' : 'Loggia dei Merciai, 1473';
+const aperto = () => !PROVA && !T && !LUOGO && (TAP === 2 || !!S.fatti.INF);
 let nebT = 0;
 function passoCammino(dt, gioca) {
   const v = TAP === 1 ? st.pu.uVarco : st.pu.uVarcoS, a = aperto(); v.value = clamp(v.value + (a ? dt : -dt) * .4, 0, 1);
@@ -10,7 +10,7 @@ function passoCammino(dt, gioca) {
   S.velo = mix(S.velo || 0, q, 1 - Math.exp(-dt * (q > (S.velo || 0) ? 9 : 2.2))); if (S.velo < .002) S.velo = 0; st.pu.uVelo.value = Math.min(1, S.velo * 1.04); st.pu.uVelT.value = performance.now() / 1000 % 900;
   if (q === 1 && S.velo > .97) return CITTA.passa(VERSO.n, { z: PL.z, vx: PL.vx, vz: PL.vz, passo: PL.passo, K: { ...K }, modo: au.modo, scala: st.scala, zoom: S.zoom });
   // dove la nebbia resta chiusa si dice perché
-  if (gioca && !G && !T && !PROVA && PL.x > 27.4 && !(TAP === 1 && a) && S.t > nebT) { nebT = S.t + 9; nota(TAP === 1 ? 'Qui la nebbia è fitta. Si dirada con la prova di San Maurelio.' : 'Di là comandava Salinguerra, prima dei mercanti. Questa tappa non è ancora costruita.', '', 5); }
+  if (gioca && !G && !T && !PROVA && PL.x > 27.4 && !(TAP === 1 && a) && S.t > nebT) { nebT = S.t + 9; nota(LUOGO ? LUOGO.chiuso : TAP === 1 ? 'Qui la nebbia è fitta. Si dirada con la prova di San Maurelio.' : 'Di là comandava Salinguerra, prima dei mercanti. Questa tappa non è ancora costruita.', '', 5); }
 }
 const progressi = () => { try { return JSON.parse(localStorage.getItem(CHIAVE + 'v4')) || []; } catch (e) { return []; } };
 function sveglia_() { VITA.si = true; document.title = 'I cinque duchi: tappa 1-' + TAP; window.__g = GG; misura(); ul = performance.now(); cont = 0; requestAnimationFrame(ciclo); }

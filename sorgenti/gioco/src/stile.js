@@ -140,7 +140,7 @@ vec3 perga(vec2 p){float f=fbm(p*.006),g=vn(p*vec2(.9,.12)*.5)*.5+vn(p*.8)*.5;ve
   c*=.965+.06*g;return c;}
 // nebbia: banchi bassi che stanno fuori dalla zona di gioco e scorrono piano. Densità in un punto del mondo.
 float banco(vec3 w,out float lu){lu=0.;
-  float ox=max(max(-21.5-w.x,w.x-27.6),0.),oz=max(max(-w.z,w.z-${(ZM + 1).toFixed(1)}),0.);if(${TAP === 2 ? '' : 'abs(w.x)<20.6&&'}w.z<1.5)oz=0.;
+  float ox=max(max(-21.5-w.x,w.x-27.6),0.),oz=max(max(-w.z,w.z-${(ZM + 1).toFixed(1)}),0.);if(${TAP !== 1 ? '' : 'abs(w.x)<20.6&&'}w.z<1.5)oz=0.;
   float fu=length(vec2(ox,oz));if(fu<=0.)return 0.;
   float vz=1.-smoothstep(7.,13.,abs(w.z-12.));fu*=1.-vz*(uVarco*step(18.,w.x)+uVarcoS*step(w.x,-14.));
   vec2 v=vec2(uT*.30,uT*.12);float n=fbm((w.xz+v)*.10+vec2(0.,w.y*.07)),n2=vn((w.xz-v*1.7)*.42+w.y*.5);
