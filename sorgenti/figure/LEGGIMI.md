@@ -66,6 +66,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Zenone (film 211) | incisione di un erma con la scritta ZENON, identita non sicura, Rijksmuseum RP-P-1907-4495, Wikimedia Commons | `zenone-incisione.jpg` |
 | Annibale (film 212) | busto di marmo trovato a Capua, attribuzione discussa, da una vecchia fotografia, Wikimedia Commons | `annibale-capua.jpg` |
 | Catone (film 213) | ritratto romano detto Patrizio Torlonia, identita non sicura, Wikimedia Commons | `catone-torlonia.jpg` |
+| Dante (film 214) | affresco di Andrea del Castagno, Uffizi, verso il 1450, Wikimedia Commons (DanteFresco.jpg) | `dante-castagno.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
