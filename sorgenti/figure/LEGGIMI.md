@@ -67,6 +67,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Annibale (film 212) | busto di marmo trovato a Capua, attribuzione discussa, da una vecchia fotografia, Wikimedia Commons | `annibale-capua.jpg` |
 | Catone (film 213) | ritratto romano detto Patrizio Torlonia, identita non sicura, Wikimedia Commons | `catone-torlonia.jpg` |
 | Dante (film 214) | affresco di Andrea del Castagno, Uffizi, verso il 1450, Wikimedia Commons (DanteFresco.jpg) | `dante-castagno.jpg` |
+| Federico II (film 215) | busto di Barletta, XIII secolo, attribuzione non sicura, Wikimedia Commons (Busto_di_Federico_II_di_Svevia.jpg) | `federico-barletta.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 

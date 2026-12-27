@@ -344,11 +344,11 @@
   },
   {
    "livello": 215,
-   "stato": "da fare",
-   "passo_fatto": "",
-   "chi": "",
-   "da": "",
-   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T06:46+01:00",
+   "note": "Federico II: volto dal busto di Barletta, del Duecento, attribuzione non sicura; corona, manto e veste dalla miniatura del libro sui falchi. Palazzo dei Normanni dalle foto, giardino inventato. Le tre altezze dei falchi sono inventate ma possibili. DA FARE: notte.sh 215 /root/f215, prova.sh, disegna.sh."
   },
   {
    "livello": 216,
