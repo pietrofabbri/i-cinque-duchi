@@ -1,7 +1,7 @@
 """Anno 2, film prima della tappa 2-1: Ötzi. Arriva la carta bianca, Ercole parte; un problema grande si divide; una carta tiene solo quello che serve."""
 B={'ercoleprimo0':"Io, Ercole, ho ordinato una carta di tutta la penisola. Eccola.",
 'isabella0':"Padre, è bianca. C'è solo Ferrara.",
-'ercoleprimo1':"La carta è pronta, scrive il cartografo. Che scherzo è?",'isabella1':"La lettera continua.",'ercoleprimo2':"Dopo.",
+'ercoleprimo1':"La carta è pronta, scrive il cartografo. Che scherzo è?",'isabella1':"La lettera continua.",'ercoleprimo2':"La leggo dopo.",
 'ercoleprimo3':"Lettore, riempi la carta!",'lettore0':"Non so da dove cominciare.",
 'isabella2':"È troppo grande. Facciamone un pezzo alla volta.",
 'ercoleprimo4':"Di chi sono queste montagne?",'otzi0':"Di chi? Qui ci passano le capre.",

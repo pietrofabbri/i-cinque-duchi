@@ -4,7 +4,7 @@ B={'ercoleprimo0':"Romolo, com'è nata Roma?",
 'romolo0':"Eravamo due fratelli. Regnava chi vedeva gli avvoltoi. Remo ne vide sei. Poi io ne vidi dodici.",
 'isabella0':"Ma lui li ha visti prima!",'romolo1':"E io di più.",'ercoleprimo1':"Allora chi ha vinto?",'romolo2':"La regola non lo diceva.",
 'isabella1':"Un rombo è una domanda. Le frecce sono le risposte: sì, oppure no.",
-'lettore0':"Sì o no?",'ercoleprimo2':"Forse!",'isabella2':"Forse non è una strada.",
+'lettore0':"Sì o no?",'ercoleprimo2':"Forse sì, forse no.",'isabella2':"Forse non è una strada.",
 'isabella3':"Riscriviamo la regola: vince chi ne vede di più. Adesso la strada è una sola.",
 'romolo3':"Una regola chiara, prima. Mio fratello sarebbe ancora qui.",
 'romolo4':"Andate a Squillace, da Cassiodoro. Lui dà ordini senza disegni: solo parole, una dopo l'altra."}

@@ -1,7 +1,7 @@
 """Anno 2, film prima della tappa 2-11: Zenone di Elea. La scelta: se e' vero una strada, se e' falso l'altra; poi le due strade si ritrovano.
 Zenone, allievo di Parmenide, V secolo a.C. Il paradosso di Achille e della tartaruga lo racconta Aristotele nella Fisica. Le due porte vengono dall'affresco della biblioteca dell'Escorial."""
 B={'zenone0':"Al bivio fatti una domanda. Se è vero, di là. Se no, di qua.",
-'isabella0':"Piove?",'lettore0':"Falso.",'isabella1':"Allora di qua.",
+'isabella0':"Sta piovendo?",'lettore0':"Questo è falso.",'isabella1':"Allora di qua.",
 'ercoleprimo0':"E dall'altra parte?",'zenone1':"Arrivavi qui lo stesso.",
 'ercoleprimo1':"Io corro più di una tartaruga.",'zenone2':"Se parte prima, non la raggiungi mai.",
 'zenone3':"Andate sulle Alpi, da Annibale. A ogni montagna i suoi soldati sono di meno."}

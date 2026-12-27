@@ -3,7 +3,7 @@ Monastero di Vivario con le vasche dei pesci; il libro di ortografia scritto dop
 B={'ercoleprimo0':"Niente rombi, qui?",'cassiodoro0':"No. I miei monaci leggono. Un ordine per riga.",
 'cassiodoro1':"Prendi il foglio. Copia la riga. Se hai sbagliato, correggi. Volta pagina.",
 'isabella0':"Perché «correggi» sta più a destra?",'cassiodoro2':"Vale solo se hai sbagliato.",
-'lettore0':"Copio.",'isabella1':"C'è un errore!",'lettore1':"Correggo.",
+'lettore0':"Copio la riga.",'isabella1':"C'è un errore!",'lettore1':"Correggo la lettera.",
 'ercoleprimo1':"E la mia manica?",'lettore2':"Non era scritto.",
 'cassiodoro3':"Una lettera sbagliata, poi, la ricopiano tutti.",
 'cassiodoro4':"Tornate a Roma, da Appio Claudio. Sulla sua strada ogni cosa ha un posto e un nome."}

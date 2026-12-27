@@ -2,7 +2,7 @@
 Dentro casa «Ercole» indica il cane, fuori indica il duca. «Cesare» diventa un titolo: Kaiser e zar vengono da li'. Il cane e la casa sono inventati.
 Volto: busto di Tuscolo, museo di antichita' di Torino, forse l'unico ritratto fatto in vita."""
 B={'cesare0':"Ercole! Vieni qui!",
-'ercoleprimo0':"Eccomi!",
+'ercoleprimo0':"Eccomi, sono qui!",
 'cesare1':"Non tu. In casa mia Ercole è il cane.",
 'isabella0':"Dentro casa, il nome Ercole indica il cane. Fuori, indica te.",
 'cesare2':"Cesare, invece, sono io dappertutto.",

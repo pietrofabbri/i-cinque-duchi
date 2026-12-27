@@ -3,7 +3,7 @@ Catone fu censore nel 184 a.C.; i censori facevano il censimento. Le donne sole 
 B={'catone0':"Conto i cittadini uno per uno. Non me ne scappa nessuno.",
 'lettore0':"Marco, Quinto, Lucio, Tito. Totale: quattro.",
 'isabella0':"E Livia, Giulia e Flavia?",'catone1':"Le donne non entrano nel totale.",
-'ercoleprimo0':"Lettore, con la sua regola, noi tre quanti siamo?",'lettore1':"Due.",'isabella1':"Tre!",
+'ercoleprimo0':"Lettore, con la sua regola, noi tre quanti siamo?",'lettore1':"Siete due.",'isabella1':"Siamo in tre!",
 'catone2':"Andate a Firenze, da Dante. Il suo Inferno è fatto di cerchi, uno dentro l'altro."}
 F,V='fantasia','vero'
 v=lambda k,p=.45,t=None:(k,F,t or B[k],p)

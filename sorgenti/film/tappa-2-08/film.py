@@ -3,7 +3,7 @@ Leonardo a Milano dal 1482; Beatrice d'Este, figlia di Ercole I, sposa Ludovico 
 B={'leonardo0':"Scrivo con la sinistra, da destra a sinistra.",'isabella0':"Allo specchio si legge!",
 'ercoleprimo0':"Lettore, esegui!",'lettore0':"Non capisco.",
 'isabella1':"Gli parlo nella sua lingua.",'lettore1':"Non capisco.",'isabella2':"Ho saltato una lettera.",'lettore2':"Ciao.",
-'leonardo1':"Tuo padre avrebbe capito lo stesso.",'ercoleprimo1':"Forse.",
+'leonardo1':"Tuo padre avrebbe capito lo stesso.",'ercoleprimo1':"Forse, con fatica.",
 'leonardo2':"Andate a Roma, da Cicerone. Aspetta una lettera che non arriva mai."}
 F,V='fantasia','vero'
 v=lambda k,p=.45,t=None:(k,F,t or B[k],p)
