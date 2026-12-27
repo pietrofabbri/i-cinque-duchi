@@ -72,11 +72,11 @@
   },
   {
    "livello": 11,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T04:15+01:00",
+   "note": "Ritratti: Ercole II presunto, di Niccolo' dell'Abate; Renata, disegno della cerchia di Clouet (Commons). Date da Wikipedia: nozze 28/6/1528, 7/9/1554 chiusa nel Castello. figure11.py, luogo renata.js, visti e corretti con tempi finti. Luoghi: comune renata. DA FARE: notte.sh 11 /root/f11, prova.sh, disegna.sh."
   },
   {
    "livello": 12,

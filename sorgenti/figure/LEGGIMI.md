@@ -27,6 +27,8 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Alfonso I d'Este (film 8) | Ritratto della Fondazione Bemberg di Tolosa, legato a Tiziano, con la mano sul cannone | `alfonso-bemberg.jpg` |
 | Antonio Foschini (film 9) | **Volto in parte immaginato.** Fronte alta, capelli e profilo vengono dal tondo di marmo di Gaetano Davia sul palazzo di San Crispino. Il colore e il viso di fronte sono di un cortigiano dell'affresco di aprile | `schifanoia-aprile-palio.jpg` |
 | Guarino Veronese (film 10) | **Volto in parte immaginato.** Ricci corti, fronte stempiata e manto annodato sulla spalla vengono dalla medaglia di Matteo de' Pasti, verso il 1446, che lo mostra di profilo. Il viso di fronte e il colore sono di un cortigiano dell'affresco di aprile | `schifanoia-aprile-palio.jpg` |
+| Ercole II d'Este (film 11) | Ritratto di Niccolò dell'Abate che si pensa mostri lui. Barba e ricci sono gli stessi della medaglia di Pompeo Leoni, 1554 | `ercole2-dellabate.jpg` |
+| Renata di Francia (film 11) | Disegno francese della cerchia di Clouet, con la scritta «Madame de Ferrare». È quasi senza colore: l'incarnato è ricostruito | `renata-clouet.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
