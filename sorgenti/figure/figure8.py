@@ -11,6 +11,7 @@ def pelo_(P,r,seme=0,piatto=.62):   # pelliccia a ciuffi larghi: resta leggibile
 def alfonso():
     F=Fig();O=V(0,2.47,.03);cp='#4d4038';ba='#6b5a4a';ro='#8f2430';pe='#3a2a22';og='#b98d3a'
     testa_vera(F,tuple(O),'alfonso','alfonso-bemberg.jpg',cp,'#4a3826',carne='#dba985',taglio='corto',collo=.09,largo=.140,uniforme=.45,luce=.55)
+    F.add('ciuffo',tuple(np.add(x,O) if i==0 else x for i,x in enumerate(mesh(lambda p:np.maximum(ell(p,(0,.215,.06),(.215,.135,.215)),(.172-.35*p[...,0]**2+.006*np.sin(p[...,0]*75))-p[...,1])+.005*np.sin(p[...,0]*120+5*np.sin(p[...,2]*20)),(-.28,.08,-.2),(.28,.40,.32),.0092))),cp,'pelo','testa')
     def bb(p):   # barba piena, corta, piu' chiara sul mento
         y=p[...,1];q=np.stack([np.abs(p[...,0]),y,p[...,2]],-1);d=ell(p,(0,-.215,.10),(.212,.150,.180));d=su(d,cap(p,(0,-.26,.18),(0,-.345,.17),.115,.075),.07);d=su(d,cap(q,(.012,-.098,.300),(.112,-.155,.232),.022,.013),.02);d=ss(d,ell(p,(0,-.146,.305),(.056,.016,.07)),.015);d=np.maximum(d,y+.072);d=np.maximum(d,-(p[...,2]-.02)-.1);return d+.006*np.sin(p[...,0]*95+4*np.sin(y*21))+.003*np.sin(p[...,0]*210+y*37)
     v,t=mesh(bb,(-.30,-.50,-.12),(.30,-.05,.40),.0092);k=np.clip((-v[:,1]-.20)*7,0,1)[:,None]*np.clip((v[:,2]-.10)*6,0,1)[:,None];F.add('barba',(v+O,t),hx(ba)*(1-k)+hx('#8f7f6b')*k,'pelo','testa')
