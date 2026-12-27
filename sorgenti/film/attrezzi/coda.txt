@@ -17,3 +17,4 @@
 27 bonati 6 comune certosa
 28 bassani 33 comune meis bassani
 29 antonioni 16 comune lettore certosa
+30 sancristoforo 9 comune lettore schifanoia cristoforo

@@ -51,6 +51,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Teodoro Bonati (film 27) | Incisione del 1813 di Dalla Valle e Dolcetti (Commons). Colori immaginati | `figure27.py` |
 | Giorgio Bassani (film 28) | Fotografia vera, Archivi Mondadori (Commons, AA207101). Non diventa una figura animata | `film/luoghi/bassani.js` |
 | Michelangelo Antonioni (film 29) | Fotografia degli anni Sessanta (Commons, Michelangelo_Antonioni_portrait_(cropped).jpg). Colori immaginati | `figure29.py` |
+| Film 30 | Nessun volto nuovo: riusa quelli dei film precedenti. L'interno e la facciata di San Cristoforo vengono dalle foto di Commons; tavolo e registro sono inventati | `figure30.py` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 

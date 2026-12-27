@@ -19,7 +19,7 @@ QUADRI=[
 ('calamaio',0,[v('paggio0',2.0)]),
 ('ordine',0,[v('borso3',.5),v('lettore0',1.6)]),
 ('riga',0,[v('borso4',.6)]),
-('colore',0,[v('paggio1',.9)]),
+('colore',7.5,[v('paggio1',.9)]),
 ('aprile',0,[(None,V,"Nella scena di aprile Cossa ha dipinto un giovane con un falco, seduto sul bordo.",.7),v('paggio2',.6)]),
 ('ercole',0,[v('ercoleprimo0',.7),v('borso5',.6)]),
 ('titolo',4.4,[])]

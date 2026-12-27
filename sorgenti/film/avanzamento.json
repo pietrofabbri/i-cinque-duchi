@@ -224,11 +224,11 @@
   },
   {
    "livello": 30,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T05:20+01:00",
+   "note": "San Cristoforo, la pagina di Borso DA FARE: notte.sh 30 /root/f30, prova.sh, disegna.sh."
   }
  ]
 }
