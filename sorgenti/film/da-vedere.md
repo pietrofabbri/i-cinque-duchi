@@ -78,3 +78,8 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 ## Film 18, Alfonso II d'Este
 
 - Lo schema del bus è semplificato: nei computer di oggi processore e memoria hanno collegamenti loro
+
+## Film 19, l'età francese
+
+- Le quattro risposte del Lettore («Un papa», «La Libertà», «Napoleone», «Ariosto») sono di una o due parole: da ascoltare, la voce sintetica lì è meno sicura
+- Borso risponde ad Alfonso II, che nella scena non si vede: chiude la domanda della tappa 18

@@ -136,11 +136,11 @@
   },
   {
    "livello": 19,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T04:43+01:00",
-   "note": "Piazza Ariostea: quattro statue e le porte logiche. DA FARE: notte.sh 19 /root/f19, prova.sh, disegna.sh."
+   "da": "2026-12-27T13:30+01:00",
+   "note": "65 secondi, volume -18.4 LUFS, picchi -2.9 dB. Fotogrammi con le scritte guardati. In gioco/napoleone.mp4."
   },
   {
    "livello": 20,
