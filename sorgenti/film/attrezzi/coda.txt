@@ -48,3 +48,4 @@
 223 copisti 5 comune lettore carta2 scrittorio
 224 alberti 5 comune lettore carta2 novella
 225 rossetti2 21 comune lettore carta2 piazzanuova
+226 lucrezia2 10 comune lettore carta2

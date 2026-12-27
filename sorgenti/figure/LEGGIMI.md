@@ -78,6 +78,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | I due copisti (film 223) | volti inventati; vestiti dalla miniatura dello scrittorio di Echternach, verso il 1040, Wikimedia Commons (Scriptorium_at_Echternach.jpg) | nessuna foto |
 | Leon Battista Alberti (film 224) | ritratto degli Uffizi, dipinto dopo la sua morte, Wikimedia Commons (Leone_Batista_Alberti.jpg) | `alberti-uffizi.jpg` |
 | Biagio Rossetti (film 225) | volto inventato, lo stesso del film 21 | — |
+| Lucrezia Borgia (film 226) | lo stesso volto del film 13: ritratto di Dosso Dossi, su cui gli studiosi discutono | `lucrezia-dossi.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
