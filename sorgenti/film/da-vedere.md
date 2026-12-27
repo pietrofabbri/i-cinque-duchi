@@ -25,5 +25,5 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 ## Film 7, Obizzo II d'Este
 
 - La battuta «Un chilo» è molto breve: controllare che il tono convinca.
-- Il volto di Obizzo è di fantasia dove il ritratto non è sicuro: vedi la tabella dei volti.
+- Il volto di Obizzo viene da una miniatura dipinta quasi due secoli dopo di lui: non è un ritratto dal vero.
 - La voce è controllata solo con le misure.
