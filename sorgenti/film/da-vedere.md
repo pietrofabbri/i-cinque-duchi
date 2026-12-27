@@ -1,0 +1,11 @@
+# Da vedere al ritorno
+
+Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, senza rifare il resto.
+
+## Film 4, Guido Monaco
+
+- **Volti immaginati:** Salinguerra e Guido. Da dove vengono i tratti è scritto in `sorgenti/figure/LEGGIMI.md`.
+- **Melodia inventata:** la canzone di Salinguerra non è un canto antico.
+- **Voce di Salinguerra:** resa più grave con un programma. In «ha una canzone» la «ha» si sente poco.
+- **Il chiostro** è disegnato com'è oggi, non com'era nel 1020. La scritta a schermo dice che Guido insegnava a Pomposa.
+- **Dove si vede:** `gioco/film.html`. La tappa 4 del gioco non c'è ancora, quindi il film non parte da un livello.

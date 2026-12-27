@@ -16,11 +16,11 @@
  "film": [
   {
    "livello": 4,
-   "stato": "in lavorazione",
-   "passo_fatto": "montaggio",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
    "da": "2026-12-27T00:01+01:00",
-   "note": "mp4 in gioco/, si guarda da gioco/film.html; in revisione"
+   "note": "gioco/guido.mp4, si guarda da gioco/film.html; la tappa 4 del gioco non esiste ancora"
   },
   {
    "livello": 5,

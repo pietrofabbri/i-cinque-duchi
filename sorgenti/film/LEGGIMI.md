@@ -17,7 +17,7 @@ documenti collegati: AGENTS.md, FONTI-E-LICENZE.md, docs/videogioco-5-duchi-tapp
 | fra tutorial e livello 1 | `maurelio.mp4` | 1:00 | san Maurelio sbiadito; la Macchia si mangia «maggio» e resta il 7 | da approvare |
 | fra livello 1 e livello 2 | `loggia.mp4` | 1:09 | Maurelio torna, la fuga nella nebbia, i merciai | visto da Vittoria |
 | fra livello 2 e livello 3 | non ancora nel gioco | 1:09 | Salinguerra | da approvare, sul branch `integrazione/sorgenti-5d` |
-| prima del livello 4 | `guido.mp4`, si guarda da `gioco/film.html` | in lavorazione | Salinguerra affida una canzone; Guido Monaco; la Macchia sposta le note | sul branch `cantiere/film-anno1` |
+| prima del livello 4 | `guido.mp4`, si guarda da `gioco/film.html` | 1:44 | Salinguerra affida una canzone; Guido Monaco; la Macchia sposta le note | da approvare, sul branch `cantiere/film-anno1` |
 
 Ogni film finisce con la domanda da cui comincia la prova seguente. Quello di Maurelio lascia un 7 senza parole: la prima domanda della tappa 1-1 è «Che cosa indica questo numero?».
 
