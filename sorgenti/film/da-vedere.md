@@ -9,3 +9,9 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 - **Voce:** dal 27 dicembre c'è un solo narratore, che parla in prima persona per tutti i personaggi. Il timbro l'ho controllato solo con le misure: va ascoltato.
 - **Il chiostro** è disegnato com'è oggi, non com'era nel 1020. La scritta a schermo dice che Guido insegnava a Pomposa.
 - **Dove si vede:** `gioco/film.html`. La tappa 4 del gioco non c'è ancora, quindi il film non parte da un livello.
+
+## Film 5, Bartolomeo Chiozzi
+
+- **Volto immaginato:** di Chiozzi non ho trovato nessun ritratto dal vero.
+- **I pesi da 1, 2, 4 e 8** sono un'invenzione del racconto, non una notizia su di lui.
+- **Il diavolo e Magrino** sono indicati a schermo come «si racconta».

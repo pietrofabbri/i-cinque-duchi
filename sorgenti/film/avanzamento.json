@@ -24,11 +24,11 @@
   },
   {
    "livello": 5,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T01:10+01:00",
-   "note": "Nessun ritratto dal vero di Chiozzi (due ricerche): volto da inventare. Luogo: vicolo di notte, due volti ad arco (foto 0_Vicolo_del_Ghiozzino_-_Ferrara_-_01 e _03 su Commons). I pesi 1-2-4-8 sono invenzione del racconto. FATTO: figura, luoghi, scena.js, suono.py, battute per il narratore. DA FARE: notte.sh 05 /root/f5, prova.sh, disegna.sh."
+   "da": "2026-12-27T04:20+01:00",
+   "note": "88 secondi, volume -18.5 LUFS, picchi -2.4 dB. Fotogrammi con le scritte guardati. In gioco/chiozzi.mp4."
   },
   {
    "livello": 6,
