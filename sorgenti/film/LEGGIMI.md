@@ -1,7 +1,7 @@
 ---
 titolo: "I film fra una tappa e l'altra: sequenza e modo di montare una scena"
 tipo: piano
-versione: 0.2
+versione: 0.3
 data: 2026-12-26
 autore: Pietro Fabbri (con Claude)
 documenti collegati: AGENTS.md, FONTI-E-LICENZE.md, docs/videogioco-5-duchi-tappa-1-01.md
@@ -26,7 +26,7 @@ Un film parte da solo una volta e si può sempre saltare. `maurelio.mp4` è chia
 
 Le scene sono disegnate dal gioco stesso: stessa piazza, stesse figure, stessa Macchia. Ogni fotogramma dipende solo dal tempo, quindi si disegnano in qualsiasi ordine. Esempio completo: `tappa-1-01/`. Per le scene in Blender: `apertura-e-loggia/`. Servono Playwright, ffmpeg e, per le voci, `voxcpm`, `faster-whisper`, `speechmos` e `librosa`. Le cartelle di lavoro sono in cima agli script.
 
-1. **Battute** in `voci.py`, una voce per personaggio (vedi sotto).
+1. **Battute** in `voci.py`, tutte lette dal narratore (vedi sotto).
 2. **Tempi** in `tempi.py`: per ogni battuta il pezzo di audio, l'inquadratura, il momento, il segno (`vero`, `racconta`, `fantasia`), il testo a schermo.
 3. **Inquadrature** in `scena1.js`: `[durata, tappa, disegno(t)]`. `base.js` dà i mattoni: `cammina` (Borso), `salta` (paggio), `mostro` e `scia` (Macchia), `ripresa` (cinepresa), `colore` (dove torna il colore), `cartiglio` (le scritte), `carta` (il teatrino).
 4. `unisci.py` mette la scena dentro la pagina del gioco e crea `film1.html`.
@@ -45,30 +45,25 @@ Striscia a terra e si allunga, non vola. Per farle prendere qualcosa in alto si 
 
 Vengono dai ritratti storici: il metodo è in `sorgenti/figure/LEGGIMI.md`.
 
-## Le voci
+## La voce
 
-Chi fa le voci non le sente, quindi ogni passaggio ha una misura.
+**Dal 27 dicembre una sola voce narrante** (Pietro: i timbri dei personaggi non andavano bene). Legge tutto lei e racconta i personaggi in prima persona: «Mi chiamo Salinguerra, e devo uscire a trattare». La prima volta il personaggio dice chi è. La scheda a schermo porta il suo nome.
 
-1. **Un riferimento lungo per personaggio** (6-8 secondi, tre frasi di chiacchiera naturale, con una domanda). Si genera con VoxCPM2 descrivendo la voce: `(descrizione)testo`. Una frase breve fatta da sola esce piatta: la naturalezza viene dal riferimento.
-2. **Voci lontane fra loro.** `misura.py` dà l'altezza (F0) e la naturalezza (DNSMOS). Fra due personaggi della stessa scena servono almeno 25 Hz. La descrizione non basta a ottenere una voce grave o da bambino: si corregge il riferimento con ffmpeg, che sposta insieme altezza e timbro (`asetrate=48000*0.74,aresample=48000,atempo=1.31`).
-   | Personaggio | Altezza mediana | Fattore |
-   |---|---|---|
-   | Borso | 116 Hz | 0,74 |
-   | San Maurelio | 143 Hz | 0,90 |
-   | Il paggio | 241 Hz | 1,30 |
-   Le tre voci sono in `tappa-1-01/voci/`: **vanno riusate**, così i personaggi restano gli stessi in ogni film.
-3. **Le battute** in `voci.py`: ogni battuta riprende dal riferimento (`prompt_wav_path`, `prompt_text`, `reference_wav_path`), in più prove con semi diversi.
-4. **La scelta** in `scegli.py`: un riconoscitore vocale controlla che si capiscano le parole, poi contano ritmo (circa 13 lettere al secondo) e naturalezza.
-5. Gli accenti difficili si scrivono: «Maurèlio». Tempi: su questa macchina circa 25 secondi per ogni secondo di voce, senza altri lavori pesanti in corso.
+Riferimento: `voci/narratore.wav`, generato con VoxCPM2 e **mai spostato di altezza**: è lo spostamento che rovinava il timbro. Le parole che dice sono in `tappa-1-01/voci.py`. Le battute riprendono dal riferimento, come spiegato sotto.
 
-L'ultimo giudizio resta a chi ascolta.
+Come si fanno le battute (chi le fa non le sente, quindi ogni passaggio ha una misura):
+
+1. Ogni battuta riprende dal riferimento (`prompt_wav_path`, `prompt_text`, `reference_wav_path`), in due o tre prove con semi diversi: `voci.py`.
+2. `scegli.py` sceglie la prova: un riconoscitore vocale controlla che si capiscano le parole, poi contano ritmo e naturalezza (DNSMOS).
+3. Numeri e accenti difficili si scrivono in lettere: «millequattrocentosettantuno», «Maurèlio».
+4. I tempi della scena seguono la voce: `tempi.py` legge le durate vere.
 
 ## Da decidere
 
-- **Voci in apertura e loggia**: per ora hanno solo musica e scritte. Si aggiungono se le voci del film di Maurelio piacciono.
 - **Licenza della trascrizione musicale** di Monica Cellio (`rendance_abc`): da verificare.
 
 ## Registro delle modifiche
 
+- **0.3** (27/12/2026): una sola voce narrante, anche in apertura e loggia.
 - **0.2** (26/12/2026): volti dai ritratti, voci nuove, testi più corti, la Macchia che si allunga.
 - **0.1** (26/12/2026): prima stesura, con il film della tappa 1-1.

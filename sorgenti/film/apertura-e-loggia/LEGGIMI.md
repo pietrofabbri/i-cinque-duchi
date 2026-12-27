@@ -17,7 +17,7 @@ Gli script usano percorsi fissi: `film`, `film2` e `film3` vanno copiate in `/ho
 2. **Pagine**: `film2/monta2.py` e `film3/monta3m.py`, poi `applica()` di `sorgenti/figure/applica.py` sulle due pagine. Le basi `film/gioco.html` e `film3/gioco_r.html` non sono qui: sono sul ramo `integrazione/sorgenti-5d`.
 3. **Fotogrammi**: `tutto.sh`. Salta quelli già fatti, quindi si può interrompere. Le scene in piazza vanno a 2-5 fotogrammi al secondo, quelle in Blender a uno ogni 19 secondi: in tutto circa quattro ore su quattro processori.
 4. **Testi**: `film3/testiA_r.json` (apertura) e `testi_r.json` (loggia). `gira3t2.js` ne fa i cartelli in `cart_r`.
-5. **Montaggio**: `film2/inter.sh` porta la sala a 24 fotogrammi, `film3/monta_video3.py` mette in ordine la loggia, `film3/rimonta_r.py A` e `B` fanno i due film. La musica è quella delle versioni precedenti, perché i tempi non sono cambiati.
+5. **Montaggio**: `film2/inter.sh` porta la sala a 24 fotogrammi, `film3/monta_video3.py` mette in ordine la loggia, `film3/rimonta_r.py A` e `B` fanno i due film. La musica è quella delle versioni precedenti, perché i tempi non sono cambiati; `narra.py` ci mette sopra la voce narrante.
 
 ## Registro delle modifiche
 
