@@ -45,6 +45,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Biagio Rossetti (film 21) | Nessun ritratto trovato: volto inventato, in prestito da un cavaliere di Schifanoia, invecchiato | `schifanoia-cavalieri.jpg` |
 | Ercole I d'Este (film 22) | Ritratto da Dosso Dossi | `ercole1-dossi.jpg` |
 | Antonio Musa Brasavola (film 23) | Incisione di profilo del Rijksmuseum per barba, berretto e veste; il viso di fronte è in prestito dal ritratto di Ercole II | `brasavola-incisione.jpg` |
+| Tancredi Mosti (film 24) | Nessun ritratto libero trovato: volto inventato, in prestito da un cortigiano di Schifanoia, con baffi e pizzo. Divisa ricostruita dal quadro della battaglia di Cornuda | `figure24.py` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 

@@ -176,11 +176,11 @@
   },
   {
    "livello": 24,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T05:00+01:00",
+   "note": "Tancredi Mosti, l’appello, i permessi e la copia DA FARE: notte.sh 24 /root/f24, prova.sh, disegna.sh."
   },
   {
    "livello": 25,
