@@ -15,3 +15,9 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 - **Volto immaginato:** di Chiozzi non ho trovato nessun ritratto dal vero.
 - **I pesi da 1, 2, 4 e 8** sono un'invenzione del racconto, non una notizia su di lui.
 - **Il diavolo e Magrino** sono indicati a schermo come «si racconta».
+
+## Film 6, Il MEIS
+
+- La voce legge gli anni e i nomi delle lettere ebraiche: riascoltare alef, ghimel, iod
+- La lapide di via Mazzini ha righe senza nomi: i nomi veri non sono riprodotti
+- Il ghetto, la scuola e il carcere sono ricostruiti senza persone

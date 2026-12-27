@@ -32,11 +32,11 @@
   },
   {
    "livello": 6,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T03:25+01:00",
-   "note": "Solo fatti, tono sobrio. Decreto 1275, invito del 1492 e cancelli in via Mazzini controllati su MuseoFerrara e Wikipedia. meis.js, scena.js, suono.py scritti, visti e corretti con tempi finti. DA FARE: notte.sh 06 /root/f6, prova.sh, disegna.sh."
+   "da": "2026-12-27T06:03+01:00",
+   "note": "78 secondi, volume -15.2 LUFS, picchi -2.6 dB. Fotogrammi con le scritte guardati. In gioco/meis.mp4."
   },
   {
    "livello": 7,
