@@ -208,11 +208,11 @@
   },
   {
    "livello": 28,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T05:14+01:00",
+   "note": "Giorgio Bassani, solo fatti DA FARE: notte.sh 28 /root/f28, prova.sh, disegna.sh."
   },
   {
    "livello": 29,
