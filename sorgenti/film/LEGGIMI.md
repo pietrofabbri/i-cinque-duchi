@@ -60,7 +60,13 @@ Striscia a terra e si allunga, non vola. Per farle prendere qualcosa in alto si 
 
 Vengono dai ritratti storici: il metodo è in `sorgenti/figure/LEGGIMI.md`.
 
-## Le voci
+## La voce
+
+**Dal 27 dicembre una sola voce narrante** (Pietro: i timbri dei personaggi non andavano bene). Legge tutto lei e racconta i personaggi in prima persona: «Mi chiamo Salinguerra, e devo uscire a trattare». La prima volta il personaggio dice chi è. La scheda a schermo porta il suo nome.
+
+Riferimento: `voci/narratore.wav`, generato con VoxCPM2 e **mai spostato di altezza**: è lo spostamento che rovinava il timbro. Le parole che dice sono in `attrezzi/personaggi.py`. Le battute riprendono dal riferimento, come spiegato sotto.
+
+## Il metodo con una voce per personaggio (superato)
 
 Chi fa le voci non le sente, quindi ogni passaggio ha una misura.
 

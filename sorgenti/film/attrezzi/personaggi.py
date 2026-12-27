@@ -1,6 +1,9 @@
-"""Una voce per personaggio, sempre la stessa in tutti i film: file in sorgenti/film/voci/ e parole che dice.
+"""Dal 27/12/2026 una sola voce narrante per tutti i film (Pietro): racconta i personaggi in prima persona. File voci/narratore.wav.
+Le voci dei singoli personaggi restano qui sotto ma sono superate.
 DESC serve solo a creare un riferimento nuovo; FATTORE lo sposta di altezza con ffmpeg (sotto 1 = piu' grave)."""
+NARRATORE='narratore'  # chi legge tutte le battute; il nome davanti alla chiave dice solo quale personaggio parla
 RIF={
+'narratore':"Mi chiamo Salinguerra, e devo uscire a trattare. Borso mi chiede: e se è una trappola? Può darsi. Ma vado lo stesso. La mia gente ha una canzone, e nessuno la canta più giusta. La affido a lui.",
 'borso':"Ma guarda un po' chi si vede! Questa piazza la conosco bene, ci passavo ogni mattina. E adesso, che cosa facciamo?",
 'paggio':"Vieni, ti faccio vedere una cosa. L'ho scritta ieri sul registro, ma adesso non si legge più. Secondo te che cosa c'era?",
 'maurelio':"Buongiorno a tutti. Io abitavo in un paese qui vicino, si chiama Voghenza. Se avete un momento, vi racconto com'era.",
@@ -14,4 +17,4 @@ DESC={
 'guido':"Uomo italiano sui trentacinque anni, voce chiara da tenore, gentile, vivace, un insegnante appassionato, accento italiano nativo, parlato naturale da film",
 }
 NOMI={'borso':'Borso','paggio':'Il paggio','maurelio':'San Maurelio','salinguerra':'Salinguerra','guido':'Guido','chiozzi':'Chiozzi'}
-ALT={'borso':116,'paggio':241,'maurelio':143,'salinguerra':94,'guido':184,'chiozzi':150}  # altezza mediana in Hz: la prova che se ne allontana perde punti
+ALT={'narratore':140,'borso':116,'paggio':241,'maurelio':143,'salinguerra':94,'guido':184,'chiozzi':150}  # altezza mediana in Hz: la prova che se ne allontana perde punti
