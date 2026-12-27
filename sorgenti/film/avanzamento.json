@@ -56,11 +56,11 @@
   },
   {
    "livello": 9,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T03:50+01:00",
-   "note": "Ritratto: tondo di marmo di Gaetano Davia, di profilo; colore e viso di fronte immaginati. figure9.py, teatro.js, scena.js, suono.py visti e corretti con tempi finti. DA FARE: notte.sh 09 /root/f9, prova.sh, disegna.sh."
+   "da": "2026-12-27T08:11+01:00",
+   "note": "59 secondi, volume -17.1 LUFS, picchi -2.4 dB. Fotogrammi con le scritte guardati. In gioco/foschini.mp4."
   },
   {
    "livello": 10,

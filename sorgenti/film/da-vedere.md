@@ -32,3 +32,8 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 
 - La battuta finale «Tu.» dura un quarto di secondo ed è la meno riuscita secondo le misure: se suona male, si può allungare in «Vacci tu».
 - La voce è controllata solo con le misure.
+
+## Film 9, Antonio Foschini
+
+- La Macchia nel palco: il muso è deformato apposta, dire se piace.
+- La voce è controllata solo con le misure.
