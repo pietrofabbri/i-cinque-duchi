@@ -41,6 +41,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Alessandro VII, la statua (film 19) | Busto di Bernini, 1657 | `alessandro7-bernini.jpg` |
 | Ludovico Ariosto, la statua (film 19) | Busto nella sua casa a Ferrara | `ariosto-busto-casa.jpg` |
 | La Libertà, la statua (film 19) | Volto inventato: del gesso non è stata trovata un'immagine | — |
+| Giovanni Boldini (film 20) | Autoritratto del 1892 | `boldini-autoritratto-1892.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 

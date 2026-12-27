@@ -144,11 +144,11 @@
   },
   {
    "livello": 20,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T04:46+01:00",
+   "note": "Boldini nello studio, con quattro suoi ritratti veri alle pareti. DA FARE: notte.sh 20 /root/f20, prova.sh, disegna.sh."
   },
   {
    "livello": 21,
