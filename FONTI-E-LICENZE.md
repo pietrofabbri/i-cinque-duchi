@@ -34,6 +34,14 @@ La misura del 01/10/2026 resta valida e va ricordata accanto ai file: **le sagom
 
 - **Terrarium tiles**, derivati da SRTM, da AWS Open Data: **nessuna registrazione**, una richiesta HTTP per tassello. Usati solo per la quota, la pendenza, l'esposizione e il rilievo locale di ogni città: `sorgenti/gis/rilievo.py`, che verifica i numeri su 14 punti ad altitudine nota e riporta un errore medio assoluto di 12,6 m. Formato e uso in `docs/videogioco-5-duchi-luoghi-edifici.md` §4.
 
+## Il gioco nuovo e i film (26/12/2026)
+
+- **Segni LIS disegnati** (`sorgenti/gioco/src/segni/*.mp4`, incorporati in `gioco/index.html`): opera derivata dai filmati della «Grammatica della lingua dei segni italiana (LIS)», a cura di C. Branchini e L. Mantovan, Edizioni Ca' Foscari 2022, **CC BY-NC-SA 4.0**. Citare la fonte, niente uso commerciale, stessa licenza. Dettagli in `sorgenti/gioco/src/segni/FONTI.md`.
+- **Musica**: balli di Domenico da Piacenza (pubblico dominio), dalla trascrizione ABC di Monica Cellio (`rendance_abc`). **La licenza della trascrizione non è annotata: da verificare.**
+- **Loggia dei Merciai**: ricavata dal disegno di J. Ruskin, 1849 (pubblico dominio).
+- **Codice e caratteri**: three.js (MIT); Jost, Grenze Gotisch, Atkinson Hyperlegible, Alegreya (SIL OFL).
+- **Voci dei film** (`apertura`, `maurelio`, `loggia`): vedi «Volti delle figure e voci dei film».
+
 ## Immagini usate come riferimento o come base
 
 Wikimedia Commons, file consultati il 30/09/2026.
@@ -78,6 +86,18 @@ Sono state **respinte** otto immagini perché non ritraevano la persona (tra cui
   - I **versi sono copiati dal testo a ogni esecuzione**, non a mano: `sorgenti/furioso/costruisci_citazioni.py` li prende dall'indice delle ottave e `verifica_citazioni.py` li riverifica.
   - L'edizione del 1928 **modernizza la grafia** (sciolto, né, v'è) e conserva la *rima extranea* (sette versi invece di otto). Le **parafrasi, i temi, i moti e le emozioni sono di questo progetto**, non del testo: non sono una traduzione e non possono essere citate come versi dell'Ariosto.
   - **Non è la princeps del 1516.** Il riscontro con l'edizione di Project Gutenberg (che contiene i soli canti 1-16) ha trovato tre differenze sulle 23 citazioni confrontabili: un verso in più nel canto 5 ottava 23, l'apostrofo eliso in 1,9 e una variante di accordo in 5,18. Nessuna cambia l'insegnamento della tappa.
+
+## Volti delle figure e voci dei film
+
+I dipinti sono in pubblico dominio. Le fotografie vengono da Wikimedia Commons e sono in `sorgenti/figure/ritratti/`; i volti del gioco e dei film ne sono opere derivate.
+
+- **Borso d'Este e il paggio**: Francesco del Cossa, *Aprile*, Palazzo Schifanoia, particolare. Foto di Nicola Quirico, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Borso_d%27Este,_April,_Palazzo_Schifanoia_(Ferrara)_-_detail.jpg). Le tessere di colore ricavate da questa foto (`FIG_VOLTI` in `figure_dati.js`) hanno la stessa licenza.
+- **San Maurelio**: Cosmè Tura, *Santi Paolo e Maurelio con Bartolomeo Roverella*. Wikimedia Commons lo dichiara in pubblico dominio (riproduzione fedele di un'opera bidimensionale).
+- **Papa Paolo II** (solo film di apertura): *Portrait of Paolo II*, autore sconosciuto, da Google Arts & Culture. Wikimedia Commons lo dichiara in pubblico dominio (controllato il 27/12/2026).
+- **Cortigiani** (solo film di apertura): Palazzo Schifanoia, Salone dei Mesi, foto di Sailko, CC BY-SA 3.0 per quelle di aprile (controllato il 27/12/2026). **Per la foto di marzo la pagina non risponde: licenza da controllare.**
+- **Punti del volto**: MediaPipe Face Landmarker, Apache 2.0. Serve solo a costruire i volti, non è nel gioco.
+- **Voce**: una sola voce narrante sintetica, fatta con VoxCPM2 (Apache 2.0). Non imita nessuna persona reale.
+- **Musica**: balli di Domenico da Piacenza (pubblico dominio), dalla trascrizione ABC di Monica Cellio (`rendance_abc`). **Licenza della trascrizione da verificare.**
 
 ## Testi di riferimento scaricati (`fonti/`)
 

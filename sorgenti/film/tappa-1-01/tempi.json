@@ -1,0 +1,151 @@
+{
+"dur": [
+7.2,
+4.2,
+5.4,
+5.6,
+8.2,
+5.6,
+6.6,
+2.6,
+5.4
+],
+"parla": [
+[
+0.6,
+3.87
+],
+[
+4.6,
+6.34
+],
+[
+0.5,
+2.96
+],
+[
+0.6,
+3.88
+],
+[
+0.6,
+2.7
+],
+[
+0.6,
+2.24
+],
+[
+5.5,
+6.85
+],
+[
+0.5,
+4.6
+],
+[
+0.6,
+2.55
+],
+[
+4.4,
+5.28
+],
+[
+0.35,
+1.62
+]
+],
+"pani": 0.63,
+"metri": 0.84,
+"testi": [
+[
+0,
+0.5499999999999999,
+4.5,
+"fantasia",
+"Vieni, dico al duca. Maurelio è là in fondo.",
+"Il paggio"
+],
+[
+0,
+4.55,
+7.15,
+"fantasia",
+"Io guardo, ma non lo vedo.",
+"Borso"
+],
+[
+1,
+0.45,
+3.93,
+"fantasia",
+"È lì. La Macchia lo sta cancellando.",
+"Il paggio"
+],
+[
+2,
+0.5499999999999999,
+5.02,
+"fantasia",
+"Mi chiamo Maurelio. Sono uno dei patroni di Ferrara.",
+"San Maurelio"
+],
+[
+3,
+0.5499999999999999,
+4.09,
+"racconta",
+"Dicono che fossi vescovo di Voghenza.",
+"San Maurelio"
+],
+[
+4,
+0.5499999999999999,
+3.04,
+"fantasia",
+"La mia festa è il 7…",
+"San Maurelio"
+],
+[
+4,
+5.45,
+8.06,
+"fantasia",
+"Ha mangiato la parola!",
+"Il paggio"
+],
+[
+5,
+0.45,
+5.1,
+"fantasia",
+"Sette che cosa, chiedo io? Pani? Metri?",
+"Borso"
+],
+[
+6,
+0.5499999999999999,
+3.91,
+"fantasia",
+"Un numero da solo non dice niente.",
+"San Maurelio"
+],
+[
+6,
+4.3500000000000005,
+6.28,
+"fantasia",
+"Mi aiutate?",
+"San Maurelio"
+],
+[
+7,
+0.3,
+2.55,
+"fantasia",
+"Certo che lo aiuto.",
+"Borso"
+]
+]
+}

@@ -20,12 +20,14 @@ Videogioco didattico per imparare l'**informatica** al liceo scientifico, opzion
 | Privacy | Nessun account e nessun server. Il salvataggio è un file che lo studente consegna su Google Classroom |
 | Tecnica | Pagina HTML unica, offline, con motore canvas scritto a mano. Geometria reale della città dagli open data del Comune di Ferrara |
 
-## Come provare il prototipo
+## Come provare il gioco
+
+**Il gioco nuovo** (tutorial, tappe 1-1 e 1-2, tre film) è in `gioco/`. Si apre con un server locale: `python3 -m http.server -d gioco`, poi <http://localhost:8000>. Sorgenti e ricostruzione: `sorgenti/gioco/LEGGIMI.md`; sequenza dei film: `sorgenti/film/LEGGIMI.md`. Il vecchio prototipo a pixel resta in `prototipo/`; i passi e i comandi qui sotto sono i suoi.
 
 **Online:** <https://pietrofabbri.github.io/i-cinque-duchi/>. Lo pubblica GitHub Pages, che si aggiorna da solo a ogni push sul ramo `main`.
 
 **Come funziona la pubblicazione.**
-- Il workflow `.github/workflows/pages.yml` rigenera `prototipo/index.html` da `sorgenti/` e lo pubblica.
+- Il workflow `.github/workflows/pages.yml` pubblica la cartella `gioco/`.
 - Va attivato una volta sola: Settings → Pages → Source: «GitHub Actions».
 - GitHub Pages funziona con i repository pubblici, oppure privati con un piano a pagamento (Pro). Il sito pubblicato è comunque visibile a chiunque abbia l'indirizzo.
 
@@ -49,8 +51,11 @@ CLAUDE.md                  rimando ad AGENTS.md
 FONTI-E-LICENZE.md         dati, immagini, attribuzioni e licenze
 docs/                      progettazione (Markdown): è la fonte di verità
 dati/                      dati strutturati (JSON, GeoJSON) usati da documenti e prototipo
-prototipo/index.html       prototipo giocabile, generato da sorgenti/
+gioco/                     il gioco nuovo: pagina costruita e film
+prototipo/index.html       vecchio prototipo a pixel, generato da sorgenti/
 sorgenti/                  codice e script che generano dati e prototipo
+sorgenti/gioco/            sorgenti del gioco nuovo
+sorgenti/film/             sorgenti dei film e modo di montare una scena
 riferimenti/mappa-informatica/   mappa delle propedeuticità dell'informatica (2375 nodi), usata dal curricolo
 ```
 
