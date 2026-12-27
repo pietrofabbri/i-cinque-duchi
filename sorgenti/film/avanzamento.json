@@ -440,11 +440,11 @@
   },
   {
    "livello": 227,
-   "stato": "da fare",
-   "passo_fatto": "",
-   "chi": "",
-   "da": "",
-   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T11:59+01:00",
+   "note": "La regola dei 25 assi per ogni albero tagliato viene dalle Dodici Tavole, raccontata da Plinio, non dal Digesto: ricontrollare sul testo. Le altre parole della tabella sono inventate. DA FARE: notte.sh 227 /root/f227, prova.sh, disegna.sh."
   },
   {
    "livello": 228,
