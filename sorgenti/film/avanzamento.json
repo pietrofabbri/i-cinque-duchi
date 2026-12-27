@@ -152,19 +152,19 @@
   },
   {
    "livello": 21,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T04:52+01:00",
+   "note": "Rossetti, le strade false, il sistema operativo. DA FARE: notte.sh 21 /root/f21, prova.sh, disegna.sh."
   },
   {
    "livello": 22,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T04:52+01:00",
+   "note": "Ercole I nei cantieri, i processi e i turni. DA FARE: notte.sh 22 /root/f22, prova.sh, disegna.sh."
   },
   {
    "livello": 23,

@@ -1,0 +1,12 @@
+11 ercole 7 comune renata
+12 romei 3 comune romei
+13 lucrezia 8 comune ritratto13 coro
+14 beatrice 9 comune polesine
+15 cossa 9 comune schifanoia
+16 prisciani 8 comune lettore bonacossi
+17 marfisa 9 comune lettore marfisa
+18 alfonsoii 9 comune lettore santanna
+19 napoleone 9 comune lettore ariostea
+20 boldini 9 comune lettore boldini
+21 rossetti 9 comune lettore quadrivio
+22 ercoleprimo 11 comune lettore quadrivio

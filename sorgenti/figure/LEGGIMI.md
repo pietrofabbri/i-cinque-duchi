@@ -42,6 +42,8 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Ludovico Ariosto, la statua (film 19) | Busto nella sua casa a Ferrara | `ariosto-busto-casa.jpg` |
 | La Libertà, la statua (film 19) | Volto inventato: del gesso non è stata trovata un'immagine | — |
 | Giovanni Boldini (film 20) | Autoritratto del 1892 | `boldini-autoritratto-1892.jpg` |
+| Biagio Rossetti (film 21) | Nessun ritratto trovato: volto inventato, in prestito da un cavaliere di Schifanoia, invecchiato | `schifanoia-cavalieri.jpg` |
+| Ercole I d'Este (film 22) | Ritratto da Dosso Dossi | `ercole1-dossi.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
