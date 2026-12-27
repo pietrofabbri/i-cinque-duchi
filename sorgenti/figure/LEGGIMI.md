@@ -35,6 +35,8 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Francesco del Cossa (film 15) | Nessun ritratto sicuro. Il volto è di un cortigiano senza nome, dipinto da lui dietro a Borso nel mese di aprile | `schifanoia-aprile-dettaglio-960.jpg` |
 | Pellegrino Prisciani (film 16) | Medaglia di Sperandio, 1473: berretto, capelli corti, collo alto, viso rasato. La medaglia è di profilo, quindi il viso di fronte è di un cavaliere senza nome del Salone dei Mesi | `schifanoia-cavalieri.jpg` |
 | Marfisa d'Este (film 17) | Ritratto di Palazzo Ducale a Mantova, verso il 1580. Che sia lei non è sicuro: qualcuno ci vede Luisa di Lorena | `marfisa-mantova.jpg` |
+| Alfonso II d'Este (film 18) | Ritratto anonimo dentro una ghirlanda di fiori | `alfonso2-anonimo.jpg` |
+| Torquato Tasso (film 18) | Ritratto anonimo del Cinquecento, di solito indicato come lui | `tasso-wga.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
