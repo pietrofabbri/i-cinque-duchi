@@ -28,3 +28,4 @@
 203 romolo 8 comune lettore carta2 campidoglio
 204 cassiodoro 12 comune lettore carta2 vivario
 205 appio 9 comune lettore carta2 appia
+206 parmenide 11 comune lettore carta2 elea

@@ -3,7 +3,7 @@ La guerra persa: guerra di Ferrara contro Venezia, 1482-1484, pace di Bagnolo, i
 B={'parmenide0':"Una cosa è, oppure non è. In mezzo non c'è niente.",
 'ercoleprimo0':"Io ho vinto tutte le guerre.",'lettore0':"Falso.",'ercoleprimo1':"Quasi vero!",'lettore1':"Non c'è.",
 'isabella0':"Dieci è più di tre?",'lettore2':"Vero.",'isabella1':"Tre è uguale a dieci?",'lettore3':"Falso.",
-'isabella2':"E Elea è bella?",'parmenide1':"Questa non chiederla a lui.",
+'isabella2':"Ed Elea, è bella?",'parmenide1':"Questa non chiederla a lui.",
 'parmenide2':"Andate a Tuscolo. Cincinnato ripete lo stesso solco, finché il campo è finito."}
 F,V='fantasia','vero'
 v=lambda k,p=.45,t=None:(k,F,t or B[k],p)
