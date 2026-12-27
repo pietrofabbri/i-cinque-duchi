@@ -48,11 +48,11 @@
   },
   {
    "livello": 8,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "testi",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T03:40+01:00",
+   "note": "Ritratto: Fondazione Bemberg, legato a Tiziano. Figura in figure8.py. castello.js, scena.js, suono.py scritti, MAI visti a schermo. DA FARE: notte.sh 08 /root/f8, prova, disegna.sh."
   },
   {
    "livello": 9,

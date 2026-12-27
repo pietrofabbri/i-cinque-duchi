@@ -24,6 +24,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Guido Monaco (film 4) | **Volto immaginato.** Tonsura, viso senza barba e tonaca vengono dalla miniatura del XII secolo con Guido e il vescovo Teodaldo (Vienna, Codex Lat. 51). I tratti del viso sono presi da un giovane senza nome dell'affresco di aprile | `schifanoia-aprile-dettaglio.jpg` |
 | Bartolomeo Chiozzi (film 5) | **Volto immaginato.** Non si conosce un suo ritratto. I tratti sono presi da un cortigiano dell'affresco di aprile, invecchiato | `schifanoia-aprile-dettaglio.jpg` |
 | Obizzo II d'Este (film 7) | Tondo in una genealogia miniata degli Este, con cappuccio azzurro e rosso, collare a pieghe e bastone. È un'immagine ufficiale, dipinta quasi due secoli dopo di lui: non è dal vero. Data e codice da verificare | `obizzo-genealogia.jpg` |
+| Alfonso I d'Este (film 8) | Ritratto della Fondazione Bemberg di Tolosa, legato a Tiziano, con la mano sul cannone | `alfonso-bemberg.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
