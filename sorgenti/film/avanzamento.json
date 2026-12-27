@@ -136,11 +136,11 @@
   },
   {
    "livello": 19,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T04:43+01:00",
+   "note": "Piazza Ariostea: quattro statue e le porte logiche. DA FARE: notte.sh 19 /root/f19, prova.sh, disegna.sh."
   },
   {
    "livello": 20,

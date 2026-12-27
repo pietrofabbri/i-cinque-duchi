@@ -37,6 +37,10 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Marfisa d'Este (film 17) | Ritratto di Palazzo Ducale a Mantova, verso il 1580. Che sia lei non è sicuro: qualcuno ci vede Luisa di Lorena | `marfisa-mantova.jpg` |
 | Alfonso II d'Este (film 18) | Ritratto anonimo dentro una ghirlanda di fiori | `alfonso2-anonimo.jpg` |
 | Torquato Tasso (film 18) | Ritratto anonimo del Cinquecento, di solito indicato come lui | `tasso-wga.jpg` |
+| Napoleone, la statua (film 19) | Testa superstite della statua vera della piazza, di Giacomo De Maria, 1810 | `napoleone-demaria.jpg` |
+| Alessandro VII, la statua (film 19) | Busto di Bernini, 1657 | `alessandro7-bernini.jpg` |
+| Ludovico Ariosto, la statua (film 19) | Busto nella sua casa a Ferrara | `ariosto-busto-casa.jpg` |
+| La Libertà, la statua (film 19) | Volto inventato: del gesso non è stata trovata un'immagine | — |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
