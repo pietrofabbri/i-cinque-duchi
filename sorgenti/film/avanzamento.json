@@ -32,11 +32,11 @@
   },
   {
    "livello": 6,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "testi",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T03:25+01:00",
+   "note": "Solo fatti, tono sobrio. Lapide di via Mazzini e famiglie del 1492: controllare la fonte nella prima revisione."
   },
   {
    "livello": 7,
