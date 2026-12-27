@@ -224,11 +224,11 @@
   },
   {
    "livello": 30,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T05:20+01:00",
-   "note": "San Cristoforo, la pagina di Borso DA FARE: notte.sh 30 /root/f30, prova.sh, disegna.sh."
+   "da": "2026-12-27T19:32+01:00",
+   "note": "89 secondi, volume -17.0 LUFS, picchi -2.7 dB. Fotogrammi con le scritte guardati. In gioco/sancristoforo.mp4."
   },
   {
    "livello": 201,

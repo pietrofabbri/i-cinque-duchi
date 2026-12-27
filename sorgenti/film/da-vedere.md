@@ -127,3 +127,8 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 
 - È il film più delicato: niente scherzi e quasi tutto racconto vero. Da leggere con attenzione prima di mostrarlo in classe
 - Ultima battuta riscritta, perché la voce metteva una sillaba di troppo
+
+## Film 30, la città
+
+- Il giovane col falco di Cossa è vero; che sia il paggio della storia è una nostra invenzione
+- Il colore che torna sulla città parte da una veduta in bianco e nero: da guardare intero, i fotogrammi fermi non rendono il passaggio
