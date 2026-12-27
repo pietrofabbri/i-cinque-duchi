@@ -74,3 +74,7 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 
 - Marfisa dice che Tasso è ancora chiuso a Sant'Anna: nella storia vera uscì nel 1586, prima del 1598 citato all'inizio. È segnato come fantasia, da tenere solo se va bene
 - Mentre Marfisa dice «Fategli leggere questo verso» il foglio è ancora vuoto: il verso compare subito dopo
+
+## Film 18, Alfonso II d'Este
+
+- Lo schema del bus è semplificato: nei computer di oggi processore e memoria hanno collegamenti loro

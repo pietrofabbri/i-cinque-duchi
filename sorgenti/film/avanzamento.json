@@ -128,11 +128,11 @@
   },
   {
    "livello": 18,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T04:36+01:00",
-   "note": "Occhio e voce del Lettore; Tasso alla grata. DA FARE: notte.sh 18 /root/f18, prova.sh, disegna.sh."
+   "da": "2026-12-27T12:51+01:00",
+   "note": "55 secondi, volume -17.4 LUFS, picchi -2.8 dB. Fotogrammi con le scritte guardati. In gioco/alfonsoii.mp4."
   },
   {
    "livello": 19,
