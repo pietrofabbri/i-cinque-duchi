@@ -112,11 +112,11 @@
   },
   {
    "livello": 16,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T04:26+01:00",
+   "note": "Prima versione del Lettore in luoghi/lettore.js, da riusare nei film 17-30. DA FARE: notte.sh 16 /root/f16, prova.sh, disegna.sh."
   },
   {
    "livello": 17,
