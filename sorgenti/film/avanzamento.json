@@ -88,11 +88,11 @@
   },
   {
    "livello": 13,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T04:06+01:00",
+   "note": "Ritratto di Melbourne attribuito a Dosso Dossi (Commons). Il quadro a quadratini e' lo stesso dipinto ridotto a 60x80. Sepoltura e figlia badessa da Wikipedia. figure13.py, luoghi ritratto13.js e coro.js, visti e corretti con tempi finti. Luoghi: comune ritratto13 coro. DA FARE: notte.sh 13 /root/f13, prova.sh, disegna.sh."
   },
   {
    "livello": 14,

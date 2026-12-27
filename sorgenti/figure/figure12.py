@@ -24,9 +24,9 @@ def romei():
     for s in(-1,1):braccio(F,s,(s*.36,1.92,0),(s*.54,1.50,.08),(s*.38,1.28,.38),r=(.165,.16,.14),col=bl,mat='velluto',polso=(pe,'pelo'),seme=s+151,manica=1.35,presa=.2,ms=1.04,carne=ca)
     scarpe(F,'#2a1d18');return F
 def ell_mesh(c,r):return mesh(lambda p:ell(p,c,r),V(*c)-V(*r)-.02,V(*c)+V(*r)+.02,.0095)
-def monaca():
-    F=Fig();O=V(0,2.36,.03);gr='#8b8680';bi='#f3efe4';ne='#2a272c';ca='#eec4a8'
-    testa_vera(F,tuple(O),'giov','schifanoia-aprile-dettaglio-960.jpg','#6b4a30','#5a4632',carne=ca,taglio='niente',collo=.045,largo=.108,occhi_=1.14,uniforme=.92,luce=.85)
+def monaca(viso='giov',foto='schifanoia-aprile-dettaglio-960.jpg',gr='#8b8680',ca='#eec4a8'):
+    F=Fig();O=V(0,2.36,.03);bi='#f3efe4';ne='#2a272c'
+    testa_vera(F,tuple(O),viso,foto,'#6b4a30','#5a4632',carne=ca,taglio='niente',collo=.045,largo=.108,occhi_=1.14,uniforme=.92,luce=.85)
     def soggolo(p):   # tela bianca attorno al viso, giu' fino al petto
         d=ell(p,(0,.02,-.03),(.292,.310,.300));vi=ell(p,(0,.018,.26),(.196,.222,.26));d=ss(d,vi,.02);d=np.maximum(d,-ell(p,(0,.03,-.045),(.250,.265,.250)));g=np.maximum(ell(p,(0,-.30,.02),(.335,.17,.29)),-ell(p,(0,-.12,0),(.16,.20,.16)));return su(d,g,.05)+.004*np.sin(np.arctan2(p[...,0],p[...,2])*22)*np.clip(-(p[...,1]+.18)*8,0,1)
     attacca(F,'soggolo',soggolo,(-.38,-.50,-.36),(.38,.36,.33),.0095,O,bi,'lino')

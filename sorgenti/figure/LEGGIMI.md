@@ -30,6 +30,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Ercole II d'Este (film 11) | Ritratto di Niccolò dell'Abate che si pensa mostri lui. Barba e ricci sono gli stessi della medaglia di Pompeo Leoni, 1554 | `ercole2-dellabate.jpg` |
 | Renata di Francia (film 11) | Disegno francese della cerchia di Clouet, con la scritta «Madame de Ferrare». È quasi senza colore: l'incarnato è ricostruito | `renata-clouet.jpg` |
 | Giovanni Romei e la monaca (film 12) | **Volti immaginati.** Di Romei non ho trovato ritratti: il viso è di un cortigiano dell'affresco di marzo, invecchiato. La monaca è un personaggio inventato | `schifanoia-marzo.jpg`, `schifanoia-aprile-dettaglio-960.jpg` |
+| Lucrezia Borgia (film 13) | Ritratto della National Gallery of Victoria di Melbourne, attribuito a Dosso Dossi, verso il 1518. Gli studiosi discutono ancora se sia lei | `lucrezia-dossi.jpg` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
