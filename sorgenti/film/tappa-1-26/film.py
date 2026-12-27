@@ -1,7 +1,7 @@
 """Il film prima della tappa 1-26: Giulio Natta, il numero coperto, celle e formule."""
 B={'natta0':"Il totale è sbagliato, e la Macchia mi ha coperto un numero.",
 'natta1':"Rifaccio la somma senza quel numero. Adesso torna.",'natta2':"L'unico sbagliato era quello. Lo aveva scritto il Lettore.",
-'paggio0':"Allora la Macchia ci sta aiutando!",'borso0':"Le lascio aperto il registro.",
+'paggio0':"Allora la Macchia ci sta aiutando!",'borso0':"Il registro lo lascio aperto.",
 'natta3':"Una prova sola non basta. Rifatela con numeri che non siano i miei.",'natta4':"Teodoro Bonati ha misurato le piene del Po. Lo trovate alla Certosa."}
 F,V='fantasia','vero'
 v=lambda k,p=.45,t=None:(k,F,t or B[k],p)

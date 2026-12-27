@@ -3,7 +3,7 @@ B={'borso0':"Quello seduto lassù sono io. Che bella posa!",'paggio0':"Sulla bas
 'borso1':"Andiamo subito alla mia pagina!",'paggio1':"È l'ultima. Prima vengono gli altri.",
 'obizzo0':"Io, Obizzo, governo Ferrara da quando avevo diciassette anni.",
 'borso2':"Cerchiamo un decreto del 1275.",'obizzo1':"Eccolo. Le cose importanti le faccio scrivere.",
-'obizzo2':"Per copiare tutto, quanto spazio ci vuole?",'borso3':"Un chilo.",
+'obizzo2':"Per copiare tutto, quanto spazio ci vuole?",'borso3':"Più o meno un chilo.",
 'obizzo3':"Cioè mille.",'borso4':"No, milleventiquattro!",
 'obizzo4':"La Macchia mangia i nomi. I miei registri li voglio sotto chiave.",
 'obizzo5':"Al Castello c'è Alfonso. Fonde cannoni, saprà fare una cassa.",'borso5':"E il bronzo dove lo trova?",'obizzo6':"Dalle statue."}

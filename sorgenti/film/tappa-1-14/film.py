@@ -3,7 +3,7 @@ B={'beatrice0':"Io, Beatrice, ho le campane a posto. Ma nessuna sa più quando s
 'beatrice1':"La Macchia ha cancellato la Regola.",
 'borso0':"Suona benissimo!",'beatrice2':"Sì. Alle tre di notte.",
 'paggio0':"Le pagine da leggere sono troppe. Costruiamo una macchina che legge per noi.",'borso1':"La chiamo il Lettore.",
-'beatrice3':"Prima serve un disegno. A Schifanoia c'è un pittore.",'paggio1':"Un altro pittore no?"}
+'beatrice3':"Prima serve un disegno. A Schifanoia c'è un pittore.",'paggio1':"Ancora un pittore? Non ne basta uno?"}
 F,V='fantasia','vero'
 v=lambda k,p=.45,t=None:(k,F,t or B[k],p)
 QUADRI=[

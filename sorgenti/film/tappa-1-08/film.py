@@ -4,7 +4,7 @@ B={'borso0':"Mi serve una cassa per chiudere la Macchia.",
 'alfonso1':"Otto caselle. Ognuna può essere vuota o piena.",
 'alfonso2':"Tutte piene. Basta così.",'paggio0':"Ne manca una goccia.",'borso1':"Dentro anche quella!",'alfonso3':"No! Non ci sta!",
 'borso2':"La tua cassa non funziona.",'alfonso4':"La cassa va benissimo. Sei tu che non sai contare.",
-'alfonso5':"La Macchia è entrata nel teatro. Stasera lo inaugurano.",'borso3':"E chi avvisa Foschini?",'alfonso6':"Tu."}
+'alfonso5':"La Macchia è entrata nel teatro. Stasera lo inaugurano.",'borso3':"E chi avvisa Foschini?",'alfonso6':"Devi andarci tu."}
 F,V='fantasia','vero'
 v=lambda k,p=.45,t=None:(k,F,t or B[k],p)
 QUADRI=[

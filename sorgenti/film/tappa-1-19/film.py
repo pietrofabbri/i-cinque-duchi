@@ -1,6 +1,6 @@
 """Il film prima della tappa 1-19: la colonna di piazza Ariostea, quattro statue, le regole scritte insieme."""
 B={'borso0':"Lettore, chi c'è lassù?",
-'lettore0':"Un papa.",'lettore1':"La Libertà.",'lettore2':"Napoleone.",'lettore3':"Ariosto.",
+'lettore0':"C'è un papa.",'lettore1':"C'è la Libertà.",'lettore2':"C'è Napoleone.",'lettore3':"C'è Ariosto.",
 'paggio0':"Quattro risposte diverse, e sempre sicuro.",
 'borso1':"Scriviamo le regole insieme?",'paggio1':"Va bene. Se l'anno è questo, la statua è quella.",
 'borso2':"Alfonso, dopo di voi comanderà il papa.",

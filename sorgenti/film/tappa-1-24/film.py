@@ -1,6 +1,6 @@
 """Il film prima della tappa 1-24: l'appello di Tancredi Mosti, due nomi in piu', i permessi e le copie."""
 B={'mosti0':"Nel mio elenco ci sono due nomi in più.",
-'mosti1':"Borso d'Este, eroe di Vicenza.",'mosti2':"E quest'altro?",'paggio0':"Presente.",
+'mosti1':"Borso d'Este, eroe di Vicenza.",'mosti2':"E quest'altro chi è?",'paggio0':"Sono io, presente!",
 'mosti3':"Chi è scritto qui è partito davvero. Qualcuno non è tornato.",
 'borso0':"I nomi li ha aggiunti il Lettore. Ha scritto anche questa pagina, e io l'ho nascosta.",'paggio1':"A me ha dato un nome.",
 'mosti4':"In questo «Orlando furioso» ci sono canti che nessuno conosce.",'mosti5':"Portatelo ad Ariosto: ci dirà se sono suoi."}

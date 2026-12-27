@@ -1,6 +1,7 @@
 // ===== quello che serve a tutti i film. DUR e PARLA vengono da tempi.json: PARLA.chiave = [inizio, fine] dentro la sua inquadratura =====
 const luceSu = (c, r = 460) => { colore(10, 0, 8, r); st.pu.uSky.value = c; };
-const dice = (k, t) => { const [a, b] = PARLA[k]; return sm(a, a + .15, t) * (1 - sm(b - .15, b, t)); };
+// il gesto comincia un attimo prima della voce e si spegne piano dopo: prima le braccia scattavano in tre fotogrammi. Mentre si parla la mano non resta ferma
+const dice = (k, t) => { const [a, b] = PARLA[k], d = Math.min(.35, a); return sm(a - d, a + .4, t) * (1 - sm(b - .1, b + .6, t)) * (.93 + .07 * Math.sin(t * 3.1 + a)); };
 const parla = (k, t) => { const d = dice(k, t); return { testa: .05 * d * Math.sin(t * 7.3) * Math.sin(t * 2.1), gira: .04 * d * Math.sin(t * 2.7), cigli: .012 * d * Math.sin(t * 5) }; };
 const somma = (...o) => o.reduce((a, b) => { for (const k in b) a[k] = (a[k] || 0) + b[k]; return a; }, {});
 // una figura che non sia Borso o il paggio: const guido = persona('guido'); guido(scena, x, z, ry, {bs, bd, ls, ld, testa, gira})

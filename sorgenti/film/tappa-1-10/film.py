@@ -5,7 +5,7 @@ B={'guarino0':"Io, Guarino, per imparare il greco sono andato fino a Costantinop
 'borso1':"Duomo. Questo lo scrivo io.",
 'paggio0':"Cerca una via che si chiama così.",'borso2':"Buona fortuna.",
 'guarino3':"Bravo, Borso.",'borso3':"Hai sentito? Ha detto bravo.",'paggio1':"Me l'hai già raccontato nove volte.",
-'guarino4':"Questa viene dalla corte di Ercole. Solo quadratini. Non è un cifrario.",'guarino5':"Riportala a chi l'ha scritta."}
+'guarino4':"Questa viene dalla corte di Ercole. Solo quadratini. Non è un cifrario.",'guarino5':"Adesso riportala a chi l'ha scritta."}
 F,V='fantasia','vero'
 v=lambda k,p=.45,t=None:(k,F,t or B[k],p)
 QUADRI=[

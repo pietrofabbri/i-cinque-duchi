@@ -2,6 +2,17 @@
 
 Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, senza rifare il resto.
 
+## Seconda passata, dal 27 dicembre sera
+
+Il movimento è stato misurato fotogramma per fotogramma in tutti i film dal 4 al 30. Che cosa cambia:
+
+- **Braccia:** scattavano in tre fotogrammi all'inizio e alla fine di ogni battuta. Ora il gesto parte un attimo prima della voce e si spegne piano.
+- **Immagini immobili:** tre inquadrature restavano ferme per alcuni secondi (film 5, 7 e 13). Ora si avvicinano piano.
+- **Battute di una o due parole:** allungate nei film 7, 8, 10, 13, 14, 16, 19, 22, 23, 24 e 26, perché la voce lì era meno sicura.
+- **Film 17:** il verso compare mentre Marfisa lo nomina, non dopo.
+
+I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivisti (`seconda_passata`).
+
 ## Film 4, Guido Monaco
 
 - **Volti immaginati:** Salinguerra e Guido. Da dove vengono i tratti è scritto in `sorgenti/figure/LEGGIMI.md`.

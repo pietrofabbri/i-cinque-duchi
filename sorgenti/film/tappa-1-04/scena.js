@@ -1,5 +1,5 @@
 // ===== PRIMA DELLA TAPPA 1-4. DUR e PARLA vengono da tempi.json: PARLA.chiave = [inizio, fine] dentro la sua inquadratura =====
-const dice = (k, t) => { const [a, b] = PARLA[k]; return sm(a, a + .15, t) * (1 - sm(b - .15, b, t)); };
+const dice = (k, t) => { const [a, b] = PARLA[k], d = Math.min(.35, a); return sm(a - d, a + .4, t) * (1 - sm(b - .1, b + .6, t)) * (.93 + .07 * Math.sin(t * 3.1 + a)); };
 const parla = (k, t) => { const d = dice(k, t); return { testa: .05 * d * Math.sin(t * 7.3) * Math.sin(t * 2.1), gira: .04 * d * Math.sin(t * 2.7), cigli: .012 * d * Math.sin(t * 5) }; };
 const somma = (...o) => o.reduce((a, b) => { for (const k in b) a[k] = (a[k] || 0) + b[k]; return a; }, {});
 // ---- Guido ----

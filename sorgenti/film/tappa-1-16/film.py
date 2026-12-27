@@ -1,7 +1,7 @@
 """Il film prima della tappa 1-16: il Lettore non parte finche' Borso non impara a dare un ordine. Prendi, capisci, fai."""
 B={'prisciani0':"Io, Pellegrino Prisciani, li guardo. Montano una macchina e non si parlano.",
-'borso0':"Parti!",'borso1':"Parti, ho detto!",'prisciani1':"Un ordine va dato in modo che l'altro lo capisca.",
-'borso2':"Prendi. Capisci. Fai.",'paggio0':"Si muove!",
+'borso0':"Parti, macchina!",'borso1':"Parti, ho detto!",'prisciani1':"Un ordine va dato in modo che l'altro lo capisca.",
+'borso2':"Prendi. Capisci. Fai.",'paggio0':"Guardate, si muove!",
 'borso3':"E adesso rispondi sempre.",'prisciani2':"Io non l'avrei detto.",
 'prisciani3':"Che cosa hai letto un minuto fa?",'prisciani4':"Non lo sa. Gli serve una memoria. Andate da Marfisa d'Este."}
 F,V='fantasia','vero'

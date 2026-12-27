@@ -4,7 +4,7 @@ const scr7 = (s, x, y, f, c, a = 1, al = 'center') => { X.globalAlpha = clamp(a,
 // il verso scritto parola per parola. T: istante in cui parte ogni parola
 const VERSO = ["Canto l'arme", 'pietose', "e 'l capitano"], ALTRO = 'gloriose';
 function versoSu(t, y, parole, c, da, passo = .45, alfa = 1, sp = 18) { X.font = '700 62px Grenze'; const zz = 0, L = parole.map(p => X.measureText(p).width), W = L.reduce((a, b) => a + b, 0) + sp * (parole.length - 1); let x = 640 - W / 2; return parole.map((p, i) => { const q = sm(da + i * passo, da + .3 + i * passo, t); scr7(p, x, y, '700 62px Grenze', c, q * alfa, 'left'); const r = [x, L[i]]; x += L[i] + sp; return r; }); }
-function verso(t) { const D = DUR.verso, [a, b] = PARLA.marfisa1; tavolo(); inquadra(mix(1.0, 1.06, sm(0, D, t)), 640, 330, () => { foglioCarta(150, 110, 1130, 500, 91, '#f3e9cc'); versoSu(t, 290, VERSO, '#3a2430', b - .1); scr7('Torquato Tasso', 1020, 420, '700 36px Grenze', '#8a5a1a', sm(b + 1.4, b + 1.9, t), 'right'); }); }
+function verso(t) { const D = DUR.verso, [a, b] = PARLA.marfisa1; tavolo(); inquadra(mix(1.0, 1.06, sm(0, D, t)), 640, 330, () => { foglioCarta(150, 110, 1130, 500, 91, '#f3e9cc'); versoSu(t, 290, VERSO, '#3a2430', a + .25); scr7('Torquato Tasso', 1020, 420, '700 36px Grenze', '#8a5a1a', sm(b + 1.4, b + 1.9, t), 'right'); }); }
 // memoria che si svuota e disco che conserva
 function spento(t) { const D = DUR.spento, off = D * .34, nero = sm(off, off + .35, t); tavolo(); inquadra(mix(1.0, 1.05, sm(0, D, t)), 640, 330, () => { foglioCarta(110, 26, 1170, 590, 93, '#f3ead2'); X.lineJoin = X.lineCap = 'round'; const S_ = ["Canto", "l'arme", 'pietose', "e 'l", 'capitano'];
   // memoria RAM: una scheda; disco: tre piatti

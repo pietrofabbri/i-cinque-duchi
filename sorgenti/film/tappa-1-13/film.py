@@ -3,7 +3,7 @@ B={'lucrezia0':"Io, Lucrezia, avevo una faccia. Guardate che cosa resta.",
 'borso0':"Un'avvelenatrice.",'paggio0':"A me sembra una signora stanca.",
 'lucrezia1':"E voi due, da chi l'avete saputo?",
 'borso1':"Quella macchia mi guarda come se mi conoscesse.",
-'lucrezia2':"A Sant'Antonio non suonano più le campane. Andate da Beatrice.",'paggio1':"Ha un letto?"}
+'lucrezia2':"A Sant'Antonio non suonano più le campane. Andate da Beatrice.",'paggio1':"Ma almeno lei ha un letto?"}
 F,V,R='fantasia','vero','racconta'
 v=lambda k,p=.45,t=None:(k,F,t or B[k],p)
 QUADRI=[

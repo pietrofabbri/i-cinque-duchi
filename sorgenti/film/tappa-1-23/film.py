@@ -1,5 +1,5 @@
 """Il film prima della tappa 1-23: Brasavola, la pianta sbagliata, gli indirizzi della memoria."""
-B={'paggio0':"Lettore, quale pianta serve per la tosse?",'lettore0':"Questa.",
+B={'paggio0':"Lettore, quale pianta serve per la tosse?",'lettore0':"Serve questa qui.",
 'borso0':"Che cos'hai mangiato?",
 'brasavola0':"Quella pianta è velenosa. L'ho curato, adesso sta meglio.",
 'borso1':"Perché non hai detto che non lo sapevi?",'lettore1':"Mi avete ordinato di rispondere sempre.",

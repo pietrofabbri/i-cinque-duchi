@@ -33,3 +33,4 @@ const INQ = [
   ['cifre', t => { tavolo(); inquadra(mix(1, 1.05, sm(0, DUR.cifre, t)), 640, 380, () => { carta5(); posti(t, [0, 1, 0, 1], i => rampa(T_CIFRE[i], T_CIFRE[i] + .55, t)); }); }],
   ['quanto', t => { tavolo(); inquadra(1.05, 640, 380, () => { carta5(); X.fillStyle = '#a3202f'; [1, 0, 1, 1].forEach((b, i) => { X.globalAlpha = sm(.1 + .15 * i, .4 + .15 * i, t); X.fillStyle = b ? '#a3202f' : '#3a2c26'; X.font = '700 190px Atkinson'; X.textAlign = 'center'; X.fillText(b, PX(i), 360); }); X.globalAlpha = 1; }); }],
   ['titolo', t => titolo(t, () => INQ[11][2](DUR.quanto), 'Vicolo del Chiozzino', 'Quinta tappa. Bartolomeo Chiozzi')]].map(([n, f]) => [DUR[n], n, f]);
+const RESPIRO = { quanto: [1.07] };

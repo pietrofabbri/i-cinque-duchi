@@ -1,3 +1,5 @@
+04 guido 72 chiostro
+05 chiozzi 20 comune chiostro vicolo studio
 06 meis 6 comune vicolo meis
 07 obizzo 6 comune volto registri
 08 alfonso 6 comune castello
