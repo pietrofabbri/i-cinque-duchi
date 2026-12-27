@@ -176,11 +176,11 @@
   },
   {
    "livello": 24,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T05:00+01:00",
-   "note": "Tancredi Mosti, l’appello, i permessi e la copia DA FARE: notte.sh 24 /root/f24, prova.sh, disegna.sh."
+   "da": "2026-12-27T16:06+01:00",
+   "note": "60 secondi, volume -17.7 LUFS, picchi -2.4 dB. Fotogrammi con le scritte guardati. In gioco/mosti.mp4."
   },
   {
    "livello": 25,
