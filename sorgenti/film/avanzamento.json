@@ -312,11 +312,11 @@
   },
   {
    "livello": 211,
-   "stato": "da fare",
-   "passo_fatto": "",
-   "chi": "",
-   "da": "",
-   "note": "Secondo anno, lavoro di riserva: storia in supervisione/materiali/i-cinque-duchi/racconto-anno2-bozza.md"
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T06:26+01:00",
+   "note": "Zenone: volto da un incisione (Rijksmuseum) di un erma antica con la scritta ZENON, che puo essere Zenone di Elea o un altro. Colori della veste e idea delle due porte dall affresco dell Escorial. Il paradosso di Achille lo racconta Aristotele. DA FARE: notte.sh 211 /root/f211, prova.sh, disegna.sh."
   },
   {
    "livello": 212,
