@@ -55,18 +55,17 @@ const PRV4 = {
     { t: 'scegli', d: 'E qui dove batte la voce?', v: 'σάκχαρ', o: [[null, 'SÁK-char', 1], [null, 'sak-CHÁR', 0, 'Guarda la prima vocale.']], si: 'Sákchar, zucchero. Da qui viene «saccarosio».' },
     { t: 'scegli', d: 'oxýs e sákchar, insieme. Che sapore ha l’ossizzacchera?', o: [[null, 'agrodolce', 1], [null, 'salato', 0, 'Nessuna delle due parole vuol dire sale.'], [null, 'amaro', 0, 'Oxýs vuol dire acido.']], si: 'Acido più zucchero. Il nome è la ricetta.' },
     { t: 'scegli', d: 'Caso nuovo. È il nome greco della melagrana. Dove batte la voce?', v: 'ῥοιά', o: [[null, 'alla fine', 1], [null, 'all’inizio', 0, 'Il segno sulla prima lettera non è un accento: è un soffio, come una H.'], [null, 'non si sa', 0, 'La lineetta c’è: guarda l’ultima lettera.']], si: 'Si legge <b>rhoiá</b>. In greco l’accento si scrive quasi sempre: non devi indovinare.' }] },
-  // proposta: nessuna scheda della tappa 1-4 indica un articolo
-  COST: { chi: 'Costituzione, articolo 9', ruolo: 'Due domande senza risposta giusta', ico: [], che: '', passi: [
-    { t: 'leggi', ic: 'libro', d: '«La Repubblica promuove lo sviluppo della cultura e la ricerca scientifica e tecnica.»' },
-    { t: 'leggi', ic: 'cattedrale', d: '«Tutela il paesaggio e il patrimonio storico e artistico della Nazione.»' },
-    { t: 'rifletti', d: 'San Romano era una chiesa. Oggi è un museo. Va bene cambiare l’uso di un edificio?', o: [
-      ['sì', 'Così resta in piedi e tutti ci entrano. Chi ci andava a pregare che cosa ha perso?'],
-      ['no', 'Resta com’era. E se nessuno la usa più, chi paga il tetto?'],
-      ['dipende dal nuovo uso', 'Un museo sì, un parcheggio no? Prova a dire dove metti il confine.']] },
-    { t: 'rifletti', d: 'Un corale si rovina ogni volta che si apre. Lo faresti sfogliare ai visitatori?', o: [
-      ['sì', 'Un libro è fatto per essere letto. Fra cento anni che cosa ne resta?'],
-      ['no', 'Dura di più. Ma a che serve un libro che nessuno apre?'],
-      ['solo le fotografie', 'Le pagine si vedono tutte. È la stessa cosa che avere davanti il libro?']] }] }
+  // proposta: nessuna scheda della tappa 1-4 indica un articolo. L'articolo 9 è già nella tappa 1-1
+  COST: { chi: 'Costituzione, articolo 19', ruolo: 'Due domande senza risposta giusta', ico: [], che: '', passi: [
+    { t: 'leggi', ic: 'libro', d: '«Tutti hanno diritto di professare liberamente la propria fede religiosa in qualsiasi forma, individuale o associata…»' },
+    { t: 'rifletti', d: 'San Romano era una chiesa. Oggi è un museo. Qualcuno si ferma a pregare davanti alla statua. Va bene?', o: [
+      ['sì', 'La statua era nata per questo. E chi è venuto solo a guardarla?'],
+      ['no', 'Un museo è di tutti. Ma allora dove va chi ci veniva a pregare?'],
+      ['sì, se non disturba', 'Chi decide che cosa disturba?']] },
+    { t: 'rifletti', d: 'Nel sepolcro c’erano le ossa di un santo. Un museo dovrebbe metterle in vetrina?', o: [
+      ['sì', 'Raccontano che cosa credeva la gente. Sono anche i resti di una persona.'],
+      ['no', 'Si rispetta chi è morto. E chi ci crede non le vede più.'],
+      ['solo una copia', 'Una copia di un osso è ancora una reliquia?']] }] }
 };
 const CARTE4 = [
   { k: 'INF', n: 'Guido Monaco', ep: 'verso il 1020', att: 'documento', conc: 'Il posto delle cifre', motto: 'Stessa cifra, un altro posto, un altro valore.', anni: [1013, 1040], fatti: ['Insegnò canto a Pomposa, poi andò ad Arezzo.', 'Il suo rigo aveva quattro linee.', 'Scrisse a un amico contro l’invidia di chi non voleva il suo metodo.'], dom: 'Perché un’idea utile può dare fastidio?' },
@@ -76,7 +75,7 @@ const CARTE4 = [
   { k: 'EN', n: 'Le ante dell’organo', ep: '1469', att: 'documento', conc: 'Il verbo «to be»', motto: 'I am, you are, he is.', anni: [1465, 1469], fatti: ['L’organo fu costruito fra il 1465 e il 1468.', 'Le ante le dipinse Cosmè Tura.', 'Quando si suonava, le ante erano aperte.'], dom: 'Perché dipingere una cosa che serve a chiuderne un’altra?' },
   { k: 'LIS', n: 'I corali della Cattedrale', ep: '1471-1535', att: 'documento', conc: 'La forma della mano', motto: 'Cambia la forma, cambia il segno.', anni: [1471, 1535], fatti: ['Li pagarono i canonici della Cattedrale.', 'Ci lavorarono copisti e miniatori diversi.', 'Sono grandi perché un coro intero leggeva dallo stesso libro.'], dom: 'Quanto lavoro c’è in un libro prima che qualcuno lo legga?' },
   { k: 'EL', n: 'L’ossizzacchera', ep: '1540', att: 'documento', conc: 'Gli accenti greci', motto: 'oxýs: acido. sákchar: zucchero.', anni: [1540, 1540], fatti: ['La descrive Brasavola, medico a Ferrara.', 'Si faceva anche con il limone o l’arancia.', 'Già allora gli speziali ne storpiavano il nome.'], dom: 'Che cosa succede a una parola quando passa di bocca in bocca?' },
-  { k: 'COST', n: 'Articolo 9', ep: 'dal 1948', att: 'documento', conc: 'Cultura e patrimonio', motto: 'Tutela il patrimonio storico e artistico.', anni: [1948, 2026], fatti: ['È fra i primi dodici articoli, i principi fondamentali.', 'Nel 2022 si è aggiunta la tutela dell’ambiente.', 'San Romano, da chiesa, è diventata museo.'], dom: 'Che cosa vale la pena di conservare?' },
+  { k: 'COST', n: 'Articolo 19', ep: 'dal 1948', att: 'documento', conc: 'La libertà di religione', motto: 'Tutti, in qualsiasi forma.', anni: [1948, 2026], fatti: ['Vale per tutti, non solo per i cittadini.', 'Vale da soli o insieme ad altri.', 'San Romano, da chiesa, è diventata museo.'], dom: 'Un luogo sacro può smettere di esserlo?' },
   { k: 'CAT', n: 'Il chiostro di San Romano', ep: 'da chiesa a museo', att: 'documento', conc: 'Un edificio che cambia uso', motto: 'I muri restano, il mestiere cambia.', anni: [1400, 2026], fatti: ['Era la chiesa di San Romano.', 'Oggi è il Museo della Cattedrale.', 'Qui si vedono la statua, le ante e i corali.'], dom: 'Un museo racconta le cose o le toglie dal loro posto?' }];
 const RIC4 = {
   INF: { d: 'In 407, quanto vale il 4?', o: [[null, '400', 1], [null, '4', 0, 'Così se fosse l’ultima cifra.'], [null, '40', 0, 'Così se fosse la seconda.']], si: 'Sta al posto delle centinaia.' },

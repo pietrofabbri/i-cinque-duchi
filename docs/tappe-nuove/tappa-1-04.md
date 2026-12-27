@@ -22,7 +22,7 @@ documenti collegati: dati/tappe-nuove/tappa-1-04.js, sorgenti/film/tappa-1-04
 | Inglese | le ante dell'organo dipinte da Tura | il verbo *to be* |
 | LIS | i corali miniati | la forma della mano |
 | Greco | l'ossizzacchera | gli accenti |
-| Costituzione | articolo 9 | cultura e patrimonio (proposta) |
+| Costituzione | articolo 19 | la libertà di religione (proposta) |
 
 Il filo: la posizione cambia il valore. Vale per le note, per le cifre, per l'accento di una parola, per la mano che segna.
 
@@ -46,9 +46,9 @@ Il chiostro di San Romano com'è oggi, lo stesso del film: la statua di Jacopo d
 ## Scelte provvisorie
 
 - Per l'italiano ho usato la Madonna del pane al posto delle vongole di Goro, segnate nei dati come «da riscrivere». È un cibo scambiato per un altro oggetto, ed è nel museo.
-- Articolo 9 per la Costituzione: parla di patrimonio, e il museo è una chiesa che ha cambiato uso.
+- Articolo 19 per la Costituzione: il museo era una chiesa e nel sepolcro c'erano reliquie. L'articolo 9 è già nella tappa 1-1.
 
 ## Domande per Pietro
 
 1. La Madonna del pane va bene al posto del cibo della tappa?
-2. Va bene l'articolo 9?
+2. Va bene l'articolo 19?
