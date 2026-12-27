@@ -40,7 +40,7 @@ La misura del 01/10/2026 resta valida e va ricordata accanto ai file: **le sagom
 - **Musica**: balli di Domenico da Piacenza (pubblico dominio), dalla trascrizione ABC di Monica Cellio (`rendance_abc`). **La licenza della trascrizione non è annotata: da verificare.**
 - **Loggia dei Merciai**: ricavata dal disegno di J. Ruskin, 1849 (pubblico dominio).
 - **Codice e caratteri**: three.js (MIT); Jost, Grenze Gotisch, Atkinson Hyperlegible, Alegreya (SIL OFL).
-- **Voci di `gioco/maurelio.mp4`**: sintetiche, prodotte con Qwen3-TTS (Apache 2.0). Non imitano nessuna persona.
+- **Voci dei film** (`apertura`, `maurelio`, `loggia`): vedi «Volti delle figure e voci dei film».
 
 ## Immagini usate come riferimento o come base
 
@@ -93,10 +93,10 @@ I dipinti sono in pubblico dominio. Le fotografie vengono da Wikimedia Commons e
 
 - **Borso d'Este e il paggio**: Francesco del Cossa, *Aprile*, Palazzo Schifanoia, particolare. Foto di Nicola Quirico, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Borso_d%27Este,_April,_Palazzo_Schifanoia_(Ferrara)_-_detail.jpg). Le tessere di colore ricavate da questa foto (`FIG_VOLTI` in `figure_dati.js`) hanno la stessa licenza.
 - **San Maurelio**: Cosmè Tura, *Santi Paolo e Maurelio con Bartolomeo Roverella*. Wikimedia Commons lo dichiara in pubblico dominio (riproduzione fedele di un'opera bidimensionale).
-- **Papa Paolo II** (solo film di apertura): *Portrait of Paolo II*, Wikimedia Commons. **Licenza da controllare** sulla pagina del file.
-- **Cortigiani** (solo film di apertura): Palazzo Schifanoia, Salone dei Mesi, marzo e aprile, Wikimedia Commons. **Autore e licenza delle foto da controllare** sulle pagine dei file.
+- **Papa Paolo II** (solo film di apertura): *Portrait of Paolo II*, autore sconosciuto, da Google Arts & Culture. Wikimedia Commons lo dichiara in pubblico dominio (controllato il 27/12/2026).
+- **Cortigiani** (solo film di apertura): Palazzo Schifanoia, Salone dei Mesi, foto di Sailko, CC BY-SA 3.0 per quelle di aprile (controllato il 27/12/2026). **Per la foto di marzo la pagina non risponde: licenza da controllare.**
 - **Punti del volto**: MediaPipe Face Landmarker, Apache 2.0. Serve solo a costruire i volti, non è nel gioco.
-- **Voci**: sintetiche, fatte con VoxCPM2 (Apache 2.0). Non imitano nessuna persona reale.
+- **Voce**: una sola voce narrante sintetica, fatta con VoxCPM2 (Apache 2.0). Non imita nessuna persona reale.
 - **Musica**: balli di Domenico da Piacenza (pubblico dominio), dalla trascrizione ABC di Monica Cellio (`rendance_abc`). **Licenza della trascrizione da verificare.**
 
 ## Testi di riferimento scaricati (`fonti/`)

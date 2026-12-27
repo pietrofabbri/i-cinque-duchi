@@ -1,162 +1,150 @@
 {
 "dur": [
-7.6,
+7.2,
 4.2,
-6,
-7.5,
-6.5,
+5.4,
+5.6,
 8.2,
-7.8,
-2.7,
+5.6,
+6.6,
+2.6,
 5.4
 ],
 "parla": [
 [
-0.9,
-5.2
+0.6,
+3.87
 ],
 [
-5.3,
-7.08
+4.6,
+6.34
 ],
 [
 0.5,
-3.92
+2.96
 ],
 [
 0.6,
-5.6
+3.88
 ],
 [
 0.6,
-7.0
+2.7
 ],
 [
 0.6,
-2.48
+2.24
 ],
 [
-3.4,
-6.11
+5.5,
+6.85
 ],
 [
-0.6,
-4.8
-],
-[
-5.3,
-7.79
+0.5,
+4.6
 ],
 [
 0.6,
-4.16
+2.55
 ],
 [
-4.7,
-7.4
+4.4,
+5.28
 ],
 [
-0.4,
-2.2
+0.35,
+1.62
 ]
 ],
-"pani": 0.62,
+"pani": 0.63,
 "metri": 0.84,
 "testi": [
 [
 0,
-0.85,
-5.5,
+0.5499999999999999,
+4.5,
 "fantasia",
-"Ecco, adesso sai muoverti. Andiamo da Maurelio.",
+"Vieni, dico al duca. Maurelio è là in fondo.",
 "Il paggio"
 ],
 [
 0,
-5.25,
-7.38,
+4.55,
+7.15,
 "fantasia",
-"Il santo? E dov’è?",
+"Io guardo, ma non lo vedo.",
 "Borso"
 ],
 [
 1,
 0.45,
-4.15,
+3.93,
 "fantasia",
-"È lì. Ma la Macchia gli ha portato via quasi tutto.",
+"È lì. La Macchia lo sta cancellando.",
 "Il paggio"
 ],
 [
 2,
 0.5499999999999999,
-5.9,
+5.02,
 "fantasia",
-"Sono Maurelio. Di me si racconta molto, ma si sa poco.",
+"Mi chiamo Maurelio. Sono uno dei patroni di Ferrara.",
 "San Maurelio"
 ],
 [
 3,
 0.5499999999999999,
-7.3,
+4.09,
 "racconta",
-"Si dice che fui vescovo della Chiesa nata a Voghenza, poi passata sul Po.",
+"Dicono che fossi vescovo di Voghenza.",
 "San Maurelio"
 ],
 [
 4,
 0.5499999999999999,
-2.78,
+3.04,
 "fantasia",
 "La mia festa è il 7…",
 "San Maurelio"
 ],
 [
 4,
-3.35,
-6.41,
+5.45,
+8.06,
 "fantasia",
-"Eccola! Si è mangiata la parola!",
+"Ha mangiato la parola!",
 "Il paggio"
 ],
 [
 5,
-0.5499999999999999,
+0.45,
 5.1,
 "fantasia",
-"Sette. Sette che cosa? Sette pani? Sette metri?",
+"Sette che cosa, chiedo io? Pani? Metri?",
 "Borso"
-],
-[
-5,
-5.25,
-8.09,
-"fantasia",
-"È proprio quello che ci manca.",
-"Il paggio"
 ],
 [
 6,
 0.5499999999999999,
-4.46,
+3.91,
 "fantasia",
-"Una traccia, da sola, non parla.",
+"Un numero da solo non dice niente.",
 "San Maurelio"
 ],
 [
 6,
-4.65,
-7.7,
+4.3500000000000005,
+6.28,
 "fantasia",
-"Vuoi imparare a farla parlare?",
+"Mi aiutate?",
 "San Maurelio"
 ],
 [
 7,
-0.35000000000000003,
-2.5,
+0.3,
+2.55,
 "fantasia",
-"Sì. Proviamo.",
+"Certo che lo aiuto.",
 "Borso"
 ]
 ]

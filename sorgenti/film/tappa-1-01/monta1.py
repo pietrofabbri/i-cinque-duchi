@@ -1,5 +1,5 @@
 import json,subprocess as sp
-T=json.load(open('testi.json'));D=60.1
+T=json.load(open("testi.json"));D=55.0
 cmd=['ffmpeg','-v','error','-y','-framerate','24','-i','f/%05d.jpg','-i','audio.wav'];fc="[0:v]scale=1280:720,format=yuv420p[v0];"
 for i,(a,b,*_) in enumerate(T):
     d=b-a;cmd+=['-loop','1','-framerate','24','-t',f'{d:.3f}','-i',f'cart/{i}.png'];fc+=f"[{i+2}:v]format=rgba,fade=in:st=0:d=0.2:alpha=1,fade=out:st={d-.2:.3f}:d=0.2:alpha=1,setpts=PTS-STARTPTS+{a:.3f}/TB[c{i}];[v{i}][c{i}]overlay=eof_action=pass[v{i+1}];"
