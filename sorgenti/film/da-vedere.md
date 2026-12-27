@@ -83,3 +83,7 @@ Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, sen
 
 - Le quattro risposte del Lettore («Un papa», «La Libertà», «Napoleone», «Ariosto») sono di una o due parole: da ascoltare, la voce sintetica lì è meno sicura
 - Borso risponde ad Alfonso II, che nella scena non si vede: chiude la domanda della tappa 18
+
+## Film 20, Giovanni Boldini
+
+- Il Lettore dice «duca» con una c che al programma sembra doppia: da ascoltare

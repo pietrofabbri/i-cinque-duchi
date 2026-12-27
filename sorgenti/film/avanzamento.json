@@ -144,11 +144,11 @@
   },
   {
    "livello": 20,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T04:46+01:00",
-   "note": "Boldini nello studio, con quattro suoi ritratti veri alle pareti. DA FARE: notte.sh 20 /root/f20, prova.sh, disegna.sh."
+   "da": "2026-12-27T14:01+01:00",
+   "note": "57 secondi, volume -18.4 LUFS, picchi -2.4 dB. Fotogrammi con le scritte guardati. In gioco/boldini.mp4."
   },
   {
    "livello": 21,
