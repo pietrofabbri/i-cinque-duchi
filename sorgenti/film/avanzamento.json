@@ -200,11 +200,11 @@
   },
   {
    "livello": 27,
-   "stato": "libero",
-   "passo_fatto": null,
-   "chi": null,
-   "da": null,
-   "note": ""
+   "stato": "in lavorazione",
+   "passo_fatto": "fotogrammi di prova",
+   "chi": "thread Pianificare i due account",
+   "da": "2026-12-27T05:10+01:00",
+   "note": "Bonati, la piena e il dato strano DA FARE: notte.sh 27 /root/f27, prova.sh, disegna.sh."
   },
   {
    "livello": 28,

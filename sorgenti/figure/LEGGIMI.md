@@ -48,6 +48,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Tancredi Mosti (film 24) | Nessun ritratto libero trovato: volto inventato, in prestito da un cortigiano di Schifanoia, con baffi e pizzo. Divisa ricostruita dal quadro della battaglia di Cornuda | `figure24.py` |
 | Ludovico Ariosto (film 25) | Busto della sua casa a Ferrara; capelli, barba e pelliccia dal ritratto stampato nel 1532. Colori immaginati | `figure25.py` |
 | Giulio Natta (film 26) | Fotografia degli anni Sessanta (Commons, Giulio_Natta_1960s2.jpg). Colori immaginati | `figure26.py` |
+| Teodoro Bonati (film 27) | Incisione del 1813 di Dalla Valle e Dolcetti (Commons). Colori immaginati | `figure27.py` |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
 
