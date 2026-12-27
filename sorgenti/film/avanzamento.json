@@ -16,11 +16,11 @@
  "film": [
   {
    "livello": 4,
-   "stato": "finito",
-   "passo_fatto": "nel gioco",
+   "stato": "in lavorazione",
+   "passo_fatto": "voci",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T00:01+01:00",
-   "note": "gioco/guido.mp4, si guarda da gioco/film.html; la tappa 4 del gioco non esiste ancora"
+   "da": "2026-12-27T01:40+01:00",
+   "note": "Si rifa' con la voce narrante unica: il gioco/guido.mp4 attuale ha ancora le voci vecchie. DA FARE: attrezzi/notte.sh 04 /root/f4, poi fotogrammi in /root/f4/vera (tempi cambiati: tutti da rifare), cart, monta.py, copia in gioco/ e in /mnt/project-files/cinque-duchi-film/film-04-guido.mp4."
   },
   {
    "livello": 5,
@@ -28,7 +28,7 @@
    "passo_fatto": "testi",
    "chi": "thread Pianificare i due account",
    "da": "2026-12-27T01:10+01:00",
-   "note": "Nessun ritratto dal vero di Chiozzi (due ricerche): volto da inventare. Luogo: vicolo di notte, due volti ad arco (foto 0_Vicolo_del_Ghiozzino_-_Ferrara_-_01 e _03 su Commons). I pesi 1-2-4-8 sono invenzione del racconto. FATTO: riferimento della voce (voci/chiozzi.wav), figura in figure5.py (viso 'corte'), luoghi vicolo.js e studio.js scritti ma mai visti a schermo. DA FARE: battute con voci.py, figure_dati.js, tappa-1-05/scena.js e suono.py."
+   "note": "Nessun ritratto dal vero di Chiozzi (due ricerche): volto da inventare. Luogo: vicolo di notte, due volti ad arco (foto 0_Vicolo_del_Ghiozzino_-_Ferrara_-_01 e _03 su Commons). I pesi 1-2-4-8 sono invenzione del racconto. FATTO: figura, luoghi, scena.js, suono.py, battute per il narratore. DA FARE: attrezzi/notte.sh 05 /root/f5, poi guardare a schermo per la prima volta con /root/f5/prova.sh."
   },
   {
    "livello": 6,

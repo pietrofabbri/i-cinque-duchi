@@ -33,4 +33,4 @@ QUADRI=[
 ('posto',0,[v('borso1',.4),v('guido4',1.0),v('borso2',1.2)]),
 ('titolo',4.2,[])]
 
-TENERE={'guido2':2}  # nelle altre si capiva «notte»
+TENERE={'guido2':2,'guido4':1}  # guido2: nelle altre si capiva «notte»; guido4 e' una domanda, il tono deve salire
