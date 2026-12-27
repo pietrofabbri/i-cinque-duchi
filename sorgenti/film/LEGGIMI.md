@@ -13,9 +13,9 @@ documenti collegati: AGENTS.md, FONTI-E-LICENZE.md, docs/videogioco-5-duchi-tapp
 
 | Quando | File in `gioco/` | Durata | Che cosa racconta | Stato |
 |---|---|---|---|---|
-| prima del tutorial | `apertura.mp4` | 1:46 | la morte di Borso, il Libro, la Macchia | visto da Vittoria |
+| prima del tutorial | `apertura.mp4` | 1:46 | la morte di Borso, il Libro, la Macchia | rifatto il 27/12, da rivedere |
 | fra tutorial e livello 1 | `maurelio.mp4` | 0:55 | san Maurelio sbiadito; la Macchia si mangia «maggio» e resta il 7 | da approvare |
-| fra livello 1 e livello 2 | `loggia.mp4` | 1:09 | Maurelio torna, la fuga nella nebbia, i merciai | visto da Vittoria |
+| fra livello 1 e livello 2 | `loggia.mp4` | 1:09 | Maurelio torna, la fuga nella nebbia, i merciai | rifatto il 27/12, da rivedere |
 | fra livello 2 e livello 3 | non ancora nel gioco | 1:09 | Salinguerra | da approvare, sul branch `integrazione/sorgenti-5d` |
 
 Ogni film finisce con la domanda da cui comincia la prova seguente. Quello di Maurelio lascia un 7 senza parole: la prima domanda della tappa 1-1 è «Che cosa indica questo numero?».
