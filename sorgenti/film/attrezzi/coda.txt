@@ -19,3 +19,4 @@
 29 antonioni 16 comune lettore certosa
 30 sancristoforo 9 comune lettore schifanoia cristoforo
 201 otzi 8 comune lettore carta2 alpi
+202 pitagora 27 comune lettore carta2 crotone

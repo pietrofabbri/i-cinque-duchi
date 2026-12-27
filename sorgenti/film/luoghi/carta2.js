@@ -27,3 +27,6 @@ const COR2 = new THREE.Scene(), CARTA3 = new THREE.Group();
   for (const s of [-1, 1]) C.add(cil(.05, .06, 4.6, 8), m(s * 1.2, -.7, -.28, 1, 1, 1, .10), LS); const g = C.mesh(st.mat); g.frustumCulled = false; CARTA3.add(g); COR2.add(CARTA3); }
 function sala2(x = 0, z = -4.6, ry = 0) { piazzaVuota(); viaTutti(); LET.G.visible = false; B0.visible = false; PAG_.visible = false; luceSu(1); sole([.17, .23, .96]); CARTA3.position.set(x, 2.95, z); CARTA3.rotation.set(-.06, ry, 0); for (const o of [B0, PAG_, MAC, ...SCIA, ...GOCCE]) COR2.add(o); U.uPlayer.value.set(0, 1.8, 3); }
 const lume2 = (k = .24) => { X.save(); X.globalCompositeOperation = 'soft-light'; const g = X.createRadialGradient(330, 160, 60, 640, 340, 1100); g.addColorStop(0, '#fff4d6'); g.addColorStop(.55, '#dcbc90'); g.addColorStop(1, '#443a56'); X.globalAlpha = k; X.fillStyle = g; X.fillRect(0, 0, FW, FH); X.restore(); };
+
+// paesaggio aperto: senza i banchi di nebbia che nel gioco chiudono la piazza. Va chiamata dopo piazzaVuota(), che li rimette
+const senzaNebbia = () => { st.pu.uVarco.value = 9; };
