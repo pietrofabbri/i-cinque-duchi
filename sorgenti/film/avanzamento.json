@@ -267,11 +267,11 @@
   },
   {
    "livello": 202,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T05:42+01:00",
-   "note": "Anno 2: Pitagora a Crotone DA FARE: notte.sh 202 /root/f202, prova.sh, disegna.sh."
+   "da": "2026-12-29T16:58+01:00",
+   "note": "82 secondi, volume -16.9 LUFS, picchi -2.9 dB. Fotogrammi con le scritte guardati. In gioco/pitagora.mp4."
   },
   {
    "livello": 203,

@@ -151,3 +151,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - Guardato un fotogramma per scritta: nessun difetto visto
 - Da ascoltare «Ötzi»: il programma che riconosce il parlato lo trascrive «Ezzi»
 - I sessantuno segni sono veri, la loro disposizione è inventata
+
+## Film 202, Pitagora e un pizzico di sale
+
+- riconoscimento: tutte le battute riconosciute; «Ce l’ha messo tutto» scelta fra tre prove
+- il volto di Pitagora è immaginato
+- la costa è quella vera della Calabria, dalla mappa del progetto
