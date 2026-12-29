@@ -82,3 +82,4 @@
 325 manuzio 14 comune lettore corte3 alessandria aldina
 326 caxton 14 comune lettore corte3 alessandria westminster
 327 olympe 14 comune lettore corte3 alessandria parigi
+328 levi 14 comune lettore corte3 alessandria aula60
