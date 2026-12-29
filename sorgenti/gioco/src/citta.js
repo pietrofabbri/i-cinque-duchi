@@ -2,8 +2,8 @@
 // Ogni tappa è un mondo a sé (creaTappa) con la sua copia della pagina. Se ne muove uno solo per volta; l'altro resta fermo, com'era.
 // Il cambio avviene quando la nebbia copre tutto lo schermo: non si ricarica niente e Borso continua a camminare.
 // «Prova i sogni»: la seconda tappa quasi finita e la prima senza card, in una memoria a parte. I progressi veri non si toccano.
-const PROVA = (() => { if (['#loggia', '#piazza', '#chiostro', '#vicolo', '#meis', '#palazzo'].includes(location.hash)) return false; if (location.hash === '#sogni') return true; try { return sessionStorage.getItem('duchi-prova') === '1'; } catch (e) { return false; } })();
-const RADICE = PROVA ? 'prova-1-' : 'duchi-1-', LUOGHI = { 1: 'piazza', 2: 'loggia', 4: 'chiostro', 5: 'vicolo', 6: 'meis', 7: 'palazzo' };
+const PROVA = (() => { if (['#loggia', '#piazza', '#chiostro', '#vicolo', '#meis', '#palazzo', '#castello'].includes(location.hash)) return false; if (location.hash === '#sogni') return true; try { return sessionStorage.getItem('duchi-prova') === '1'; } catch (e) { return false; } })();
+const RADICE = PROVA ? 'prova-1-' : 'duchi-1-', LUOGHI = { 1: 'piazza', 2: 'loggia', 4: 'chiostro', 5: 'vicolo', 6: 'meis', 7: 'palazzo', 8: 'castello' };
 // Le tappe dalla 1-4 in poi stanno ognuna in un file suo, tappe/1-NN.js, caricato solo quando serve: figure, prove e luogo. Il file chiama DUCHI_TAPPE[n] = { ... }.
 const DUCHI_TAPPE = window.DUCHI_TAPPE = {};
 const caricaTappa = n => n < 4 || DUCHI_TAPPE[n] ? Promise.resolve() : new Promise((si, no) => { const s = document.createElement('script'); s.src = `tappe/1-${String(n).padStart(2, '0')}.js`; s.onload = si; s.onerror = no; document.head.append(s); });
