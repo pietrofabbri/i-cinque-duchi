@@ -275,11 +275,11 @@
   },
   {
    "livello": 203,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T05:50+01:00",
-   "note": "scene riviste: Campidoglio, avvoltoi, rombo; tolti i capelli lunghi a Romolo DA FARE: notte.sh 203 /root/f203, prova.sh, disegna.sh."
+   "da": "2026-12-29T17:44+01:00",
+   "note": "76 secondi, volume -16.4 LUFS, picchi -2.5 dB. Fotogrammi con le scritte guardati. In gioco/romolo.mp4."
   },
   {
    "livello": 204,
