@@ -89,6 +89,8 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Pericle (film 305) | busto con l'elmo, Altes Museum di Berlino (Commons, Perikles_altes_Museum.jpg): copia romana | `pericle-berlino.jpg` |
 | Platone (film 306) | testa di marmo, copia romana dal ritratto di Silanione, Musei Capitolini (Commons, Plato_Silanion_Musei_Capitolini_MC1377.jpg) | `platone-capitolini.jpg` |
 | Belisario (film 307) | mosaico di San Vitale a Ravenna, l'uomo con la barba accanto a Giustiniano (Commons, Belisarius_mosaic.jpg), sfocato; che sia lui è una tradizione | `belisario-vitale.jpg` |
+| Federico II (film 308) | lo stesso volto del film 215 | — |
+| Alessandro Magno (film 309) | testa della Ny Carlsberg Glyptotek (Commons, Alexander_the_Great_Ny_Carlsberg_Glyptotek_IN574_n1.jpg), copia romana | `alessandro-glyptotek.jpg` |
 | Il muratore e il contadino (film 230) | volti inventati, rappresentano chi ha costruito strade e mura | — |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.

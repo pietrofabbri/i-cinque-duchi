@@ -56,3 +56,11 @@
 229 vespucci 3 comune lettore carta2 spiaggia
 230 consiglio 3 comune lettore carta2 castello
 301 eratostene 27 comune lettore corte3 alessandria
+302 copernico 11 comune lettore corte3 frombork
+303 augustoiii 10 comune lettore corte3 palatino
+304 solone 14 comune lettore corte3 alessandria agora
+305 pericle 12 comune lettore corte3 alessandria acropoli
+306 platone 13 comune lettore corte3 alessandria accademia
+307 belisario 13 comune lettore corte3 alessandria ravenna
+308 federicoiii 15 comune lettore corte3 alessandria casteldelmonte
+309 alessandro 12 comune lettore corte3 alessandria pella

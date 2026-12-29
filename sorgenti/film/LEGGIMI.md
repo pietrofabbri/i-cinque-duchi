@@ -100,3 +100,11 @@ Chi fa le voci non le sente, quindi ogni passaggio ha una misura.
 - **0.3** (27/12/2026): una sola voce narrante, anche in apertura e loggia.
 - **0.2** (26/12/2026): volti dai ritratti, voci nuove, testi più corti, la Macchia che si allunga.
 - **0.1** (26/12/2026): prima stesura, con il film della tappa 1-1.
+
+## Il terzo anno: come sono fatti i film 3-1 … 3-30
+
+- **La cornice** è sempre la sala delle casse (`luoghi/corte3.js`): Alfonso sta per partire, arriva una cassa con un numero, e non parte. `corte3({porta, valigia:[x,z,ry,y], cassa:[x,z,ry], apre, num})` muove porta, valigia, cassa e numero. La valigia si vede in ogni film. I numeri già usati: 22, 7, 3, 19, 11, 26, 14, 29. L'1 è riservato alla valigia vuota del film 30.
+- **Sette scene, sempre in quest'ordine:** la partenza, il luogo di chi parla, il disegno dell'idea, una battuta nella sala, l'esito o il limite dell'idea, la missione del film dopo, il titolo.
+- **La musica:** quattro note che salgono (`VAL=[-10,-5,-3,2]`), all'inizio e alla fine.
+- **I sottotitoli coprono la fascia sotto y = 590:** nei disegni niente numeri o parole sotto y = 550.
+- **I programmi:** `tappa-3-NN/{film.py,scena.js,suono.py}`, il luogo in `luoghi/`, la figura in `../figure/figure3NN.py`, i nomi in `attrezzi/personaggi.py`, una riga nella coda (`attrezzi/coda.txt`). Prima di mettere in coda si guardano almeno otto fotogrammi con `attrezzi/prova.sh`.
