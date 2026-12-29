@@ -5,7 +5,7 @@ B={'borso0':"Il registro resta fuori. Entro da solo.",
 'narra2':"Nel 1938 le leggi razziali cacciano gli ebrei dalle scuole pubbliche e da molti lavori.",
 'narra3':"Bassani insegna ai ragazzi espulsi, nella scuola ebraica di via Vignatagliata.",
 'narra4':"Nel 1943 lo chiudono in carcere, perché è antifascista.",
-'narra5':"Nel 1962 pubblica «Il giardino dei Finzi-Contini». È la storia di una famiglia ebrea di Ferrara, che non torna dai campi.",
+'narra5':"Nel 1962 pubblica «Il giardino dei Finzi-Contini», su una famiglia ebrea di Ferrara che non torna dai campi.",
 'narra6':"Nel 1970 diventa un film. A Bassani non piace come racconta la storia, e chiede di togliere il suo nome.",
 'borso1':"Antonioni è diventato regista. Mi dirà lui quando una storia è raccontata bene."}
 F,V='fantasia','vero'

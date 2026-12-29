@@ -9,7 +9,7 @@ v=lambda k,p=.45,t=None:(k,F,t or B[k],p)
 QUADRI=[
 ('pagina',0,[v('lettore0',1.4),v('borso0',.5)]),
 ('prova',0,[v('antonioni0',.5)]),
-('blowup',12.0,[(None,V,"In «Blow-Up», un film di Antonioni del 1966, un fotografo crede di vedere un delitto in una foto. Non riesce a dimostrarlo.",.8)]),
+('blowup',12.0,[(None,V,"In «Blow-Up», del 1966, un fotografo crede di vedere un delitto in una foto. Non riesce a dimostrarlo.",.8)]),
 ('fonte',12.0,[(None,V,"Una pagina scritta bene può essere falsa. Si guarda chi lo dice, quando lo dice e dove lo ha saputo.",.8)]),
 ('nome',0,[v('paggio0',.6),v('lettore1',1.6)]),
 ('cancella',0,[v('paggio1',.6)]),
