@@ -173,3 +173,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - verificare «Ne ho altre tre. Terre: tre!», molto rapida
 - un attimo in cui la scritta variabile passa sopra il cartellino che cade
+
+## Film 206, Parmenide a Elea
+
+- «Ed Elea, è bella?» il programma capisce «Edelia»: ascoltarla
+- «Cincinnato» il programma capisce «Cincenato»

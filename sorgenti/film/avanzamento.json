@@ -299,11 +299,11 @@
   },
   {
    "livello": 206,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T06:03+01:00",
-   "note": "scene riviste: Porta Rosa, lanterne, vero e falso DA FARE: notte.sh 206 /root/f206, prova.sh, disegna.sh."
+   "da": "2026-12-29T20:51+01:00",
+   "note": "58 secondi, volume -17.7 LUFS, picchi -2.7 dB. Fotogrammi con le scritte guardati. In gioco/parmenide.mp4."
   },
   {
    "livello": 207,
