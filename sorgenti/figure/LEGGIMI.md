@@ -100,6 +100,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Josquin Desprez (film 317) | **Volto in parte inventato**: turbante e veste dalla xilografia del 1611 (Commons, Josquin_des_Prez.jpg), lineamenti di un cortigiano di Schifanoia | `josquin-incisione.jpg`, `schifanoia-marzo.jpg` |
 | Miguel de Cervantes (film 318) | ritratto attribuito a Juan de Jáuregui (Commons, Cervantes_Jáuregui.jpg): non è certo che sia lui | `cervantes-jauregui.jpg` |
 | Erasmo da Rotterdam (film 319) | ritratto dal vero di Hans Holbein il Giovane, 1523 (Commons, Holbein-erasmus.jpg) | `erasmo-holbein.jpg` |
+| Giovanni Bellini (film 320) | presunto autoritratto da giovane nella Presentazione al Tempio (Commons, Giovanni_bellini,_presentazione_al_tempio,_autoritratto.jpg), con i capelli resi grigi | `bellini-presentazione.jpg` |
 | Il muratore e il contadino (film 230) | volti inventati, rappresentano chi ha costruito strade e mura | — |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
