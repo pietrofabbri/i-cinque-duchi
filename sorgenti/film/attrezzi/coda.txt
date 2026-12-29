@@ -64,3 +64,5 @@
 307 belisario 13 comune lettore corte3 alessandria ravenna
 308 federicoiii 15 comune lettore corte3 alessandria casteldelmonte
 309 alessandro 12 comune lettore corte3 alessandria pella
+310 alfonso3 10 comune lettore corte3 castello
+311 ariosto3 13 comune lettore corte3 casaariosto
