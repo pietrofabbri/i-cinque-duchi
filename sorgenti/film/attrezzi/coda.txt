@@ -75,3 +75,5 @@
 318 cervantes 12 comune lettore corte3 alessandria mulini
 319 erasmo 12 comune lettore corte3 alessandria basilea
 320 bellini3 8 comune lettore corte3 alessandria camerino
+321 carlo3 8 comune lettore corte3 carta2 palatina
+322 boccaccio 10 comune lettore corte3 alessandria certaldo

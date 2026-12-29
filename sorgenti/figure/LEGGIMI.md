@@ -101,6 +101,8 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Miguel de Cervantes (film 318) | ritratto attribuito a Juan de Jáuregui (Commons, Cervantes_Jáuregui.jpg): non è certo che sia lui | `cervantes-jauregui.jpg` |
 | Erasmo da Rotterdam (film 319) | ritratto dal vero di Hans Holbein il Giovane, 1523 (Commons, Holbein-erasmus.jpg) | `erasmo-holbein.jpg` |
 | Giovanni Bellini (film 320) | presunto autoritratto da giovane nella Presentazione al Tempio (Commons, Giovanni_bellini,_presentazione_al_tempio,_autoritratto.jpg), con i capelli resi grigi | `bellini-presentazione.jpg` |
+| Carlo Magno (film 321) | lo stesso volto del film 221 | — |
+| Giovanni Boccaccio (film 322) | affresco di Andrea del Castagno, circa 1450, dipinto dopo la sua morte (Commons, Andrea_del_Castagno_Giovanni_Boccaccio_c_1450.jpg) | `boccaccio-andrea-del-castagno.jpg` |
 | Il muratore e il contadino (film 230) | volti inventati, rappresentano chi ha costruito strade e mura | — |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
