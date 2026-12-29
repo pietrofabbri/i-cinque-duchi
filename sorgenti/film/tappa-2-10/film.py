@@ -1,7 +1,7 @@
 """Anno 2, film prima della tappa 2-10: Cornelia. Un elenco si legge in ordine; l'indice dice a che punto sei.
 Cornelia Nepote riporta due pezzi di una lettera di Cornelia a Gaio, forse autentici: lei gli chiede di non candidarsi a tribuno della plebe, o almeno di aspettare che lei non ci sia piu'. Gaio fu tribuno nel 123 a.C. Le tre lettere del film sono una parafrasi ridotta. Index in latino: chi indica, e anche il dito."""
 B={'cornelia0':"Ho scritto a mio figlio Gaio. Le lettere si sono mescolate.",
-'lettore0':"Allora aspetta. Non candidarti. Lo fai lo stesso?",'ercoleprimo0':"Non si capisce niente.",
+'lettore0':"Allora aspetta. Non candidarti. Lo fai lo stesso?",'ercoleprimo0':"Qui non si capisce proprio niente.",
 'isabella0':"Seguiamo i numeri con il dito.",'lettore1':"Non candidarti. Lo fai lo stesso? Allora aspetta.",
 'ercoleprimo1':"E Gaio ha aspettato?",'cornelia1':"No. Si è candidato subito.",
 'cornelia2':"Andate a Elea, da Zenone. Lì ogni strada si divide in due."}
