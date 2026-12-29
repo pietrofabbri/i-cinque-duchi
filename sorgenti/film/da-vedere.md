@@ -66,7 +66,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 ## Film 13, Lucrezia Borgia
 
-- L'ultima battuta, «Ha un letto?», è molto corta e può sembrare poco una domanda: ascoltarla.
+- Nella seconda passata l'ultima battuta è diventata «Ma almeno lei ha un letto?». Ascoltare se suona come una domanda.
 
 ## Film 14, Beatrice d'Este
 
