@@ -71,7 +71,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 ## Film 14, Beatrice d'Este
 
 - Nel cartello degli orari mancano Prima e Nona, per tenere la tabella corta: dire se aggiungerle.
-- «Un altro pittore no?» è corta: ascoltare se suona come una domanda.
+- Nella seconda passata l'ultima battuta è diventata «Ancora un pittore? Non ne basta uno?». Ascoltare se suona come una domanda.
+- «Sì. Alle tre di notte.»: il tono è piatto, dovrebbe essere ironico. Ascoltarla.
 
 ## Film 15, Francesco del Cossa
 
