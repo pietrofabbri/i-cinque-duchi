@@ -1,7 +1,7 @@
 #!/bin/bash
 # disegna.sh NN lavoro nome secondo_copertina luogo…   — fotogrammi, scritte, montaggio e copia in gioco/. Riprende: i fotogrammi gia' fatti restano.
 # Se cambiano scena, luoghi o tempi: cancellare prima lavoro/vera/f.
-case $1 in 2??) TAPPA=tappa-2-${1:1};; *) TAPPA=tappa-1-$1;; esac  # 201 = primo film del secondo anno
+case $1 in [2-5]??) TAPPA=tappa-${1:0:1}-${1:1};; *) TAPPA=tappa-1-$1;; esac  # 201 = primo film del secondo anno
 A="$(cd "$(dirname "$0")" && pwd)"; R="$A/../../.."; T="$A/../$TAPPA"; NN=$1; W=$2; N=$3; C=$4; shift 4
 cd "$W/vera" || exit 1
 python3 "$A/unisci.py" "$R/gioco/index.html" "$W/figure_dati.js" "$T" film.html "$@" || exit 1
