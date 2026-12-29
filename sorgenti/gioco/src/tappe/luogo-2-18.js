@@ -65,7 +65,7 @@ const nasone = modello(B => { // la fontanella di ghisa: tappi il naso e l'acqua
 const ico = (d, w) => svg(d, w);
 return {
   da: [3.4, 21.4], cost: { ax: -13.4, az: 8.6, x: -13.4, z: 10.3 }, pag: { ax: 7.2, az: 21, x: 5.5, z: 22 },
-  fuori: 1, nome: 'La Suburra', breve: 'Quartiere', del: 'del quartiere', film: 'cesare.mp4', copertina: 'copertina-cesare.jpg',
+  fuori: 1, mare: 1, nome: 'La Suburra', breve: 'Quartiere', del: 'del quartiere', film: 'cesare.mp4', copertina: 'copertina-cesare.jpg',
   titolo: 'Tappa 2-18, la Suburra. Dentro casa è il cane, fuori è il duca.',
   chiuso: 'Di là il vicolo si stringe, e da una finestra stanno per buttare giù qualcosa. Meglio restare qui.', voci: { cesare: ['Cesare', '#8a2348'], lettore: ['Il Lettore', '#6b4226'] }, entra: PARLATO218.entra, esce: PARLATO218.esce, costruisci, GLO: GLO218, PRV: PRV218, RIC: RIC218, CARTE: CARTE218,
   ICO: { casa: ico('<path d="M6 32L32 8l26 24M12 28v30h40V28" fill="#e2b96a"/><circle cx="32" cy="42" r="8" fill="#4a4048"/><path d="M22 36l4 4M42 36l-4 4M30 46h4"/>'),

@@ -49,3 +49,4 @@ Nelle prove di scrittura (`t: 'scrivi'`) la tappa dice che cosa controllare, con
 - Nelle prove, `righe: 'prima\n      seconda'` mostra ordini su più righe con i rientri.
 - `proprio: 1`: il nome breve del luogo tiene la maiuscola («Gira per il Campidoglio»).
 - **Superfici grandi:** il mondo si piega un po' con la distanza. Mare e terreni vanno fatti con `PlaneGeometry` a molti quadretti, non con una `box` sola, altrimenti sembrano sollevati.
+- **Il pavimento della piazza** (le piastrelle) si toglie con `mare: 1` nella descrizione del luogo. Senza, si vede sotto i prati e le strade. Le pietre e i segni sul terreno non devono passare 0,07 di altezza, o coprono i cerchi delle prove.
