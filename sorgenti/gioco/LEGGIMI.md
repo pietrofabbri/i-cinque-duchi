@@ -40,3 +40,10 @@ Nelle prove di scrittura (`t: 'scrivi'`) la tappa dice che cosa controllare, con
 - **0.3** (dal 29/12/2026): la 1-8, il Castello Estense, e le successive. L’elenco aggiornato è in `gioco/tappe/`; per ognuna c’è una scheda in `docs/tappe-nuove/`.
 
 - **0.1** (26/12/2026): sorgenti portati da «5d grafica e giochi»; aggiunto il film della tappa 1-1.
+
+## Dal secondo anno
+
+- **File:** `dati/tappe-nuove/tappa-2-NN.js`, `src/tappe/luogo-2-NN.js`, uscita `gioco/tappe/2-NN.js`. Comando: `python3 tappa.py 2NN figure_dati.js ospite`.
+- **Ercole e Isabella** stanno in un file solo per tutto l'anno, `gioco/tappe/anno-2.js`, fatto con `python3 anno.py 2 figure_dati.js ercole1 isabella`.
+- **`fuori: 1`** nel luogo toglie le case di Ferrara. **`mare: 1`** toglie anche il pavimento rotondo. **`gracchi: 1`** cambia i piccioni in gracchi.
+- **Superfici grandi:** il mondo si piega un po' con la distanza. Mare e terreni vanno fatti con `PlaneGeometry` a molti quadretti, non con una `box` sola, altrimenti sembrano sollevati.
