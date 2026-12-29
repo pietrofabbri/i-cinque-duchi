@@ -95,6 +95,8 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Alcuino (film 312) | **Volto inventato**: non esiste un ritratto dal vero. Lineamenti di un cavaliere del palio di Schifanoia, invecchiato; tonsura e tonaca come Guido del film 4 | `schifanoia-aprile-palio.jpg` |
 | Leonardo (film 313) | lo stesso volto del film 208 | — |
 | Niccolò Machiavelli (film 314) | ritratto di Santi di Tito, dipinto dopo la sua morte (Commons, Portrait_of_Niccolò_Machiavelli_by_Santi_di_Tito.jpg) | `machiavelli-santi-di-tito.jpg` |
+| Dosso Dossi (film 315) | **Volto inventato**: nessun ritratto sicuro. Lineamenti di un cortigiano del palio di Schifanoia, con la barba | `schifanoia-aprile-palio.jpg` |
+| Johannes Gutenberg (film 316) | incisione tarda (Commons, Gutenberg.jpg): il volto è immaginato, dal vero non esiste nessun ritratto | `gutenberg-incisione.jpg` |
 | Il muratore e il contadino (film 230) | volti inventati, rappresentano chi ha costruito strade e mura | — |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
