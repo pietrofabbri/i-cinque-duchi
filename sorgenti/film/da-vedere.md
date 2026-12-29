@@ -168,3 +168,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La riga «volta pagina» sfiora i sottotitoli
 - Da ascoltare: «Copio la riga», detta molto in fretta
+
+## Film 205, Appio Claudio
+
+- verificare «Ne ho altre tre. Terre: tre!», molto rapida
+- un attimo in cui la scritta variabile passa sopra il cartellino che cade

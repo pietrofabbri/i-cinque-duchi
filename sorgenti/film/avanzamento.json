@@ -291,11 +291,11 @@
   },
   {
    "livello": 205,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T06:00+01:00",
-   "note": "scene riviste: via Appia, casella delle terre, variabile DA FARE: notte.sh 205 /root/f205, prova.sh, disegna.sh."
+   "da": "2026-12-29T20:05+01:00",
+   "note": "64 secondi, volume -17.3 LUFS, picchi -2.6 dB. Fotogrammi con le scritte guardati. In gioco/appio.mp4."
   },
   {
    "livello": 206,
