@@ -1,5 +1,7 @@
 // ===== TAPPA: 1 = piazza della Cattedrale, 2 = Loggia dei Merciai. TAP e RAD (la sua pagina) arrivano da citta.js =====
 const CHIAVE = `${RADICE}${TAP}-`, ZM = TAP === 1 ? 33.4 : 25.4, NT = DUCHI_TAPPE[TAP] || null; // ZM: fin dove si cammina verso chi gioca
+// secondo anno (tappe 201-230): si gioca con Ercole, e ad aspettarlo c'è Isabella
+const ANNO = TAP > 200 ? Math.floor(TAP / 100) : 1, EROE = ANNO === 2 ? 'Ercole' : 'Borso', AIUTO = ANNO === 2 ? 'Isabella' : 'il paggio', conAIUTO = ANNO === 2 ? 'Isabella' : 'Il paggio';
 const CATT = VICINI.find(v => v[0]).slice(); // la pianta della Cattedrale, serve anche nel sogno
 // la tappa 2 usa le stesse sagome vere, girate: il fianco sud della Cattedrale guarda chi gioca, l'angolo della facciata è a sinistra
 if (TAP !== 1) {

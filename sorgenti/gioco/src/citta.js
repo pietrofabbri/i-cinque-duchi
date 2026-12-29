@@ -6,7 +6,8 @@ const PROVA = (() => { if (['#loggia', '#piazza', '#chiostro', '#vicolo', '#meis
 const RADICE = PROVA ? 'prova-1-' : 'duchi-1-', LUOGHI = { 1: 'piazza', 2: 'loggia', 4: 'chiostro', 5: 'vicolo', 6: 'meis', 7: 'palazzo', 8: 'castello', 9: 'teatro', 10: 'paradiso', 11: 'renata', 12: 'romei', 13: 'lucrezia', 14: 'beatrice', 15: 'cossa', 16: 'bonacossi', 17: 'marfisa', 18: 'santanna', 19: 'ariostea', 20: 'massari', 21: 'diamanti', 22: 'quadrivio', 23: 'orto', 24: 'risorgimento', 25: 'ariosto', 26: 'angeli', 27: 'certosa', 28: 'vigne', 29: 'portici', 30: 'cristoforo' };
 // Le tappe dalla 1-4 in poi stanno ognuna in un file suo, tappe/1-NN.js, caricato solo quando serve: figure, prove e luogo. Il file chiama DUCHI_TAPPE[n] = { ... }.
 const DUCHI_TAPPE = window.DUCHI_TAPPE = {};
-const caricaTappa = n => n < 4 || DUCHI_TAPPE[n] ? Promise.resolve() : new Promise((si, no) => { const s = document.createElement('script'); s.src = `tappe/1-${String(n).padStart(2, '0')}.js`; s.onload = si; s.onerror = no; document.head.append(s); });
+const nomeTappa = n => n < 200 ? `1-${String(n).padStart(2, '0')}` : `${Math.floor(n / 100)}-${String(n % 100).padStart(2, '0')}`;
+const caricaTappa = n => n < 4 || DUCHI_TAPPE[n] ? Promise.resolve() : new Promise((si, no) => { const s = document.createElement('script'); s.src = `tappe/${nomeTappa(n)}.js`; s.onload = si; s.onerror = no; document.head.append(s); });
 function vaiProva() { try { sessionStorage.setItem('duchi-prova', '1'); } catch (e) { } location.hash = 'sogni'; location.reload(); }
 if (PROVA) try { for (const n of [1, 2]) for (const c of ['v4', 'carte', 'sogni']) localStorage.removeItem(RADICE + n + '-' + c); localStorage.setItem(RADICE + '2-carte', '{"extra":{"COST":1,"CAT":1},"argento":{},"visti":{}}'); } catch (e) { }
 // dal titolo si sceglie la tappa ricaricando la pagina; camminando no
