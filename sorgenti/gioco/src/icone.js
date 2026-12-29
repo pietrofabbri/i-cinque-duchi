@@ -46,6 +46,7 @@ const ICO = {
   albero: svg('<path d="M28 58V38h8v20z" fill="#8a5636"/><circle cx="32" cy="24" r="18" fill="#5fae7a"/><path d="M24 20q4 5 8 0M34 29q4 4 7 0"/>'),
   casetta: svg('<path d="M12 30v26h40V30" fill="#fff"/><path d="M5 32 32 9l27 23z" fill="#d8452a"/><path d="M27 56V41h10v15z" fill="#8a5636"/>'),
   ponte: svg('<path d="M4 26h56v10H4z" fill="#c9ced8"/><path d="M8 36v18M56 36v18M8 54q4-18 24-18t24 18" /><path d="M4 58h56" stroke="#2f6fae" stroke-width="4"/>'),
+  carta: svg('<path d="M12 6h28l12 12v40H12z" fill="#fff"/><path d="M40 6v12h12M20 28h24M20 36h24M20 44h14"/>'),
   libro: svg('<path d="M32 16q-12-8-26-4v38q14-4 26 4 12-8 26-4V12q-14-4-26 4z" fill="#fff"/><path d="M32 16v38M12 22q8-1 14 3M12 31q8-1 14 3M52 22q-8-1-14 3M52 31q-8-1-14 3"/>'),
   sIT: svg(testo_('IT', 44, 47)), sFE: svg(testo_('FE', 44, 47)), sLA: svg(testo_('LA', 44, 47)), sEN: svg(testo_('EN', 42, 47)), sLIS: null, sEL: svg(testo_('Αα', 42, 47)),
   pi: svg(testo_('Π', 54, 51)), vv: svg(testo_('V', 54, 51)), aa: svg(testo_('Aa', 44, 47)), acca: svg(testo_('38', 38, 45)),
