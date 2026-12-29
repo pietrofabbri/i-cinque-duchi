@@ -70,3 +70,4 @@
 313 leonardo3 12 comune lettore corte3 carta2 sforzesco cavallo
 314 machiavelli 11 comune lettore corte3 alessandria albergaccio
 315 dosso 12 comune lettore corte3 alessandria camerino
+316 gutenberg 12 comune lettore corte3 alessandria officina
