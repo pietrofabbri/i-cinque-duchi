@@ -85,6 +85,9 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Eratostene (film 301) | incisione settecentesca da una gemma, di profilo; l'identità non è sicura. Il viso di fronte è in prestito dal busto di Cicerone | `eratostene-incisione.jpg` |
 | Copernico (film 302) | ritratto del municipio di Toruń, circa 1580, Wikimedia Commons (Nikolaus_Kopernikus.jpg) | `copernico-torun.jpg` |
 | Augusto (film 303) | lo stesso volto del film 220 | — |
+| Solone (film 304) | busto di marmo di Napoli chiamato Solone (Commons, Ignoto,_c.d._solone…6143.JPG): copia romana, l'identità non è sicura | `solone-napoli.jpg` |
+| Pericle (film 305) | busto con l'elmo, Altes Museum di Berlino (Commons, Perikles_altes_Museum.jpg): copia romana | `pericle-berlino.jpg` |
+| Platone (film 306) | testa di marmo, copia romana dal ritratto di Silanione, Musei Capitolini (Commons, Plato_Silanion_Musei_Capitolini_MC1377.jpg) | `platone-capitolini.jpg` |
 | Il muratore e il contadino (film 230) | volti inventati, rappresentano chi ha costruito strade e mura | — |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
