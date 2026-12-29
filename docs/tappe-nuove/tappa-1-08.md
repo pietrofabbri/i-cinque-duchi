@@ -34,7 +34,7 @@ documenti collegati: dati/tappe-nuove/tappa-1-08.js, sorgenti/film/tappa-1-08
 ## Da verificare
 
 - **Ferrarese:** l'argomento previsto era «Saluti», ma nella repo non c'è nessun saluto con una fonte. Al suo posto ci sono i tre detti di Ferri. La spiegazione di «làdar» (una A messa per aiutare la pronuncia) va controllata.
-- **LIS:** sopracciglia alzate nelle domande da sì o no, aggrottate con chi, dove e che cosa. Va rivisto da una persona sorda.
+- **LIS:** sopracciglia alzate nelle domande da sì o no, aggrottate con chi, dove e che cosa. Va rivisto da una persona sorda. Fonte: «Grammatica della lingua dei segni italiana», Edizioni Ca' Foscari, segnali non manuali.
 - **«Vicino al fuoco spesso contava la faccia»** è una nostra idea, non una notizia.
 - **Latino:** «serpens antiquus» viene dall'Apocalisse (12,9). «Angelus populum magnum videt» è scritta da noi.
 - La salama servita con il purè è l'uso di oggi.

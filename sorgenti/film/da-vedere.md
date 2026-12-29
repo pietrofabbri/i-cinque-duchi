@@ -42,7 +42,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 ## Film 8, Alfonso I d'Este
 
-- La battuta finale «Tu.» dura un quarto di secondo ed è la meno riuscita secondo le misure: se suona male, si può allungare in «Vacci tu».
+- Nella seconda passata il finale «Tu.» è diventato «Devi andarci tu», e «No.» è diventato «No! Non ci sta!».
 - La voce è controllata solo con le misure.
 
 ## Film 9, Antonio Foschini

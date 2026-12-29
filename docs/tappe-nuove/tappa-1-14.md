@@ -29,13 +29,12 @@ documenti collegati: dati/tappe-nuove/tappa-1-14.js, sorgenti/film/tappa-1-14
 - **Beatrice e il monastero:** Wikipedia italiana, «Beatrice II d'Este» e «Monastero di Sant'Antonio in Polesine» (voti nel 1254, morte nel 1262, comunità qui dal 1297, l'antica isola, l'addizione di Borso, la chiesa interna).
 - **Detto ferrarese, fuoco di Sant'Antonio, canto, affresco, emina, tenerina:** le schede in `dati/lingue/bozze_150/` (Ferri, Virgilio Georgiche 3.566, Frizzi, Gigante 2025, Regola cap. 40).
 - **Ferrarese:** le parole del cibo da Bigoni e Al Tréb dal Tridèl; «a bév» dalle coniugazioni della repo `traduttore-ferrarese`.
-- **LIS:** «Grammatica della lingua dei segni italiana», Edizioni Ca' Foscari: forme della mano per PENNA e BICCHIERE (parte II, 1.1), differenza fra BICCHIERE e «bere dal bicchiere» (parte III, 3.1.1), FORBICI (parte II).
+- **LIS:** «Grammatica della lingua dei segni italiana», Edizioni Ca' Foscari: forme della mano per PENNA e BICCHIERE (parte II, 1.1), differenza fra BICCHIERE e «bere dal bicchiere» (parte III, 3.1.1), FORBICI (parte II), AUTO e GUIDARE (parte IV, 2.1.2.1).
 
 ## Da verificare
 
 - **I luoghi:** facciata e campanile vengono da foto; muretti, siepi e campana sul prato sono disegnati da noi.
 - **La finestra murata:** nelle foto uno dei due tondi appare chiuso. Da controllare.
-- **SEDIA e SEDERSI:** la regola del movimento ripetuto è descritta per la lingua dei segni americana e per altre. Per la LIS va confermata su questa coppia.
 - **La tenerina:** non sappiamo da quando esiste. Nella card la data 1900 è solo un segnaposto e il tipo è «dubbio».
 - **L'ora dei vespri** (le sei) è un esempio, non l'orario vero.
 - **«Cum pane, sine vino»**, «Monacha ambulat ad portam» e le frasi ferraresi sono nostre, costruite con le forme delle fonti.
