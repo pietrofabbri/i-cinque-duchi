@@ -108,6 +108,9 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Aldo Manuzio (film 325) | affresco nella cappella dei Pio a Carpi, ritenuto il suo ritratto (Commons, Aldo_Pio_Manuzio.jpg) | `manuzio-carpi.jpg` |
 | William Caxton (film 326) | **Volto immaginato.** Nessun ritratto sicuro. I tratti sono di un cortigiano del corteo di aprile | `schifanoia-aprile-palio.jpg` |
 | Olympe de Gouges (film 327) | pastello di Alexander Kucharski, fatto mentre era viva (Commons, Olympe_de_Gouges.png) | `olympe-kucharski.jpg` |
+| Primo Levi (film 328) | nessuna figura: si vede una sua fotografia del 1960, autore sconosciuto, pubblico dominio in Italia (Commons, Primo_Levi_(1960).jpg) | dentro `luoghi/aula60.js` |
+| Il tipografo di Roma (film 329) | **Personaggio inventato.** Volto di un cortigiano del corteo di aprile | `schifanoia-aprile-palio.jpg` |
+| Isabella d'Este marchesa (film 330) | ritratto di Tiziano, circa 1535: lei aveva piu' di sessant'anni e lui la dipinse giovane (Commons, Tizian_-_Porträt_der_Isabella_d'Este.jpg) | `isabella-tiziano.jpg` |
 | Il muratore e il contadino (film 230) | volti inventati, rappresentano chi ha costruito strade e mura | — |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
