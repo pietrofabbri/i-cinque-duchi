@@ -21,7 +21,7 @@ def cervantes():
     r=np.linspace(.17,.40,14);P=np.stack([np.stack([q*np.sin(u),2.075-.05*(q-.17)/.23*np.cos(u)*.8+(.012+.034*(q-.17)/.23)*np.sin(u*20),.02+q*.92*np.cos(u)],-1) for q in r]);g1,t1=griglia(P,False);G=P.copy();G[...,1]-=.030;g2,t2=griglia(G,False);F.add('gorgiera',(g1,t1),bi,'lino','corpo');F.add('gorgiera2',(g2,t2[:,::-1]),bi,'lino','corpo');F.add('orlo',tubo(P[-1]-V(0,.014,0),.020,8),bi,'lino','corpo')
     w=np.linspace(0,2*np.pi,100);F.add('cintura',tubo(np.stack([.425*np.sin(w),np.full(100,1.34),.02+.425*.87*np.cos(w)],-1),.024,8),'#5a3a24','cuoio','corpo')
     for k in range(6):F.add('bottone%d'%k,palla((0,1.92-k*.09,np.interp(1.92-k*.09,[1.36,1.60,1.86,1.98],[.41,.44,.43,.33])*.87+.045),.018,10),'#c9a050','oro','corpo')
-    from figure import gambe
+    from figure15 import gambe
     gambe(F,'#3a3440','#4a4450','#2a2018')
     for s,p in zip((-1,1),(.25,.5)):braccio(F,s,(s*.345,1.88,0),(s*.53,1.48,.10),(s*.31,1.38,.44),r=(.155,.135,.100),col=ne,mat='velluto',polso=(bi,'lino'),seme=s+318,manica=1.10,presa=p,ms=1.0,carne=ca)
     return F
