@@ -145,3 +145,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il giovane col falco di Cossa è vero; che sia il paggio della storia è una nostra invenzione
 - Il colore che torna sulla città parte da una veduta in bianco e nero: da guardare intero, i fotogrammi fermi non rendono il passaggio
+
+## Film 201, Ötzi e la carta bianca
+
+- Guardato un fotogramma per scritta: nessun difetto visto
+- Da ascoltare «Ötzi»: il programma che riconosce il parlato lo trascrive «Ezzi»
+- I sessantuno segni sono veri, la loro disposizione è inventata
