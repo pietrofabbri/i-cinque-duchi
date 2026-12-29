@@ -88,6 +88,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Solone (film 304) | busto di marmo di Napoli chiamato Solone (Commons, Ignoto,_c.d._solone…6143.JPG): copia romana, l'identità non è sicura | `solone-napoli.jpg` |
 | Pericle (film 305) | busto con l'elmo, Altes Museum di Berlino (Commons, Perikles_altes_Museum.jpg): copia romana | `pericle-berlino.jpg` |
 | Platone (film 306) | testa di marmo, copia romana dal ritratto di Silanione, Musei Capitolini (Commons, Plato_Silanion_Musei_Capitolini_MC1377.jpg) | `platone-capitolini.jpg` |
+| Belisario (film 307) | mosaico di San Vitale a Ravenna, l'uomo con la barba accanto a Giustiniano (Commons, Belisarius_mosaic.jpg), sfocato; che sia lui è una tradizione | `belisario-vitale.jpg` |
 | Il muratore e il contadino (film 230) | volti inventati, rappresentano chi ha costruito strade e mura | — |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
