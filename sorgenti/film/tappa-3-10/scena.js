@@ -17,4 +17,4 @@ const INQ = [
   ['fila', t => fila310(t)],
   ['quanti', t => { const D = DUR.quanti, k = sm(0, D, t), g = dice('lucrezia1', t), h = dice('alfonso4', t); fond(); alf(FON, 1.5, -.8, -.45, somma(parla('alfonso4', t), { bs: .3 + .7 * h, bd: .3 })); lucr(FON, -.55, -.3, .55, somma(parla('lucrezia1', t), { bs: .3 + .4 * g, bd: .3 + .5 * g })); ripresa(FON, L3([.6, 2.8, 4.8], [.6, 2.7, 4.2], k), L3([.45, 1.85, -1], [.5, 1.85, -1], k), 46); forno310(t); }],
   ['missione', t => { const D = DUR.missione, k = sm(0, D, t), g = dice('alfonso5', t); fond(); alf(FON, .9, -.3, .0, somma(parla('alfonso5', t), { bd: .3 + .7 * g, bs: .3 })); ripresa(FON, L3([.8, 2.6, 3.9], [.85, 2.5, 3.0], k), L3([.6, 1.95, -1], [.7, 2.0, -1], k), 44); forno310(t); }],
-  ['titolo', t => titolo(t, () => INQ[5][1](DUR.missione), 'La fonderia', 'Terzo anno, decima tappa. Prova di corte')]].map(([n, f]) => [DUR[n], n, f]);
+  ['titolo', t => titolo(t, () => INQ[5][2](DUR.missione), 'La fonderia', 'Terzo anno, decima tappa. Prova di corte')]].map(([n, f]) => [DUR[n], n, f]);

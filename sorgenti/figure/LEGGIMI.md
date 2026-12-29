@@ -91,6 +91,10 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Belisario (film 307) | mosaico di San Vitale a Ravenna, l'uomo con la barba accanto a Giustiniano (Commons, Belisarius_mosaic.jpg), sfocato; che sia lui è una tradizione | `belisario-vitale.jpg` |
 | Federico II (film 308) | lo stesso volto del film 215 | — |
 | Alessandro Magno (film 309) | testa della Ny Carlsberg Glyptotek (Commons, Alexander_the_Great_Ny_Carlsberg_Glyptotek_IN574_n1.jpg), copia romana | `alessandro-glyptotek.jpg` |
+| Ludovico Ariosto (film 311) | lo stesso volto del film 25 | — |
+| Alcuino (film 312) | **Volto inventato**: non esiste un ritratto dal vero. Lineamenti di un cavaliere del palio di Schifanoia, invecchiato; tonsura e tonaca come Guido del film 4 | `schifanoia-aprile-palio.jpg` |
+| Leonardo (film 313) | lo stesso volto del film 208 | — |
+| Niccolò Machiavelli (film 314) | ritratto di Santi di Tito, dipinto dopo la sua morte (Commons, Portrait_of_Niccolò_Machiavelli_by_Santi_di_Tito.jpg) | `machiavelli-santi-di-tito.jpg` |
 | Il muratore e il contadino (film 230) | volti inventati, rappresentano chi ha costruito strade e mura | — |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.

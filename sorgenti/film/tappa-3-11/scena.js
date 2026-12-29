@@ -16,4 +16,4 @@ const INQ = [
   ['cerca', t => cerca311(t)],
   ['scappa', t => { const D = DUR.scappa, k = sm(0, D, t), g = dice('ariosto1', t); stanza25(1.5, -2.4); ario(STA25, .1, -1.7, -.15, somma(parla('ariosto1', t), { bs: .3 + .3 * g, bd: .3 + .6 * g, testa: .03 })); ripresa(STA25, L3([-.2, 2.6, 2.8], [.0, 2.5, 2.0], k), L3([.1, 2.05, -3], [.1, 2.05, -3], k), 46); lume25(); }],
   ['missione', t => { const D = DUR.missione, k = sm(0, D, t), g = dice('ariosto2', t); facciata25(); ario(FAC25, .5, -.5, -.1, somma(parla('ariosto2', t), { bs: .3, bd: .3 + .5 * g })); ripresa(FAC25, L3([.2, 2.9, 5.6], [.3, 2.6, 3.8], k), L3([.0, 2.7, -3], [.2, 2.2, -3], k), 48); }],
-  ['titolo', t => titolo(t, () => INQ[5][1](DUR.missione), 'La casa di Ariosto', 'Terzo anno, undicesima tappa. Ariosto')]].map(([n, f]) => [DUR[n], n, f]);
+  ['titolo', t => titolo(t, () => INQ[5][2](DUR.missione), 'La casa di Ariosto', 'Terzo anno, undicesima tappa. Ariosto')]].map(([n, f]) => [DUR[n], n, f]);

@@ -66,3 +66,6 @@
 309 alessandro 12 comune lettore corte3 alessandria pella
 310 alfonso3 10 comune lettore corte3 castello
 311 ariosto3 13 comune lettore corte3 casaariosto
+312 alcuino 8 comune lettore corte3 carta2 palatina
+313 leonardo3 12 comune lettore corte3 carta2 sforzesco cavallo
+314 machiavelli 11 comune lettore corte3 alessandria albergaccio

@@ -33,10 +33,10 @@ def salinguerra():
     for s in(-1,1):
         braccio(F,s,(s*.37,1.93,0),(s*.56,1.52,.06),(s*.44,1.17,.27),r=(.165,.145,.095),col='#9aa1ac',mat='oro',polso=('#4a2a18','cuoio'),seme=s+61,manica=1.12,ms=1.08,carne='#d9a27e');k='s' if s<0 else 'd';m=F.p['manica_'+k];nn,nu=46,72;I=np.arange(nn*nu);j=I//nu;i=I%nu;kk=((i//2+j)%2)[:,None];m['col']=hx('#69707c')*(1-kk)+hx('#c3cad4')*kk;m['uv']=None
     scarpe(F,'#3a2016');return F
-def guido():
+def guido(viso=('giov','schifanoia-aprile-dettaglio-960.jpg'),cp='#5f3d24',ab='#5b4a44',ca='#e6b896',sc='#3f322e',eta={}):
     """Miniatura del XII secolo (Vienna, Codex Lat. 51): giovane, senza barba, tonsura, tonaca e cocolla con cappuccio."""
-    F=Fig();O=V(0,2.47,.03);cp='#5f3d24';ab='#5b4a44'
-    testa_vera(F,tuple(O),'giov','schifanoia-aprile-dettaglio-960.jpg',cp,'#5a4632',carne='#e6b896',taglio='niente',collo=.045,largo=.112,occhi_=1.16,uniforme=.85,luce=.8)
+    F=Fig();O=V(0,2.47,.03)
+    testa_vera(F,tuple(O),*viso,cp,'#5a4632',**{**dict(carne=ca,taglio='niente',collo=.045,largo=.112,occhi_=1.16,uniforme=.85,luce=.8),**eta})
     def corona(p):   # la tonsura: solo una corona di capelli
         a=np.arctan2(p[...,0],p[...,2]);y=p[...,1];st=.0045*np.sin(a*34+3*np.sin(y*9)+2*np.sin(a*7));d=ell(p,(0,.06,-.045),(.300,.318,.312));d=np.maximum(d,y-.235-.012*np.sin(a*13)-.007*np.sin(a*29));giu=-.055;d=np.where(y<.06,np.maximum(np.sqrt(p[...,0]**2+((p[...,2]+.045)/1.02)**2)-.298,giu-y-.01*np.sin(a*9)),d)
         ap=np.maximum(np.maximum(np.abs(p[...,0])-.232,-(p[...,2]-.0)),y-.150-.010*np.sin(p[...,0]*70));d=ss(d,ap,.02);d=np.maximum(d,-ell(p,(0,.06,-.045),(.225,.24,.24)));return d+st
@@ -44,12 +44,12 @@ def guido():
     v,uv=veste([(2.08,.17,0),(1.98,.33,0),(1.86,.42,.01),(1.6,.43,.04),(1.36,.405,.07),(1.1,.46,.10),(.6,.55,.15),(.05,.63,.19)],16,seme=21,nv=140,nu=300,sz=.86);F.add('tonaca',v,ab,'lino','corpo',uv)
     # scapolare: due strisce, davanti e dietro
     for s,n in((1,'av'),(-1,'re')):
-        yy=np.linspace(1.98,.24,60);x=np.linspace(-1,1,16);R=np.interp(yy,[.05,.6,1.1,1.36,1.6,1.86,1.98],[.80,.66,.53,.445,.475,.45,.33]);S=np.stack([np.stack([x*.215,np.full(16,y),s*(np.sqrt(np.maximum(.01,r*r-(x*.215)**2))*.88+.018+.012*np.sin(x*5+y*3))],-1) for y,r in zip(yy,R)]);vv,tt=griglia(S,False);tt=tt if s<0 else tt[:,::-1];F.add('scapolare_'+n,unisci((vv,tt),(vv-V(0,0,s*.014),tt[:,::-1])),'#3f322e','lino','corpo')
+        yy=np.linspace(1.98,.24,60);x=np.linspace(-1,1,16);R=np.interp(yy,[.05,.6,1.1,1.36,1.6,1.86,1.98],[.80,.66,.53,.445,.475,.45,.33]);S=np.stack([np.stack([x*.215,np.full(16,y),s*(np.sqrt(np.maximum(.01,r*r-(x*.215)**2))*.88+.018+.012*np.sin(x*5+y*3))],-1) for y,r in zip(yy,R)]);vv,tt=griglia(S,False);tt=tt if s<0 else tt[:,::-1];F.add('scapolare_'+n,unisci((vv,tt),(vv-V(0,0,s*.014),tt[:,::-1])),sc,'lino','corpo')
     # cappuccio abbassato attorno al collo
-    u=np.linspace(0,2*np.pi,90);F.add('cappuccio',unisci(*[tubo(np.stack([(.215+k*.035)*np.sin(u),2.075-k*.045-.06*np.maximum(0,np.cos(u))**2+.03*np.maximum(0,-np.cos(u)),(.205+k*.03)*np.cos(u)-.03*(np.cos(u)<0)],-1),.060+.008*np.sin(u*5+k),14) for k in(0,1)]),'#3f322e','lino')
-    F.add('punta',mesh(lambda p:su(cap(p,(0,2.02,-.26),(0,1.62,-.40),.13,.03),ell(p,(0,2.0,-.25),(.24,.12,.10)),.08),(-.34,1.5,-.55),(.34,2.2,-.05),.013),'#3f322e','lino')
+    u=np.linspace(0,2*np.pi,90);F.add('cappuccio',unisci(*[tubo(np.stack([(.215+k*.035)*np.sin(u),2.075-k*.045-.06*np.maximum(0,np.cos(u))**2+.03*np.maximum(0,-np.cos(u)),(.205+k*.03)*np.cos(u)-.03*(np.cos(u)<0)],-1),.060+.008*np.sin(u*5+k),14) for k in(0,1)]),sc,'lino')
+    F.add('punta',mesh(lambda p:su(cap(p,(0,2.02,-.26),(0,1.62,-.40),.13,.03),ell(p,(0,2.0,-.25),(.24,.12,.10)),.08),(-.34,1.5,-.55),(.34,2.2,-.05),.013),sc,'lino')
     F.add('cintura',tubo(np.stack([.42*np.sin(u),np.full(90,1.36),.42*.88*np.cos(u)],-1),.022,8),'#241a16','cuoio')
-    for s in(-1,1):braccio(F,s,(s*.33,1.92,0),(s*.50,1.50,.08),(s*.33,1.30,.40),r=(.15,.15,.120),col=ab,mat='lino',polso=(ab,'lino'),seme=s+71,manica=1.45,presa=.2,ms=1.02,carne='#e6b896')
+    for s in(-1,1):braccio(F,s,(s*.33,1.92,0),(s*.50,1.50,.08),(s*.33,1.30,.40),r=(.15,.15,.120),col=ab,mat='lino',polso=(ab,'lino'),seme=s+71,manica=1.45,presa=.2,ms=1.02,carne=ca)
     scarpe(F,'#2f2019');return F
 if __name__=='__main__':
     import pickle,time;D={}
