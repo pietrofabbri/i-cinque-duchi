@@ -193,3 +193,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - In «E forse gli piace» il «gli» si sente quasi «li».
 - La battuta è veloce: ascoltarla.
+
+## Film 211, Elea, Zenone
+
+- La battuta «Al bivio fatti una domanda» va ascoltata: il programma ha sentito «bibbio»
+- Il muro della porta di Elea è semplificato

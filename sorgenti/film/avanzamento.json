@@ -339,11 +339,11 @@
   },
   {
    "livello": 211,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T06:26+01:00",
-   "note": "Zenone: volto da un incisione (Rijksmuseum) di un erma antica con la scritta ZENON, che puo essere Zenone di Elea o un altro. Colori della veste e idea delle due porte dall affresco dell Escorial. Il paradosso di Achille lo racconta Aristotele. DA FARE: notte.sh 211 /root/f211, prova.sh, disegna.sh."
+   "da": "2026-12-29T23:24+01:00",
+   "note": "54 secondi, volume -18.0 LUFS, picchi -2.9 dB. Fotogrammi con le scritte guardati. In gioco/zenone.mp4."
   },
   {
    "livello": 212,
