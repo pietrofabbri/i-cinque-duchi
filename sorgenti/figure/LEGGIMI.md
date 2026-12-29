@@ -83,6 +83,8 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Il corriere (film 228) | volto inventato, rappresenta tutti i messaggeri | — |
 | Amerigo Vespucci (film 229) | incisione di fine Cinquecento, fatta dopo la morte | `vespucci-incisione.jpg` |
 | Eratostene (film 301) | incisione settecentesca da una gemma, di profilo; l'identità non è sicura. Il viso di fronte è in prestito dal busto di Cicerone | `eratostene-incisione.jpg` |
+| Copernico (film 302) | ritratto del municipio di Toruń, circa 1580, Wikimedia Commons (Nikolaus_Kopernikus.jpg) | `copernico-torun.jpg` |
+| Augusto (film 303) | lo stesso volto del film 220 | — |
 | Il muratore e il contadino (film 230) | volti inventati, rappresentano chi ha costruito strade e mura | — |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.

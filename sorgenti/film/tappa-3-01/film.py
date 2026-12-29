@@ -12,7 +12,7 @@ B={'alfonso0':"Io sono Alfonso, il nuovo duca. La valigia è pronta.",
 'eratostene1':"La Terra è rotonda. Vai indietro, e arrivi dall'altra parte.",
 'lucrezia1':"Quindi abbiamo un debito.",
 'alfonso3':"Allora disfo la valigia.",
-'eratostene2':"La prossima cassa viene da Frombork. Copernico divide uno per tre, e non finisce mai."}
+'eratostene2':"La prossima cassa viene da Frombork. C'è dentro un numero che non finisce mai."}
 F,V='fantasia','vero'
 v=lambda k,p=.45,t=None:(k,F,t or B[k],p)
 QUADRI=[
