@@ -81,7 +81,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 ## Film 16, Pellegrino Prisciani
 
-- Le battute cortissime («Parti!», «Si muove!») sono le più deboli nelle misure: ascoltarle per prime.
+- Le due battute cortissime sono state allungate («Parti, macchina!», «Guardate, si muove!»). «Prendi. Capisci. Fai.» resta la meno sicura nelle misure: ascoltarla per prima.
 
 ## Film 17, Marfisa d'Este
 
