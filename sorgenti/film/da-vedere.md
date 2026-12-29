@@ -183,3 +183,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - il racconto di Cincinnato viene da Livio, scritto secoli dopo: il bollino «vero» vale per la tradizione, non per ogni gesto
 - il teatro di Tuscolo sullo sfondo è una scelta nostra
+
+## Film 208, Leonardo
+
+- «Ciao» del Lettore è brevissimo: ascoltarlo
+- «Tuo padre»: Leonardo parla a Isabella, davanti a Ercole

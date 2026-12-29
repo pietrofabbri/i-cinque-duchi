@@ -315,11 +315,11 @@
   },
   {
    "livello": 208,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T06:14+01:00",
-   "note": "Leonardo da Vinci: volto, capelli e barba dal disegno di Torino, che la tradizione chiama autoritratto e che molti studiosi mettono in dubbio; a Milano era piu giovane, quindi barba castana. La torre del castello e quella di oggi, ricostruita nel 1905. DA FARE: notte.sh 208 /root/f208, prova.sh, disegna.sh."
+   "da": "2026-12-29T21:54+01:00",
+   "note": "56 secondi, volume -18.3 LUFS, picchi -2.6 dB. Fotogrammi con le scritte guardati. In gioco/leonardo.mp4."
   },
   {
    "livello": 209,
