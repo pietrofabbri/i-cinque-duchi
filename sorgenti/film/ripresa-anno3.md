@@ -1,4 +1,7 @@
 # Film del terzo anno: da dove riprendere
-Scritti e in fila: 3-1 … 3-15. Da provare ancora in anteprima: 3-15 (`prova.sh 315 … corte3 alessandria camerino`), 3-14 scena 'missione', 3-13 etichette del cavallo.
-Prossimo: 3-16 Gutenberg. Volto pronto: `ritratti/gutenberg-incisione.jpg`, `punti/gutenberg.npz` (cappello di pelo, barba lunghissima; incisione dell'Ottocento, da un'immagine inventata del Cinquecento). Poi 3-17 Josquin: `ritratti/josquin-incisione.jpg` (turbante; incisione del 1611).
-Numeri di cassa già usati: 22, 7, 3, 19, 11, 26, 14, 29, 17, 20, 8, 13, 18, 28. Il numero 1 è del film 30.
+Scritti, provati in anteprima e in fila tutti e trenta, 3-1 … 3-30 (`attrezzi/coda.txt`). Li produce uno alla volta `/root/tutti.sh`, dopo quelli del secondo anno; se la macchina è nuova, rifare i pacchetti `figure_dati.js` con `figure3NN.py` ed `esporta.py`.
+Da fare a film finito: guardare `rivedi.jpg`, ascolto a parole, volume, `chiuso.sh`.
+Numeri di cassa: tutti usati tranne il 27; il 30 è l'ultima, l'1 è la valigia vuota.
+
+## Scritto a memoria, da verificare
+Rinoceronte di Dürer (dettagli del disegno), primo libro in corsivo (Virgilio, 1501), Indice del 1559, privilegi di dieci anni, Tommaso a Parigi, dettagli del Decameron, tavolette per scrivere di Carlo Magno (Eginardo), lettere di Isabella (migliaia), Gutenberg (circa 180 Bibbie), Huffman 1952, Markdown 2004, Josquin 1505, Alcuino 799, Capitulare de villis, dedica di Machiavelli.
