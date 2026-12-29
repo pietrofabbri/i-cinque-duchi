@@ -178,3 +178,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - «Ed Elea, è bella?» il programma capisce «Edelia»: ascoltarla
 - «Cincinnato» il programma capisce «Cincenato»
+
+## Film 207, Cincinnato a Tuscolo
+
+- il racconto di Cincinnato viene da Livio, scritto secoli dopo: il bollino «vero» vale per la tradizione, non per ogni gesto
+- il teatro di Tuscolo sullo sfondo è una scelta nostra
