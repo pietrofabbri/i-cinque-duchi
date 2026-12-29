@@ -163,3 +163,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - riconoscimento: tutte le battute riconosciute
 - i nomi Remo e Romolo sotto le due colline restano coperti dalla scritta mentre si parla
 - il volto di Romolo è immaginato; il Campidoglio è quello di oggi
+
+## Film 204, Cassiodoro e le righe del foglio
+
+- La riga «volta pagina» sfiora i sottotitoli
+- Da ascoltare: «Copio la riga», detta molto in fretta
