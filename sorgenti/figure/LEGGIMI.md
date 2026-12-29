@@ -99,6 +99,7 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Johannes Gutenberg (film 316) | incisione tarda (Commons, Gutenberg.jpg): il volto è immaginato, dal vero non esiste nessun ritratto | `gutenberg-incisione.jpg` |
 | Josquin Desprez (film 317) | **Volto in parte inventato**: turbante e veste dalla xilografia del 1611 (Commons, Josquin_des_Prez.jpg), lineamenti di un cortigiano di Schifanoia | `josquin-incisione.jpg`, `schifanoia-marzo.jpg` |
 | Miguel de Cervantes (film 318) | ritratto attribuito a Juan de Jáuregui (Commons, Cervantes_Jáuregui.jpg): non è certo che sia lui | `cervantes-jauregui.jpg` |
+| Erasmo da Rotterdam (film 319) | ritratto dal vero di Hans Holbein il Giovane, 1523 (Commons, Holbein-erasmus.jpg) | `erasmo-holbein.jpg` |
 | Il muratore e il contadino (film 230) | volti inventati, rappresentano chi ha costruito strade e mura | — |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.
