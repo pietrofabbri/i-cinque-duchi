@@ -35,7 +35,6 @@ documenti collegati: dati/tappe-nuove/tappa-2-19.js, sorgenti/film/tappa-2-19
 ## Da verificare
 
 - **Muzio e il segretario; Tullo Ostilio colpito dal fulmine:** il secondo è in Plinio, il primo a memoria da Livio.
-- **La tomba chiusa per il fiato dei visitatori:** Wikipedia dice solo «per tutelarne le pitture»; il fiato è una nostra spiegazione.
 - **Antonio Musa e Augusto:** a memoria.
 - **Erodoto, «riferire ma non credere»:** a memoria, VII, 152, con parole nostre.
 - **L'aglione, il bucchero cotto senza aria:** a memoria.

@@ -61,7 +61,7 @@ const PRV219 = {
     { t: 'scegli', d: 'Caso nuovo. Un «gastroenterologo» studia gastér, la pancia, ed énteron, l’intestino. E uno «stomatologo»?', o: [[null, 'la bocca', 1], [null, 'lo stomaco', 0, 'Sembra. Ma stóma è la bocca.'], [null, 'gli stormi di uccelli', 0, 'Quello è l’ornitologo.']], si: 'Il nome sembra dire una cosa e ne dice un’altra. Anche qui, si controlla.' }] },
   // proposta: nessuna scheda della tappa 2-19 indica un articolo. La Tomba della Scimmia fu chiusa nel 1979 per salvare le pitture
   COST: { chi: 'Costituzione, articolo 9', ruolo: 'Due domande senza risposta giusta', ico: [], che: '', passi: [
-    { t: 'leggi', ic: 'libro', d: 'L’articolo 9 dice che la Repubblica promuove la cultura e la ricerca, e protegge il paesaggio e le opere del passato. Dal 2022 anche l’ambiente. Nel 1979 la Tomba della Scimmia fu chiusa: il fiato dei visitatori rovinava i colori. Oggi si entra in pochi, e per poco.' },
+    { t: 'leggi', ic: 'libro', d: 'L’articolo 9 dice che la Repubblica promuove la cultura e la ricerca, e protegge il paesaggio e le opere del passato. Dal 2022 anche l’ambiente. Nel 1979 la Tomba della Scimmia fu chiusa per proteggere i colori. Oggi si entra in pochi, e per poco.' },
     { t: 'rifletti', d: 'Un dipinto si rovina se la gente lo guarda. Che cosa fai?', o: [
       ['lo chiudo', 'E a chi serve, se nessuno lo vede?'],
       ['si entra in pochi', 'Chi sceglie i pochi?'],
