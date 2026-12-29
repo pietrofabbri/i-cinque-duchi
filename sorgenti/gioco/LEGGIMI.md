@@ -46,5 +46,6 @@ Nelle prove di scrittura (`t: 'scrivi'`) la tappa dice che cosa controllare, con
 - **File:** `dati/tappe-nuove/tappa-2-NN.js`, `src/tappe/luogo-2-NN.js`, uscita `gioco/tappe/2-NN.js`. Comando: `python3 tappa.py 2NN figure_dati.js ospite`.
 - **Ercole e Isabella** stanno in un file solo per tutto l'anno, `gioco/tappe/anno-2.js`, fatto con `python3 anno.py 2 figure_dati.js ercole1 isabella`.
 - **`fuori: 1`** nel luogo toglie le case di Ferrara. **`mare: 1`** toglie anche il pavimento rotondo. **`gracchi: 1`** cambia i piccioni in gracchi.
+- Nelle prove, `righe: 'prima\n      seconda'` mostra ordini su più righe con i rientri.
 - `proprio: 1`: il nome breve del luogo tiene la maiuscola («Gira per il Campidoglio»).
 - **Superfici grandi:** il mondo si piega un po' con la distanza. Mare e terreni vanno fatti con `PlaneGeometry` a molti quadretti, non con una `box` sola, altrimenti sembrano sollevati.
