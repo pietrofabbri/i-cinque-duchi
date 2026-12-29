@@ -188,3 +188,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - «Ciao» del Lettore è brevissimo: ascoltarlo
 - «Tuo padre»: Leonardo parla a Isabella, davanti a Ercole
+
+## Film 209, Cicerone
+
+- In «E forse gli piace» il «gli» si sente quasi «li».
+- La battuta è veloce: ascoltarla.
