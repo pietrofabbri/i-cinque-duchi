@@ -77,3 +77,5 @@
 320 bellini3 8 comune lettore corte3 alessandria camerino
 321 carlo3 8 comune lettore corte3 carta2 palatina
 322 boccaccio 10 comune lettore corte3 alessandria certaldo
+323 tommaso 14 comune lettore corte3 alessandria sangiacomo
+324 durer 14 comune lettore corte3 alessandria norimberga
