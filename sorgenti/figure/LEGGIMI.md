@@ -105,6 +105,8 @@ La forma e i colori del volto vengono dal dipinto. Corpo, vestiti, mani e capell
 | Giovanni Boccaccio (film 322) | affresco di Andrea del Castagno, circa 1450, dipinto dopo la sua morte (Commons, Andrea_del_Castagno_Giovanni_Boccaccio_c_1450.jpg) | `boccaccio-andrea-del-castagno.jpg` |
 | Tommaso d'Aquino (film 323) | polittico di Carlo Crivelli, 1476, dipinto due secoli dopo la sua morte (Commons, St-thomas-aquinas.jpg) | `tommaso-crivelli.jpg` |
 | Albrecht Dürer (film 324) | autoritratto del 1500 (Commons, Albrecht_Dürer_-_1500_self-portrait) | `durer-1500.jpg` |
+| Aldo Manuzio (film 325) | affresco nella cappella dei Pio a Carpi, ritenuto il suo ritratto (Commons, Aldo_Pio_Manuzio.jpg) | `manuzio-carpi.jpg` |
+| William Caxton (film 326) | **Volto immaginato.** Nessun ritratto sicuro. I tratti sono di un cortigiano del corteo di aprile | `schifanoia-aprile-palio.jpg` |
 | Il muratore e il contadino (film 230) | volti inventati, rappresentano chi ha costruito strade e mura | — |
 
 Se di una persona non si trova nessun ritratto, il volto si inventa e lo si scrive qui.

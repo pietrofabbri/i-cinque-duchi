@@ -79,3 +79,5 @@
 322 boccaccio 10 comune lettore corte3 alessandria certaldo
 323 tommaso 14 comune lettore corte3 alessandria sangiacomo
 324 durer 14 comune lettore corte3 alessandria norimberga
+325 manuzio 14 comune lettore corte3 alessandria aldina
+326 caxton 14 comune lettore corte3 alessandria westminster
