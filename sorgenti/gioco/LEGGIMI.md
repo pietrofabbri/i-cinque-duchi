@@ -1,5 +1,5 @@
 ---
-titolo: "Sorgenti del gioco nuovo (tutorial, tappe 1-1, 1-2, 1-4, 1-5, 1-6 e 1-7)"
+titolo: "Sorgenti del gioco nuovo (tutorial, tappe 1-1, 1-2 e dalla 1-4 in avanti)"
 tipo: piano
 versione: 0.2
 data: 2026-12-27
@@ -37,5 +37,6 @@ Nelle prove di scrittura (`t: 'scrivi'`) la tappa dice che cosa controllare, con
 ## Registro delle modifiche
 
 - **0.2** (27/12/2026): le tappe nuove stanno in file separati; aggiunte la tappa 1-4, il chiostro di San Romano, la 1-5, il vicolo del Chiozzino, la 1-6, il MEIS, e la 1-7, il Palazzo Municipale.
+- **0.3** (dal 29/12/2026): la 1-8, il Castello Estense, e le successive. L’elenco aggiornato è in `gioco/tappe/`; per ognuna c’è una scheda in `docs/tappe-nuove/`.
 
 - **0.1** (26/12/2026): sorgenti portati da «5d grafica e giochi»; aggiunto il film della tappa 1-1.
