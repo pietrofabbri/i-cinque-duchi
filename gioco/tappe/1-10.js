@@ -58,7 +58,7 @@ const PRV10 = {
     { t: 'scegli', d: 'Caso nuovo. μικρός vuol dire piccolo, σκοπέω guardo. A che cosa serve un microscopio?', o: [[null, 'a guardare le cose piccole', 1], [null, 'a rimpicciolire', 0, 'Lo strumento guarda. Chi è piccolo?'], [null, 'a guardare lontano', 0, 'Lontano è τῆλε: telescopio.']], si: 'Con due parole greche hai aperto una parola italiana.' }] },
   // proposta: nessuna scheda della tappa 1-10 indica un articolo
   COST: { chi: 'Costituzione, articolo 15', ruolo: 'Due domande senza risposta giusta', ico: [], che: '', passi: [
-    { t: 'leggi', ic: 'chiave', d: '«La libertà e la segretezza della corrispondenza e di ogni altra forma di comunicazione sono inviolabili.»' },
+    { t: 'leggi', ic: 'libro', d: '«La libertà e la segretezza della corrispondenza e di ogni altra forma di comunicazione sono inviolabili.»' },
     { t: 'rifletti', d: 'Un genitore può leggere i messaggi sul telefono del figlio?', o: [
       ['sì', 'Per proteggerlo. Glielo dice prima o lo fa di nascosto?'],
       ['no', 'E se ha paura che sia in pericolo?'],
