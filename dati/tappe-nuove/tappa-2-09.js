@@ -86,7 +86,7 @@ const RIC209 = {
   LA: { d: '«Ad bibendum» vuol dire…', o: [[null, 'per bere', 1], [null, 'del bere', 0, 'Quello è «bibendi».'], [null, 'al bambino', 0, 'Ancora questo bambino.']], si: 'Ad più -ndum: per fare.' },
   EN: { d: 'There isn’t … music.', o: [[null, 'any', 1], [null, 'some', 0, 'Con il no, any.'], [null, 'a few', 0, 'La musica non si conta.']], si: 'Any, con il no.' },
   LIS: { d: 'Per tanti segni il passato sta…', o: [[null, 'dietro la spalla', 1], [null, 'davanti', 0, 'Lì c’è domani.'], [null, 'sotto i piedi', 0, 'Lì ci sono gli archeologi.']], si: 'Alle spalle.' },
-  EL: { d: '«ἵνα» dice…', o: [[null, 'lo scopo', 1], [null, 'il tempo', 0, 'Quello è ὅτε, quando.'], [null, 'il posto', 0, 'Più tardi lo dirà anche. Qui no.']], si: 'Per, affinché.' } };
+  EL: { d: '«ἵνα» dice…', o: [[null, 'lo scopo', 1], [null, 'il tempo', 0, 'Quello è ὅτε, quando.'], [null, 'il posto', 0, 'In Omero dice anche quello. Qui no.']], si: 'Per, affinché.' } };
 const PARLATO209 = {
   entra: [['cicerone', 'Ho scritto ad Attico. Non risponde.'], ['ercole', 'Lettore, dov’è la lettera?'], ['lettore', 'Nella casella di Attio.'], ['isabella', 'Attio? Manca una C!'], ['cicerone', 'Quindi Attio legge la mia posta!']],
   esce: [['isabella', 'Ora i nomi sono giusti. Tutte le lettere.'], ['ercole', 'E Attio?'], ['cicerone', 'Mi ha risposto. Scrive meglio di Attico, purtroppo.'], ['cicerone', 'Andate da Cornelia. Le sue lettere vanno prese in ordine.']] };
