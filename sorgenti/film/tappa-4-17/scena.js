@@ -1,7 +1,7 @@
 // ===== ANNO 4, PRIMA DELLA TAPPA 4-17: Ambedkar, entità, attributi, relazioni =====
 const amb = persona('ambedkar');
 function rett4(x, y, w, h, c, a, f = '#fbf6e8') { X.save(); X.globalAlpha *= a; X.fillStyle = f; X.strokeStyle = c; X.lineWidth = 6; X.beginPath(); X.roundRect(x - w / 2, y - h / 2, w, h, 12); X.fill(); X.stroke(); X.restore(); }
-function riga417(t) { const D = DUR.riga, [a, b] = PARLA.ambedkar2, w = b - a, q0 = sm(a - .2, a + .3, t), q1 = sm(a + w * .10, a + w * .26, t), q2 = sm(a + w * .36, a + w * .52, t), q3 = sm(a + w * .84, b, t), al = q2 * (1 - .72 * q3); tavolo(); inquadra(mix(1.0, 1.03, sm(0, D, t)), 640, 318, () => { foglioCarta(30, 0, 1250, 612, 459, '#f1ead6');
+function riga417(t) { const D = DUR.riga, [a, b] = PARLA.ambedkar2, w = b - a, q0 = sm(a - .2, a + .3, t), q1 = sm(a + w * .10, a + w * .26, t), q2 = sm(a + w * .36, a + w * .52, t), q3 = sm(a + w * .84, b, t), al = q2 * (1 - .72 * q3); tavolo(); inquadra(mix(0.9, 0.927, sm(0, D, t)), 640, 381, () => { foglioCarta(30, 0, 1250, 612, 459, '#f1ead6');
   const L = (x0, y0, x1, y1, k, c = INK4) => { if (k <= 0) return; X.save(); X.globalAlpha = Math.min(1, k * 2); X.strokeStyle = c; X.lineWidth = 6; X.beginPath(); X.moveTo(x0, y0); X.lineTo(mix(x0, x1, k), mix(y0, y1, k)); X.stroke(); X.restore(); };
   L(360, 200, 520, 200, q1); L(760, 200, 920, 200, q1); L(230, 250, 230, 366, q2 > 0 ? q2 * (1 - .72 * q3) : 0, ROS4);
   rett4(230, 200, 270, 104, BLU4, q0); scr4('persona', 230, 217, 52, BLU4, q0); rett4(1040, 200, 240, 104, BLU4, q0); scr4('vasca', 1040, 217, 52, BLU4, q0);

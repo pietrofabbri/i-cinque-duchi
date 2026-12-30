@@ -12,7 +12,7 @@ const K5 = {
   posto(S, luce = [.42, .62, .66]) { piazzaVuota(); st.pu.uVarco.value = 9; viaTutti(); LET.G.visible = false; B0.visible = false; PAG_.visible = false; luceSu(1); sole(luce); for (const o of [B0, PAG_, MAC, ...SCIA, ...GOCCE]) S.add(o); U.uPlayer.value.set(0, 1.8, 3); } };
 const rip5 = (S, n, t, a, b, c, d, f = 50) => { const k = sm(0, DUR[n], t); ripresa(S, L3(a, b, k), L3(c, d, k), f); };
 const ges5 = (k, t, bs = .3, bd = .3, as = .3, ad = .6) => { const g = dice(k, t); return somma(parla(k, t), { bs: bs + as * g, bd: bd + ad * g }); };
-const foglio5 = (n, t, seme, f, c = '#f3ead2') => { tavolo(); inquadra(mix(1.0, 1.035, sm(0, DUR[n], t)), 640, 318, () => { foglioCarta(30, 0, 1250, 612, seme, c); f(); }); };
+const foglio5 = (n, t, seme, f, c = '#f3ead2') => { tavolo(); inquadra(mix(0.9, 0.931, sm(0, DUR[n], t)), 640, 381, () => { foglioCarta(30, 0, 1250, 612, seme, c); f(); }); };
 const apre5 = (t, da, k = .5) => { const a = sm(da, da + 1.2, t); if (a <= 0) return; X.save(); X.globalCompositeOperation = 'screen'; X.globalAlpha = k * a; const g = X.createRadialGradient(430, 350, 20, 430, 350, 420); g.addColorStop(0, '#ffdf9a'); g.addColorStop(1, 'rgba(0,0,0,0)'); X.fillStyle = g; X.fillRect(0, 0, FW, FH); X.restore(); };
 // la scena in cui il Lettore dice il verso e la tenda si accende: uguale di posto, diversa di colore e di compagnia
 const legge5 = (n, k, t, tela, altri) => { const a = PARLA[k][1] - .9; tende5({ tela: t > a ? tela : null, acqua: ACQUA5 }); lett5(-3.9, -3.3, -.2, k, t, { guarda: [-.4 * sm(a, a + .6, t), .1] }); altri && altri(); rip5(TEN5, n, t, [-4.0, 3.0, 4.9], [-5.0, 2.9, 3.0], [-4.9, 2.1, -5], [-5.9, 2.1, -5], 54); lume5(420, 370, .74); apre5(t, a); };

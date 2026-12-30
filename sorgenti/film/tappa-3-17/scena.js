@@ -1,7 +1,7 @@
 // ===== ANNO 3, PRIMA DELLA TAPPA 3-17: Josquin, note dalle vocali e suono a misure =====
 const alf = persona('alfonso'), lucr = persona('lucrezia'), jos = persona('josquin');
 const scr317 = (s, x, y, f, c, a = 1, al = 'center') => { X.globalAlpha = clamp(a, 0, 1); X.fillStyle = c; X.font = f; X.textAlign = al; X.fillText(s, x, y); X.globalAlpha = 1; };
-const A317 = s => `700 ${s}px Atkinson`, carta317 = f => { tavolo(); inquadra(1.02, 640, 318, () => { foglioCarta(50, 0, 1230, 612, 417, '#f3ead2'); f(); }); };
+const A317 = s => `700 ${s}px Atkinson`, carta317 = f => { tavolo(); inquadra(0.918, 640, 381, () => { foglioCarta(50, 0, 1230, 612, 417, '#f3ead2'); f(); }); };
 // le vocali: nota, altezza sul rigo. ut 0, re 1, mi 2, fa 3
 const VOC317 = [['re', 1], ['ut', 0], ['re', 1], ['ut', 0], ['re', 1], ['fa', 3], ['mi', 2], ['re', 1]], TIT317 = 'Hercules dux Ferrarie', QV = [...TIT317].map((c, i) => 'aeiou'.includes(c) ? i : -1).filter(i => i >= 0);
 const T0317 = .9, DT317 = .55;

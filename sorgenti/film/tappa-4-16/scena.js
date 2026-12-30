@@ -1,6 +1,6 @@
 // ===== ANNO 4, PRIMA DELLA TAPPA 4-16: Ashoka, dato, informazione, archivio =====
 const ash = persona('ashoka');
-function dato416(t) { const D = DUR.dato, [a, b] = PARLA.ashoka2, w = b - a, q1 = sm(.05, .4, t), q2 = sm(a + w * .34, a + w * .46, t), q3 = sm(a + w * .72, a + w * .86, t); tavolo(); inquadra(mix(1.0, 1.03, sm(0, D, t)), 640, 318, () => { foglioCarta(30, 0, 1250, 612, 458, '#ecd9ae');
+function dato416(t) { const D = DUR.dato, [a, b] = PARLA.ashoka2, w = b - a, q1 = sm(.05, .4, t), q2 = sm(a + w * .34, a + w * .46, t), q3 = sm(a + w * .72, a + w * .86, t); tavolo(); inquadra(mix(0.9, 0.927, sm(0, D, t)), 640, 381, () => { foglioCarta(30, 0, 1250, 612, 458, '#ecd9ae');
   const pietra = (x, y, W, H, k, c = '#c9b79a') => { X.save(); X.globalAlpha = k; X.fillStyle = c; X.strokeStyle = '#4a3a2c'; X.lineWidth = 6; X.beginPath(); X.moveTo(x - W / 2, y + H); X.lineTo(x - W / 2 + 6, y + 26); X.quadraticCurveTo(x - W / 2 + 16, y, x - W * .2, y + 4); X.quadraticCurveTo(x, y - 12, x + W * .24, y + 2); X.quadraticCurveTo(x + W / 2 - 4, y + 4, x + W / 2 - 6, y + 34); X.lineTo(x + W / 2, y + H); X.closePath(); X.fill(); X.stroke(); X.restore(); };
   pietra(200, 180, 210, 220, q1); scr4('8', 200, 332, 120, INK4, q1); scr4('dato', 200, 478, 46, ROS4, q1);
   if (q2 > 0) { pietra(560, 180, 330, 220, q2); scr4('8 anni', 560, 280, 64, INK4, q2); scr4('di regno', 560, 350, 56, INK4, q2); scr4('informazione', 560, 478, 46, BLU4, q2); }

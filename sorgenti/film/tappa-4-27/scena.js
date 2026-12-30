@@ -2,7 +2,7 @@
 const nig = persona('nightingale');
 // i suoi numeri, da aprile 1854 a marzo 1855: malattie, ferite. L'area dello spicchio e' proporzionale ai morti
 const NM = [['apr', 1, 0], ['mag', 12, 0], ['giu', 11, 0], ['lug', 359, 0], ['ago', 828, 1], ['set', 788, 81], ['ott', 503, 132], ['nov', 844, 287], ['dic', 1725, 114], ['gen', 2761, 83], ['feb', 2120, 42], ['mar', 1205, 32]];
-function spi427(t) { const D = DUR.spicchi, [a, b] = PARLA.nightingale2, [c, d] = PARLA.nightingale3, gen = d + .7; tavolo(); inquadra(mix(1.0, 1.03, sm(0, D, t)), 640, 318, () => { foglioCarta(30, 0, 1250, 612, 471, '#f3ead2');
+function spi427(t) { const D = DUR.spicchi, [a, b] = PARLA.nightingale2, [c, d] = PARLA.nightingale3, gen = d + .7; tavolo(); inquadra(mix(0.9, 0.927, sm(0, D, t)), 640, 381, () => { foglioCarta(30, 0, 1250, 612, 471, '#f3ead2');
   const cx = 470, cy = 268, R = v => Math.sqrt(v / 2761) * 222, sp = (i, r0, r1, col, al) => { const g0 = -Math.PI * .5 + (i - 3) * TAU / 12, g1 = g0 + TAU / 12; X.save(); X.globalAlpha = al; X.fillStyle = col; X.strokeStyle = INK4; X.lineWidth = 4; X.lineJoin = 'round'; X.beginPath(); X.moveTo(cx + r0 * Math.cos(g0), cy + r0 * Math.sin(g0)); X.arc(cx, cy, r1, g0, g1); X.arc(cx, cy, Math.max(.5, r0), g1, g0, true); X.closePath(); X.fill(); X.stroke(); X.restore(); };
   // i dodici raggi, poi gli spicchi: prima grigi (il mese), poi divisi per causa
   const e = sm(.2, .8, t); X.save(); X.globalAlpha = .35 * e; X.strokeStyle = INK4; X.lineWidth = 2; for (let i = 0; i < 12; i++) { const g = -Math.PI * .5 + (i - 3) * TAU / 12; X.beginPath(); X.moveTo(cx, cy); X.lineTo(cx + 232 * Math.cos(g), cy + 232 * Math.sin(g)); X.stroke(); } X.restore();

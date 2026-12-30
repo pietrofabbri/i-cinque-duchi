@@ -14,5 +14,5 @@ const INQ = [
   ['stanza', t => { woolsthorpe5(); nwt(WOO5, .1, -3.2, .1, ges5('newton0', t)); rip5(WOO5, 'stanza', t, [-2.2, 3.2, 5.4], [.4, 2.7, 1.5], [.2, 2.4, -7], [.6, 2.3, -7], 52); lumeA(); }],
   ['curva', t => curva503(t)],
   ['storto', t => storto503(t)],
-  ['riga', t => { const [a] = PARLA.leonora1; tavolo(); inquadra(mix(1.0, 1.04, sm(0, DUR.riga, t)), 640, 318, () => { foglioCarta(30, 20, 1250, 560, 506, '#fbf3df'); forse5(t, a + .3, '8', '3', 'Leonora', 'scosse di stanotte', 20); }); }],
+  ['riga', t => { const [a] = PARLA.leonora1; tavolo(); inquadra(mix(0.9, 0.936, sm(0, DUR.riga, t)), 640, 381, () => { foglioCarta(30, 20, 1250, 560, 506, '#fbf3df'); forse5(t, a + .3, '8', '3', 'Leonora', 'scosse di stanotte', 20); }); }],
   ['titolo', t => titolo(t, () => INQ[2][2](DUR.stanza), 'Sbagliato, ma da che parte?', 'Quinto anno, terza tappa. Isaac Newton')]].map(([n, f]) => [DUR[n], n, f]);

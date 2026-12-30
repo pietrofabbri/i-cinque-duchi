@@ -1,7 +1,7 @@
 // ===== ANNO 4, PRIMA DELLA TAPPA 4-13: Ipazia, le formule scritte bene =====
 const ipa = persona('ipazia');
 // in alto la riga storta (un tassello e' fuori posto e la parentesi resta aperta), sotto la stessa rimessa in ordine
-function formula413(t) { const D = DUR.formula, [a, b] = PARLA.ipazia2, w = b - a, no = sm(.5, .9, t), P = [['(', ROS4], ['3', BLU4], ['+', '#a8602c'], ['4', BLU4], [')', ROS4], ['×', '#a8602c'], ['2', BLU4]], ST = [0, 1, 2, 5, 3, 6]; tavolo(); inquadra(mix(1.0, 1.03, sm(0, D, t)), 640, 318, () => { foglioCarta(30, 0, 1250, 612, 455, '#f3ead2');
+function formula413(t) { const D = DUR.formula, [a, b] = PARLA.ipazia2, w = b - a, no = sm(.5, .9, t), P = [['(', ROS4], ['3', BLU4], ['+', '#a8602c'], ['4', BLU4], [')', ROS4], ['×', '#a8602c'], ['2', BLU4]], ST = [0, 1, 2, 5, 3, 6]; tavolo(); inquadra(mix(0.9, 0.927, sm(0, D, t)), 640, 381, () => { foglioCarta(30, 0, 1250, 612, 455, '#f3ead2');
   const tess = (x, y, i, e, s = 1) => { if (e <= 0) return; const [z, c] = P[i]; X.save(); X.globalAlpha = e; X.translate(x, y); X.scale(s, s); X.fillStyle = '#fbf6e8'; X.strokeStyle = c; X.lineWidth = 6; X.beginPath(); X.roundRect(-52, -56, 104, 112, 14); X.fill(); X.stroke(); X.restore(); scr4(z, x, y + 24, 72 * s, c, e); };
   const e0 = sm(.05, .4, t); ST.forEach((i, k) => tess(265 + k * 122, 128, i, e0)); if (no > 0) { X.save(); X.globalAlpha = no; X.strokeStyle = ROS4; X.lineWidth = 14; X.lineCap = 'round'; X.beginPath(); X.moveTo(1040, 96); X.lineTo(1100, 160); X.moveTo(1100, 96); X.lineTo(1040, 160); X.stroke(); X.restore(); }
   // numero, segno, numero: prima 3 + 4, poi le parentesi, poi × 2

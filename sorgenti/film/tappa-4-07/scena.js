@@ -1,7 +1,7 @@
 // ===== ANNO 4, PRIMA DELLA TAPPA 4-7: Leibniz, un ordine e tre modi =====
 const lei = persona('leibniz');
 // un biglietto «sette per sei» scende a tre: sassolini, penna, macchina. Poi da tutti esce 42
-function comando407(t) { const D = DUR.comando, [a, b] = PARLA.leibniz2, w = b - a, C = [BLU4, ROS4, '#8a5f1c']; tavolo(); inquadra(mix(1.0, 1.03, sm(0, D, t)), 640, 318, () => { foglioCarta(30, 0, 1250, 612, 448, '#f3ead2'); const e = sm(.05, .4, t), q = sm(a + w * .12, a + w * .42, t), l = sm(a + w * .50, b + 1.0, t), r = sm(b + .7, b + 1.1, t);
+function comando407(t) { const D = DUR.comando, [a, b] = PARLA.leibniz2, w = b - a, C = [BLU4, ROS4, '#8a5f1c']; tavolo(); inquadra(mix(0.9, 0.927, sm(0, D, t)), 640, 381, () => { foglioCarta(30, 0, 1250, 612, 448, '#f3ead2'); const e = sm(.05, .4, t), q = sm(a + w * .12, a + w * .42, t), l = sm(a + w * .50, b + 1.0, t), r = sm(b + .7, b + 1.1, t);
   X.save(); X.globalAlpha = e; X.fillStyle = VER4; X.beginPath(); X.roundRect(480, 34, 320, 92, 18); X.fill(); X.restore(); scr4('7 × 6', 640, 98, 60, '#fbf6e8', e);
   for (let i = 0; i < 3; i++) { const x = 235 + i * 405; X.save(); X.strokeStyle = VER4; X.lineWidth = 8; X.lineCap = 'round'; X.beginPath(); X.moveTo(640 + (i - 1) * 80, 130); X.lineTo(mix(640 + (i - 1) * 80, x, q), mix(130, 196, q)); if (q > 0) X.stroke(); X.globalAlpha = sm(.8, 1, q); X.fillStyle = '#fbf6e8'; X.strokeStyle = C[i]; X.lineWidth = 7; X.beginPath(); X.roundRect(x - 178, 200, 356, 244, 18); X.fill(); X.stroke(); X.restore(); if (q < .9) continue;
     if (i === 0) { const n = Math.round(42 * l); for (let k = 0; k < n; k++) { X.fillStyle = k % 2 ? '#4c7fa8' : BLU4; X.beginPath(); X.ellipse(x - 132 + (k % 7) * 44, 232 + Math.floor(k / 7) * 36, 15, 12, k, 0, 7); X.fill(); } }

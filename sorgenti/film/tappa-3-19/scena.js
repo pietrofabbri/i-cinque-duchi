@@ -2,7 +2,7 @@
 const alf = persona('alfonso'), lucr = persona('lucrezia'), era = persona('erasmo');
 const scr319 = (s, x, y, f, c, a = 1, al = 'center') => { X.globalAlpha = clamp(a, 0, 1); X.fillStyle = c; X.font = f; X.textAlign = al; X.fillText(s, x, y); X.globalAlpha = 1; };
 // a sinistra il testo con i segni in rosso, a destra come si legge
-function segni319(t) { const [a, b] = PARLA.lettore1, w = b - a, e1 = sm(a + w * .52, a + w * .62, t), e2 = sm(a + w * .84, a + w * .94, t), IN = '#2c211b', RO = '#a3202f'; tavolo(); inquadra(1.02, 640, 318, () => { foglioCarta(50, 0, 1230, 612, 419, '#f3ead2');
+function segni319(t) { const [a, b] = PARLA.lettore1, w = b - a, e1 = sm(a + w * .52, a + w * .62, t), e2 = sm(a + w * .84, a + w * .94, t), IN = '#2c211b', RO = '#a3202f'; tavolo(); inquadra(0.918, 640, 381, () => { foglioCarta(50, 0, 1230, 612, 419, '#f3ead2');
   X.fillStyle = '#fbf6e8'; X.strokeStyle = '#8c7a62'; X.lineWidth = 5; for (const x of [110, 690]) { X.beginPath(); X.roundRect(x, 84, 480, 390, 10); X.fill(); X.stroke(); }
   const riga = (y, P, x = 146) => { for (const [s, c, f] of P) { X.font = f; scr319(s, x, y, f, c, 1, 'left'); X.font = f; x += X.measureText(s).width; } }, M = '700 50px Atkinson', N = '400 50px Atkinson'; riga(172, [['# ', RO, M], ['Proverbi', IN, N]]); riga(300, [['**', RO, M], ['Affrettati', IN, N], ['**', RO, M]]); riga(370, [['lentamente.', IN, N]]);
   const D = 726; scr319('# Proverbi', D, 172, N, IN, 1 - e1, 'left'); scr319('Proverbi', D, 184, '700 82px Atkinson', IN, e1, 'left'); scr319('**Affrettati**', D, 300, N, IN, 1 - e2, 'left'); scr319('Affrettati', D, 300, '700 54px Atkinson', IN, e2, 'left'); scr319('lentamente.', D, 370, N, IN, 1, 'left');

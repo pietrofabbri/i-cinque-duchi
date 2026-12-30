@@ -1,7 +1,7 @@
 // ===== ANNO 4, PRIMA DELLA TAPPA 4-12: Confucio, dove si taglia =====
 const cnf = persona('confucio');
 // una striscia di dieci lettere; le forbici tagliano in due punti diversi
-function taglio412(t) { const D = DUR.taglio, [a, b] = PARLA.confucio2, w = b - a, P = 'ERAPERDONO', q1 = sm(a + w * .04, a + w * .16, t), q2 = sm(a + w * .54, a + w * .66, t); tavolo(); inquadra(mix(1.0, 1.03, sm(0, D, t)), 640, 318, () => { foglioCarta(30, 0, 1250, 612, 454, '#f3ead2');
+function taglio412(t) { const D = DUR.taglio, [a, b] = PARLA.confucio2, w = b - a, P = 'ERAPERDONO', q1 = sm(a + w * .04, a + w * .16, t), q2 = sm(a + w * .54, a + w * .66, t); tavolo(); inquadra(mix(0.9, 0.927, sm(0, D, t)), 640, 381, () => { foglioCarta(30, 0, 1250, 612, 454, '#f3ead2');
   const striscia = (y, tagli, q, c, e) => { if (e <= 0) return; let x = 640 - 10 * 33 - tagli.length * 23 * q; for (let i = 0; i < 10; i++) { if (tagli.includes(i)) x += 46 * q; X.save(); X.globalAlpha = e; X.fillStyle = '#fbf6e8'; X.strokeStyle = c; X.lineWidth = 4; X.fillRect(x, y, 66, 86); X.beginPath(); X.moveTo(x, y); X.lineTo(x + 66, y); X.moveTo(x, y + 86); X.lineTo(x + 66, y + 86); if (i === 0 || (tagli.includes(i) && q > .02)) { X.moveTo(x, y); X.lineTo(x, y + 86); } if (i === 9 || (tagli.includes(i + 1) && q > .02)) { X.moveTo(x + 66, y); X.lineTo(x + 66, y + 86); } X.stroke(); X.restore(); scr4(P[i], x + 33, y + 64, 60, c, e); x += 66; } };
   striscia(44, [], 0, INK4, sm(.05, .4, t)); striscia(218, [3], q1, BLU4, sm(a - .3, a, t)); striscia(400, [3, 6], q2, ROS4, sm(a + w * .44, a + w * .52, t));
   // due segni: una stretta di mano e un pacco
