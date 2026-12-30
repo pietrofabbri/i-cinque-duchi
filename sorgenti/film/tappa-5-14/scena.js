@@ -9,7 +9,7 @@ function sei514(t) { const [a, b] = PARLA.church1, w = b - a, [c, d] = PARLA.chu
 const INQ = [
   ['conta', t => { const g = dice('paggio0', t); tende5({ acqua: ACQUA5 }); leo(TEN5, -.6, -1.2, .4, ges5('leonora0', t, .3, .3, .1, .6)); pag5(3.4, -2.2, -.35, 'paggio0', t, { bs: .4 + .5 * g, bd: .4 + .5 * g }); rip5(TEN5, 'conta', t, [1.8, 3.9, 6.6], [1.8, 3.0, 4.4], [1.6, 1.4, -5], [1.6, 1.6, -5], 50); giorno5(); velo('#14101c', 1 - rampa(0, .7, t)); }],
   ['legge', t => legge5('legge', 'lettore0', t, 'grigio', () => leo(TEN5, -1.35, -3.0, -.9, { bs: .3, bd: .3 }))],
-  ['studio', t => { princeton5(t); chu(PRI5, -1.4, -3.4, .15, ges5('church0', t)); rip5(PRI5, 'studio', t, [1.0, 3.5, 5.6], [-.6, 2.7, 1.3], [-.2, 3.0, -8], [-1.0, 2.4, -8], 54); lumeA(); }],
+  ['studio', t => { princeton5(t); chu(PRI5, -1.4, -3.4, .15, ges5('church0', t)); rip5(PRI5, 'studio', t, [.7, 3.2, 3.8], [-.6, 2.6, 1.0], [-.4, 1.8, -8], [-1.0, 1.4, -8], 54); lumeA(); }],
   ['sei', t => sei514(t)],
   ['regola', t => { princeton5(t); chu(PRI5, -1.4, -3.4, .0, ges5('church3', t, .4, .4, .5, .4)); rip5(PRI5, 'regola', t, [-2.6, 2.7, .8], [-2.0, 2.8, 2.0], [-1.6, 2.5, -8], [-.8, 2.7, -8], 50); lumeA(); }],
   ['firma', t => { tende5({ acqua: ACQUA5 }); leo(TEN5, -3.1, -3.2, .05, ges5('leonora1', t, .7, .5, .1, .4)); rip5(TEN5, 'firma', t, [-2.5, 2.8, 2.6], [-2.8, 2.7, 1.3], [-2.6, 2.0, -5], [-2.9, 2.0, -5], 50); lume5(520, 400, .80); }],

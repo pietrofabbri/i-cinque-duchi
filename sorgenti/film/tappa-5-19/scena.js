@@ -7,7 +7,7 @@ function indirizzo519(t) { const [a, b] = PARLA.leonora0, w = b - a, [c, d] = PA
 const INQ = [
   ['perso', t => { const g = dice('paggio0', t), x = 1.8 + .6 * Math.sin(t * .9); tende5({ acqua: ACQUA5 }); PAC519.visible = true; PAC519.position.set(x + .02, .92, -.02); pag5(x, -.6, .4 * Math.cos(t * .9), 'paggio0', t, { bs: 1.0, bd: 1.0 }); PAC519.position.y = .92 + .02 * Math.sin(t * 8) * g; leo(TEN5, -1.4, -1.6, .5, { bs: .3, bd: .3 }); alf(TEN5, 5.4, -1.7, -.5, { bs: .3, bd: .3 }); rip5(TEN5, 'perso', t, [1.6, 3.3, 6.6], [1.9, 2.8, 5.0], [1.7, 1.8, -5], [1.9, 1.8, -5], 50); giorno5(); velo('#14101c', 1 - rampa(0, .7, t)); }],
   ['legge', t => { PAC519.visible = false; legge5('legge', 'lettore0', t, 'viola', () => pag5(-1.4, -2.6, -.9, 0, t)); }],
-  ['corsie', t => { smistamento5(t); cosa5(PAC5, 'pacchetto0', t, -1.2, 0, -1.2, .15); rip5(SMI5, 'corsie', t, [2.8, 4.0, 6.0], [-.6, 2.7, 3.6], [.2, 2.2, -8], [-.8, 1.6, -8], 54); }],
+  ['corsie', t => { smistamento5(t); cosa5(PAC5, 'pacchetto0', t, -1.2, 0, -1.2, .15); rip5(SMI5, 'corsie', t, [2.2, 3.8, 5.6], [-.7, 2.7, 4.2], [.0, .8, -8], [-.9, .2, -8], 54); }],
   ['strade', t => strade519(t)],
   ['indirizzo', t => indirizzo519(t)],
   ['titolo', t => titolo(t, () => INQ[2][2](DUR.corsie), 'In ordine sparso', 'Quinto anno, diciannovesima tappa. I pacchetti di Donald Davies')]].map(([n, f]) => [DUR[n], n, f]);

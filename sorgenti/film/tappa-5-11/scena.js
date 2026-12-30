@@ -8,7 +8,7 @@ function riga511(t) { const [a, b] = PARLA.leonora0, w = b - a, [c, d] = PARLA.l
 const INQ = [
   ['mattoni', t => { const g = dice('paggio0', t); tende5({ acqua: ACQUA5 }); pag5(-1.6, -1.9, .3, 'paggio0', t, { bs: .4 + .3 * g, bd: .4 + .6 * g }); alf(TEN5, 4.6, -2.0, -.4, ges5('alfonsoii0', t)); rip5(TEN5, 'mattoni', t, [1.4, 4.0, 6.8], [1.4, 3.1, 4.6], [1.4, 1.5, -5], [1.4, 1.6, -5], 50); giorno5(); velo('#14101c', 1 - rampa(0, .7, t)); }],
   ['legge', t => legge5('legge', 'lettore0', t, 'mare', () => pag5(-1.4, -2.6, -.9, 0, t))],
-  ['foto', t => { archivio5(); cosa5(GAT5, 'foto0', t, .5, .05, -5.4, -.06); rip5(ARC5, 'foto', t, [-2.6, 4.2, 7.0], [-.2, 2.6, 1.8], [.2, 3.4, -9], [.4, 2.3, -9], 54); }],
-  ['nome', t => { archivio5(); cosa5(GAT5, 'foto1', t, .5, .05, -5.4, .16); rip5(ARC5, 'nome', t, [1.6, 2.2, -.4], [2.8, 2.6, 2.0], [.4, 2.0, -9], [.2, 2.6, -9], 50); }],
+  ['foto', t => { archivio5(); cosa5(GAT5, 'foto0', t, .5, .05, -5.4, -.06); rip5(ARC5, 'foto', t, [-2.6, 4.2, 7.0], [-.2, 2.6, 1.8], [.2, 2.6, -9], [.4, 1.3, -9], 54); }],
+  ['nome', t => { archivio5(); cosa5(GAT5, 'foto1', t, .5, .05, -5.4, .16); rip5(ARC5, 'nome', t, [1.6, 2.2, -.4], [2.8, 2.6, 2.0], [.4, 1.0, -9], [.2, 1.7, -9], 50); }],
   ['riga', t => riga511(t)],
   ['titolo', t => titolo(t, () => INQ[3][2](DUR.nome), 'Meno quadrato', 'Quinto anno, undicesima tappa. Una foto fra quattordici milioni')]].map(([n, f]) => [DUR[n], n, f]);

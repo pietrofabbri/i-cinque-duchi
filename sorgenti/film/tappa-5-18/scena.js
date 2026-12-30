@@ -6,7 +6,7 @@ function somma518(t) { const [a, b] = PARLA.leonora0, w = b - a, [c] = PARLA.leo
 const INQ = [
   ['coro', t => { const g = .5 + .4 * Math.sin(t * 6); tende5({ acqua: ACQUA5 }); alf(TEN5, 2.2, -1.0, 0, ges5('alfonsoii0', t, .9, .9, .5, .5)); leo(TEN5, -.4, -1.5, .3, { bs: g, bd: .4 }); pag5(4.6, -1.3, -.4, 0, t, { bs: 1 - g, bd: g }); lett5(-2.4, -1.8, .5, 0, t); rip5(TEN5, 'coro', t, [1.4, 3.6, 7.2], [1.5, 3.0, 5.4], [1.3, 1.8, -5], [1.5, 1.8, -5], 50); giorno5(); velo('#14101c', 1 - rampa(0, .7, t)); }],
   ['legge', t => legge5('legge', 'lettore0', t, 'giallo', () => pag5(-1.4, -2.6, -.9, 0, t))],
-  ['cavo', t => { corridoio5(); cosa5(CAV5, 'cavo0', t, -1.6, 0, -2.6, .25); rip5(COR5, 'cavo', t, [2.6, 3.6, 5.2], [-.6, 2.5, 2.4], [.4, 2.2, -8], [-.8, 1.8, -8], 54); }],
+  ['cavo', t => { corridoio5(); cosa5(CAV5, 'cavo0', t, -1.6, 0, -2.6, .25); rip5(COR5, 'cavo', t, [2.2, 3.4, 4.4], [-.6, 2.4, 2.4], [.3, 1.0, -8], [-.8, .4, -8], 54); }],
   ['turni', t => turni518(t)],
   ['somma', t => somma518(t)],
   ['titolo', t => titolo(t, () => INQ[2][2](DUR.cavo), 'Uno per volta', 'Quinto anno, diciottesima tappa. Il cavo giallo')]].map(([n, f]) => [DUR[n], n, f]);

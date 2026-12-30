@@ -11,7 +11,7 @@ function onda508(t) { const [a, b] = PARLA.leonora0, w = b - a, n = sm(a - .2, a
 const INQ = [
   ['lanterna', t => { const g = dice('paggio0', t); tende5({ acqua: ACQUA5 }); don508(t); pag5(-.7, -1.3, .45, 'paggio0', t, { bs: .4 + .3 * g, bd: .4 + .6 * g }); alf(TEN5, 3.6, -1.8, -.4, ges5('alfonsoii0', t)); const k = trema5(L3([1.2, 3.3, 6.4], [1.3, 2.9, 4.2], sm(0, DUR.lanterna, t)), t, .6 * (1 - sm(0, 1.4, t))); ripresa(TEN5, k, [1.4, 2.0, -5], 50); lume5(640, 340, .74); velo('#14101c', 1 - rampa(0, .7, t)); }],
   ['legge', t => { don508(t + 7); legge5('legge', 'lettore0', t, 'grigio', () => pag5(-1.4, -2.6, -.9, 0, t)); }],
-  ['rampa', t => { steppa5(); kor(BAJ5, -2.0, -3.7, .25, ges5('korolev0', t)); rip5(BAJ5, 'rampa', t, [-1.8, 3.6, 6.4], [-.7, 2.6, 1.7], [.9, 4.4, -10], [-.2, 2.6, -10], 54); giorno5(.16); }],
+  ['rampa', t => { steppa5(); kor(BAJ5, -2.0, -3.7, .25, ges5('korolev0', t)); rip5(BAJ5, 'rampa', t, [-1.5, 3.2, 4.0], [-.9, 2.5, 1.1], [.5, 3.0, -10], [-.4, 1.5, -10], 54); giorno5(.16); }],
   ['orbita', t => orbita508(t)],
   ['giri', t => { steppa5(); kor(BAJ5, 1.9, -4.5, -.35, ges5('korolev2', t, .4, .3, .5, .4)); rip5(BAJ5, 'giri', t, [1.0, 1.9, .4], [.5, 2.3, 1.3], [.7, 2.2, -10], [.6, 2.5, -10], 52); giorno5(.16); }],
   ['onda', t => onda508(t)],
