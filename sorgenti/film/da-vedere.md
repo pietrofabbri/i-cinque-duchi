@@ -332,3 +332,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - E con mille soldati?
 - Chi ha scritto questa storia?
+
+## Film 308, Federico II e la cassa nella cassa
+
+- Il castello è disegnato da fuori: chi lo progettò non si sa e il film non lo dice
+- Le voci hanno superato i controlli, ma la prima battuta di Alfonso ha un tono incerto: ascoltarla
