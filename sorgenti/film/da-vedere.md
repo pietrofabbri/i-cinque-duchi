@@ -262,3 +262,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - copista e Ercole I: il programma scrive «dal» e «la scritta»; sono gli stessi suoni di «dà il» e «l’ha scritta»
 - lo scrittorio viene da una miniatura di Echternach
+
+## Film 224, il disco di Leon Battista Alberti
+
+- le lettere sotto le colonnine del conteggio finiscono dietro il sottotitolo
+- la voce è solo misurata

@@ -443,11 +443,11 @@
   },
   {
    "livello": 224,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T08:29+01:00",
-   "note": "Il ritratto degli Uffizi e dipinto oltre un secolo dopo Alberti. Il messaggio della cena e inventato; i dischi veri hanno anche i numeri da 1 a 4 e lettere in ordine sparso, qui tutto e semplificato. DA FARE: notte.sh 224 /root/f224, prova.sh, disegna.sh."
+   "da": "2026-12-30T06:36+01:00",
+   "note": "47 secondi, volume -17.2 LUFS, picchi -2.9 dB. Fotogrammi con le scritte guardati. In gioco/alberti.mp4."
   },
   {
    "livello": 225,
