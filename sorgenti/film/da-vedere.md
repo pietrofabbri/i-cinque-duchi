@@ -337,3 +337,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il castello è disegnato da fuori: chi lo progettò non si sa e il film non lo dice
 - Le voci hanno superato i controlli, ma la prima battuta di Alfonso ha un tono incerto: ascoltarla
+
+## Film 309, Alessandro divide a metà
+
+- Il volto viene dai busti antichi; il cortile è inventato sul modello delle case di Pella
