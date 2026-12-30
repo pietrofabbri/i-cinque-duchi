@@ -320,3 +320,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il casco e la barba vengono dal busto antico; il volto è adattato
 - Il cantiere è disegnato da noi
+
+## Film 306, Platone e i mille nomi
+
+- Il volto viene dal busto antico; il bosco e la panca sono disegnati da noi
+- Le dieci domande per mille nomi: il conto è esatto, l’elenco è inventato
