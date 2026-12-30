@@ -360,3 +360,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il cavallo di creta è ricostruito dai disegni di Leonardo: il modello andò distrutto
 - La battuta di Alfonso sul bronzo è uno scherzo su un fatto vero
+
+## Film 314, Machiavelli cambia la dedica
+
+- Ascoltare «L’ha dipinto Dosso»: il programma ha sentito le parole staccate male
