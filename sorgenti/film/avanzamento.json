@@ -331,11 +331,11 @@
   },
   {
    "livello": 210,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T06:23+01:00",
-   "note": "Cornelia: nessun ritratto sicuro; volto vero di una donna romana senza nome, da un ritratto funebre del II secolo. Atrio dalle foto della Casa del Menandro a Pompei. Le tre lettere sono una parafrasi ridotta del frammento riportato da Cornelio Nepote, forse autentico. DA FARE: notte.sh 210 /root/f210, prova.sh, disegna.sh."
+   "da": "2026-12-30T01:22+01:00",
+   "note": "53 secondi, volume -17.5 LUFS, picchi -3.0 dB. Fotogrammi con le scritte guardati. In gioco/cornelia.mp4."
   },
   {
    "livello": 211,

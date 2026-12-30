@@ -198,3 +198,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La battuta «Al bivio fatti una domanda» va ascoltata: il programma ha sentito «bibbio»
 - Il muro della porta di Elea è semplificato
+
+## Film 210, Cornelia
+
+- la prova migliore della battuta «Qui non si capisce proprio niente» ha un piccolo suono in più: ascoltarla
+- i volti dei Gracchi non si vedono
