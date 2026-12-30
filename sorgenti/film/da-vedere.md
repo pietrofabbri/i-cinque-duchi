@@ -310,3 +310,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La battuta «Allora è l’Eufrate» è stata capita solo alla terza presa: ascoltarla
 - Il volume è un punto più alto degli altri film
+
+## Film 304, Solone e i quattro sacchi
+
+- La «difficile è scegliere» va ascoltata: il programma l’ha capita quasi bene
+- L’anno di Solone è discusso: nel film si dice «quasi seicento anni»
