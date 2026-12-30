@@ -355,11 +355,11 @@
   },
   {
    "livello": 213,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T06:36+01:00",
-   "note": "Catone: volto dal ritratto romano detto Patrizio Torlonia, che spesso si mostra come suo; non si sa chi sia davvero. Donne sole e orfani in elenchi a parte, fuori dal totale: fonti sul censimento romano. I sette nomi sono inventati. DA FARE: notte.sh 213 /root/f213, prova.sh, disegna.sh."
+   "da": "2026-12-30T02:19+01:00",
+   "note": "54 secondi, volume -17.6 LUFS, picchi -2.8 dB. Fotogrammi con le scritte guardati. In gioco/catone.mp4."
   },
   {
    "livello": 214,

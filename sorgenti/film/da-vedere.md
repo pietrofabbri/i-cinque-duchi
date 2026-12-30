@@ -207,3 +207,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 ## Film 212, le Alpi
 
 - Lettore, togline seimila (parola insolita)
+
+## Film 213, Catone
+
+- la battuta «Siete due» il programma la sente come «sette due»: da ascoltare
+- le insegne e i palazzi del Foro sono semplificati
