@@ -411,11 +411,11 @@
   },
   {
    "livello": 220,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T08:14+01:00",
-   "note": "Augusto: volto dal busto Bevilacqua, corona di quercia. Ara Pacis dalle foto, senza rilievi veri: figure e girali semplificati. In origine era colorata, ma i colori scelti sono nostri. DA FARE: notte.sh 220 /root/f220, prova.sh, disegna.sh."
+   "da": "2026-12-30T04:59+01:00",
+   "note": "43 secondi, volume -17.1 LUFS, picchi -2.7 dB. Fotogrammi con le scritte guardati. In gioco/augusto.mp4."
   },
   {
    "livello": 221,

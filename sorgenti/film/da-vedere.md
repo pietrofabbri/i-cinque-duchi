@@ -242,3 +242,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La battuta «Due versioni. Roma ha resistito, oppure Roma si è arresa» va ascoltata: il programma non sente «ha» e «è»
 - Chiusi è immaginata: tempio e tombe sono semplificati
+
+## Film 220, Augusto, da fuori come prima
+
+- Una battuta («l’ho cambiata io») è capita al 99%.
+- Le voci sono solo misurate.
