@@ -368,5 +368,10 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 ## Film 315, Dosso Dossi, puntini o istruzioni
 
 - La stanza e i quadri alle pareti sono ricostruiti da noi: la stanza fu smontata nel 1598
-- Il volto di Dosso è inventato, se non si trova un ritratto sicuro
+- Il volto di Dosso è inventato
 - Ascoltare «aria di mare»: il programma ha sentito «area»
+
+## Film 316, Gutenberg e dieci volte A
+
+- Il volto viene da una stampa fatta più di un secolo dopo la sua morte: non esiste un ritratto dal vero
+- I codici di Huffman del foglio sono un esempio
