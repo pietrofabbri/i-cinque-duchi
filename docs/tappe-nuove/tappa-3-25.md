@@ -21,7 +21,7 @@ Luogo: Venezia, la bottega di Aldo. Personaggio: Aldo Manuzio. Cassa numero 15. 
 - **Inventato:** le battute e la bottega. La pagina dei due libri è finta: le righe sono barrette.
 
 ## Da verificare
-- Petrarca (1501) e Dante (1502) curati da Bembo e stampati da Aldo: conoscenza generale, senza fonte aperta.
+- Petrarca (1501) e Dante (1502) curati da Bembo e stampati da Aldo: conoscenza generale, senza fonte aperta. **Riscontrato il 30/12/2026:** tornano tutte e due le date ([Wikipedia](https://it.wikipedia.org/wiki/Pietro_Bembo)).
 - Quanti parlavano italiano nel 1861: il gioco dice «fra due e dieci su cento» perché gli studiosi non sono d'accordo. Controllare le due stime.
 - «Butassù» e «cióch» sembrano quasi uguali nelle definizioni di Ferri: chiedere a chi parla ferrarese se si scambiano davvero.
 - Le parole latine (caballus, focus, bucca, domus, auricula, male habitus): conoscenza generale.

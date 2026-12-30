@@ -23,7 +23,7 @@ Luogo: Basilea, lo studio. Personaggio: Erasmo da Rotterdam. Cassa numero 12. Fi
 - L'argomento di greco nel programma è scritto «Greco medievale: la varietà gotica». Non esiste una varietà gotica del greco: l'ho letto come alfabeto gotico nato dal greco. **Da correggere nel programma, se è d'accordo Pietro.**
 - «Mancar a un dj vènar»: Ferri scrive «venar» senza accento; l'accento è nostro. «L'è sémpar vie con la tèsta» è composta da noi.
 - La frase di Plinio è accorciata e riordinata (NH 8.78).
-- Wulfila, i libri dei Re saltati, «robot» da una commedia ceca del 1920, «ketchup» da una salsa di pesce asiatica, «mirror» dal francese antico: conoscenza generale, senza fonte aperta.
+- Wulfila, i libri dei Re saltati, «robot» da una commedia ceca del 1920, «ketchup» da una salsa di pesce asiatica, «mirror» dal francese antico: conoscenza generale, senza fonte aperta. **Riscontrato il 30/12/2026:** tornano «robot» (1920) e «ketchup» ([Wikipedia](https://en.wikipedia.org/wiki/Ketchup)). Gli altri restano da verificare.
 - «COMPUTER FACCIA CAPIRE NON»: da far vedere a una persona sorda segnante.
 - «Ventimila persone in piazza» è un ordine di grandezza.
 - «Un'app che sbaglia una parola su cinque» è un esempio inventato, non un dato.

@@ -32,7 +32,7 @@
 
 ## Da verificare
 - Il caso della persona sorda che mimava ma non segnava: noto negli studi americani, qui citato senza rileggere la fonte.
-- La condanna del 1652: l'anno viene da un libro del 1852; da controllare in una fonte svizzera.
+- La condanna del 1652: l'anno viene da un libro del 1852; da controllare in una fonte svizzera. **Riscontrato il 30/12/2026:** torna: Michée Chauderon, ultima condannata a morte per magia a Ginevra ([Wikipedia](https://en.wikipedia.org/wiki/Mich%C3%A9e_Chauderon)).
 - L'esperimento del 1980 (Kutas e Hillyard): trovato in ricerca, non letto per intero.
 - Il ferrarese «A fagh mi», da sentire da chi lo parla.
 

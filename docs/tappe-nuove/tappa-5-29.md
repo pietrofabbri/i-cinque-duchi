@@ -31,7 +31,7 @@
 - Il laboratorio, la proteina che parla (una collana di 46 perle), la collana di Leonora, il modellino del Po, i numeri del Caso nuovo.
 
 ## Da verificare
-- Anno esatto della legge sul marchio del leopardo: sulla card c'è 1300, dalla nostra conoscenza; Hayden dice «sei secoli».
+- Anno esatto della legge sul marchio del leopardo: sulla card c'è 1300, dalla nostra conoscenza; Hayden dice «sei secoli». **Riscontrato il 30/12/2026:** il 1300 torna ([London Assay Office](https://assayofficelondon.co.uk/about-us/history-of-hallmarking)).
 - Data di Sammonico: sulla card «Roma antica», linea del tempo 200 circa. Alcuni lo mettono più tardi.
 - «Quaciàr» da solo (coprire) nel Ferri; grafia «dsquaciàr» accentata da noi.
 - Motto «Nullius in verba» della Royal Society: noto, non riaperto sulla fonte.

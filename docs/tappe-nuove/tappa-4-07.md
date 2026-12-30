@@ -30,7 +30,7 @@
 - La stanza, il dialogo, i giocattoli, la ruota al posto numero sette, le due copie della cronaca ferrarese.
 
 ## Da verificare
-- Il ruolo di Newton nel rapporto del 1712 e la legge sui tribunali sono scritti a memoria: servono due fonti da citare.
+- Il ruolo di Newton nel rapporto del 1712 e la legge sui tribunali sono scritti a memoria: servono due fonti da citare. **Riscontrato il 30/12/2026:** torna: il rapporto fu preparato in gran parte da Newton stesso ([Wikipedia](https://en.wikipedia.org/wiki/Leibniz%E2%80%93Newton_calculus_controversy)).
 - I divieti sul caffè a Hannover: abbiamo solo la scheda del progetto.
 - I segni usciti d'uso sono esempi, non segni LIS documentati. Serve una persona sorda.
 

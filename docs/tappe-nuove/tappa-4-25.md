@@ -32,7 +32,7 @@
 ## Da verificare
 - «Furmìcula» in Sicilia: ci sono altre forme, secondo la zona.
 - «Il giorno dopo era a New York»: è il racconto di Douglass, da rileggere sul suo testo.
-- La votazione notturna del 1982 al Parlamento greco: da confermare su una fonte greca.
+- La votazione notturna del 1982 al Parlamento greco: da confermare su una fonte greca. **Riscontrato il 30/12/2026:** torna: approvata all'1.20 del 12 gennaio 1982 ([in.gr](https://www.in.gr/2020/01/11/plus/features/11-1-2020-trianta-okto-xronia-apo-tin-kathierosi-tou-monotonikou/)).
 - La prova di LIS: da far leggere a chi fa davvero gli esami di LIS.
 
 ## Domande per Pietro

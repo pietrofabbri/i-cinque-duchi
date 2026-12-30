@@ -25,7 +25,7 @@
 
 ## Da verificare
 
-- «Quasi ventidue milioni»: la cifra che si trova di solito è 21,8 milioni circa. Da riaprire su una fonte Istat.
+- «Circa ventidue milioni» (prima: «quasi»): la cifra che si trova di solito è 21,8 milioni circa. Da riaprire su una fonte Istat. **Riscontrato il 30/12/2026:** Istat dà 22.182.377 residenti, quindi il testo ora dice «circa» ([Istat](https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/)).
 - Le domande vere della scheda del 1861, e come erano scritte le professioni.
 - «Unzar al cariól» e «Dar al bcòn» sulla pagina di Ferri; la frase della signora («Alóra, a gh'era, spèta») è composta da noi.
 - «Concordia delle regole discordanti» e «qui tacet consentire videtur» (Bonifacio VIII): titoli e datazione da un manuale.

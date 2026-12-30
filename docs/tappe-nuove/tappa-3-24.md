@@ -23,7 +23,7 @@ Luogo: Norimberga, una piazza di case in pietra e graticcio. Personaggio: Albrec
 ## Da verificare
 - Passato remoto al Sud, «cannella» per rubinetto, «ramazza», la S di «casa»: conoscenza generale, senza fonte aperta.
 - «Testa» da vaso di coccio, CT che diventa TT, «frigidus» e i suoi derivati: conoscenza generale.
-- Laurent Clerc e la scuola del 1817; la parentela fra lingua dei segni americana e francese: conoscenza generale.
+- Laurent Clerc e la scuola del 1817; la parentela fra lingua dei segni americana e francese: conoscenza generale. **Riscontrato il 30/12/2026:** torna la scuola del 15 aprile 1817 ([Wikipedia](https://en.wikipedia.org/wiki/Laurent_Clerc)).
 - «OROLOGIAIO ITALIANO INSEGNARE»: **da far vedere a una persona sorda segnante**.
 - I segni della trascrizione, «(3)», «[ride]», «xxx», sono uno dei modi in uso: sceglierne uno ufficiale per la scuola.
 - Fontana Enneacruno, papiri usati per i coccodrilli, rotoli del Vesuvio letti ai raggi X: conoscenza generale.

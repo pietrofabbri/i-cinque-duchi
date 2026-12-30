@@ -40,7 +40,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-27.js, sorgenti/film/tappa-2-27
 
 ## Da verificare
 
-- **Date di Giustiniano, consacrazione di San Vitale nel 547, Dante a Ravenna:** a memoria.
+- **Date di Giustiniano, consacrazione di San Vitale nel 547, Dante a Ravenna:** a memoria. **Riscontrato il 30/12/2026:** il 547 torna ([Wikipedia](https://en.wikipedia.org/wiki/Basilica_of_San_Vitale)).
 - **Giustiniano mai stato a Ravenna:** a memoria.
 - **D·M, H·S·E e la scritta del Pantheon; Eratostene; il verso di Burns:** a memoria.
 - **Bigiare, fare sega, fare filone:** a memoria.

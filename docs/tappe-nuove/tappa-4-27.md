@@ -29,7 +29,7 @@
 - Il disegno del grafico è rifatto da noi: gli spicchi sono ruotati, per tenere in alto l'inverno.
 
 ## Da verificare
-- La data 1777 per i lokum e il numero dei comuni in provincia di Ferrara.
+- La data 1777 per i lokum e il numero dei comuni in provincia di Ferrara. **Riscontrato il 30/12/2026:** il 1777 è l'apertura della bottega di Hacı Bekir a Istanbul ([storia della ditta](https://hacibekir.com/history)).
 - «Voglio mangio» come costruzione del Salento e della Calabria.
 - Le forme ferraresi, con chi parla ferrarese; le prove di LIS, con una persona sorda.
 

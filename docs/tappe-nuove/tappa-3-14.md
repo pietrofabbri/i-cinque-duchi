@@ -35,7 +35,7 @@ documenti collegati: dati/tappe-nuove/tappa-3-14.js, sorgenti/film/tappa-3-14
 
 - Quando e perché cambiò la dedica: non è certo. Nel gioco la risposta giusta («Lorenzo ora governa Firenze») è un esempio di buona nota, non un fatto dimostrato.
 - «Linzòl», «òv»: grafie semplificate da noi. «Al tira su la patùglia» è composta sul modello di Ferri. Da far leggere a chi parla ferrarese.
-- LIS: la frase LUCA SCULTURA SMALTARE e i giudizi sulla storia della scuola vanno riletti da persone sorde. Il congresso è del 1880; il riconoscimento della LIS in Italia è del 2021.
+- LIS: la frase LUCA SCULTURA SMALTARE e i giudizi sulla storia della scuola vanno riletti da persone sorde. Il congresso è del 1880; il riconoscimento della LIS in Italia è del 2021. **Riscontrato il 30/12/2026:** per la LIS torna il 19 maggio 2021 ([Wikipedia](https://it.wikipedia.org/wiki/Lingua_dei_segni_italiana)).
 - «Virtus Solis» e «stella fausta» sono formule nello stile di Ficino, non citazioni.
 - La frase di Aristotele su Erodoto è nella Poetica, capitolo 9: parafrasata.
 

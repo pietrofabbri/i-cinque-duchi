@@ -21,7 +21,7 @@ Luogo: i mulini della Mancha. Personaggio: Miguel de Cervantes, nato ad Alcalá 
 - **Inventato da noi:** le battute, la disposizione dei mulini, i numeri «100, 40, 5» sotto i tre mulini (fanno capire l'idea, non sono misure).
 
 ## Da verificare
-- Ciruelo: le date nella carta (1470-1550) sono approssimative.
+- Ciruelo: le date nella carta (1470-1550) sono approssimative. **Riscontrato il 30/12/2026:** la card ora porta 1465-1548 circa ([Wikipedia](https://en.wikipedia.org/wiki/Pedro_Ciruelo)).
 - «L'ha butà tut su d'sòra» è composta da noi: la deve sentire chi parla ferrarese.
 - Le sigle HMHNS, V F, S T T L e i pronomi «thou/you» in Shakespeare: conoscenza generale, senza fonte aperta.
 - La pronuncia con la I di «eleison» e «Rhōmaîoi» per i Bizantini: conoscenza generale.

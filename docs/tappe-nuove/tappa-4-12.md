@@ -29,7 +29,7 @@
 - Il cortile e i segni sulle listarelle, che non vogliono dire niente (è scritto nel gioco).
 
 ## Da verificare
-- A memoria: Codigoro da «Caput Gauri»; Sabatini 1985; l'origine di Poggio Renatico; il metodo di Lachmann in breve.
+- A memoria: Codigoro da «Caput Gauri»; Sabatini 1985; l'origine di Poggio Renatico; il metodo di Lachmann in breve. **Riscontrato il 30/12/2026:** «Caput Gauri» torna ([Wikipedia](https://it.wikipedia.org/wiki/Codigoro)).
 - «Zarvèl» viene da Bigoni e non è ancora controllato. Il detto è lo stesso usato come risposta nella tappa 3-5: qui è spiegato.
 - L'esempio «ΤΟΥΔΩΡ» è fatto da noi.
 - Il segno LIS per «scolpire» non è mostrato.

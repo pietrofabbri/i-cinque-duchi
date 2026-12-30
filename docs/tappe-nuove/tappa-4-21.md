@@ -33,7 +33,7 @@
 
 ## Da verificare
 - Marzapane: la prima menzione del 1512 e la metà del peso in mandorle.
-- La macchina di Turriano: anni e altezza raggiunta.
+- La macchina di Turriano: anni e altezza raggiunta. **Riscontrato il 30/12/2026:** prima macchina al lavoro dal 1568, seconda finita nel 1581, dislivello almeno il doppio dei 40 metri di Augusta ([Wikipedia](https://en.wikipedia.org/wiki/Artificio_de_Juanelo)).
 - «Azzetar ’na sfida» in Ferri 1889: controllare la grafia sul libro.
 - I termini LIS e l’impersonamento, con una persona sorda che segna.
 - Palmira: le iscrizioni greche e palmirene esistono; non ne citiamo una precisa.

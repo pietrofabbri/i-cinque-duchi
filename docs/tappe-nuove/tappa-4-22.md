@@ -34,7 +34,7 @@
 - «Magnar il parol» in Ferri 1889: grafia sul libro.
 - LIS: il segno per «uno qualsiasi» e lo sguardo che cerca, con una persona sorda che segna.
 - «Anche un’ora per un minuto» di trascrizione: è un ordine di grandezza.
-- Il parere della Crusca sullo schwa nei testi pubblici (2021): rileggere il testo.
+- Il parere della Crusca sullo schwa nei testi pubblici (2021): rileggere il testo. **Riscontrato il 30/12/2026:** nel 2023 la Crusca, con un parere del Consiglio direttivo, lo esclude nei testi giuridici ([Sky TG24](https://tg24.sky.it/cronaca/2023/03/20/schwa-accademia-della-crusca/)).
 
 ## Domande per Pietro
 1. La prova sullo schwa è in equilibrio, secondo te?

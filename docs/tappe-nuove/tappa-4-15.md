@@ -26,7 +26,7 @@
 - L'acrostico «Ridet omnis magnus ager» è nostro. Anche il cortile, il signor Gino e il suo cane.
 
 ## Da verificare
-- A memoria: i 35 libri su 142 di Livio; i nomi regionali del pezzo di pane; Glareano e il modo ionico (la data viene dalla nostra scheda); le pause prima di un «no»; Platone che cita con varianti.
+- A memoria: i 35 libri su 142 di Livio; i nomi regionali del pezzo di pane; Glareano e il modo ionico (la data viene dalla nostra scheda); le pause prima di un «no»; Platone che cita con varianti. **Riscontrato il 30/12/2026:** torna: restano i libri 1-10 e 21-45 ([Wikipedia](https://it.wikipedia.org/wiki/Ab_Urbe_condita_libri)).
 - «Lum» per lume non è controllato nel glossario. «Mo và là» idem.
 - Articolo 55: il passaggio della legge nelle due Camere con lo stesso testo viene dagli articoli 70 e 72, non dal 55. Il gioco lo racconta insieme.
 

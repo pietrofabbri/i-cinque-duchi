@@ -34,7 +34,7 @@ L'articolo 3 c'è già nella tappa 1-06. Qui torna per una parola sola, e il tes
 - Chevalier e le prime notizie della Sindone: aprire una seconda fonte.
 - Il libro del 1922 e le mille tazze all'ora: è una pubblicità di allora, riportata dalla nostra scheda.
 - «Mano rota» in Ferri: il gioco dice che «ruotina» è una traduzione nostra.
-- Il bicerin dal 1763 è la data del caffè, non per forza della bevanda.
+- Il bicerin dal 1763 è la data del caffè, non per forza della bevanda. **Riscontrato il 30/12/2026:** anche Wikipedia lo riporta come «si dice» ([voce](https://it.wikipedia.org/wiki/Bicerin)).
 - «Vitel tonné» e la sua origine: conoscenza generale.
 - **LIS:** l'ordine CAFFÈ TU VOLERE e i due registri vanno visti da una persona sorda.
 - L'articolo 3 è riassunto.

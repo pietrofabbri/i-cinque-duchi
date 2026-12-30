@@ -34,7 +34,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-13.js, sorgenti/film/tappa-2-13
 ## Da verificare
 
 - **Villa Pubblica al Campo Marzio** come luogo del censimento: a memoria. Il film lo mette nel Foro.
-- **Amatriciana:** Amatrice in Abruzzo fino al 1927, gricia, data 1790: a memoria. **Riscontrato il 30/12/2026:** il 1927 torna ([Wikipedia](https://it.wikipedia.org/wiki/Amatrice)). Gricia e 1790 restano da verificare.
+- **Amatriciana:** Amatrice in Abruzzo fino al 1927, gricia, data 1790: a memoria. **Riscontrato il 30/12/2026:** il 1927 torna ([Wikipedia](https://it.wikipedia.org/wiki/Amatrice)). Gricia e 1790 restano da verificare. **Riscontrato il 30/12/2026:** il 1790 è l'anno del libro di Leonardi, prima pasta col pomodoro, non dell'amatriciana con questo nome ([Wikipedia](https://it.wikipedia.org/wiki/Amatriciana)).
 - **«Più bòn»:** costruito da noi.
 - **Censimento ogni cinque anni, date 443 e 22 a.C.:** a memoria.
 - **Le guardie e i cani che dormono:** Livio dice che non si accorsero; «dormono» è una semplificazione.
