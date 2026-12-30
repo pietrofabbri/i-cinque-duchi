@@ -257,3 +257,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - voce misurata, da ascoltare: «Settima porta: il pepe!» e «Funziona, ma è già sera» sono battute corte
 - botteghe inventate; la corte è quella detta del Milion
+
+## Film 223, i copisti cercano un errore
+
+- copista e Ercole I: il programma scrive «dal» e «la scritta»; sono gli stessi suoni di «dà il» e «l’ha scritta»
+- lo scrittorio viene da una miniatura di Echternach
