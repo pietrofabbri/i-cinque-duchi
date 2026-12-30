@@ -267,3 +267,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - le lettere sotto le colonnine del conteggio finiscono dietro il sottotitolo
 - la voce è solo misurata
+
+## Film 225, Biagio Rossetti e la piazza nuova
+
+- volto di Rossetti inventato, in prestito da Schifanoia
+- le case in costruzione intorno alla piazza sono immaginate

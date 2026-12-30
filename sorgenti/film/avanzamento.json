@@ -451,11 +451,11 @@
   },
   {
    "livello": 225,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T08:51+01:00",
-   "note": "La piazza in cantiere e ricostruita di fantasia. Quando Ercole dice «un po»» il Lettore gira di 70 gradi: scelta del film. DA FARE: notte.sh 225 /root/f225, prova.sh, disegna.sh."
+   "da": "2026-12-30T07:00+01:00",
+   "note": "53 secondi, volume -18.6 LUFS, picchi -2.9 dB. Fotogrammi con le scritte guardati. In gioco/rossetti2.mp4."
   },
   {
    "livello": 226,
