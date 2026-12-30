@@ -371,11 +371,11 @@
   },
   {
    "livello": 215,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T06:46+01:00",
-   "note": "Federico II: volto dal busto di Barletta, del Duecento, attribuzione non sicura; corona, manto e veste dalla miniatura del libro sui falchi. Palazzo dei Normanni dalle foto, giardino inventato. Le tre altezze dei falchi sono inventate ma possibili. DA FARE: notte.sh 215 /root/f215, prova.sh, disegna.sh."
+   "da": "2026-12-30T03:06+01:00",
+   "note": "43 secondi, volume -17.4 LUFS, picchi -2.7 dB. Fotogrammi con le scritte guardati. In gioco/federico.mp4."
   },
   {
    "livello": 216,

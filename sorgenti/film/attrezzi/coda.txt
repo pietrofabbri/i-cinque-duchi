@@ -111,3 +111,4 @@
 424 zhenghe 13 comune lettore nave4 alessandria nanchino
 425 douglass 16 comune lettore nave4 alessandria baltimora
 426 malintzin 15 comune lettore nave4 alessandria tenoch
+427 nightingale 12 comune lettore nave4 alessandria scutari
