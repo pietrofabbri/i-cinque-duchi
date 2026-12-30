@@ -364,3 +364,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 ## Film 314, Machiavelli cambia la dedica
 
 - Ascoltare «L’ha dipinto Dosso»: il programma ha sentito le parole staccate male
+
+## Film 315, Dosso Dossi, puntini o istruzioni
+
+- La stanza e i quadri alle pareti sono ricostruiti da noi: la stanza fu smontata nel 1598
+- Il volto di Dosso è inventato, se non si trova un ritratto sicuro
+- Ascoltare «aria di mare»: il programma ha sentito «area»
