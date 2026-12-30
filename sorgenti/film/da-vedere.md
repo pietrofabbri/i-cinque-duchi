@@ -301,3 +301,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 ## Film 301, un debito di due ducati
 
 - nell’ultima battuta «finisce» potrebbe avere una sillaba di troppo: da ascoltare
+
+## Film 302, Copernico
+
+- la battuta «Dopo finisce la carta»: in una delle prove «finisce» era storpiato, riascoltare
