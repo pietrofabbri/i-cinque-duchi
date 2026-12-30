@@ -247,3 +247,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Una battuta («l’ho cambiata io») è capita al 99%.
 - Le voci sono solo misurate.
+
+## Film 221, Carlo Magno conta le oche
+
+- La parola «buoi» si sente quasi «vuoi»
+- Numeri di galline e oche dal Capitolare: da ricontrollare sul testo latino
