@@ -1,5 +1,7 @@
 # Da vedere al ritorno
 
+Le cose più importanti da decidere, film e livelli insieme, sono in `docs/da-decidere.md`. Qui ci sono le note film per film.
+
 Scelte fatte senza una risposta, film per film. Ogni voce si cambia da sola, senza rifare il resto.
 
 ## Seconda passata, dal 27 dicembre sera
@@ -56,7 +58,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 ## Film 11, Ercole II d'Este
 
-- La gonna di Renata e il tavolo sono coperti in parte dalla scritta: dire se spostare la scritta.
+- Ridisegnato il 30/12: la scritta non copre più la gonna di Renata e il tavolo.
 - La voce è controllata solo con le misure.
 
 ## Film 12, Giovanni Romei
