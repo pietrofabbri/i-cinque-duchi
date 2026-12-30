@@ -203,3 +203,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - la prova migliore della battuta «Qui non si capisce proprio niente» ha un piccolo suono in più: ascoltarla
 - i volti dei Gracchi non si vedono
+
+## Film 212, le Alpi
+
+- Lettore, togline seimila (parola insolita)

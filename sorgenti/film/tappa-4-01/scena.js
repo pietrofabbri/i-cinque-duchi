@@ -1,5 +1,5 @@
 // ===== ANNO 4, PRIMA DELLA TAPPA 4-1: la nave che non passa dalla porta, e Gilgamesh con la citta' in quattro pezzi =====
-const erc = persona('ercole'), ren = persona('renata'), gil = persona('gilgamesh');
+const gil = persona('gilgamesh');
 const scr401 = (s, x, y, f, c, a = 1, al = 'center') => { X.globalAlpha = clamp(a, 0, 1); X.fillStyle = c; X.font = f; X.textAlign = al; X.fillText(s, x, y); X.globalAlpha = 1; };
 const F401 = s => `700 ${s}px Atkinson`, IN401 = '#2c211b', RO401 = '#a3202f';
 const LET4 = { memoria: true, occhio: true, voce: true };

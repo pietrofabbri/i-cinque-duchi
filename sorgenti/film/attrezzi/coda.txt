@@ -85,3 +85,9 @@
 328 levi 14 comune lettore corte3 alessandria aula60
 329 tipografi 14 comune lettore corte3 alessandria campo
 330 isabella3 14 comune lettore corte3 alessandria studiolo
+401 gilgamesh 30 comune lettore nave4 alessandria uruk
+402 battuta 20 comune lettore nave4 alessandria cairo
+403 qin 18 comune lettore nave4 alessandria xianyang
+404 hatshepsut 19 comune lettore nave4 alessandria tebe
+405 akbar 18 comune lettore nave4 alessandria sikri
+406 gengis 20 comune lettore nave4 alessandria steppa
