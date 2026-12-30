@@ -363,11 +363,11 @@
   },
   {
    "livello": 214,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T06:42+01:00",
-   "note": "Dante: volto e veste dall affresco di Andrea del Castagno (verso il 1450), cappuccio rosso e corona d alloro come nel ritratto di Botticelli; nessun ritratto dal vero sicuro. Obizzo II tra i tiranni: Inferno XII, 110-112. Battistero dalle foto, senza cupola del Duomo, che allora non c era; case inventate. DA FARE: notte.sh 214 /root/f214, prova.sh, disegna.sh."
+   "da": "2026-12-30T02:41+01:00",
+   "note": "53 secondi, volume -17.7 LUFS, picchi -3.0 dB. Fotogrammi con le scritte guardati. In gioco/dante.mp4."
   },
   {
    "livello": 215,

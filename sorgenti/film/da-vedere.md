@@ -212,3 +212,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - la battuta «Siete due» il programma la sente come «sette due»: da ascoltare
 - le insegne e i palazzi del Foro sono semplificati
+
+## Film 214, Dante
+
+- il disegno mostra nove cerchi, con i gironi solo nel settimo
+- le case e le torri attorno al battistero sono immaginate
