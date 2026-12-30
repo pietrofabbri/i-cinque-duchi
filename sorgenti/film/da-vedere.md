@@ -305,3 +305,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 ## Film 302, Copernico
 
 - la battuta «Dopo finisce la carta»: in una delle prove «finisce» era storpiato, riascoltare
+
+## Film 303, Augusto, una tavola piena di caselle
+
+- La battuta «Allora è l’Eufrate» è stata capita solo alla terza presa: ascoltarla
+- Il volume è un punto più alto degli altri film
