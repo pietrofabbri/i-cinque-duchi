@@ -112,3 +112,6 @@
 425 douglass 16 comune lettore nave4 alessandria baltimora
 426 malintzin 15 comune lettore nave4 alessandria tenoch
 427 nightingale 12 comune lettore nave4 alessandria scutari
+428 orwell 12 comune lettore nave4 alessandria ministero
+429 curie 12 comune lettore nave4 alessandria radio
+430 trenta 12 comune lettore nave4 alessandria deposito
