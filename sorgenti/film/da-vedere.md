@@ -381,3 +381,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - La cappella è disegnata da noi
 - Il volto viene da una stampa del 1611, l’unica immagine nota
 - Ascoltare il nome Josquin: la pronuncia cambia un poco da una prova all’altra
+
+## Film 318, Cervantes e Sancio che sparisce
+
+- Il volto viene da un ritratto tradizionale: l’attribuzione è incerta
+- Ascoltare «margini di note» nell’ultima battuta: il programma ha sentito «notte»
