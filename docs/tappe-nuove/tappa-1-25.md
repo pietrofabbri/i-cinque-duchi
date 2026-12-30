@@ -39,7 +39,7 @@ documenti collegati: dati/tappe-nuove/tappa-1-25.js, sorgenti/film/tappa-1-25
 
 - **Esiodo**, Opere e giorni 40 («la metà è più del tutto»): citato a memoria, in parafrasi.
 - **Data del Negromante:** abbozzato intorno al 1509, finito nel 1520.
-- **Data del monumento:** la card dice Seicento; il 1612 è da controllare.
+- **Data del monumento:** la card dice Seicento; il 1612 è da controllare. **Riscontrato il 30/12/2026:** il 1612 torna, e anche lo spostamento nel 1801 ([Biblioteca Ariostea](https://archibiblio.comune.ferrara.it/attach/biblioario/docs/flyer_tomba_ariosto_2023.pdf)).
 - **ἕψημα** per la sapa è dedotto da Brasavola.
 - **Frasi in latino, greco, ferrarese e inglese** degli esercizi: composte da noi. «Βόρσος» è inventato, e il gioco lo dice.
 - **Articolo 47** è riassunto, non citato. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.

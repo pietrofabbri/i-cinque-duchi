@@ -38,7 +38,7 @@ Le prove di corte sono state abolite, e a questa tappa mancava un argomento prop
 
 - La Giulia è del 1511 e il gioco si svolge nel 1505: la scheda LIS lo racconta come un fatto venuto dopo.
 - *Libro novo* di Messisbugo: la data oscilla fra 1557 e 1564. «Fra le prime ricette a stampa» viene dalla nostra raccolta di dati.
-- I *Menecmi* a Ferrara il 25 gennaio 1486, in volgare: da riscontrare su una fonte.
+- I *Menecmi* a Ferrara il 25 gennaio 1486, in volgare: da riscontrare su una fonte. **Riscontrato il 30/12/2026:** torna: 25 gennaio 1486, in italiano, nell'attuale piazzetta Municipale, allora cortile del duca ([Ferrara, voci di una città](https://rivista.fondazioneestense.it/en/1995/item/447-teatro-rinascimentale-e-barocco-a-ferrara.html)).
 - Le frasi ferraresi composte da noi: «At fa la punta ai ciòd», «At jè un zzapadòr». Le parole vengono da Ferri, le frasi vanno lette da chi parla ferrarese.
 - LIS: la posizione della negazione, la testa che nega da sola e la differenza fra «non c'è» e «non ancora» vanno guardate da una persona sorda.
 - Michele Savonarola e la prova dei due panni: dalla nostra raccolta, da riscontrare sul testo.

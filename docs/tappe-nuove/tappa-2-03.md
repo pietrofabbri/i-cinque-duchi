@@ -35,7 +35,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-03.js, sorgenti/film/tappa-2-03
 
 ## Da verificare
 
-- **La data 1939 della carbonara:** è una scoperta recente; va ricontrollata su una fonte diversa da Wikipedia.
+- **La data 1939 della carbonara:** è una scoperta recente; va ricontrollata su una fonte diversa da Wikipedia. **Riscontrato il 30/12/2026:** torna: *De Koerier*, 23 agosto 1939 ([Il Post](https://www.ilpost.it/2026/02/16/carbonara-attestazione-americani/)).
 - **«Mi a la véd», «mi a i véd»:** costruite da noi sul modello di «Mi al véd bén». Le deve leggere chi parla ferrarese.
 - **Frasi in latino e greco:** composte da noi.
 - **Quantità e misure in LIS** e tutte le prove vanno viste da una persona sorda.
