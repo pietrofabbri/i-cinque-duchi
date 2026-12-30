@@ -84,7 +84,7 @@ const RIC502 = {
   IT: { d: 'Il pezzo bianco prima della «a» di «papà» è…', o: [[null, 'il silenzio della p', 1], [null, 'un guasto del disegno', 0, 'Due guasti identici?'], [null, 'la glassa', 0, 'Quella è scura.']], si: 'Bocca chiusa, poi lo scoppio.' },
   FE: { d: '«Vetulus non veclus»: la gente come diceva?', o: [[null, 'veclus', 1], [null, 'vetulus', 0, 'Allora il maestro dormiva.'], [null, 'giovane', 0, 'Alla vecchia farebbe piacere.']], si: 'Si corregge solo quello che si sente.' },
   LA: { d: 'Due copie con lo stesso sbaglio…', o: [[null, 'hanno lo stesso antenato', 1], [null, 'hanno ragione', 0, 'In due si sbaglia volentieri.'], [null, 'sono gemelle per caso', 0, 'Una volta. Due. Alla terza no.']], si: 'Gli errori fanno la spia.' },
-  EN: { d: '«I promise» racconta o fa?', o: [[null, 'fa: hai appena promesso', 1], [null, 'racconta', 0, 'Che cosa? A chi?'], [null, 'balla', 0, 'Quello viene dopo.']], si: 'Detto, fatto.' },
+  EN: { d: '«I promise» racconta o fa?', o: [[null, 'fa: hai appena promesso', 1], [null, 'racconta una promessa', 0, 'Che cosa? A chi?'], [null, 'balla', 0, 'Quello viene dopo.']], si: 'Detto, fatto.' },
   LIS: { d: 'Vuoi sapere quale pezzo conta. Quanti ne cambi?', o: [[null, 'uno per volta', 1], [null, 'tutti', 0, 'Come lo zio col motorino.'], [null, 'nessuno', 0, 'E allora che cosa impari?']], si: 'Una coppia minima.' },
   EL: { d: 'Due varianti antiche. Dove va quella che non scegli?', o: [[null, 'in nota', 1], [null, 'nel cestino', 0, 'E se avevi torto?'], [null, 'nel caffè', 0, 'Coi fondi si legge il futuro. Dicono.']], si: 'In fondo alla pagina, nell’apparato.' } };
 const PARLATO502 = {

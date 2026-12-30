@@ -90,7 +90,7 @@ const RIC223 = {
   LA: { d: '«Concordia parvae res…»', o: [[null, 'crescunt', 1], [null, 'dilabuntur', 0, 'Quello è con la discordia.'], [null, 'dormiunt', 0, 'Dopo pranzo, forse.']], si: 'Crescono.' },
   EN: { d: 'Quale vuol dire perché, in una risposta?', o: [[null, 'because', 1], [null, 'so', 0, 'So vuol dire quindi.'], [null, 'why', 0, 'Why è nella domanda.']], si: 'Why? Because.' },
   LIS: { d: 'In LIS, prima il tavolo o prima il gatto che ci salta?', o: [[null, 'il tavolo', 1], [null, 'il gatto', 0, 'E dove salta?'], [null, 'insieme', 0, 'Il gatto ha già rovesciato tutto.']], si: 'Prima quello che sta fermo.' },
-  EL: { d: '«Deinós» vuol dire…', o: [[null, 'straordinario, terribile', 1], [null, 'dentista', 0, 'A volte coincide.'], [null, 'lucertola', 0, 'Quella è saûros.']], si: 'Tutte e due le cose.' } };
+  EL: { d: '«Deinós» vuol dire…', o: [[null, 'straordinario, terribile', 1], [null, 'piccolo, senza importanza', 0, 'Il contrario.'], [null, 'lucertola', 0, 'Quella è saûros.']], si: 'Tutte e due le cose.' } };
 const PARLATO223 = {
   entra: [['monaco', 'Il monaco dà il cane ai poveri. Strano. Io copio.'], ['ercole', 'E i poveri che cosa se ne fanno?'], ['isabella', 'Nella prima copia c’era scritto pane.'], ['monaco', 'Ah. Il cane, intanto, lo hanno già chiamato.']],
   esce: [['isabella', 'Ecco la prima che cambia: la seconda.'], ['ercole', 'E chi l’ha scritta?'], ['monaco', 'Non c’è la firma. Non c’è mai.'], ['monaco', 'A Firenze Alberti nasconde le parole. Lui lo fa apposta.']] };

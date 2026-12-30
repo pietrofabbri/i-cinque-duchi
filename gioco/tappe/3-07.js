@@ -87,7 +87,7 @@ const RIC307 = {
   LA: { d: '«Ab auctoritate» vuol dire: lo dice…', o: [[null, 'uno che sa', 1], [null, 'uno che c’era', 0, 'Quello è un testimone.'], [null, 'un vigile', 0, 'Dipende da come guidi.']], si: 'Poi si controlla lo stesso.' },
   EN: { d: 'In un titolo «to open» parla del…', o: [[null, 'futuro', 1], [null, 'passato', 0, 'Troppo tardi per il biglietto.'], [null, 'presente', 0, 'Quello è «opens».']], si: 'Deve ancora aprire.' },
   LIS: { d: 'Hai messo un personaggio a destra. Per riparlarne…', o: [[null, 'torni a destra', 1], [null, 'vai a sinistra', 0, 'Lì c’è un altro.'], [null, 'lo chiami forte', 0, 'In LIS rende poco.']], si: 'Il posto è suo.' },
-  EL: { d: 'Dexamenḗ, cisterna, è della…', o: [[null, 'prima declinazione', 1], [null, 'seconda', 0, 'Quella è -os e -on.'], [null, 'terza', 0, 'Quella è di phýlax.']], si: 'Finisce in E lunga, ed è femminile.' } };
+  EL: { d: 'Dexamenḗ, cisterna, è della…', o: [[null, 'prima declinazione', 1], [null, 'seconda declinazione', 0, 'Quella è -os e -on.'], [null, 'terza', 0, 'Quella è di phýlax.']], si: 'Finisce in E lunga, ed è femminile.' } };
 const PARLATO307 = {
   entra: [['alfonso', 'Sono sul davanzale.'], ['lucrezia', 'Siamo al primo piano. Esci dalla porta.'], ['belisario', 'Ognuno saluta tutti gli altri. Poi si parte.'], ['alfonso', 'Quanti siete?'], ['belisario', 'Mille.']],
   esce: [['lettore', 'Quattrocentonovantanovemilacinquecento saluti. Mi fa male la manovella.'], ['lucrezia', 'E la corona dei Goti?'], ['belisario', 'Era stretta. La prossima cassa viene da Castel del Monte. Dentro c’è una scatola.'], ['alfonso', 'E dentro la scatola?'], ['belisario', 'Una scatola.']] };

@@ -84,8 +84,8 @@ const RIC311 = {
   INF: { d: 'Nello schema <b>c.sa</b> il punto vale…', o: [[null, 'una lettera qualsiasi', 1], [null, 'la fine della frase', 0, 'Quello è l’italiano. Qui lavora.'], [null, 'niente', 0, 'Allora «csa». Prova a dirlo.']], si: 'Casa, cosa. E «cisa», se ti va.' },
   IT: { d: '«Pasta» rispetto a «lasagna» è…', o: [[null, 'l’iperonimo: la contiene', 1], [null, 'il contrario, più o meno', 0, 'Il contrario della lasagna è il digiuno.'], [null, 'un sinonimo', 0, 'Prova a ordinarla così.']], si: 'La parola larga.' },
   FE: { d: 'I «caplàzz» si chiamano così perché…', o: [[null, 'sembrano cappelli', 1], [null, 'li mangiava un certo Caplàzz', 0, 'Li mangiavano tutti.'], [null, 'sono capelli', 0, 'Allora chiama il cameriere.']], si: 'Con la zucca al posto della testa.' },
-  LA: { d: 'In latino «testa» voleva dire…', o: [[null, 'vaso di coccio', 1], [null, 'esame', 0, 'Quello è inglese, e fa male uguale.'], [null, 'testa', 0, 'Quella era «caput».']], si: 'È cominciata come una battuta.' },
-  EN: { d: 'Al preside dici…', o: [[null, '«Would you mind…?»', 1], [null, '«Oi!»', 0, 'Una volta sola.'], [null, '«See ya»', 0, 'Speri di no.']], si: 'La giacca buona.' },
+  LA: { d: 'In latino «testa» voleva dire…', o: [[null, 'vaso di coccio', 1], [null, 'esame a scuola', 0, 'Quello è inglese, e fa male uguale.'], [null, 'testa', 0, 'Quella era «caput».']], si: 'È cominciata come una battuta.' },
+  EN: { d: 'Al preside dici…', o: [[null, '«Would you mind…?»', 1], [null, '«Oi!»', 0, 'Una volta sola.'], [null, '«See ya later!»', 0, 'Speri di no.']], si: 'La giacca buona.' },
   LIS: { d: '«Hai fame?» in LIS: le sopracciglia vanno…', o: [[null, 'in su', 1], [null, 'aggrottate', 0, 'Quelle sono per chi, che cosa, dove.'], [null, 'a casa', 0, 'Servono qui.']], si: 'Sì o no: in su.' },
   EL: { d: 'Il verso politico ha…', o: [[null, 'quindici sillabe', 1], [null, 'una maggioranza', 0, 'Politikós qui voleva dire «di tutti».'], [null, 'undici sillabe', 0, 'Quello è di Ariosto.']], si: 'E comanda l’accento.' } };
 const PARLATO311 = {

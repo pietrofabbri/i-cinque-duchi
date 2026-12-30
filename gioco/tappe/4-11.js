@@ -85,7 +85,7 @@ const RIC411 = {
   IT: { d: 'Per Manzoni gli italiani dovevano imparare…', o: [[null, 'il fiorentino di oggi', 1], [null, 'il milanese', 0, 'Era il suo. Non ne approfittò.'], [null, 'il francese dei salotti', 0, 'Lo sapeva benissimo. Ma no.']], si: '«Oggi» era il 1868.' },
   FE: { d: '«Un tant al brazz» vuol dire…', o: [[null, 'a occhio', 1], [null, 'a braccetto', 0, 'Così si va a passeggio. I conti vengono male lo stesso.'], [null, 'gratis', 0, 'Nessun mercante l’ha mai detto.']], si: 'Il mercante sorride, tu un po’ meno.' },
   LA: { d: '«Mutandis» vuol dire…', o: [[null, 'cose da cambiare', 1], [null, 'biancheria', 0, 'È una parente. Aveva fretta.'], [null, 'cose mute', 0, 'Quelle non dicono niente.']], si: 'Come «agenda»: cose da fare.' },
-  EN: { d: 'Una mail a una prof comincia con…', o: [[null, 'Dear Ms Reed,', 1], [null, 'yo', 0, 'Coraggioso.'], [null, 'idk', 0, 'Se non lo sai tu…']], si: 'Poi la virgola, e a capo.' },
+  EN: { d: 'Una mail a una prof comincia con…', o: [[null, 'Dear Ms Reed,', 1], [null, 'yo prof reed', 0, 'Coraggioso.'], [null, 'idk', 0, 'Se non lo sai tu…']], si: 'Poi la virgola, e a capo.' },
   LIS: { d: 'L’accessibilità si pensa…', o: [[null, 'all’inizio', 1], [null, 'dopo l’inaugurazione', 0, 'Con il nastro già tagliato. E tre gradini.'], [null, 'il martedì', 0, 'Un giorno solo? E gli altri fuori?']], si: 'Costa meno, e ci entrano tutti.' },
   EL: { d: '«Programma», in greco, era…', o: [[null, 'un avviso scritto prima', 1], [null, 'un peso molto leggero', 0, 'Quello è il grammo, il cugino magro.'], [null, 'un fiume', 0, 'Il fiume è il Tigri. Non sa scrivere.']], si: 'Appeso, e tutti a leggere.' } };
 const PARLATO411 = {

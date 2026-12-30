@@ -84,7 +84,7 @@ const RIC410 = {
   FE: { d: 'L’«arzn» è…', o: [[null, 'l’argine', 1], [null, 'l’argento', 0, 'Magari. Sono sacchi di terra.'], [null, 'il fosso', 0, 'Quello è il fòs. Sta sotto.']], si: 'E si spera che tenga.' },
   LA: { d: '«Averruncus» teneva lontani…', o: [[null, 'i mali', 1], [null, 'i parenti', 0, 'Per quelli non c’era un dio.'], [null, 'le mele', 0, 'Mala, mela. Ci sei cascato.']], si: 'O almeno, si credeva.' },
   EN: { d: 'Nei titoli dei giornali inglesi mancano…', o: [[null, 'gli articoli', 1], [null, 'i gatti', 0, 'I gatti ci sono sempre.'], [null, 'i verbi', 0, 'Quelli ci sono, e al presente.']], si: 'Pochi, corti, chiari.' },
-  LIS: { d: 'L’interprete…', o: [[null, 'traduce tutto e non racconta niente', 1], [null, 'riassume', 0, 'Quello è lo zio.'], [null, 'sceglie le parti belle', 0, 'Dal medico non aiuta.']], si: 'Passa e non trattiene.' },
+  LIS: { d: 'L’interprete…', o: [[null, 'traduce tutto e non racconta niente', 1], [null, 'riassume', 0, 'Quello è lo zio.'], [null, 'sceglie le parti più importanti', 0, 'Dal medico non aiuta.']], si: 'Passa e non trattiene.' },
   EL: { d: '«Oxýs» vuol dire…', o: [[null, 'acido', 1], [null, 'bue', 0, 'In inglese «ox». Qui muggisce poco.'], [null, 'asso', 0, 'Quello di denari, forse.']], si: 'Come l’aceto. Come certe risposte.' } };
 const PARLATO410 = {
   entra: [['lettore', 'Oggi non viene nessuno. Descrivi l’archivio.'], ['ercole', 'Ci vivo da mesi. È facile.'], ['renata', 'Da dove cominci?'], ['ercole', 'Dal posto dove sono seduto.']],
