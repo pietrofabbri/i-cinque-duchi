@@ -46,7 +46,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-24.js, sorgenti/film/tappa-2-24
 - **Medea e il thymós; l'origine di «entusiasmo»:** a memoria.
 - **«Le lingue dei segni sono più di cento»; ASL e lingua inglese dei segni diverse:** a memoria. La parte LIS va letta da una persona sorda.
 - **La filastrocca e «vòia», «dòia»:** da sentire da chi parla ferrarese.
-- **Articolo 98:** riassunto con parole nostre.
+- **Articolo 98:** riassunto con parole nostre. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 
 ## Domande per Pietro
 

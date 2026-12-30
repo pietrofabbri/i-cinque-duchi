@@ -39,7 +39,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-06.js, sorgenti/film/tappa-2-06
 - **«A són dré pensàr»:** costruita sul modello «a són dré andàr».
 - **Catone e i fichi ai lavoratori:** a memoria, *De agri cultura* 56. Il passo va riletto.
 - **La torre medievale sul tempio greco** e le date delle monete firmate: da ricontrollare su una fonte archeologica.
-- **Articolo 5:** la frase citata va confrontata con il testo.
+- **Articolo 5:** la frase citata va confrontata con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **Frasi in latino e greco:** composte da noi.
 - **Le relazioni nello spazio in LIS** e tutte le prove vanno viste da una persona sorda.
 

@@ -39,7 +39,7 @@ documenti collegati: dati/tappe-nuove/tappa-1-26.js, sorgenti/film/tappa-1-26
 - **Le mostre nella torre:** da controllare se si fanno ancora.
 - **Dialoghi in ferrarese** e frasi in latino e greco: composti da noi.
 - **I centauri alle feste:** allude alla rissa con i Lapiti.
-- **Articolo 41:** la prima frase è citata, il resto è riassunto. Salute e ambiente sono stati aggiunti con la legge costituzionale 1 del 2022.
+- **Articolo 41:** la prima frase è citata, il resto è riassunto. Salute e ambiente sono stati aggiunti con la legge costituzionale 1 del 2022. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **Ciminiere** più vicine del vero, banco e tabella inventati.
 - **LIS:** tutte le prove vanno viste da una persona sorda.
 

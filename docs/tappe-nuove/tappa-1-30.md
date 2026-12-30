@@ -38,7 +38,7 @@ documenti collegati: dati/tappe-nuove/tappa-1-30.js, sorgenti/film/tappa-1-30
 - **Il verso greco** è citato a memoria: va confrontato con un'edizione dei Settanta.
 - **Lo storione «del Po»:** Messisbugo parla di storione, ma non dice da quale fiume. «Lungo come una barca piccola» è una stima.
 - **Le frasi del dialogo ferrarese** sono composte da noi con forme già usate nelle altre tappe. «A són brisa un sant» va sentito da chi parla ferrarese.
-- **Articolo 4:** il riassunto va confrontato con il testo ufficiale.
+- **Articolo 4:** il riassunto va confrontato con il testo ufficiale. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **I monaci cantavano questo salmo qui:** è probabile, ma non abbiamo un documento.
 - I quadri, il libro gigante e la posizione dei cinque stemmi sono inventati o semplificati. Nella chiesa vera gli stemmi sono bassorilievi.
 - **LIS:** tutte le prove vanno viste da una persona sorda.

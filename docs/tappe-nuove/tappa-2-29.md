@@ -46,7 +46,7 @@ Informatica ha sei prove invece di cinque.
 - **Paganus e orare nel latino cristiano:** a memoria.
 - **LIS riconosciuta nel 2021 e consigli sui corsi:** a memoria. Va letto da una persona sorda.
 - **Cyberbullismo, GDPR, durata del diritto d'autore:** regole riassunte, da confrontare con le leggi.
-- **Articolo 45:** riassunto con parole nostre, da confrontare con il testo.
+- **Articolo 45:** riassunto con parole nostre, da confrontare con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 
 ## Domande per Pietro
 

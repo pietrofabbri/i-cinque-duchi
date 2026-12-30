@@ -41,7 +41,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-09.js, sorgenti/film/tappa-2-09
 - **Banchieri e uffici sotto il podio del tempio, archivio sul Campidoglio:** a memoria, e la funzione dell'archivio è discussa.
 - **Bibendum e le gomme Michelin:** a memoria.
 - **Varrone su Giuturna:** dalla nostra scheda, *De lingua latina* V, 71. Da rileggere.
-- **Articolo 64:** è riassunto; va confrontato con il testo.
+- **Articolo 64:** è riassunto; va confrontato con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **La linea del tempo e i verbi in LIS:** da far vedere a una persona sorda.
 - **Frasi latine e greche:** composte da noi, salvo «ars dicendi» e «nunc est bibendum».
 

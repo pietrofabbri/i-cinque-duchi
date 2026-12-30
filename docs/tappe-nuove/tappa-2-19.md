@@ -39,7 +39,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-19.js, sorgenti/film/tappa-2-19
 - **Erodoto, «riferire ma non credere»:** a memoria, VII, 152, con parole nostre.
 - **L'aglione, il bucchero cotto senza aria:** a memoria.
 - **«Agh mét su 'na man»:** la frase coniugata è nostra; Ferri dà «Mètargh su 'na man».
-- **Articolo 9:** riassunto con parole nostre, con l'aggiunta del 2022.
+- **Articolo 9:** riassunto con parole nostre, con l'aggiunta del 2022. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **LIS:** le varianti fra città e l'età, da far vedere a una persona sorda.
 - **Frasi latine e greche brevi:** costruite da noi.
 

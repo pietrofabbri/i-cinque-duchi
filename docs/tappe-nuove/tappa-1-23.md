@@ -38,7 +38,7 @@ documenti collegati: dati/tappe-nuove/tappa-1-23.js, sorgenti/film/tappa-1-23
 - **L'anno in cui l'Orto arrivò qui:** 1962 per una voce di Wikipedia, 1963 per l'altra. Il gioco dice 1962.
 - **Il senso di «busgàt»:** la scheda lo dà come «baco» ma chiede un riscontro.
 - **«Se» degli Spartani:** lo racconta Plutarco (De garrulitate). Il passo non è stato riaperto; in dialetto laconico la parola è αἴκα, non εἰ.
-- **L'articolo 28** è riassunto, non citato: il gioco lo dice.
+- **L'articolo 28** è riassunto, non citato: il gioco lo dice. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **Serra, banco, vasi numerati** sono inventati. Le piante delle aiuole sono generiche.
 - **«Cum intraveris, claude»** è una scritta inventata, e il gioco lo dice.
 - **LIS:** tutte le prove vanno viste da una persona sorda.

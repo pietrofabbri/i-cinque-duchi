@@ -56,7 +56,7 @@ const PRV410 = {
     { t: 'scegli', d: 'Caso nuovo. In italiano «c» e «q» in «cuore» e «quadro» suonano uguali. Perché non ne usiamo una sola?', o: [[null, 'la scrittura si ricorda di com’era in latino', 1], [null, 'per far sbagliare in seconda elementare', 0, 'È l’effetto, non la causa.'], [null, 'perché «q» è più elegante', 0, 'Ha la codina. Ma non basta.']], si: 'Cor e quadrum. Le lettere arrivano sempre dopo i suoni, e ogni tanto non arrivano.' }] },
   // articolo 26: l'estradizione non e mai ammessa per reati politici
   COST: { chi: 'Costituzione, articolo 26', ruolo: 'Due domande senza risposta giusta', ico: [], che: '', passi: [
-    { t: 'leggi', ic: 'carta', d: 'Marot scappava per quello che pensava. Renata lo accolse. Suo marito, il duca Ercole, non era d’accordo, e Marot dovette andarsene a Venezia. L’articolo 26 dice che nessuno può essere consegnato a un altro Stato «per reati politici».' },
+    { t: 'leggi', ic: 'carta', d: 'Marot scappava per quello che pensava. Renata lo accolse. Suo marito, il duca Ercole, non era d’accordo, e Marot dovette andarsene a Venezia. L’articolo 26 dice che un cittadino non può essere consegnato a un altro Stato «per reati politici». L’articolo 10 dice lo stesso per gli stranieri, come Marot.' },
     { t: 'rifletti', d: 'Hai in casa una persona che altri cercano. Tu pensi che sia nel giusto.', o: [
       ['la nascondo', 'E se chi vive con te non è d’accordo?'],
       ['chiedo aiuto a qualcuno più forte', 'A chi, se il più forte la cerca?'],

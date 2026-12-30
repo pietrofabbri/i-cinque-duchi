@@ -44,7 +44,7 @@ La virgola fissa (`B2.5.1`) e i formati ridotti non ci sono: la tappa è già pi
 - **Le lamentele di Copernico sulle nebbie; il canonico che si occupa di mulini, pane e tasse:** a memoria.
 - **Quante volte torna l'Aurora in Omero («una ventina»):** a memoria.
 - **«Gaudia» e «gioia» attraverso il francese:** a memoria.
-- **Articolo 56 e riforma del 2020:** riassunto con parole nostre, da confrontare con il testo.
+- **Articolo 56 e riforma del 2020:** riassunto con parole nostre, da confrontare con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **I segni BERE, CASA, LIBRO:** a memoria. Va visto da una persona sorda.
 
 ## Domande per Pietro

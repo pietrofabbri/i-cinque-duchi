@@ -46,7 +46,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-20.js, sorgenti/film/tappa-2-20
 - **Vestali:** trent'anni di servizio e fine del culto nel 394, a memoria.
 - **Tucidide:** «possesso per sempre» (I, 22), la ragione vera (I, 23), «gli uomini sono la città» (VII, 77): a memoria.
 - **«Amazza sset e strupia quatórdas»:** in Ferri; che cosa conta il proverbio, nemici o altro, non è scritto.
-- **Articolo 139:** riassunto con parole nostre.
+- **Articolo 139:** riassunto con parole nostre. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **LIS:** le glosse «CASA MIA MARMO» da far vedere a una persona sorda.
 
 ## Domande per Pietro

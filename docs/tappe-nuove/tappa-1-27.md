@@ -37,7 +37,7 @@ documenti collegati: dati/tappe-nuove/tappa-1-27.js, sorgenti/film/tappa-1-27
 - **Gli scariolanti:** il canto parla della Romagna. Sulla card è scritto, nella prova no.
 - **«At tiri», «At ari drit», «al ara drit»:** forme composte da noi, da far leggere a chi parla ferrarese.
 - **Frasi latine:** composte da noi, tranne quella di Virgilio. *Paggium* è inventato, e il gioco lo dice.
-- **Articolo 44:** citata solo la parte sulla bonifica, il resto è riassunto.
+- **Articolo 44:** citata solo la parte sulla bonifica, il resto è riassunto. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **La misura coperta** dalla Macchia, il tavolo e l'idrometro nel chiostro sono inventati.
 - **LIS:** tutte le prove vanno viste da una persona sorda.
 

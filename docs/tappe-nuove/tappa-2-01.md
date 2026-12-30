@@ -37,7 +37,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-01.js, sorgenti/film/tappa-2-01
 ## Da verificare
 
 - **Data dell'affresco:** le fonti vanno dal 1180 circa al 1218. Nel gioco è «circa ottocento anni fa».
-- **Articolo 6:** testo scritto a memoria, da ricontrollare parola per parola. Anche il numero delle minoranze nella legge 482 del 1999 (dodici).
+- **Articolo 6:** testo scritto a memoria, da ricontrollare parola per parola. Anche il numero delle minoranze nella legge 482 del 1999 (dodici). **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **L'ascia «di lusso»:** è l'idea più diffusa, ma il ruolo di Ötzi si discute ancora.
 - **Oswald:** il luogo di nascita è incerto e non lo diciamo. I guai del 1427 sono riassunti in una riga.
 - **Frasi in latino, greco e ferrarese:** composte da noi.

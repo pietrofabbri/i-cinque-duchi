@@ -34,11 +34,11 @@ documenti collegati: dati/tappe-nuove/tappa-1-29.js, sorgenti/film/tappa-1-29
 
 ## Da verificare
 
-- **La sepoltura di Antonioni alla Certosa** e il **tennis con Bassani**: serve una seconda fonte.
+- **La sepoltura di Antonioni alla Certosa** e il **tennis con Bassani**: serve una seconda fonte. **Riscontrato il 30/12/2026:** la sepoltura è su [Italy Magazine](https://italymagazine.com/featured-story/directing-legend-antonioni-buried-hometown); il tennis con Bassani, al circolo Marfisa fra il 1933 e il 1937, su [Avvenire](https://www.avvenire.it/agora/cultura/bassani-il-suo-giardino-era-un-campo-da-tennis_42200).
 - **La cavalcata del 9 dicembre:** l'anno 1501 è dedotto dal contesto.
 - **«Al gà»:** composto da noi partendo da «i gà», che è in Ferri.
 - **Il piccolo testo greco** è scritto da noi: va letto da chi insegna greco.
-- **Articolo 111:** la parte sul giusto processo è del 1999; il riassunto va confrontato con il testo ufficiale.
+- **Articolo 111:** la parte sul giusto processo è del 1999; il riassunto va confrontato con il testo ufficiale. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **Gli archi copiati dal chiostro:** da riscontrare che Canonici li abbia ripresi proprio da lì.
 - **Il disegno dei portici** è semplificato: colonne, numero delle campate e finestre non sono misurati.
 - La foto sullo schermo, il set e la pagina del Lettore sono inventati. La foto non viene dal film.

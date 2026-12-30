@@ -46,7 +46,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-27.js, sorgenti/film/tappa-2-27
 - **Bigiare, fare sega, fare filone:** a memoria.
 - **La ricetta dell'anatra di valle:** la nostra scheda non ha una fonte precisa.
 - **LIS, impersonamento e ordine del racconto:** a memoria. Va letto da una persona sorda.
-- **Articolo 50:** riassunto con parole nostre, da confrontare con il testo.
+- **Articolo 50:** riassunto con parole nostre, da confrontare con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 
 ## Domande per Pietro
 

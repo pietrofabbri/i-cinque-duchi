@@ -38,7 +38,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-02.js, sorgenti/film/tappa-2-02
 
 - **Quasi tutto su Pitagora** è tradizione scritta secoli dopo. Anche la fuga dal tiranno di Samo: nel gioco è «si racconta».
 - **DOP del pecorino:** l'anno 2014 nella card è da ricontrollare.
-- **Articolo 10:** riassunto da noi, da confrontare con il testo.
+- **Articolo 10:** riassunto da noi, da confrontare con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **«Tre strisce di pesce» in cinese:** da far vedere a chi lo parla.
 - **Frasi in latino e greco:** composte da noi, tranne le citazioni.
 - **I classificatori LIS** e tutte le prove vanno visti da una persona sorda.

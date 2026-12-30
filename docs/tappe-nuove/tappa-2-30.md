@@ -45,7 +45,7 @@ Informatica ha sei prove invece di cinque. Non ci sono argomenti nuovi, come chi
 - **Robigalia il 25 aprile; date di Wert e di Brasavola:** a memoria.
 - **Concerti estivi nel Castello:** a memoria.
 - **Consigli per presentare in LIS:** a memoria. Va letto da una persona sorda.
-- **Articolo 71:** riassunto con parole nostre, da confrontare con il testo.
+- **Articolo 71:** riassunto con parole nostre, da confrontare con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 
 ## Domande per Pietro
 

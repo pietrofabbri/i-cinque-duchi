@@ -45,7 +45,7 @@ Informatica ha sei prove invece di cinque: il programma mette in questa tappa mo
 - **«Ci vuoi del zucchero?», «Vieni su di sopra»:** esempi nostri di italiano parlato a Ferrara, da sentire da chi è del posto.
 - **Attenzione visiva e classe con compagni sordi:** a memoria. Va letto da una persona sorda.
 - **Anassimandro, Talete, alfa privativo in «apatia»:** a memoria.
-- **Articolo 43:** riassunto con parole nostre, da confrontare con il testo.
+- **Articolo 43:** riassunto con parole nostre, da confrontare con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 
 ## Domande per Pietro
 

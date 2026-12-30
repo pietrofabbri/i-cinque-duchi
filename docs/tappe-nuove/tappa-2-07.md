@@ -40,7 +40,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-07.js, sorgenti/film/tappa-2-07
 - **Il luogo:** per Livio il campo era oltre il Tevere, appena fuori Roma. A Tuscolo lo portiamo noi, come nel film. Il gioco lo dice quando si guardano i solchi.
 - **Il teatro:** è circa quattro secoli più giovane di Cincinnato; il gioco lo dice.
 - **Porchetta di Ariccia:** sagra dal 1950 e marchio IGP dal 2011, da ricontrollare sul disciplinare.
-- **Articolo 54:** le parole citate vanno confrontate con il testo.
+- **Articolo 54:** le parole citate vanno confrontate con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **«An vój brìsa», «an ò brìsa dit»:** costruite con le regole del traduttore, da far sentire a chi parla ferrarese.
 - **Frasi in latino e greco:** composte da noi, tranne «cum essem cum Quinto fratre in Tusculano», che è di Cicerone.
 - **Lo spazio dei segni** e tutte le prove di LIS vanno visti da una persona sorda.

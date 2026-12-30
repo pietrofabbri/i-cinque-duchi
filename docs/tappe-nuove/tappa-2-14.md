@@ -34,7 +34,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-14.js, sorgenti/film/tappa-2-14
 ## Da verificare
 
 - **Il fulmine del 1492:** dalla nostra scheda, che cita Machiavelli. «Rompe la cima» e i pezzi di marmo sono a memoria.
-- **Articolo 40 e servizi essenziali:** da confrontare con il testo e con la legge.
+- **Articolo 40 e servizi essenziali:** da confrontare con il testo e con la legge. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **Filippo e gli Spartani:** a memoria, da Plutarco.
 - **Giovanni 7,37:** citato a memoria e accorciato.
 - **Catone del Purgatorio pronipote del Censore:** a memoria.

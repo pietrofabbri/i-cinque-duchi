@@ -45,7 +45,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-22.js, sorgenti/film/tappa-2-22
 - **Cicerone e Catilina; le parole di Aristotele:** a memoria, frasi brevi.
 - **«Al fa da Zvàna e da Pantalón»:** forma coniugata nostra; Ferri dà «Far da Zvàna e da Pantalón».
 - **LIS:** le regole dell'interprete sono generali. Da leggere con un interprete o con una persona sorda.
-- **Articolo 120:** riassunto con parole nostre; la modifica del 2001 è a memoria.
+- **Articolo 120:** riassunto con parole nostre; la modifica del 2001 è a memoria. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 
 ## Domande per Pietro
 

@@ -39,7 +39,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-08.js, sorgenti/film/tappa-2-08
 - **Altare di Sant'Ambrogio:** Volvinio firma il lato posteriore, d'argento. Nel modello la scena della corona è sul fronte d'oro, per farla vedere.
 - **Date di Ambrogio da Rosate** (1437-1522): a memoria.
 - **«A Ferrara avrebbero detto da sóla e da tumara»:** Ferri scrive «Far da ssòia e da tumara» nella copia digitale, con errori di lettura. Va guardata la pagina.
-- **Articolo 73:** è riassunto; va confrontato con il testo.
+- **Articolo 73:** è riassunto; va confrontato con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **Frasi latine e greche** composte da noi e tutte le prove di LIS: da far vedere a chi conosce quelle lingue.
 
 ## Domande per Pietro

@@ -38,7 +38,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-15.js, sorgenti/film/tappa-2-15
 - **Il re del 1168:** la nostra scheda scrive Guglielmo I, ma nel 1168 regnava Guglielmo II. Nel gioco diciamo solo «il re di Palermo».
 - **Orfano e re a tre anni; Aristotele corretto; «descrivo le cose come sono»:** a memoria.
 - **Cammelli, leopardi, elefante, qanat, castello degli emiri:** a memoria.
-- **Articolo 31:** è riassunto; va confrontato con il testo.
+- **Articolo 31:** è riassunto; va confrontato con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **LIS:** impersonamento e posti nello spazio, da far vedere a una persona sorda.
 - **Frasi latine e greche brevi:** costruite da noi.
 

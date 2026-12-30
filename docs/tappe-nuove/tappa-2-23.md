@@ -46,7 +46,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-23.js, sorgenti/film/tappa-2-23
 - **La trama di Antigone e il verso sulle cose straordinarie:** a memoria.
 - **Il cielo blu e l'origine di «dinosauro»:** a memoria, detto in modo semplice.
 - **«Per un libro servivano mesi, e un gregge»:** ordine di grandezza, senza una fonte precisa.
-- **Articolo 101 e ricorso alla Corte costituzionale:** riassunto con parole nostre.
+- **Articolo 101 e ricorso alla Corte costituzionale:** riassunto con parole nostre. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 
 ## Domande per Pietro
 

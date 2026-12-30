@@ -43,7 +43,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-26.js, sorgenti/film/tappa-2-26
 - **Il verso di Ovidio (Metamorfosi, libro VII) e l'inizio di Giovanni:** a memoria, da confrontare con un testo.
 - **LIS e giapponese con il verbo spesso in fondo; italiano segnato:** a memoria. La parte LIS va letta da una persona sorda.
 - **«Al tién cort bandida», «At salùt», «Òss»:** da sentire da chi parla ferrarese.
-- **Articolo 75:** riassunto con parole nostre, da confrontare con il testo.
+- **Articolo 75:** riassunto con parole nostre, da confrontare con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 
 ## Domande per Pietro
 

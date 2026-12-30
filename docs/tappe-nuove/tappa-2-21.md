@@ -47,7 +47,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-21.js, sorgenti/film/tappa-2-21
 - **Platone:** la caverna e Socrate che non si ubriaca, a memoria, con parole nostre.
 - **«Al s'è andà in òca»:** forma coniugata nostra; Ferri dà «Andar in òca».
 - **Le frasi latine e greche brevi:** costruite da noi.
-- **Articolo 23:** riassunto con parole nostre.
+- **Articolo 23:** riassunto con parole nostre. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 
 ## Domande per Pietro
 

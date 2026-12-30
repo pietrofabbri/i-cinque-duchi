@@ -45,7 +45,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-17.js, sorgenti/film/tappa-2-17
 - **Le pietre di confine con i nomi dei commissari:** a memoria.
 - **«A sgarén al fén»:** la voce del verbo l'abbiamo costruita noi. In Ferri c'è «sgar al fén».
 - **«Passà la fèsta»:** Ferri scrive «Passa la festa an gh'è più gnent da far»; l'accento finale è nostro.
-- **Articolo 17:** riassunto con parole nostre.
+- **Articolo 17:** riassunto con parole nostre. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **LIS:** i due lati per due opinioni, da far vedere a una persona sorda.
 - **Frasi latine e greche brevi:** costruite da noi.
 

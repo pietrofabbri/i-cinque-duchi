@@ -42,7 +42,7 @@ documenti collegati: dati/tappe-nuove/tappa-1-25.js, sorgenti/film/tappa-1-25
 - **Data del monumento:** la card dice Seicento; il 1612 è da controllare.
 - **ἕψημα** per la sapa è dedotto da Brasavola.
 - **Frasi in latino, greco, ferrarese e inglese** degli esercizi: composte da noi. «Βόρσος» è inventato, e il gioco lo dice.
-- **Articolo 47** è riassunto, non citato.
+- **Articolo 47** è riassunto, non citato. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **Orto, scrittoio, case vicine** sono inventati, e il gioco dice che l'orto vero stava dietro.
 - **LIS:** tutte le prove vanno viste da una persona sorda.
 

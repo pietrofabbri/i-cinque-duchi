@@ -41,7 +41,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-11.js, sorgenti/film/tappa-2-11
 - **«Adventura»** come origine di avventura: a memoria.
 - **Frasi latine con *ventura* e *profectura*:** costruite da noi.
 - **Ordine tema e notizia in LIS:** da far vedere a una persona sorda.
-- **Articolo 8:** è riassunto; va confrontato con il testo.
+- **Articolo 8:** è riassunto; va confrontato con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 
 ## Domande per Pietro
 

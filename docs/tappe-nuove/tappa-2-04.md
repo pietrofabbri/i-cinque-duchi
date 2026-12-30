@@ -36,7 +36,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-04.js, sorgenti/film/tappa-2-04
 
 - **Le *Institutiones*** non sono fra i testi locali. Vengono da lì, a memoria: le vasche e i pesci (I, 29), l'elogio dei copisti (I, 30), Albino e Gaudenzio (libro II, sulla musica), le lampade. Vanno riletti i passi.
 - **«Cantén»:** la fonte scrive «kaŋtéŋ». La grafia semplice è nostra.
-- **Articolo 2:** riassunto da noi, da confrontare con il testo.
+- **Articolo 2:** riassunto da noi, da confrontare con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **Frasi in latino e greco:** composte da noi.
 - **Stati e azioni in LIS** e tutte le prove vanno visti da una persona sorda.
 - **Il monastero:** ne restano pochissime tracce. La pianta è immaginata, vasche e campanili vengono da un disegno medievale.

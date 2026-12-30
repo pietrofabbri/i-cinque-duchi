@@ -37,8 +37,8 @@ La prova di informatica dice subito che sta per conto suo e che il cimitero non 
 ## Da verificare
 
 - **Tutta la tappa va fatta leggere a una persona della comunità ebraica** prima di pubblicarla: il sasso sulla tomba, le corna di Mosè, la colonna di Borso, le due domande sull'articolo 34.
-- **La colonna di Borso:** Wikipedia dice che è fatta con marmi di cimiteri ebraici ferraresi, compreso questo. Serve una seconda fonte: è la battuta più forte del finale.
-- **La lapide più antica:** la nostra scheda dice 1549, Wikipedia dice che oggi le più antiche sono dell'Ottocento.
+- **La colonna di Borso:** Wikipedia dice che è fatta con marmi di cimiteri ebraici ferraresi, compreso questo. Serve una seconda fonte: è la battuta più forte del finale. **Riscontrato il 30/12/2026:** lo conferma [MuseoFerrara](https://www.museoferrara.it/en/view/s/17bb36741d7e4444aa10d6337f6127ab): incendio del 1716, lapidi tolte da due cimiteri ebraici nel 1718, colonna finita nel 1719, scoperta nel restauro del 1960. La comunità chiese le pietre, che restarono murate.
+- **La lapide più antica:** la nostra scheda dice 1549, Wikipedia dice che oggi le più antiche sono dell'Ottocento. **Riscontrato il 30/12/2026:** [MuseoFerrara](https://www.museoferrara.it/en/view/s/49983b0e46e94e83b9ffed4a4ffc1943) indica quella di David Franco, 21 settembre 1549. Teniamo il 1549.
 - **«Tutto scorre»** non è nei frammenti di Eraclito con queste parole: da riscontrare.
 - **Le tre forme ferraresi con «a l'ò» e «a m'la lig»** sono composte da noi.
 - La lavagna, i banchi, la panchina e la mensola con i sassi sono inventati.

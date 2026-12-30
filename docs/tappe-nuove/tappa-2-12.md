@@ -43,7 +43,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-12.js, sorgenti/film/tappa-2-12
 - **Frasi latine con il comparativo:** costruite da noi.
 - **«Passar un mont pian pian»:** unione nostra di due voci di Ferri.
 - **DOVE, CHI, QUANTO in fondo alla frase LIS:** da far vedere a una persona sorda.
-- **Articolo 52:** è riassunto; va confrontato con il testo.
+- **Articolo 52:** è riassunto; va confrontato con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 
 ## Domande per Pietro
 

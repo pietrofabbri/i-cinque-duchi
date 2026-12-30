@@ -42,7 +42,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-10.js, sorgenti/film/tappa-2-10
 - **«Al ruspa in tera»:** costruita da noi con le regole del traduttore.
 - **Carciofi fritti due volte:** a memoria.
 - **Sopracciglia in LIS:** da far vedere a una persona sorda.
-- **Articolo 51:** è riassunto; va confrontato con il testo.
+- **Articolo 51:** è riassunto; va confrontato con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 
 ## Domande per Pietro
 
