@@ -129,8 +129,64 @@ Servono `mediapipe`, `numpy`, `scipy`, `scikit-image`, `pillow` e `bpy`. Il mode
 
 `applica.py` porta i volti in una pagina del gioco già costruita e più vecchia.
 
+## Quarto anno: da dove viene ogni volto
+
+Le note sono quelle scritte in testa a ogni file di figure.
+
+| Film | Volto | File |
+|---|---|---|
+| 401 | La figura nuova del film prima della tappa 4-1: Gilgamesh. Con Ercole II e Renata di Francia (figure11), che tornano per tutto il quarto anno. Nessun ritratto dal vero: forse non e' mai esistito. Volto, riccioli in fila e barba a file di riccioli dall'eroe con il leone del palazzo di Khorsabad (Louvre, AO 19862, VIII secolo a.C.), che spesso si mostra come Gilgamesh: il nome non e' sicuro. Gonna a ciuffi di lana come nelle statuette sumere. Colori immaginati. python3 figure401.py scrive figure.pkl e volti.png con borso, paggio, ercole, renata, gilgamesh nella cartella corrente. Poi esporta.py. | `figure401.py` |
+| 402 | Ibn Battuta (film 402). Nessun ritratto dal vero. Lineamenti in prestito da un altro marocchino, l'ambasciatore Abd el-Ouahed ben Messaoud, dipinto a Londra nel 1600 (University of Birmingham). Turbante, velo e mantello da viaggio ricostruiti. | `figure402.py` |
+| 403 | Qin Shi Huang (film 403). Nessun ritratto del suo tempo. Lineamenti in prestito dal ritratto dell'imperatore Song Taizu, dipinto piu' di mille anni dopo (National Palace Museum, Taipei). Veste nera e copricapo con le file di perle come nei ritratti immaginati piu' tardi: ai suoi tempi non e' certo che li portasse. | `figure403.py` |
+| 404 | Hatshepsut (film 404). Volto da una statua del suo tempo (Metropolitan Museum, New York), che la mostra col copricapo dei faraoni. Barba posticcia, collare e gonnellino da altre statue sue. Incarnato immaginato. | `figure404.py` |
+| 405 | Akbar (film 405). Volto da una miniatura di Govardhan, circa 1630, dipinta dopo la sua morte (Metropolitan Museum): turbante arancione, baffi, veste bianca, fusciacca, collana di perle. Il profilo e' stato girato di fronte, quindi una parte del volto e' ricostruita. | `figure405.py` |
+| 406 | Gengis Khan (film 406). Volto dal ritratto dell'album degli imperatori Yuan (National Palace Museum, Taipei), dipinto decenni dopo la sua morte: cappello bianco, trecce dietro le orecchie, pizzo. | `figure406.py` |
+| 407 | Leibniz (film 407). Volto dal ritratto di Christoph Bernhard Francke, circa 1695 (Herzog Anton Ulrich-Museum, Braunschweig): parrucca scura e lunga, cravatta bianca. L'abito e' generico dell'epoca. | `figure407.py` |
+| 408 | Linneo (film 408). Volto, parrucca chiara, abito color mattone e fiorellino all'occhiello dal ritratto di Alexander Roslin, 1775 (Nationalmuseum, Stoccolma). | `figure408.py` |
+| 409 | Mansa Musa (film 409). Nessun ritratto dal vero: l'Atlante catalano del 1375 lo disegna senza averlo visto, con corona e disco d'oro. Volto preso in prestito da un ritratto del Fayum (Egitto romano), quindi inventato; corona e disco vengono dall'Atlante. | `figure409.py` |
+| 411 | Al-Khwarizmi (film 411). Nessun ritratto dal vero. Volto in prestito dal ritratto dell'ambasciatore persiano Naqd Ali Beg, di Richard Greenbury, 1626 (Londra): quindi inventato. Turbante e veste generici dell'epoca abbaside. | `figure411.py` |
+| 412 | Confucio (film 412). Volto dai «Mezzi busti dei grandi saggi», epoca Yuan (National Palace Museum, Taipei): dipinto circa 1700 anni dopo la sua morte. Cappello grigio, baffi lunghi e barba, veste chiara con scialle. | `figure412.py` |
+| 413 | Ipazia (film 413). Nessun ritratto. Volto in prestito da un ritratto del Fayum (Egitto romano) di una donna sconosciuta, quindi inventato; capelli e veste sono di quel tempo e di quel luogo. | `figure413.py` |
+| 414 | Moctezuma (film 414). Volto da un'incisione dell'Ottocento, che non e' un ritratto dal vero: non ne esistono. Diadema di turchese a punta e mantello annodato sulla spalla, come lo mostrano i codici dipinti. | `figure414.py` |
+| 415 | Omero (film 415). Volto dal busto romano del British Museum, copia di un originale greco: e' un volto inventato gia' nell'antichita', perche' di Omero non si sa niente. Le pupille nel marmo mancano: qui ci sono. | `figure415.py` |
+| 416 | Ashoka (film 416). Nessun ritratto dal vero. Volto in prestito dal Bodhisattva Padmapani dipinto ad Ajanta, di sette secoli dopo: quindi inventato; gli occhi, chiusi nel dipinto, sono stati aperti. Turbante e veste dai rilievi di Sanchi. | `figure416.py` |
+| 417 | B. R. Ambedkar (film 417). Volto da una fotografia vera (Commons, dominio pubblico): capelli pettinati indietro, occhiali tondi, giacca scura, cravatta a righe. I colori sono immaginati. | `figure417.py` |
+| 418 | Solimano il Magnifico (film 418). Nel ritratto di Vienna (cerchia di Tiziano) e' di profilo: turbante enorme, naso lungo, baffi scuri, caffettano rosso sotto un mantello nero. Il volto di fronte non c'e': e' ricostruito partendo da un altro viso magro, con il naso allungato, quindi inventato. | `figure418.py` |
+| 419 | Ibn al-Haytham (film 419). Nessun ritratto dal vero: volto in prestito da una tavola egiziana del II secolo (Walters Art Museum), quindi inventato. Turbante e veste ampia dai manoscritti arabi miniati, piu' tardi di lui. | `figure419.py` |
+| 420 | I due rilevatori del censimento del 1861 (film 420). Persone inventate: i volti sono di due cavalieri dipinti a Palazzo Schifanoia, con basette e abiti dell'Ottocento. | `figure420.py` |
+| 421 | Isabella di Castiglia (film 421). Volto dal ritratto del Prado (circa 1490, anonimo): capelli castani lisci con la riga in mezzo, velo leggero, abito di broccato scuro, camicia bianca, gioiello al collo. | `figure421.py` |
+| 422 | Hammurabi (film 422). L'unico ritratto sicuro e' il rilievo della stele, piccolo e di profilo: copricapo tondo con il bordo spesso, barba lunga, veste che lascia una spalla libera. Il volto di fronte e' inventato, partendo dal busto detto di Solone. | `figure422.py` |
+| 423 | Vasco da Gama (film 423). Volto da un dipinto del 1838 (Greenwich), che segue i ritratti piu' antichi: berretto scuro, barba castana, collana con la croce, sopravveste rossa. | `figure423.py` |
+| 424 | Zheng He (film 424). Nessun ritratto dal vero. Volto in prestito dal ritratto dell'imperatore Yongle, che lo mando' per mare: quindi inventato, senza barba. Veste rossa da alto funzionario e berretto nero con le due ali, come nei ritratti Ming. | `figure424.py` |
+| 425 | Frederick Douglass (film 425). Volto da una fotografia vera del 1879 (Commons, dominio pubblico): capelli bianchi e folti pettinati indietro, barba grigia, giacca scura, papillon nero. I colori sono immaginati. | `figure425.py` |
+| 426 | Malintzin e Hernan Cortes (film 426). Cortes: da un ritratto ad olio, copia di uno del Cinquecento, con barba grigia e armatura. Malintzin: nei codici e' disegnata senza lineamenti precisi, quindi il volto e' inventato, in prestito da una tavola egiziana; capelli raccolti a corna e huipil bianco ricamato vengono dai codici. | `figure426.py` |
+| 427 | Florence Nightingale (film 427). Volto da una fotografia vera (circa 1860, Commons, dominio pubblico): riga in mezzo, cuffia di pizzo, colletto bianco, abito scuro. I colori sono immaginati. | `figure427.py` |
+| 428 | George Orwell (film 428). Volto da una fotografia vera, quella della tessera del sindacato dei giornalisti (Commons, dominio pubblico): capelli scuri folti e alti, baffi sottili, giacca di tweed. I colori sono immaginati. | `figure428.py` |
+| 429 | Marie Curie (film 429). Volto da una fotografia vera (circa 1920, Commons, dominio pubblico): capelli grigi raccolti e un po' scomposti, abito scuro, colletto a quadri. I colori sono immaginati. | `figure429.py` |
+| 430 | Film 430: solo le figure di base (Ercole II e Renata). | `figure430.py` |
+
+## Quinto anno: da dove viene ogni volto
+
+Le funzioni sono in `anno5.py`. Chi è vivo, o è morto da pochi anni, non ha una figura: al suo posto racconta un oggetto. I colori delle fotografie in bianco e nero sono immaginati.
+
+| Persona | Fonte (Wikimedia Commons, dove non è detto altro) | Licenza | File |
+|---|---|---|---|
+| Alfonso II (tutti i film) | vedi il film 18 | — | `figure18.py` |
+| Leonora d'Este (tutti i film) | **Viso in prestito.** Pettinatura e colletto dalla medaglia del MET (82240), di profilo; il viso di fronte è di Lucrezia Borgia, sua nonna, dal ritratto di Dosso | pubblico dominio | `lucrezia-dossi.jpg` |
+| Enrico Fermi (501) | fotografia del Department of Energy | pubblico dominio | `fermi5.jpg` |
+| Karl Popper (502) | Karl_Popper.jpg, dalla LSE Library | nessuna restrizione nota | `popper5.jpg` |
+| Isaac Newton (503) | ritratto di Godfrey Kneller, 1689 | pubblico dominio | `newton5.jpg` |
+| John von Neumann (505) | JohnvonNeumann-LosAlamos.gif, Los Alamos National Laboratory | uso libero con citazione del laboratorio | `neumann5.jpg` |
+| Sergej Korolëv (508) | fotografia ufficiale sovietica | da ricontrollare prima di pubblicare | `korolev5.jpg` |
+| John Snow (509) | John_Snow.jpg, fotografia dell'Ottocento | pubblico dominio | `snow5.jpg` |
+| Jorge Luis Borges (512) | fotografia di Grete Stern, 1951 | pubblico dominio in Argentina; altrove da ricontrollare | `borges5.jpg` |
+| Alonzo Church (514) | **Volto immaginato.** Nessuna fotografia libera; tratti di un cortigiano del corteo di aprile | — | `schifanoia-aprile-palio.jpg` |
+| Edsger Dijkstra (521) | Edsger_Wybe_Dijkstra.jpg, di Hamilton Richards, 2002: nel film ha venticinque anni ma il volto è quello da anziano | **CC BY-SA 3.0: citare l'autore** | `dijkstra5.jpg` |
+| Claude Shannon (525) | C.E._Shannon._Tekniska_museet_43069.jpg, Tekniska museet, Stoccolma | **CC BY 2.0, da ricontrollare: citare il museo** | `shannon5.jpg` |
+
 ## Registro delle modifiche
 
+- **0.6** (30/12/2026): fonti dei volti del quarto e del quinto anno.
 - **0.3** (27/12/2026): Chiozzi e Obizzo, in `figure5.py` e `figure7.py`.
 - **0.2** (27/12/2026): Salinguerra e Guido, in `figure4.py`.
 - **0.1** (26/12/2026): prima stesura.

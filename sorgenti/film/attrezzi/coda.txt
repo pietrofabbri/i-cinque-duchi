@@ -135,3 +135,13 @@
 518 cavogiallo 12 comune lettore kit5 tende5 corridoio5
 519 pacchetto 12 comune lettore kit5 tende5 smistamento5
 520 casaligorio 12 comune lettore kit5 tende5 casa5
+521 dijkstra 12 comune lettore kit5 tende5 amsterdam5
+522 novepagine 12 comune lettore kit5 tende5 sedia5
+523 etichettacern 12 comune lettore kit5 tende5 cern5
+524 lucchetto 12 comune lettore kit5 tende5 cheltenham5
+525 shannon 12 comune lettore kit5 tende5 labirinto5
+526 mascherabianca 12 comune lettore kit5 tende5 maschera5
+527 manopola 12 comune lettore kit5 tende5 manopole5
+528 foglietto 12 comune lettore kit5 tende5 farmacia5
+529 proteina 12 comune lettore kit5 tende5 proteina5
+530 seipagine 12 comune lettore kit5 tende5 ritardo5
