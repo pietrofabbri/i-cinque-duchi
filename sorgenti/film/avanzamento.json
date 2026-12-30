@@ -387,11 +387,11 @@
   },
   {
    "livello": 217,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T06:55+01:00",
-   "note": "Tiberio Gracco: nessun ritratto antico sicuro; volto dal bronzo di Eugene Guillaume, Ottocento, quindi immaginato da uno scultore. Limite di 500 iugeri attestato, campi da 30 non certi. I 250 iugeri per i figli non sono contati, e il film lo dice. Campagna inventata, groma dal modello di Pompei. DA FARE: notte.sh 217 /root/f217, prova.sh, disegna.sh."
+   "da": "2026-12-30T03:48+01:00",
+   "note": "50 secondi, volume -16.7 LUFS, picchi -3.0 dB. Fotogrammi con le scritte guardati. In gioco/gracco.mp4."
   },
   {
    "livello": 218,

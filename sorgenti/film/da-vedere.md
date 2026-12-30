@@ -227,3 +227,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La colomba di legno viene da un autore antico, non da un reperto
 - «Diciotto» letto dal Lettore: sentire se i numeri si capiscono
+
+## Film 217, la campagna romana e Tiberio Gracco
+
+- «Iugeri» nella voce: sentire se si capisce
+- La macchina è un disegno nostro della legge, non un oggetto antico
