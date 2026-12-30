@@ -39,8 +39,8 @@ documenti collegati: dati/tappe-nuove/tappa-2-26.js, sorgenti/film/tappa-2-26
 
 ## Da verificare
 
-- **Le facce dell'astragalo (1, 3, 4, 6) e il lancio del cane:** a memoria.
-- **Il verso di Ovidio (Metamorfosi, libro VII) e l'inizio di Giovanni:** a memoria, da confrontare con un testo.
+- **Le facce dell'astragalo (1, 3, 4, 6) e il lancio del cane:** a memoria. **Riscontrato il 30/12/2026:** tornano le facce 1, 3, 4, 6; «canis» è il nome dell'uno ([Smith](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Talus.html)).
+- **Il verso di Ovidio (Metamorfosi, libro VII) e l'inizio di Giovanni:** a memoria, da confrontare con un testo. **Riscontrato il 30/12/2026:** il verso intero è «video meliora proboque, deteriora sequor», qui accorciato ([Wikiquote](https://en.wikiquote.org/wiki/Metamorphoses)).
 - **LIS e giapponese con il verbo spesso in fondo; italiano segnato:** a memoria. La parte LIS va letta da una persona sorda.
 - **«Al tién cort bandida», «At salùt», «Òss»:** da sentire da chi parla ferrarese.
 - **Articolo 75:** riassunto con parole nostre, da confrontare con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.

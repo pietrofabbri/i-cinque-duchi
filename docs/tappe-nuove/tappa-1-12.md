@@ -34,7 +34,7 @@ documenti collegati: dati/tappe-nuove/tappa-1-12.js, sorgenti/film/tappa-1-12
 
 ## Da verificare
 
-- **Anno di nascita di Romei:** 1402 è indicativo, preso dalle schede del progetto.
+- **Anno di nascita di Romei:** 1402 è indicativo, preso dalle schede del progetto. **Riscontrato il 30/12/2026:** 1402 torna ([Wikipedia](https://it.wikipedia.org/wiki/Giovanni_Romei)).
 - **«Mié nòna l'éva du fradjé»**, «Bonum erit» e la scritta greca sulla bottiglia sono frasi nostre, costruite con le forme delle fonti.
 - **Maccheroni:** nei dati la voce si chiamava «maccheroni romaneschi», ma il nome non è nei libri di Messisbugo controllati. Ho usato la ricetta che c'è.
 - **Il tondo di terracotta** qui è semplificato. Le Sibille sotto il portico sono un'invenzione: quelle vere stanno in una sala.

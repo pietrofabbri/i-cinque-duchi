@@ -36,7 +36,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-16.js, sorgenti/film/tappa-2-16
 
 - **Il sonaglio di Archita:** a memoria, da Aristotele.
 - **Il lavoriero di Comacchio** come «zógh»: Ferri traduce con «lavorièro», il legame con Comacchio è nostro.
-- **Le sorgenti nel Mar Piccolo e le cozze chiuse da buttare:** a memoria.
+- **Le sorgenti nel Mar Piccolo e le cozze chiuse da buttare:** a memoria. **Riscontrato il 30/12/2026:** le sorgenti, chiamate «citri», tornano ([Wikipedia](https://it.wikipedia.org/wiki/Mar_Piccolo)).
 - **Data del tempio dorico:** indicativa. Il tempio intero è inventato.
 - **Aristosseno e l'ascolto prima dei numeri:** a memoria, semplificato.
 - **I pitagorici e i segreti; articolo 18:** il primo è semplificato, il secondo è riassunto.

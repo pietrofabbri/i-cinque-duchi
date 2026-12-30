@@ -24,7 +24,7 @@ Lo schema dei livelli metteva qui la prova finale dell'anno, un sito completo. L
 - **Inventato:** le casse, la valigia, il mappamondo, le battute.
 
 ## Da verificare
-- Il frammento di Eraclito (B 12 Diels-Kranz) è scritto a memoria: controllare accenti e spiriti su un'edizione.
+- Il frammento di Eraclito (B 12 Diels-Kranz) è scritto a memoria: controllare accenti e spiriti su un'edizione. **Riscontrato il 30/12/2026:** il testo torna: ποταμοῖσι τοῖσιν αὐτοῖσιν ἐμβαίνουσιν ἕτερα καὶ ἕτερα ὕδατα ἐπιρρεῖ ([Wikiquote](https://en.wikiquote.org/wiki/Heraclitus)).
 - «Caplàz» come forma ferrarese di cappellacci, e la ricetta mantovana con mostarda e amaretti: conoscenza generale.
 - Le date dell'Antico sulla card (1460-1528) sono indicative.
 - «Went» preso da un altro verbo (to wend): conoscenza generale.

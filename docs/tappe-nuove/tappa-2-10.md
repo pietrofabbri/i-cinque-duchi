@@ -37,7 +37,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-10.js, sorgenti/film/tappa-2-10
 
 - **Le lettere del film** sono una parafrasi molto ridotta dei frammenti riportati con Cornelio Nepote.
 - **«Ecco i miei gioielli»:** Valerio Massimo IV, 4, a memoria.
-- **Il re d'Egitto rifiutato:** Plutarco, *Tiberio Gracco* 1, a memoria.
+- **Il re d'Egitto rifiutato:** Plutarco, *Tiberio Gracco* 1, a memoria. **Riscontrato il 30/12/2026:** torna: Tolomeo VIII ([Wikipedia](https://en.wikipedia.org/wiki/Cornelia_(mother_of_the_Gracchi))).
 - **Statua «di bronzo»:** Plinio ne parla nel libro sul bronzo, il passo non lo dice in modo esplicito.
 - **«Al ruspa in tera»:** costruita da noi con le regole del traduttore.
 - **Carciofi fritti due volte:** a memoria.

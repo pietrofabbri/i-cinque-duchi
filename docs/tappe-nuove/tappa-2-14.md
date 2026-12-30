@@ -33,11 +33,11 @@ documenti collegati: dati/tappe-nuove/tappa-2-14.js, sorgenti/film/tappa-2-14
 
 ## Da verificare
 
-- **Il fulmine del 1492:** dalla nostra scheda, che cita Machiavelli. «Rompe la cima» e i pezzi di marmo sono a memoria.
+- **Il fulmine del 1492:** dalla nostra scheda, che cita Machiavelli. «Rompe la cima» e i pezzi di marmo sono a memoria. **Riscontrato il 30/12/2026:** torna: il 5 aprile spaccò la lanterna e fece cadere pezzi di marmo ([Medievalists.net](https://www.medievalists.net/2015/03/lightning-strikes-in-medieval-florence/)); ne parla anche [Machiavelli](https://sourcebooks.web.fordham.edu/source/machiavelli-histflo-lorenzo.asp).
 - **Articolo 40 e servizi essenziali:** da confrontare con il testo e con la legge. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
-- **Filippo e gli Spartani:** a memoria, da Plutarco.
+- **Filippo e gli Spartani:** a memoria, da Plutarco. **Riscontrato il 30/12/2026:** torna ([Wikipedia](https://en.wikipedia.org/wiki/Laconic_phrase)).
 - **Giovanni 7,37:** citato a memoria e accorciato.
-- **Catone del Purgatorio pronipote del Censore:** a memoria.
+- **Catone del Purgatorio pronipote del Censore:** a memoria. **Riscontrato il 30/12/2026:** torna ([Wikipedia](https://it.wikipedia.org/wiki/Marco_Porcio_Catone_Uticense)).
 - **Date della carta della bistecca e del battistero:** indicative.
 - **Peso dei fiorini falsi:** Dante parla di tre carati di metallo vile, qui è semplificato.
 - **LIS:** sopracciglia nel «se» e domanda con risposta, da far vedere a una persona sorda.

@@ -22,7 +22,7 @@ Bozza giocabile, da approvare. Dati: `dati/tappe-nuove/tappa-3-07.js`. Luogo: `r
 - «L'è andà ramèngh» è composta da noi su «Andar ramèngh»: da sentire da un parlante.
 - L'«a» davanti a «pióv»: la grammatica usata dal traduttore lo chiama soggetto proclitico; qui diciamo che tiene il posto.
 - I modi di riprendere un referente in LIS (sguardo, corpo, luogo del segno): da far vedere a una persona sorda.
-- Marziale III, 56 e 57: il testo latino non è stato riletto sull'originale.
+- Marziale III, 56 e 57: il testo latino non è stato riletto sull'originale. **Riscontrato il 30/12/2026:** gli originali ci sono, e i due epigrammi tornano: 56 la cisterna, 57 l'oste ([The Latin Library](https://www.thelatinlibrary.com/martial/mart3.shtml)).
 
 ## Domande per Pietro
 1. L'articolo 78 va bene, o preferisci l'11, già usato altrove?

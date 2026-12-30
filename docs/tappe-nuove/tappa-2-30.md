@@ -41,8 +41,8 @@ Informatica ha sei prove invece di cinque. Non ci sono argomenti nuovi, come chi
 
 ## Da verificare
 
-- **Protagora, «πάντων χρημάτων μέτρον ἄνθρωπος» e le sue letture:** a memoria.
-- **Robigalia il 25 aprile; date di Wert e di Brasavola:** a memoria.
+- **Protagora, «πάντων χρημάτων μέτρον ἄνθρωπος» e le sue letture:** a memoria. **Riscontrato il 30/12/2026:** la frase e le sue letture tornano ([Wikipedia](https://en.wikipedia.org/wiki/Protagoras)).
+- **Robigalia il 25 aprile; date di Wert e di Brasavola:** a memoria. **Riscontrato il 30/12/2026:** Wert nasce circa nel 1535, Brasavola vive dal 1500 al 1555 ([Wikipedia](https://it.wikipedia.org/wiki/Antonio_Musa_Brasavola)).
 - **Concerti estivi nel Castello:** a memoria.
 - **Consigli per presentare in LIS:** a memoria. Va letto da una persona sorda.
 - **Articolo 71:** riassunto con parole nostre, da confrontare con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.

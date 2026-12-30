@@ -41,7 +41,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-18.js, sorgenti/film/tappa-2-18
 
 ## Da verificare
 
-- **I vaccinari pagati con la coda:** a memoria.
+- **I vaccinari pagati con la coda:** a memoria. **Riscontrato il 30/12/2026:** la coda viene dal rione Regola, dove stavano i vaccinari ([Wikipedia](https://it.wikipedia.org/wiki/Coda_alla_vaccinara)). La paga con la coda resta da verificare.
 - **Le case a cinque piani, i centoventi gradini, il muro dietro i fori, il rione Monti:** a memoria.
 - **Dittatore a vita per un mese:** a memoria.
 - **I Presidenti rieletti sono due:** a memoria; articolo 85 riassunto con parole nostre.

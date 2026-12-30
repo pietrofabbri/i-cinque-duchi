@@ -43,7 +43,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-21.js, sorgenti/film/tappa-2-21
 - **Cento polli e trenta oche:** da ricontrollare sul testo latino del capitolo 19.
 - **Che cosa sia la bondiola nel Ferrarese:** la nostra scheda dice solo «salume tipico». Qui è descritta tonda e cotta a lungo.
 - **I nomi delle strade:** Ripagrande dalla riva del Po e vicolo dei Chiodaiuoli dai fabbricanti di chiodi, da controllare su uno stradario storico.
-- **Il ponte di Cesare sul Reno in dieci giorni; veni, vidi, vici; Kaiser e zar:** a memoria.
+- **Il ponte di Cesare sul Reno in dieci giorni; veni, vidi, vici; Kaiser e zar:** a memoria. **Riscontrato il 30/12/2026:** la frase torna: vittoria di Zela, 47 a.C. ([Wikipedia](https://it.wikipedia.org/wiki/Veni,_vidi,_vici)). I dieci giorni del ponte restano da verificare. **Riscontrato il 30/12/2026:** tornano i dieci giorni; restò di là diciotto ([Wikipedia](https://en.wikipedia.org/wiki/Caesar%27s_Rhine_bridges)).
 - **Platone:** la caverna e Socrate che non si ubriaca, a memoria, con parole nostre.
 - **«Al s'è andà in òca»:** forma coniugata nostra; Ferri dà «Andar in òca».
 - **Le frasi latine e greche brevi:** costruite da noi.
