@@ -32,7 +32,7 @@
 - L'archivio, il gatto, le otto scosse, i mattoni, i dialoghi.
 
 ## Da verificare
-- Il pork roll e l'anno 1856: lo si legge dappertutto, manca una fonte d'epoca.
+- Il pork roll e l'anno 1856: lo si legge dappertutto, manca una fonte d'epoca. **Riscontrato il 30/12/2026:** anche Wikipedia porta il 1856 ([voce](https://en.wikipedia.org/wiki/Pork_roll)).
 - La frase ferrarese «Al pes al l'ha magnà al gat» e la grafia di «fógh» e «brusén la vecia»: con chi parla ferrarese.
 - Le domande sulla LIS, con una persona sorda.
 

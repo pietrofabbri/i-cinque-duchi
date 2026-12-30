@@ -32,7 +32,7 @@
 - Le battute di Isabella. Non risulta che si occupasse di registri in questo modo.
 
 ## Da verificare
-- Marzapane: la prima menzione del 1512 e la metà del peso in mandorle.
+- Marzapane: la prima menzione del 1512 e la metà del peso in mandorle. **Riscontrato il 30/12/2026:** il 1512 di Toledo torna ([Wikipedia](https://en.wikipedia.org/wiki/Marzipan)).
 - La macchina di Turriano: anni e altezza raggiunta. **Riscontrato il 30/12/2026:** prima macchina al lavoro dal 1568, seconda finita nel 1581, dislivello almeno il doppio dei 40 metri di Augusta ([Wikipedia](https://en.wikipedia.org/wiki/Artificio_de_Juanelo)).
 - «Azzetar ’na sfida» in Ferri 1889: controllare la grafia sul libro.
 - I termini LIS e l’impersonamento, con una persona sorda che segna.

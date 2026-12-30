@@ -32,7 +32,7 @@
 - L'occhio, i rocchetti, la tabella, i dialoghi, il servo del duca.
 
 ## Da verificare
-- Il Chelsea bun «dal Settecento», la data 1885 del microtomo e gli studi di Amsterdam del 1953 (Tervoort): sono dati noti, manca una fonte aperta letta.
+- Il Chelsea bun «dal Settecento», la data 1885 del microtomo e gli studi di Amsterdam del 1953 (Tervoort): sono dati noti, manca una fonte aperta letta. **Riscontrato il 30/12/2026:** il Settecento torna ([Wikipedia](https://en.wikipedia.org/wiki/Chelsea_bun)). Le altre date restano da verificare.
 - Le domande sulla LIS, con una persona sorda.
 - «Fare il ciaba» si dice ancora? Con chi parla ferrarese.
 

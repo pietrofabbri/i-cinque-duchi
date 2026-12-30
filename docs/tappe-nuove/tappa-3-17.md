@@ -25,7 +25,7 @@ Luogo: Ferrara, la cappella ducale. Personaggio: Josquin Desprez. Cassa numero 2
 - «Adès al t canta l'alleluia» è composta da noi: la deve sentire chi parla ferrarese. La forma «Cantar l'alleluia» segue Ferri 1889, che scrive «Aleluia».
 - Le differenze fra dialetto di campagna e di città sono spiegate in generale, senza forme ferraresi documentate.
 - L'idea «animale inglese, piatto francese» è semplificata, e la prova lo dice.
-- Cicerone sotto Agostino: è il *De re publica*, ritrovato nel 1819. La data della raschiatura (VII secolo) è da confermare.
+- Cicerone sotto Agostino: è il *De re publica*, ritrovato nel 1819. La data della raschiatura (VII secolo) è da confermare. **Riscontrato il 30/12/2026:** il 1819 torna ([Wikipedia](https://en.wikipedia.org/wiki/De_re_publica)). La data della raschiatura resta da verificare.
 - «kámēlos/kámilos»: la variante è nota agli studiosi; manca la fonte aperta.
 - «INTERPRETE SEGNARE IO GUARDARE»: da far vedere a una persona sorda segnante.
 - I conti: 44 100 × 16 × 2 = 1 411 200 bit al secondo, circa 10 megabyte al minuto; 25 misure durano poco più di mezzo millesimo di secondo.

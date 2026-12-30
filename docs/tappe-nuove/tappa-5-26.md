@@ -32,7 +32,7 @@
 ## Da verificare
 - «Tolt» come participio di «tor», e la frase «At mazz!»: da far leggere a chi parla ferrarese.
 - La data più antica della zuppa di vongole.
-- «Flavius» come segno di chi lavora per lo Stato: è opinione comune degli studiosi, qui citata a memoria.
+- «Flavius» come segno di chi lavora per lo Stato: è opinione comune degli studiosi, qui citata a memoria. **Riscontrato il 30/12/2026:** torna ([Wikipedia](https://en.wikipedia.org/wiki/Flavia_gens)).
 - Le domande LIS, con una persona sorda. L'articolo 21 è in parole nostre.
 
 ## Domande per Pietro

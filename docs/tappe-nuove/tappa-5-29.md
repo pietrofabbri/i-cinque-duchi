@@ -34,7 +34,7 @@
 - Anno esatto della legge sul marchio del leopardo: sulla card c'è 1300, dalla nostra conoscenza; Hayden dice «sei secoli». **Riscontrato il 30/12/2026:** il 1300 torna ([London Assay Office](https://assayofficelondon.co.uk/about-us/history-of-hallmarking)).
 - Data di Sammonico: sulla card «Roma antica», linea del tempo 200 circa. Alcuni lo mettono più tardi.
 - «Quaciàr» da solo (coprire) nel Ferri; grafia «dsquaciàr» accentata da noi.
-- Motto «Nullius in verba» della Royal Society: noto, non riaperto sulla fonte.
+- Motto «Nullius in verba» della Royal Society: noto, non riaperto sulla fonte. **Riscontrato il 30/12/2026:** torna: viene da Orazio, Epistole I, 1 ([Wikipedia](https://en.wikipedia.org/wiki/Nullius_in_verba)).
 - Le domande LIS, con una persona sorda.
 
 ## Domande per Pietro

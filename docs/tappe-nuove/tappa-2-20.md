@@ -43,7 +43,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-20.js, sorgenti/film/tappa-2-20
 
 - **Quante lastre e quanto marmo pieno:** che spesso il marmo fosse un rivestimento è detto a memoria. Così anche il marmo di Luni.
 - **L'acqua Vergine, 19 a.C., e la Fontana di Trevi:** a memoria e dalle nostre schede. **Riscontrato il 30/12/2026:** il 19 a.C. torna ([Wikipedia](https://it.wikipedia.org/wiki/Acqua_Vergine)).
-- **Vestali:** trent'anni di servizio e fine del culto nel 394, a memoria.
+- **Vestali:** trent'anni di servizio e fine del culto nel 394, a memoria. **Riscontrato il 30/12/2026:** i trent'anni tornano; il 394 è un racconto di Zosimo che qualche studioso mette in dubbio ([Wikipedia](https://en.wikipedia.org/wiki/Vestal_Virgin)).
 - **Tucidide:** «possesso per sempre» (I, 22), la ragione vera (I, 23), «gli uomini sono la città» (VII, 77): a memoria.
 - **«Amazza sset e strupia quatórdas»:** in Ferri; che cosa conta il proverbio, nemici o altro, non è scritto.
 - **Articolo 139:** riassunto con parole nostre. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.

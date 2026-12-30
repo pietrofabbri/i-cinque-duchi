@@ -23,7 +23,7 @@ Luogo: Westminster, la bottega di Caxton accanto all'abbazia. Personaggio: Willi
 ## Da verificare
 - La frase in ferrarese costruita da noi: **da far sentire a chi parla ferrarese**.
 - «Préda» e «did» vengono dal dizionario di Bigoni; «róda», «càvra» e «savèr» da Ferri.
-- Il peso della pietra, circa centocinquanta chili, e la crepa della campana nel 1859: conoscenza generale, senza fonte aperta.
+- Il peso della pietra, circa centocinquanta chili, e la crepa della campana nel 1859: conoscenza generale, senza fonte aperta. **Riscontrato il 30/12/2026:** la crepa è del settembre 1859 ([ScienceBlog](https://scienceblog.com/m-on-july-11-1859-big-ben-rang-for-the-first-time-before-cracking-that-september-the-hour-was-struck-on-the-largest-quarter-bell-for-four-years-the-fix-was-to-turn-big-ben-90-degrees/)).
 - «Cattivo» da *captivus*, «arrivare» da *ripa*, «pollo» da *pullus*: conoscenza generale.
 - Il segno per «noi due» in LIS e «CAMPANA NUOVA ROMPERSI»: **da far vedere a una persona sorda segnante**.
 - La minuscola greca nei libri dal nono secolo; il nome del cacao dato da Linneo: conoscenza generale.

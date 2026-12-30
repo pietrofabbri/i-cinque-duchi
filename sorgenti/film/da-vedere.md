@@ -392,3 +392,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - Nella battuta finale «cerca il suo quadro» si sente quasi «cerca al suo»: da ascoltare
 - Erasmo viene dai ritratti di Holbein
 - Markdown è del 2004: il Lettore lo mostra come cosa di oggi
+
+## Film 320, il camerino vuoto
+
+- Il volto di Bellini viene dal ritratto ma esce scuro e severo: da vedere
+- I quadri alle pareti sono disegni nostri, non copie
+- «E che cosa manca?» è corta: da ascoltare

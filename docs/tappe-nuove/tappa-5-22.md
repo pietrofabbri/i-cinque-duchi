@@ -33,7 +33,7 @@
 ## Da verificare
 - LIS e bambini sordi: da leggere con una persona sorda.
 - «Tré galìn e tri gat»: frase nostra, da sentire da chi parla ferrarese.
-- Il «fish» del 1960 e il «wug» del 1958 (Berko): citati a memoria, da ricontrollare.
+- Il «fish» del 1960 e il «wug» del 1958 (Berko): citati a memoria, da ricontrollare. **Riscontrato il 30/12/2026:** il 1958 del wug torna ([Wikipedia](https://en.wikipedia.org/wiki/Jean_Berko_Gleason)).
 
 ## Domande per Pietro
 1. Va bene non spiegare le monete digitali? Per ora la tappa parla solo di fiducia.

@@ -30,7 +30,7 @@
 - Il cortile, la macchina, le battute. Il «maestro di paese» fra Manzoni e Ascoli, e il gioco lo dice.
 
 ## Da verificare
-- A memoria: Isotta, Ginevra e Meliaduse come figli di Niccolò III e il loro legame con i romanzi; Manzoni 1868 e Ascoli 1873; Manzi 1960; il passo di Plinio; «grámma» come piccolo peso.
+- A memoria: Isotta, Ginevra e Meliaduse come figli di Niccolò III e il loro legame con i romanzi; Manzoni 1868 e Ascoli 1873; Manzi 1960; il passo di Plinio; «grámma» come piccolo peso. **Riscontrato il 30/12/2026:** tornano Manzi 1960 e Meliaduse figlio di Niccolò III ([Wikipedia](https://it.wikipedia.org/wiki/Alberto_Manzi)).
 - «Al métar» è una nostra forma, da far controllare. «Scutmàj» è verificata nel glossario, «cugnóm» viene da Bigoni.
 - Il segno LIS per «carta» non è mostrato: va chiesto a una persona sorda.
 - Quante persone fossero salite in collina nel 1524: ci sono racconti, non numeri.

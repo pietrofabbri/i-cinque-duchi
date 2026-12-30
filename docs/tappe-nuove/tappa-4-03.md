@@ -21,7 +21,7 @@ Luogo: il cortile del palazzo, lo stampo aperto in due, i soldati finiti a mano.
 - **Inventato:** lo stampo intero aperto in due (quelli veri erano a pezzi), il palazzo sopra le fondamenta, i soldati in cortile (stavano sottoterra), le battute.
 
 ## Da verificare
-- **Congresso di Milano:** quanti sordi avevano diritto di voto; il testo di Vancouver 2010.
+- **Congresso di Milano:** quanti sordi avevano diritto di voto; il testo di Vancouver 2010. **Riscontrato il 30/12/2026:** le scuse di Vancouver 2010 tornano ([Wikipedia](https://en.wikipedia.org/wiki/Second_International_Congress_on_Education_of_the_Deaf)).
 - «Ars longa, vita brevis» è una traduzione latina di Ippocrate: controllare la forma più antica.
 - «Andèm a cà» e «fógh»: grafia da controllare con chi parla emiliano.
 - Capua, 960: anno e luogo sono citati a memoria.
