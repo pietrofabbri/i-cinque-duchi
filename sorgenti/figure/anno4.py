@@ -47,3 +47,16 @@ def salva(altri=(),**N):
     for n,g in T.items():
         t=time.time();F=abbassa(g());D[n]=dict(p=F.p,piv=F.piv);print(n,sum(len(p['v']) for p in F.p.values()),round(time.time()-t,1),flush=True)
     pickle.dump(D,open('figure.pkl','wb'));from PIL import Image;Image.fromarray((np.concatenate(f.TESSERE,1)[::-1]*255).astype('uint8')).save('volti.png')
+CORTA=[(2.05,.17,0),(1.98,.32,0),(1.86,.42,.005),(1.60,.42,.03),(1.36,.39,.05),(1.10,.44,.07),(.74,.50,.10)]
+def abito_corto(F,col,gilet,calze='#ece4d2',brache=None,seme=440,mani=(.3,.3),carne='#e0b090',bottoni='#d3a043',orlo=None,sc='#2a2018',mat='velluto',apre=.62,mg='broccato',polso=None,nb=7,basso=.70,manica=1.12,ms=1.0):
+    """giacca lunga al ginocchio, gilet, brache e calze: da fine Seicento a fine Ottocento, cambiando i colori"""
+    P=CORTA;corpo(F,gilet,mat=mg,P=P,seme=seme,pieghe=6,mani=mani,man=col,mm=mat,polso=polso or(orlo or col,'lino'),carne=carne,sc=sc,prof_p=.03,manica=manica,ms=ms)
+    for s in(-1,1):
+        q='piede_'+('s' if s<0 else 'd');F.add('calza_'+q[-1],tubo([(s*.2,.62,.0),(s*.2,.36,-.01),(s*.2,.10,-.01)],np.array([.125,.120,.080]),18),calze,'lino',q);F.add('braca_'+q[-1],tubo([(s*.2,.95,.02),(s*.2,.72,.01),(s*.2,.55,.0)],np.array([.17,.165,.140]),18),brache or col,mat,q)
+    mantello(F,col,P=P,mat=mat,seme=seme+1,apre=apre,largo=.050,orlo=orlo or col,basso=basso)
+    if bottoni:
+        y=np.linspace(1.80,.95,nb);r=raggio(P,y);F.add('bottoni',unisci(*[palla((0,a,b*.87+.02+np.interp(a,[1.1,1.6],[.06,.02])),.026,10) for a,b in zip(y,r)]),bottoni,'oro','corpo')
+    return P
+def pizzo_collo(F,col='#f6f0e2',lungo=.36,z=.42):
+    """cravatta bianca a due lembi"""
+    F.add('cravatta_g',tubo(np.stack([.185*np.sin(u),2.10+.012*np.cos(u),.03+.175*np.cos(u)],-1),.052,12),col,'lino','corpo');F.add('cravatta',unisci(*[tubo([(s*.02,2.06,.20),(s*.05,1.96,.34),(s*.055,2.05-lungo,z)],np.array([.035,.055,.075]),12) for s in(-1,1)]),col,'lino','corpo')

@@ -91,3 +91,9 @@
 404 hatshepsut 19 comune lettore nave4 alessandria tebe
 405 akbar 18 comune lettore nave4 alessandria sikri
 406 gengis 20 comune lettore nave4 alessandria steppa
+407 leibniz 17 comune lettore nave4 alessandria hannover
+408 linneo 19 comune lettore nave4 alessandria uppsala
+409 mansa 16 comune lettore nave4 alessandria cairo pozzi
+410 ercole 16 comune lettore nave4 alessandria deposito
+411 khwarizmi 17 comune lettore nave4 alessandria baghdad
+412 confucio 14 comune lettore nave4 alessandria qufu
