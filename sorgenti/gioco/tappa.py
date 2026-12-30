@@ -6,7 +6,7 @@ T = f'{nn[0]}-{nn[1:]}' if len(nn) == 3 else f'1-{nn}'
 s = open(dati).read(); i = s.index('{'); D, fine = json.JSONDecoder().raw_decode(s[i:]) if s[i + 1] == '"' else (None, 0)
 b = base64.b64decode(D['b']); fuori = b''; g = {}
 inizi = sorted(r[1] for v in D['g'].values() for r in v) + [len(b)]
-for n in nomi:
+for n in [x for x in nomi if x in D['g']]:  # se ospite e' un oggetto, il nome del film non e' una figura
     g[n] = []
     for r in D['g'][n]:
         fetta = b[r[1]:inizi[inizi.index(r[1]) + 1]]; g[n].append([r[0], len(fuori), *r[2:]]); fuori += fetta
