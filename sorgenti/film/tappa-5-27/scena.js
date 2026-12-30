@@ -5,7 +5,7 @@ function sale527(t) { const [a, b] = PARLA.leonora1, w = b - a, S = [5, 2.5, 1.2
 const INQ = [
   ['zuppa', t => { tende5({ acqua: ACQUA5 }); alf(TEN5, 2.0, -1.0, .3, ges5('alfonsoii0', t, .9, .9, .5, .5)); leo(TEN5, -.4, -1.2, .35, ges5('leonora0', t)); pag5(5.8, -1.5, -.6, 0, t); rip5(TEN5, 'zuppa', t, [2.6, 3.5, 6.8], [1.8, 2.9, 5.0], [2.2, 1.7, -5], [1.8, 1.8, -5], 50); giorno5(); velo('#14101c', 1 - rampa(0, .7, t)); }],
   ['legge', t => legge5('legge', 'lettore0', t, 'viola', () => pag5(-1.4, -2.6, -.9, 0, t))],
-  ['muro', t => { manopole5(t, 0); cosa5(GRO5, 'manopola0', t, -1.7, 0, -2.6, .22); rip5(MAN5, 'muro', t, [2.6, 3.8, 6.2], [-.6, 2.9, 3.0], [.2, 3.4, -8], [-1.0, 2.5, -8], 56); lumeA(); }],
-  ['gira', t => { const [a, b] = PARLA.manopola1; manopole5(t, sm(a, b, t)); cosa5(GRO5, 'manopola1', t, -1.7, 0, -2.6, .22); rip5(MAN5, 'gira', t, [-.4, 2.6, 1.6], [.6, 3.4, 3.4], [-1.0, 2.0, -8], [-.2, 3.2, -8], 52); lumeA(); }],
+  ['muro', t => { manopole5(t, 0); cosa5(GRO5, 'manopola0', t, -1.7, 0, -2.6, .22); rip5(MAN5, 'muro', t, [2.2, 3.6, 5.2], [-.6, 2.9, 3.0], [.2, 1.8, -8], [-1.0, 1.1, -8], 56); lumeA(); }],
+  ['gira', t => { const [a, b] = PARLA.manopola1; manopole5(t, sm(a, b, t)); cosa5(GRO5, 'manopola1', t, -1.7, 0, -2.6, .22); rip5(MAN5, 'gira', t, [-.4, 2.6, 1.6], [.6, 3.4, 3.4], [-1.0, .8, -8], [-.5, 1.4, -8], 52); lumeA(); }],
   ['sale', t => sale527(t)],
   ['titolo', t => titolo(t, () => INQ[2][2](DUR.muro), 'Girare di poco', 'Quinto anno, ventisettesima tappa. Sessanta milioni di manopole')]].map(([n, f]) => [DUR[n], n, f]);

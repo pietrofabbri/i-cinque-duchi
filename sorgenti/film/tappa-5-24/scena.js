@@ -5,8 +5,8 @@ function numeri524(t) { const [a, b] = PARLA.leonora1, w = b - a, e = DUR.numeri
 const INQ = [
   ['chiave', t => { tende5({ acqua: ACQUA5 }); alf(TEN5, 1.0, -1.1, .3, ges5('alfonsoii0', t)); leo(TEN5, 4.2, -1.2, -.4, ges5('leonora0', t)); pag5(-1.4, -1.5, .5, 0, t); rip5(TEN5, 'chiave', t, [2.0, 3.5, 6.8], [2.5, 2.8, 4.8], [2.0, 1.8, -5], [2.5, 1.8, -5], 50); giorno5(); velo('#14101c', 1 - rampa(0, .7, t)); }],
   ['legge', t => legge5('legge', 'lettore0', t, 'rosso', () => pag5(-1.4, -2.6, -.9, 0, t))],
-  ['ufficio', t => { cheltenham5(0); cosa5(LUC5, 'lucchetto0', t, -.8, 0, -2.6, .15); rip5(CHE5, 'ufficio', t, [3.0, 3.6, 5.6], [.2, 2.6, 2.8], [.8, 2.6, -8], [-.1, 2.1, -8], 54); lumeA(); }],
-  ['scatto', t => { const [a, b] = PARLA.lucchetto1, k = sm(a + (b - a) * .26, a + (b - a) * .32, t); cheltenham5(k); cosa5(LUC5, 'lucchetto1', t, -.8, 0, -2.6, .15); rip5(CHE5, 'scatto', t, [.9, 2.7, 1.2], [.5, 2.6, 1.8], [.0, 2.0, -8], [-.1, 2.1, -8], 50); lumeA(); }],
+  ['ufficio', t => { cheltenham5(0); cosa5(LUC5, 'lucchetto0', t, -.8, 0, -2.6, .15); rip5(CHE5, 'ufficio', t, [2.4, 3.4, 4.8], [.2, 2.6, 2.8], [.6, .9, -8], [-.1, .4, -8], 54); lumeA(); }],
+  ['scatto', t => { const [a, b] = PARLA.lucchetto1, k = sm(a + (b - a) * .26, a + (b - a) * .32, t); cheltenham5(k); cosa5(LUC5, 'lucchetto1', t, -.8, 0, -2.6, .15); rip5(CHE5, 'scatto', t, [.9, 2.7, 1.2], [.5, 2.6, 1.8], [.0, .3, -8], [-.1, .4, -8], 50); lumeA(); }],
   ['numeri', t => numeri524(t)],
   ['firma', t => { tende5({ acqua: ACQUA5 }); leo(TEN5, -3.1, -3.2, .05, ges5('leonora2', t, .7, .5, .1, .4)); pag5(-1.2, -2.5, -.6, 0, t); rip5(TEN5, 'firma', t, [-1.7, 2.8, 2.7], [-2.2, 2.7, 1.8], [-1.9, 1.9, -5], [-2.3, 1.95, -5], 50); giorno5(); }],
   ['titolo', t => titolo(t, () => INQ[2][2](DUR.ufficio), 'La chiave resta a casa', 'Quinto anno, ventiquattresima tappa. James Ellis')]].map(([n, f]) => [DUR[n], n, f]);

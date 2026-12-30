@@ -6,8 +6,8 @@ function pezzi522(t) { const [a, b] = PARLA.leonora1, w = b - a; foglio5('pezzi'
 const INQ = [
   ['senti', t => { tende5({ acqua: ACQUA5 }); alf(TEN5, -.7, -1.1, .55, ges5(dice('alfonsoii1', t) ? 'alfonsoii1' : 'alfonsoii0', t)); leo(TEN5, 6.0, -1.1, -.55, ges5('leonora0', t)); pag5(2.6, -1.9, 0, 0, t); rip5(TEN5, 'senti', t, [2.6, 3.5, 7.2], [2.6, 3.0, 5.8], [2.6, 1.8, -5], [2.6, 1.8, -5], 50); giorno5(); velo('#14101c', 1 - rampa(0, .7, t)); }],
   ['legge', t => legge5('legge', 'lettore0', t, 'grigio', () => pag5(-1.4, -2.6, -.9, 0, t))],
-  ['sedia', t => { sedia5(t); cosa5(NOV5, 'pagine0', t, .6, 0, -2.4, .05); rip5(SED5, 'sedia', t, [2.6, 3.4, 5.6], [-.2, 2.5, 2.4], [.2, 2.4, -8], [-.2, 1.9, -8], 54); lumeA(); }],
-  ['nove', t => { sedia5(t); cosa5(NOV5, 'pagine1', t, .6, 0, -2.4, .05); rip5(SED5, 'nove', t, [1.8, 2.5, .8], [1.2, 2.4, 1.6], [.4, 1.8, -8], [.2, 1.9, -8], 50); lumeA(); }],
+  ['sedia', t => { sedia5(t); cosa5(NOV5, 'pagine0', t, .6, 0, -2.4, .05); rip5(SED5, 'sedia', t, [2.6, 3.4, 5.6], [-.2, 2.5, 2.4], [.2, 1.4, -8], [-.2, .8, -8], 54); lumeA(); }],
+  ['nove', t => { sedia5(t); cosa5(NOV5, 'pagine1', t, .6, 0, -2.4, .05); rip5(SED5, 'nove', t, [1.8, 2.5, .8], [1.2, 2.4, 1.6], [.4, .8, -8], [.2, .9, -8], 50); lumeA(); }],
   ['pezzi', t => pezzi522(t)],
   ['firma', t => { tende5({ acqua: ACQUA5 }); leo(TEN5, -3.1, -3.2, .05, ges5('leonora2', t, .7, .5, .1, .4)); pag5(-1.2, -2.5, -.6, 0, t); rip5(TEN5, 'firma', t, [-1.7, 2.8, 2.7], [-2.2, 2.7, 1.8], [-1.9, 1.9, -5], [-2.3, 1.95, -5], 50); giorno5(); }],
   ['titolo', t => titolo(t, () => INQ[2][2](DUR.sedia), 'Mi senti?', 'Quinto anno, ventiduesima tappa. Nove pagine senza volto')]].map(([n, f]) => [DUR[n], n, f]);

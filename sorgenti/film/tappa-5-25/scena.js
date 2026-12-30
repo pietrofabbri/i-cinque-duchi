@@ -5,7 +5,7 @@ function tubi525(t) { const [a, b] = PARLA.leonora1, w = b - a, T0 = a, V_ = w *
 const INQ = [
   ['fontana', t => { tende5({ acqua: ACQUA5 }); alf(TEN5, 2.3, -1.0, .2, ges5('alfonsoii0', t)); leo(TEN5, -.2, -1.2, .35, ges5('leonora0', t)); pag5(-2.2, -1.5, .5, 0, t); rip5(TEN5, 'fontana', t, [2.6, 3.6, 6.8], [1.8, 2.9, 5.0], [2.2, 1.7, -5], [1.8, 1.8, -5], 50); giorno5(); velo('#14101c', 1 - rampa(0, .7, t)); }],
   ['legge', t => legge5('legge', 'lettore0', t, 'mare', () => pag5(-1.4, -2.6, -.9, 0, t))],
-  ['topo', t => { labirinto5(PRO5, t / DUR.topo); sha(LAB5, -3.4, -4.4, .45, ges5('shannon0', t)); rip5(LAB5, 'topo', t, [1.0, 5.0, 4.4], [-.2, 4.3, 2.4], [.2, 2.0, -7], [-.3, 1.7, -7], 54); lumeA(); }],
-  ['dritto', t => { const [a, b] = PARLA.shannon1; labirinto5(GIU5, (t - a * .5) / ((b - a) * .62)); sha(LAB5, -3.4, -4.4, .45, ges5('shannon1', t)); rip5(LAB5, 'dritto', t, [.2, 6.0, 1.6], [.2, 3.6, 2.8], [.2, .6, -6], [.0, 1.2, -7], 52); lumeA(); }],
+  ['topo', t => { labirinto5(PRO5, t / DUR.topo); sha(LAB5, -3.4, -4.4, .45, ges5('shannon0', t)); rip5(LAB5, 'topo', t, [.8, 4.9, 4.2], [-.2, 4.3, 2.6], [.2, .9, -7], [-.3, .5, -7], 54); lumeA(); }],
+  ['dritto', t => { const [a, b] = PARLA.shannon1; labirinto5(GIU5, (t - a * .5) / ((b - a) * .62)); sha(LAB5, -3.4, -4.4, .45, ges5('shannon1', t)); rip5(LAB5, 'dritto', t, [.2, 6.0, 1.6], [.2, 3.6, 2.8], [.2, .0, -6], [.0, .1, -7], 52); lumeA(); }],
   ['tubi', t => tubi525(t)],
   ['titolo', t => titolo(t, () => INQ[2][2](DUR.topo), 'Largo e lungo', 'Quinto anno, venticinquesima tappa. Claude Shannon e il topo')]].map(([n, f]) => [DUR[n], n, f]);

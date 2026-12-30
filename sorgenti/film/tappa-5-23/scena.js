@@ -4,8 +4,8 @@ function fogli523(t) { const [a, b] = PARLA.leonora0, w = b - a; foglio5('fogli'
 const INQ = [
   ['buio', t => { tende5({ acqua: ACQUA5 }); alf(TEN5, 1.4, -1.1, -.1, ges5('alfonsoii0', t, .9, .9, .5, .5)); pag5(-.8, -1.2, .4, 'paggio0', t); leo(TEN5, 3.6, -1.5, -.4, { bs: .3, bd: .3 }); rip5(TEN5, 'buio', t, [.6, 3.4, 6.8], [.5, 2.8, 4.8], [.8, 1.8, -5], [.4, 1.9, -5], 50); lume5(560, 380, .82); velo('#14101c', 1 - rampa(0, .7, t)); }],
   ['legge', t => legge5('legge', 'lettore0', t, 'giallo', () => pag5(-1.4, -2.6, -.9, 0, t))],
-  ['cubo', t => { cern5(); cosa5(ETI5, 'etichetta0', t, -.6, 0, -2.3, .10); rip5(CER5, 'cubo', t, [3.6, 3.6, 5.6], [.8, 2.6, 2.8], [1.0, 2.6, -8], [.1, 2.0, -8], 54); lumeA(); }],
-  ['notte', t => { cern5(); cosa5(ETI5, 'etichetta1', t, -.6, 0, -2.3, .10); rip5(CER5, 'notte', t, [1.6, 2.6, 1.4], [.8, 2.5, 2.0], [.9, 1.8, -8], [.3, 1.9, -8], 50); lume5(560, 330, .80); }],
+  ['cubo', t => { cern5(); cosa5(ETI5, 'etichetta0', t, -.6, 0, -2.3, .10); rip5(CER5, 'cubo', t, [2.8, 3.4, 4.4], [.8, 2.6, 2.4], [.8, 1.3, -8], [.1, .8, -8], 54); lumeA(); }],
+  ['notte', t => { cern5(); cosa5(ETI5, 'etichetta1', t, -.6, 0, -2.3, .10); rip5(CER5, 'notte', t, [1.6, 2.6, 1.4], [.8, 2.5, 2.0], [.9, .6, -8], [.3, .8, -8], 50); lume5(560, 330, .80); }],
   ['fogli', t => fogli523(t)],
   ['firma', t => { tende5({ acqua: ACQUA5 }); leo(TEN5, -3.1, -3.2, .05, ges5('leonora1', t, .7, .5, .1, .4)); pag5(-1.2, -2.5, -.6, 0, t); rip5(TEN5, 'firma', t, [-1.7, 2.8, 2.7], [-2.2, 2.7, 1.8], [-1.9, 1.9, -5], [-2.3, 1.95, -5], 50); giorno5(); }],
   ['titolo', t => titolo(t, () => INQ[2][2](DUR.cubo), 'Non spegnere', 'Quinto anno, ventitreesima tappa. Un’etichetta al CERN')]].map(([n, f]) => [DUR[n], n, f]);
