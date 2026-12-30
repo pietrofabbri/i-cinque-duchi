@@ -408,3 +408,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Boccaccio viene dai ritratti antichi, nessuno fatto dal vero
 - «Tommaso d’Aquino» si sente un po’ impastato: da ascoltare
+
+## Film 323, Tommaso d'Aquino e la domanda
+
+- Il volto viene da dipinti fatti dopo la sua morte
+- «Tommaso» si sente quasi «Tombaso»: da ascoltare
