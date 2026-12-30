@@ -105,3 +105,9 @@
 418 solimano 20 comune lettore nave4 alessandria istanbul
 419 haytham 14 comune lettore nave4 alessandria buia
 420 censore 15 comune lettore nave4 alessandria ferrara61
+421 castiglia 14 comune lettore nave4 alessandria segovia
+422 hammurabi 15 comune lettore nave4 alessandria babilonia
+423 vasco 14 comune lettore nave4 alessandria calicut
+424 zhenghe 13 comune lettore nave4 alessandria nanchino
+425 douglass 16 comune lettore nave4 alessandria baltimora
+426 malintzin 15 comune lettore nave4 alessandria tenoch
