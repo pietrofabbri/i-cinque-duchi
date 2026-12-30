@@ -31,7 +31,7 @@
 ## Da verificare
 - «Arzn», «canàl» e «fòs» vengono dal glossario del Traduttore: solo l'ultimo è già controllato.
 - «Andar a vajùn, lo dice sempre la nonna» è una nostra battuta.
-- Il verso di pecora in Cratino è un esempio noto, citato a memoria.
+- Il verso di pecora in Cratino è un esempio noto, citato a memoria. **Riscontrato il 30/12/2026:** torna: il belato è nel *Dionysalexandros* ([Suda On Line](https://cs.uky.edu/%7Eraphael/sol/sol-entries/beta/250)).
 
 ## Domande per Pietro
 1. Renata ed Ercole sulla fede: qui si parla solo di Marot. Vuoi aggiungere il processo a Renata (1554), o lo lasciamo a una tappa più avanti?

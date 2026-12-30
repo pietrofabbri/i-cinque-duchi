@@ -33,7 +33,7 @@
 
 ## Da verificare
 - Le domande sulla LIS, con una persona sorda.
-- «I mostri dal 1879»: la data riguarda i più vecchi, va controllata.
+- «I mostri dal 1879»: la data riguarda i più vecchi, va controllata. **Riscontrato il 30/12/2026:** l'Università data 1879 un palazzo con una di queste figure; la scimmia con la macchina fotografica e quella che legge ci sono ([Princeton](https://princeton.edu/news/2005/12/27/unique-figures-keep-watch-over-campus), [biblioteca](https://princetonlibrary.org/a-grotesque-tour-of-princeton/)). La card ora dice «dall'Ottocento».
 - I cognomi scelti sono generici: controllare che non coincidano con persone citate altrove nel gioco.
 
 ## Domande per Pietro

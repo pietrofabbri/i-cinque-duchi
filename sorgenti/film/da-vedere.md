@@ -403,3 +403,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto di Carlo Magno non è un ritratto dal vero: segue le immagini più tarde
 - La scena iniziale è di notte e un po’ scura: da vedere
+
+## Film 322, Boccaccio e le cento novelle
+
+- Boccaccio viene dai ritratti antichi, nessuno fatto dal vero
+- «Tommaso d’Aquino» si sente un po’ impastato: da ascoltare

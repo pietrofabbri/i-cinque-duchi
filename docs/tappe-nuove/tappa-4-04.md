@@ -21,7 +21,7 @@ Luogo: il tempio di Deir el-Bahari; davanti, la stessa persona scolpita due volt
 - **Inventato:** le due statue affiancate, i segni sul muro (forme libere, non si leggono), le battute.
 
 ## Da verificare
-- Gli Egizi e la griglia di diciotto quadretti dai piedi alla fronte: citata a memoria.
+- Gli Egizi e la griglia di diciotto quadretti dai piedi alla fronte: citata a memoria. **Riscontrato il 30/12/2026:** torna: diciotto quadretti dai piedi all'attaccatura dei capelli ([Open University](https://www.open.edu/openlearn/mod/oucontent/view.php?id=51846&section=5.1)).
 - La griglia si vede ancora in alcune tombe: scegliere un esempio preciso.
 - Il testo di Erodoto sul vino d'orzo (libro II): controllare la forma κριθέων.
 - La paga in ritardo a Deir el-Medina: nella card, senza data.
