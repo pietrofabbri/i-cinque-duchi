@@ -30,7 +30,7 @@ def turbante(F,O,col,r=(.400,.200,.390),y=.27,giri=46,mat='lino',gemma=None,piu=
     attacca(F,'turbante',tb,(-r[0]-.08,y-r[1]-.08,-.08-r[2]),(r[0]+.08,y+r[1]+.08,r[2]+.04),.0105,O,col,mat)
     if piu:F.add('calotta',palla(tuple(O+V(0,y+r[1]*.55,-.05)),.17,18,(1.1,1.0,1.1)),piu,'velluto','testa')
     if gemma:c=O+V(0,y+.02,r[2]-.045);F.add('gemma_o',palla(tuple(c),.055,14,(1,1.2,.5)),'#d3a043','oro','testa');F.add('gemma',palla(tuple(c+V(0,0,.024)),.030,12),gemma,'gemma','testa')
-def calotta_capelli(F,O,col,fronte=.16,lungo=-.19,lati=.205,nome='capelli',mosso=.0035,spesso=.0):
+def calotta_capelli(F,O,col,fronte=.16,lungo=-.19,lati=.205,nome='capelli',mosso=.0035,spesso=.018):
     """capelli aderenti con la fronte libera"""
     def chi(p):
         d=ell(p,(0,.055,-.045),(.290+spesso,.300+spesso,.306+spesso));vi=np.maximum(np.abs(p[...,0])-lati,-(p[...,2]-.02));vi=np.maximum(vi,p[...,1]-fronte);d=ss(d,vi,.02);d=np.maximum(d,lungo-p[...,1]);d=np.maximum(d,-ell(p,(0,.045,-.045),(.235,.245,.245)));return d+mosso*np.sin(p[...,0]*150+p[...,1]*40)
@@ -60,3 +60,24 @@ def abito_corto(F,col,gilet,calze='#ece4d2',brache=None,seme=440,mani=(.3,.3),ca
 def pizzo_collo(F,col='#f6f0e2',lungo=.36,z=.42):
     """cravatta bianca a due lembi"""
     F.add('cravatta_g',tubo(np.stack([.185*np.sin(u),2.10+.012*np.cos(u),.03+.175*np.cos(u)],-1),.052,12),col,'lino','corpo');F.add('cravatta',unisci(*[tubo([(s*.02,2.06,.20),(s*.05,1.96,.34),(s*.055,2.05-lungo,z)],np.array([.035,.055,.075]),12) for s in(-1,1)]),col,'lino','corpo')
+def completo(F,gi,sc,ca,carne='#e0b090',righe=None,panta=None,gilet=None,seme=461,mani=(.35,.35),fior=None):
+    """giacca, camicia, cravatta e pantaloni: Novecento. Dalla figura di Natta (figure26)"""
+    from figure15 import gambe
+    prof=[(2.09,.15,0),(2.01,.29,0),(1.90,.39,.01),(1.68,.40,.03),(1.45,.37,.04),(1.30,.39,.05),(1.10,.44,.06),(.90,.475,.07)]
+    v,uv=veste(prof,9,seme=seme,sz=.86,nv=130,nu=300,prof_p=.05);F.add('giacca',v,gi,'velluto','corpo',uv)
+    F.add('colletto',tubo(np.stack([.150*np.sin(u),2.10+.018*np.cos(u),.02+.148*np.cos(u)],-1),.042,10),'#f6f2ea','lino','corpo');R=lambda y:raggio(prof,y)*.86
+    def lembo(x0,x1,r,y0=2.02,y1=1.40,alza=.012):
+        y=np.linspace(y0,y1,40);q=np.linspace(-1,1,9);C=np.interp(y,[y1,y0],[x1,x0])[:,None];W=np.interp(y,[y1,(y0+y1)/2,y0],r)[:,None];X=C+q[None]*W;Rr=R(y)[:,None];Z=np.sqrt(np.maximum(.01,Rr**2-(X*.86)**2))+alza*(1.2-q[None]**2*.6)+.02;S=np.stack([X,np.repeat(y[:,None],9,1),Z],-1);v,t=griglia(S,False);n=normali(v,t);t=t if n[:,2].mean()>0 else t[:,::-1];return unisci((v,t),(v-V(0,0,.02),t[:,::-1]))
+    F.add('camicia',lembo(0,0,(.01,.075,.12),2.05,1.55,.012),'#f6f2ea','lino','corpo')
+    if gilet:F.add('gilet',lembo(0,0,(.01,.05,.09),1.78,1.42,.022),gilet,'velluto','corpo')
+    F.add('cravatta',lembo(0,.01,(.030,.075,.050),2.04,1.52,.045),sc,'lino','corpo');F.add('nodo',palla((0,2.03,.275),.058,16,(1.1,.9,.8)),sc,'velluto','corpo')
+    for s in(-1,1):F.add('risvolto_'+('s' if s<0 else 'd'),lembo(s*.17,s*.02,(.015,.085,.05),2.02,1.42,.030),tuple(gi) if not isinstance(gi,str) else '#'+''.join('%02x'%min(255,int(int(gi[i:i+2],16)*1.0)+16) for i in(1,3,5)),'velluto','corpo')
+    if righe:F.add('righe',unisci(*[tubo(np.array([V(-.052,y,float(R(y))+.075),V(.056,y+.055,float(R(y+.055))+.075)]),.0075,6) for y in np.linspace(1.60,1.92,6)]),righe,'lino','corpo')
+    F.add('bottoni',unisci(*[palla((.03,y,float(R(y))+.035),.021,10,(1,1,.5)) for y in(1.36,1.22,1.08)]),'#23252b','cuoio','corpo');gambe(F,panta or gi,panta or gi,'#1b1819')
+    if fior:F.add('fazzoletto',palla((-.19,1.80,float(R(1.8))-.01),.045,10,(1,.7,.4)),fior,'lino','corpo')
+    for s in(-1,1):braccio(F,s,(s*.345,1.91,0),(s*.53,1.50,.08),(s*.34,1.36,.42),r=(.140,.125,.085),col=gi,mat='velluto',polso=('#f6f2ea','lino'),seme=s+seme,manica=1.12,presa=mani[0 if s<0 else 1],ms=1.0,carne=carne)
+def occhiali(F,O,col='#8a7a5a',r=.066,dx=.105,y=.035,z=.315,sp=.0085,ponte=.02):
+    """tondi, con le stanghette"""
+    P=[]
+    for s in(-1,1):P.append(tubo(np.stack([s*dx+r*np.sin(u),y+r*np.cos(u),z-.025*np.abs(np.sin(u))*(np.sin(u)*s>0)+0*u],-1)+O,sp,7));P.append(tubo([tuple(O+V(s*(dx+r),y+.01,z-.03)),tuple(O+V(s*.262,y+.012,.16)),tuple(O+V(s*.275,y+.012,.0))],sp,7))
+    P.append(tubo([tuple(O+V(-dx+r-.004,y+.015,z)),tuple(O+V(0,y+ponte+.012,z+.012)),tuple(O+V(dx-r+.004,y+.015,z))],sp,7));F.add('occhiali',unisci(*P),col,'oro','testa')
