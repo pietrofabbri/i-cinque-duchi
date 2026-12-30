@@ -121,3 +121,7 @@
 504 lastra 12 comune lettore kit5 tende5 cupola5
 505 neumann 12 comune lettore kit5 tende5 losalamos5
 506 radicedue 12 comune lettore kit5 tende5 babilonia
+507 margherita 12 comune lettore kit5 tende5 margherite5
+508 korolev 12 comune lettore kit5 tende5 steppa5
+509 snow 12 comune lettore kit5 tende5 broadstreet5
+510 lavatrice 12 comune lettore kit5 tende5 palco5
