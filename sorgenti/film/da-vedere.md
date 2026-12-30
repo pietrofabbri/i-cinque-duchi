@@ -282,3 +282,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - In «Se era tuo, zero» il riconoscimento capisce «Sera tuo»: ascoltare
 - Le parole dell’elenco, tranne l’albero, sono inventate
+
+## Film 228, i corrieri
+
+- Tutte capite.
+- «Amerigo Vespucci» il programma lo scrive storto: riascoltare.

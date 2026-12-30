@@ -475,11 +475,11 @@
   },
   {
    "livello": 228,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T12:03+01:00",
-   "note": "I corrieri veri non tagliavano le lettere: serve a spiegare i pacchetti di Internet. Le strade tra le città sono semplificate, nomi e case inventati. DA FARE: notte.sh 228 /root/f228, prova.sh, disegna.sh."
+   "da": "2026-12-30T08:19+01:00",
+   "note": "54 secondi, volume -17.1 LUFS, picchi -2.5 dB. Fotogrammi con le scritte guardati. In gioco/corriere.mp4."
   },
   {
    "livello": 229,
