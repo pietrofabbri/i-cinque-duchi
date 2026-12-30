@@ -3,7 +3,7 @@ const ercole2 = persona('ercole1'), isa = persona('isabella'), por = persona('po
 const scr219 = (s, x, y, f, c, a = 1, al = 'center') => { X.globalAlpha = clamp(a, 0, 1); X.fillStyle = c; X.font = f; X.textAlign = al; X.fillText(s, x, y); X.globalAlpha = 1; };
 const passo2 = (p, t) => p * .06 * Math.abs(Math.sin(t * 7));
 const INK219 = '#3a2f28', AT219 = n => `700 ${n}px Atkinson`, COL19 = ['#b5452f', '#2f6a8a'];
-function foglio19(t, D, f) { tavolo(); inquadra(mix(1.0, 1.03, sm(0, D, t)), 640, 318, () => { foglioCarta(50, 40, 1230, 590, 719, '#efe0b8'); f(); }); }
+function foglio19(t, D, f) { tavolo(); inquadra(mix(0.9, 0.927, sm(0, D, t)), 640, 392, () => { foglioCarta(50, 40, 1230, 590, 719, '#efe0b8'); f(); }); }
 // un vaso con la versione scritta sopra; rotto da 0 a 1: prima la crepa, poi i pezzi si aprono
 const ORLO19 = [[-44, -150], [44, -150], [30, -118], [30, -92], [84, -50], [112, 10], [96, 74], [44, 122], [56, 142], [-56, 142], [-44, 122], [-96, 74], [-112, 10], [-84, -50], [-30, -92], [-30, -118]];
 const CREPA19 = [[-8, -150], [10, -96], [-22, -50], [18, -6], [-14, 44], [12, 92], [-4, 142]];
