@@ -467,11 +467,11 @@
   },
   {
    "livello": 227,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T11:59+01:00",
-   "note": "La regola dei 25 assi per ogni albero tagliato viene dalle Dodici Tavole, raccontata da Plinio, non dal Digesto: ricontrollare sul testo. Le altre parole della tabella sono inventate. DA FARE: notte.sh 227 /root/f227, prova.sh, disegna.sh."
+   "da": "2026-12-30T07:52+01:00",
+   "note": "50 secondi, volume -17.1 LUFS, picchi -2.9 dB. Fotogrammi con le scritte guardati. In gioco/giustiniano.mp4."
   },
   {
    "livello": 228,
