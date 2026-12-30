@@ -375,3 +375,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto viene da una stampa fatta più di un secolo dopo la sua morte: non esiste un ritratto dal vero
 - I codici di Huffman del foglio sono un esempio
+
+## Film 317, Josquin e le vocali del duca
+
+- La cappella è disegnata da noi
+- Il volto viene da una stampa del 1611, l’unica immagine nota
+- Ascoltare il nome Josquin: la pronuncia cambia un poco da una prova all’altra
