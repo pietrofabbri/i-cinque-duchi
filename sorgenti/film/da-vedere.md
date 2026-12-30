@@ -297,3 +297,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il consiglio, il muratore, il contadino e la lettera sono inventati; dal 1492 Ercole I allarga davvero Ferrara
 - Isabella ha il volto di quando era più grande
+
+## Film 301, un debito di due ducati
+
+- nell’ultima battuta «finisce» potrebbe avere una sillaba di troppo: da ascoltare
