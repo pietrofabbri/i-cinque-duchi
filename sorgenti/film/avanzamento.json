@@ -483,11 +483,11 @@
   },
   {
    "livello": 229,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T12:07+01:00",
-   "note": "La spiaggia, le capanne e la caravella sono inventate. Il volto di Vespucci viene da un’incisione fatta dopo la sua morte. DA FARE: notte.sh 229 /root/f229, prova.sh, disegna.sh."
+   "da": "2026-12-30T08:35+01:00",
+   "note": "47 secondi, volume -17.5 LUFS, picchi -2.7 dB. Fotogrammi con le scritte guardati. In gioco/vespucci.mp4."
   },
   {
    "livello": 230,

@@ -287,3 +287,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Tutte capite.
 - «Amerigo Vespucci» il programma lo scrive storto: riascoltare.
+
+## Film 229, Amerigo Vespucci
+
+- le palme e il villaggio sono generici: nessun popolo preciso è ritratto
+- la battuta sui nomi già esistenti è voluta: da rileggere
