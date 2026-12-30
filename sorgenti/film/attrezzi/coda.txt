@@ -130,3 +130,8 @@
 513 macchinaturing 12 comune lettore kit5 tende5 prato5
 514 church 12 comune lettore kit5 tende5 princeton5
 515 cifrasette 12 comune lettore kit5 tende5 banca5
+516 perlman 12 comune lettore kit5 tende5 isole5
+517 furgone 12 comune lettore kit5 tende5 autostrada5
+518 cavogiallo 12 comune lettore kit5 tende5 corridoio5
+519 pacchetto 12 comune lettore kit5 tende5 smistamento5
+520 casaligorio 12 comune lettore kit5 tende5 casa5
