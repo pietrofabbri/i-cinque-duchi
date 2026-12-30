@@ -115,4 +115,6 @@
 428 orwell 12 comune lettore nave4 alessandria ministero
 429 curie 12 comune lettore nave4 alessandria radio
 430 trenta 12 comune lettore nave4 alessandria deposito
-501 fermi 12 comune lettore tende5 chicago5
+501 fermi 12 comune lettore kit5 tende5 chicago5
+502 popper 12 comune lettore kit5 tende5 vienna5
+503 newton 12 comune lettore kit5 tende5 woolsthorpe5
