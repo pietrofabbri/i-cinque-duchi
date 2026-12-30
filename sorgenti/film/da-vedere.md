@@ -315,3 +315,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La «difficile è scegliere» va ascoltata: il programma l’ha capita quasi bene
 - L’anno di Solone è discusso: nel film si dice «quasi seicento anni»
+
+## Film 305, Pericle e le pietre in fila
+
+- Il casco e la barba vengono dal busto antico; il volto è adattato
+- Il cantiere è disegnato da noi
