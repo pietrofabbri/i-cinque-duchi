@@ -419,3 +419,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - Il volto viene dagli autoritratti
 - «Dürer» si sente quasi «Durar»: da ascoltare
 - Il rinoceronte è ridisegnato da noi
+
+## Film 325, Aldo Manuzio, le parole e il vestito
+
+- Il volto viene dalle immagini antiche di Aldo
+- I versi di Virgilio sono tradotti e accorciati da noi
