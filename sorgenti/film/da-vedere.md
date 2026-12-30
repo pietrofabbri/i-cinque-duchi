@@ -232,3 +232,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - «Iugeri» nella voce: sentire se si capisce
 - La macchina è un disegno nostro della legge, non un oggetto antico
+
+## Film 218, Giulio Cesare e il cane Ercole
+
+- La frase su Porsenna va ascoltata: il programma ha capito «per senna».
+- Casa romana immaginata.

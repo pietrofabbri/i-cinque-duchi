@@ -395,11 +395,11 @@
   },
   {
    "livello": 218,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T07:17+01:00",
-   "note": "Giulio Cesare: volto dal busto di Tuscolo, forse fatto quando era vivo. Alloro e toga dai colori immaginati. La casa e il cane sono inventati; il cane ricorda il mosaico di Pompei. Kaiser e zar vengono da Caesar. DA FARE: notte.sh 218 /root/f218, prova.sh, disegna.sh."
+   "da": "2026-12-30T04:15+01:00",
+   "note": "43 secondi, volume -16.8 LUFS, picchi -2.7 dB. Fotogrammi con le scritte guardati. In gioco/cesare.mp4."
   },
   {
    "livello": 219,
