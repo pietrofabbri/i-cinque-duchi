@@ -4,7 +4,7 @@ Nostro: le battute, la riga di Tours e i suoi numeri. Le virgole come separatore
 B={'alfonso0':"Mi nascondo dietro la cassa e poi esco.",
 'lucrezia0':"Si vede la barba.",
 'lettore0':"Cassa numero otto.",
-'alcuino0':"Io, Alcuino, dirigo la scuola di Carlo Magno. I miei copisti dimenticano i punti.",
+'alcuino0':"Io, Alcuino, ho diretto la scuola di Carlo Magno. I miei copisti dimenticano i punti.",
 'lettore1':"Ogni virgola separa due caselle. Qui ce n'è una di troppo, e tutto si sposta.",
 'lucrezia1':"Quaranta vescovi a Tours?",
 'alfonso1':"Erano galline.",
