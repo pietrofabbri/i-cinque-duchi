@@ -41,7 +41,7 @@ Informatica ha sei prove invece di cinque.
 
 ## Da verificare
 
-- **Nascita di Vespucci (1454), copia unica della carta a Washington, nome tolto in una carta successiva:** a memoria.
+- **Nascita di Vespucci (1454), copia unica della carta a Washington, nome tolto in una carta successiva:** a memoria. **Riscontrato il 30/12/2026:** il 1454 torna ([Wikipedia](https://it.wikipedia.org/wiki/Amerigo_Vespucci)). Copia unica e nome tolto restano da verificare.
 - **Origine taino di Ayiti e Cuba, uso guna di Abya Yala:** a memoria.
 - **Paganus e orare nel latino cristiano:** a memoria.
 - **LIS riconosciuta nel 2021 e consigli sui corsi:** a memoria. Va letto da una persona sorda.

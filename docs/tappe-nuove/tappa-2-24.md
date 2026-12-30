@@ -41,7 +41,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-24.js, sorgenti/film/tappa-2-24
 
 ## Da verificare
 
-- **Alberti abbreviatore del papa per circa trent'anni:** a memoria.
+- **Alberti abbreviatore del papa per circa trent'anni:** a memoria. **Riscontrato il 30/12/2026:** torna: dal 1432 al 1464 ([Wikipedia](https://it.wikipedia.org/wiki/Leon_Battista_Alberti)).
 - **Le previsioni di Pico, tre su quattro sbagliate:** dalla nostra scheda; il testo latino non è stato aperto.
 - **Medea e il thymós; l'origine di «entusiasmo»:** a memoria.
 - **«Le lingue dei segni sono più di cento»; ASL e lingua inglese dei segni diverse:** a memoria. La parte LIS va letta da una persona sorda.

@@ -41,7 +41,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-22.js, sorgenti/film/tappa-2-22
 ## Da verificare
 
 - **Il gondoliere che dice «ha girato pagina»:** aneddoto riportato a memoria, presentato come racconto.
-- **La data della battaglia, 1287, e la chiusura dei pozzi nel 1884:** a memoria.
+- **La data della battaglia, 1287, e la chiusura dei pozzi nel 1884:** a memoria. **Riscontrato il 30/12/2026:** il 1287 torna ([Wikipedia](https://en.wikipedia.org/wiki/Nayan_(Mongol_prince))). Il 1884 dei pozzi resta da verificare.
 - **Cicerone e Catilina; le parole di Aristotele:** a memoria, frasi brevi.
 - **«Al fa da Zvàna e da Pantalón»:** forma coniugata nostra; Ferri dà «Far da Zvàna e da Pantalón».
 - **LIS:** le regole dell'interprete sono generali. Da leggere con un interprete o con una persona sorda.

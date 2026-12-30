@@ -35,7 +35,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-19.js, sorgenti/film/tappa-2-19
 ## Da verificare
 
 - **Muzio e il segretario; Tullo Ostilio colpito dal fulmine:** il secondo è in Plinio, il primo a memoria da Livio.
-- **Antonio Musa e Augusto:** a memoria.
+- **Antonio Musa e Augusto:** a memoria. **Riscontrato il 30/12/2026:** torna: curò Augusto nel 23 a.C. ([Wikipedia](https://it.wikipedia.org/wiki/Antonio_Musa)).
 - **Erodoto, «riferire ma non credere»:** a memoria, VII, 152, con parole nostre.
 - **L'aglione, il bucchero cotto senza aria:** a memoria.
 - **«Agh mét su 'na man»:** la frase coniugata è nostra; Ferri dà «Mètargh su 'na man».

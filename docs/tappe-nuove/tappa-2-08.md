@@ -33,11 +33,11 @@ documenti collegati: dati/tappe-nuove/tappa-2-08.js, sorgenti/film/tappa-2-08
 
 ## Da verificare
 
-- **Risotto:** la storia del vetraio del Duomo e la data 1809 della prima ricetta sono a memoria.
-- **Torre del Filarete:** 1452, scoppio del 1521, ricostruzione del 1905, da ricontrollare su una fonte del Castello.
+- **Risotto:** la storia del vetraio del Duomo e la data 1809 della prima ricetta sono a memoria. **Riscontrato il 30/12/2026:** il 1809 torna, come «riso giallo in padella» ([Wikipedia](https://it.wikipedia.org/wiki/Risotto_alla_milanese)). La storia del vetraio resta una leggenda.
+- **Torre del Filarete:** 1452, scoppio del 1521, ricostruzione del 1905, da ricontrollare su una fonte del Castello. **Riscontrato il 30/12/2026:** tornano lo scoppio del 1521 e la ricostruzione del 1905 ([Wikipedia](https://it.wikipedia.org/wiki/Castello_Sforzesco)). Il 1452 resta da verificare.
 - **Merli a coda di rondine** nel cortile: seguono la nostra scena, da confrontare con le foto.
 - **Altare di Sant'Ambrogio:** Volvinio firma il lato posteriore, d'argento. Nel modello la scena della corona è sul fronte d'oro, per farla vedere.
-- **Date di Ambrogio da Rosate** (1437-1522): a memoria.
+- **Date di Ambrogio da Rosate** (1437-1522): a memoria. **Riscontrato il 30/12/2026:** 1437-1522 torna ([Wikipedia](https://it.wikipedia.org/wiki/Ambrogio_Varese_da_Rosate)).
 - **«A Ferrara avrebbero detto da sóla e da tumara»:** Ferri scrive «Far da ssòia e da tumara» nella copia digitale, con errori di lettura. Va guardata la pagina.
 - **Articolo 73:** è riassunto; va confrontato con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **Frasi latine e greche** composte da noi e tutte le prove di LIS: da far vedere a chi conosce quelle lingue.

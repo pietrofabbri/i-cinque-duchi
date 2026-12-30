@@ -34,8 +34,8 @@ documenti collegati: dati/tappe-nuove/tappa-2-15.js, sorgenti/film/tappa-2-15
 ## Da verificare
 
 - **Le altezze dei falchi** sono inventate, ma possibili.
-- **Arancina o arancino, 13 dicembre, date:** a memoria. La pagina di Wikipedia non si apriva.
-- **Il re del 1168:** la nostra scheda scrive Guglielmo I, ma nel 1168 regnava Guglielmo II. Nel gioco diciamo solo «il re di Palermo».
+- **Arancina o arancino, 13 dicembre, date:** a memoria. La pagina di Wikipedia non si apriva. **Riscontrato il 30/12/2026:** il legame con il 13 dicembre torna ([Wikipedia](https://it.wikipedia.org/wiki/Arancino)). Le altre date restano da verificare.
+- **Il re del 1168:** la nostra scheda scrive Guglielmo I, ma nel 1168 regnava Guglielmo II. Nel gioco diciamo solo «il re di Palermo». **Riscontrato il 30/12/2026:** Guglielmo II regna dal 1166, quindi la correzione è giusta ([Wikipedia](https://it.wikipedia.org/wiki/Guglielmo_II_di_Sicilia)).
 - **Orfano e re a tre anni; Aristotele corretto; «descrivo le cose come sono»:** a memoria.
 - **Cammelli, leopardi, elefante, qanat, castello degli emiri:** a memoria.
 - **Articolo 31:** è riassunto; va confrontato con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.

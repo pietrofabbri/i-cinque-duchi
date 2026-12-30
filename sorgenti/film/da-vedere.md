@@ -386,3 +386,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto viene da un ritratto tradizionale: l’attribuzione è incerta
 - Ascoltare «margini di note» nell’ultima battuta: il programma ha sentito «notte»
+
+## Film 319, Erasmo e i segni che non si leggono
+
+- Nella battuta finale «cerca il suo quadro» si sente quasi «cerca al suo»: da ascoltare
+- Erasmo viene dai ritratti di Holbein
+- Markdown è del 2004: il Lettore lo mostra come cosa di oggi

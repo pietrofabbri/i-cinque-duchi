@@ -35,11 +35,11 @@ documenti collegati: dati/tappe-nuove/tappa-2-12.js, sorgenti/film/tappa-2-12
 
 ## Da verificare
 
-- **Trentasette elefanti alla partenza:** Polibio III, 42, a memoria.
+- **Trentasette elefanti alla partenza:** Polibio III, 42, a memoria. **Riscontrato il 30/12/2026:** torna ([Wikipedia](https://it.wikipedia.org/wiki/Annibale)).
 - **Le zattere sul Rodano:** Polibio e Livio, a memoria.
-- **Il motto olimpico** e l'aggiunta del 2021: a memoria.
+- **Il motto olimpico** e l'aggiunta del 2021: a memoria. **Riscontrato il 30/12/2026:** torna ([Wikipedia](https://it.wikipedia.org/wiki/Motto_olimpico)).
 - **«Fino al 1597» per la zecca:** data dedotta dalla fine del ducato estense a Ferrara.
-- **Leva sospesa dal 2005:** a memoria.
+- **Leva sospesa dal 2005:** a memoria. **Riscontrato il 30/12/2026:** torna ([Wikipedia](https://it.wikipedia.org/wiki/Servizio_militare_di_leva_in_Italia)).
 - **Frasi latine con il comparativo:** costruite da noi.
 - **«Passar un mont pian pian»:** unione nostra di due voci di Ferri.
 - **DOVE, CHI, QUANTO in fondo alla frase LIS:** da far vedere a una persona sorda.

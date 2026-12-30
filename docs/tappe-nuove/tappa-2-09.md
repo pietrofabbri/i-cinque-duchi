@@ -36,7 +36,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-09.js, sorgenti/film/tappa-2-09
 
 ## Da verificare
 
-- **La Curia:** quella di mattoni che si visita fu inaugurata nel 29 a.C., dopo la morte di Cicerone. Per questo non è nella scena.
+- **La Curia:** quella di mattoni che si visita fu inaugurata nel 29 a.C., dopo la morte di Cicerone. Per questo non è nella scena. **Riscontrato il 30/12/2026:** 29 a.C. torna ([Wikipedia](https://en.wikipedia.org/wiki/Curia_Julia)).
 - **Parlare fino al tramonto in Senato:** a memoria (Catone il Giovane). Serve un passo antico.
 - **Banchieri e uffici sotto il podio del tempio, archivio sul Campidoglio:** a memoria, e la funzione dell'archivio è discussa.
 - **Bibendum e le gomme Michelin:** a memoria.
