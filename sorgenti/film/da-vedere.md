@@ -413,3 +413,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto viene da dipinti fatti dopo la sua morte
 - «Tommaso» si sente quasi «Tombaso»: da ascoltare
+
+## Film 324, Dürer e il rinoceronte mai visto
+
+- Il volto viene dagli autoritratti
+- «Dürer» si sente quasi «Durar»: da ascoltare
+- Il rinoceronte è ridisegnato da noi
