@@ -350,3 +350,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 ## Film 311, Ariosto e la parola nascosta
 
 - Ascoltare «Aquisgrana» nell’ultima battuta: il programma l’ha sentita staccata
+
+## Film 312, Alcuino e la virgola di troppo
+
+- Il volto di Alcuino è ideale: non esiste un ritratto dal vero
+- Le quaranta galline e il vescovo di Tours sono un esempio inventato
