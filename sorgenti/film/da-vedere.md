@@ -292,3 +292,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - le palme e il villaggio sono generici: nessun popolo preciso è ritratto
 - la battuta sui nomi già esistenti è voluta: da rileggere
+
+## Film 230, una carta di persone
+
+- Il consiglio, il muratore, il contadino e la lettera sono inventati; dal 1492 Ercole I allarga davvero Ferrara
+- Isabella ha il volto di quando era più grande
