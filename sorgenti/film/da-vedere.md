@@ -355,3 +355,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto di Alcuino è ideale: non esiste un ritratto dal vero
 - Le quaranta galline e il vescovo di Tours sono un esempio inventato
+
+## Film 313, Leonardo e il cavallo a pezzi
+
+- Il cavallo di creta è ricostruito dai disegni di Leonardo: il modello andò distrutto
+- La battuta di Alfonso sul bronzo è uno scherzo su un fatto vero
