@@ -398,3 +398,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - Il volto di Bellini viene dal ritratto ma esce scuro e severo: da vedere
 - I quadri alle pareti sono disegni nostri, non copie
 - «E che cosa manca?» è corta: da ascoltare
+
+## Film 321, Carlo Magno e la lettera n
+
+- Il volto di Carlo Magno non è un ritratto dal vero: segue le immagini più tarde
+- La scena iniziale è di notte e un po’ scura: da vedere
