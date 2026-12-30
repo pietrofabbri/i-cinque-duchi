@@ -222,3 +222,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Nell'ultima battuta il programma sente «d'Archita, a una colomba»: ascoltare la pausa
 - i falchi e le loro misure sono un esempio
+
+## Film 216, Taranto e Archita
+
+- La colomba di legno viene da un autore antico, non da un reperto
+- «Diciotto» letto dal Lettore: sentire se i numeri si capiscono

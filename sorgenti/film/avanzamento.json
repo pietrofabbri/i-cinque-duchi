@@ -379,11 +379,11 @@
   },
   {
    "livello": 216,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T06:50+01:00",
-   "note": "Archita: volto e copricapo da un busto di bronzo di Napoli, identificazione discussa (Archita o Pitagora). La colomba la racconta Aulo Gellio, la forma segue la ricostruzione del museo Kotsanas. Tempio dalle due colonne rimaste, completato da noi. Le due corde sono inventate. DA FARE: notte.sh 216 /root/f216, prova.sh, disegna.sh."
+   "da": "2026-12-30T03:29+01:00",
+   "note": "48 secondi, volume -17.4 LUFS, picchi -2.9 dB. Fotogrammi con le scritte guardati. In gioco/archita.mp4."
   },
   {
    "livello": 217,
