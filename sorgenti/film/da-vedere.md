@@ -252,3 +252,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La parola «buoi» si sente quasi «vuoi»
 - Numeri di galline e oche dal Capitolare: da ricontrollare sul testo latino
+
+## Film 222, Marco Polo cerca il pepe
+
+- voce misurata, da ascoltare: «Settima porta: il pepe!» e «Funziona, ma è già sera» sono battute corte
+- botteghe inventate; la corte è quella detta del Milion
