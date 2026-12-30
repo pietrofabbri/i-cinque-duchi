@@ -37,7 +37,7 @@ documenti collegati: dati/tappe-nuove/tappa-1-25.js, sorgenti/film/tappa-1-25
 
 ## Da verificare
 
-- **Esiodo**, Opere e giorni 40 («la metà è più del tutto»): citato a memoria, in parafrasi.
+- **Esiodo**, Opere e giorni 40 («la metà è più del tutto»): citato a memoria, in parafrasi. **Riscontrato il 30/12/2026:** torna: «quanto più vale la metà del tutto» ([testo greco](https://www.uvm.edu/~jbailly/courses/Greek%202xx%20Epic/HesiodWorksAndDaysTEXTFromTLG.html)).
 - **Data del Negromante:** abbozzato intorno al 1509, finito nel 1520. **Riscontrato il 30/12/2026:** tornano le due date ([Wikipedia](https://it.wikipedia.org/wiki/Il_Negromante)).
 - **Data del monumento:** la card dice Seicento; il 1612 è da controllare. **Riscontrato il 30/12/2026:** il 1612 torna, e anche lo spostamento nel 1801 ([Biblioteca Ariostea](https://archibiblio.comune.ferrara.it/attach/biblioario/docs/flyer_tomba_ariosto_2023.pdf)).
 - **ἕψημα** per la sapa è dedotto da Brasavola.

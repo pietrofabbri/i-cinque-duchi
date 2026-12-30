@@ -34,7 +34,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-11.js, sorgenti/film/tappa-2-11
 
 ## Da verificare
 
-- **Menaica:** mesi, rete, uscita di sera e vasi di terracotta sono a memoria. Vanno confrontati con la pagina del Presidio Slow Food, che da qui non si apre.
+- **Menaica:** mesi, rete, uscita di sera e vasi di terracotta sono a memoria. Vanno confrontati con la pagina del Presidio Slow Food, che da qui non si apre. **Riscontrato il 30/12/2026:** tornano rete, uscita al calar del sole e vasetti di terracotta; il Presidio dice da marzo ad agosto, con aprile-luglio come periodo tipico ([Slow Food](https://www.fondazioneslowfood.com/it/presidi-slow-food/alici-di-menaica/)).
 - **Chi si può far accompagnare a casa, nella poesia di Senofane:** a memoria.
 - **Affresco delle due porte:** biblioteca dell'Escorial, date 1586-1592 a memoria.
 - **«in t'» davanti a «un»:** regola ricavata dagli esempi di Ferri.
