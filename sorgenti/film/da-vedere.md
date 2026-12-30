@@ -346,3 +346,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La fonderia è disegnata da noi: non ne resta un’immagine
 - L’ultima battuta si interrompe apposta, come i canti di Ariosto
+
+## Film 311, Ariosto e la parola nascosta
+
+- Ascoltare «Aquisgrana» nell’ultima battuta: il programma l’ha sentita staccata
