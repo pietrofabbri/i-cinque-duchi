@@ -32,7 +32,7 @@
 ## Da verificare
 - Il numero di volte di «cioè» è un esempio nostro, non un conto vero.
 - Il marmo con la croce e l'altare sono esempi generali, non pezzi precisi di Voghenza.
-- La storia della stessa persona fatta sentire in due lingue: è la ricerca di Lambert (Montréal, 1960), qui raccontata a memoria.
+- La storia della stessa persona fatta sentire in due lingue: è la ricerca di Lambert (Montréal, 1960), qui raccontata a memoria. **Riscontrato il 30/12/2026:** torna: Montréal, 1960 ([Wikipedia](https://en.wikipedia.org/wiki/Matched-guise_test)).
 - Le domande LIS, con una persona sorda. L'articolo 22 è in parole nostre.
 
 ## Domande per Pietro

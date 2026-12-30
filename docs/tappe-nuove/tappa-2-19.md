@@ -34,7 +34,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-19.js, sorgenti/film/tappa-2-19
 
 ## Da verificare
 
-- **Muzio e il segretario; Tullo Ostilio colpito dal fulmine:** il secondo è in Plinio, il primo a memoria da Livio.
+- **Muzio e il segretario; Tullo Ostilio colpito dal fulmine:** il secondo è in Plinio, il primo a memoria da Livio. **Riscontrato il 30/12/2026:** torna ([Wikipedia](https://en.wikipedia.org/wiki/Gaius_Mucius_Scaevola)).
 - **Antonio Musa e Augusto:** a memoria. **Riscontrato il 30/12/2026:** torna: curò Augusto nel 23 a.C. ([Wikipedia](https://it.wikipedia.org/wiki/Antonio_Musa)).
 - **Erodoto, «riferire ma non credere»:** a memoria, VII, 152, con parole nostre.
 - **L'aglione, il bucchero cotto senza aria:** a memoria.
