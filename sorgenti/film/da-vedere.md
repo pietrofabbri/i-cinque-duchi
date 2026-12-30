@@ -272,3 +272,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - volto di Rossetti inventato, in prestito da Schifanoia
 - le case in costruzione intorno alla piazza sono immaginate
+
+## Film 226, Lucrezia Borgia
+
+- venti voci e una sola fonte
+- il dado truccato

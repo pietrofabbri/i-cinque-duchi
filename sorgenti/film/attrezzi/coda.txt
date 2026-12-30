@@ -118,3 +118,6 @@
 501 fermi 12 comune lettore kit5 tende5 chicago5
 502 popper 12 comune lettore kit5 tende5 vienna5
 503 newton 12 comune lettore kit5 tende5 woolsthorpe5
+504 lastra 12 comune lettore kit5 tende5 cupola5
+505 neumann 12 comune lettore kit5 tende5 losalamos5
+506 radicedue 12 comune lettore kit5 tende5 babilonia

@@ -459,11 +459,11 @@
   },
   {
    "livello": 226,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T08:55+01:00",
-   "note": "I cento lanci del dado sono numeri inventati. «Venti persone» e un numero del film: conta che ripetano tutte la stessa voce. DA FARE: notte.sh 226 /root/f226, prova.sh, disegna.sh."
+   "da": "2026-12-30T07:28+01:00",
+   "note": "46 secondi, volume -17.1 LUFS, picchi -3.0 dB. Fotogrammi con le scritte guardati. In gioco/lucrezia2.mp4."
   },
   {
    "livello": 227,
