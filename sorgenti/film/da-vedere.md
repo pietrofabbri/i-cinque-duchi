@@ -237,3 +237,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La frase su Porsenna va ascoltata: il programma ha capito «per senna».
 - Casa romana immaginata.
+
+## Film 219, Porsenna e le due versioni
+
+- La battuta «Due versioni. Roma ha resistito, oppure Roma si è arresa» va ascoltata: il programma non sente «ha» e «è»
+- Chiusi è immaginata: tempio e tombe sono semplificati

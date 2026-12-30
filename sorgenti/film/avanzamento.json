@@ -403,11 +403,11 @@
   },
   {
    "livello": 219,
-   "stato": "in lavorazione",
-   "passo_fatto": "fotogrammi di prova",
+   "stato": "finito",
+   "passo_fatto": "nel gioco",
    "chi": "thread Pianificare i due account",
-   "da": "2026-12-27T07:20+01:00",
-   "note": "Porsenna: nessun ritratto; volto dallo sposo del Sarcofago degli Sposi, terracotta etrusca dei suoi anni, quindi un altro etrusco. Divieto del ferro da Plinio XXXIV 139, resa da Tacito Storie III 72: il film dice che non c e certezza. Tempio e vasi inventati sul modello di quelli etruschi. DA FARE: notte.sh 219 /root/f219, prova.sh, disegna.sh."
+   "da": "2026-12-30T04:40+01:00",
+   "note": "50 secondi, volume -16.6 LUFS, picchi -2.2 dB. Fotogrammi con le scritte guardati. In gioco/porsenna.mp4."
   },
   {
    "livello": 220,
