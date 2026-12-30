@@ -341,3 +341,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 ## Film 309, Alessandro divide a metà
 
 - Il volto viene dai busti antichi; il cortile è inventato sul modello delle case di Pella
+
+## Film 310, Alfonso e i dodici cannoni
+
+- La fonderia è disegnata da noi: non ne resta un’immagine
+- L’ultima battuta si interrompe apposta, come i canti di Ariosto
