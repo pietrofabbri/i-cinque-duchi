@@ -6,7 +6,7 @@ function pagine530(t) { const [a, b] = PARLA.quaderno0, [c, d] = PARLA.quaderno1
 const INQ = [
   ['carri', t => { tende5({ acqua: ACQUA5 }); pag5(-.6, -1.0, .35, 'paggio0', t); lett5(-2.6, -1.8, .5, 0, t); rip5(TEN5, 'carri', t, [2.4, 4.0, 7.4], [1.6, 3.0, 5.6], [2.2, 1.8, -5], [1.6, 1.8, -5], 50); giorno5(); velo('#14101c', 1 - rampa(0, .7, t)); }],
   ['legge', t => legge5('legge', 'lettore0', t, 'giallo', () => pag5(-1.4, -2.6, -.9, 0, t))],
-  ['studio', t => { ritardo5(); cosa5(LIB5, dice('libro1', t) ? 'libro1' : 'libro0', t, -1.5, 0, -2.7, .22); rip5(RIT5, 'studio', t, [2.6, 3.8, 5.8], [-.4, 2.8, 2.9], [.6, 3.2, -8], [-.6, 2.4, -8], 56); lumeA(); }],
+  ['studio', t => { ritardo5(); cosa5(LIB5, dice('libro1', t) ? 'libro1' : 'libro0', t, -1.5, 0, -2.7, .22); rip5(RIT5, 'studio', t, [2.2, 3.6, 5.0], [-.4, 2.8, 2.9], [.6, 1.6, -8], [-.6, 1.0, -8], 56); lumeA(); }],
   ['traslochi', t => traslochi530(t)],
   ['pagine', t => pagine530(t)],
   ['acqua', t => { const e = DUR.acqua, k = sm(.2, 1.4, t), o = k * Math.sin(t * 1.7); tende5({ acqua: .98, quaderno: false }); CAR530.visible = false; ACQ5.position.y += .02 * Math.sin(t * 1.7 + 1); NAVG5.rotation.z = .030 * o; NAVG5.position.set(0, .16 * k + .05 * Math.sin(t * 1.7 + .8) * k - .030 * o * 2.7, 0); pag5(-3.6, -1.6, .75, 'paggio2', t, { bs: 1.4, bd: 1.4 }); ripresa(TEN5, [mix(-.6, 1.6, t / e), 2.6, mix(4.4, 7.4, t / e)], [mix(.2, 2.2, t / e), 2.3, -5], 52); lume5(520, 300, .55); CAR530.visible = true; NAVG5.rotation.z = 0; NAVG5.position.set(0, 0, 0); }],

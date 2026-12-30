@@ -5,8 +5,8 @@ function dopo528(t) { const [a, b] = PARLA.leonora0, w = b - a; foglio5('dopo', 
 const INQ = [
   ['parole', t => { tende5({ acqua: ACQUA5 }); pag5(.9, -1.1, .4, 'paggio0', t); alf(TEN5, 5.0, -1.2, -.4, ges5('alfonsoii0', t)); leo(TEN5, -1.4, -1.5, .5, { bs: .3, bd: .3 }); rip5(TEN5, 'parole', t, [2.2, 3.5, 6.8], [2.6, 2.8, 4.8], [2.1, 1.7, -5], [2.6, 1.7, -5], 50); giorno5(); velo('#14101c', 1 - rampa(0, .7, t)); }],
   ['legge', t => legge5('legge', 'lettore0', t, 'grigio', () => pag5(-1.4, -2.6, -.9, 0, t))],
-  ['farmacia', t => { farmacia5(); cosa5(FGL5, 'foglietto0', t, -1.7, .02, -2.6, .25); rip5(FAR5, 'farmacia', t, [2.6, 3.8, 5.8], [-.4, 2.7, 3.0], [.2, 2.8, -8], [-.8, 2.1, -8], 56); lumeA(); }],
-  ['manca', t => { farmacia5(); cosa5(FGL5, 'foglietto1', t, -1.7, .02, -2.6, .25); rip5(FAR5, 'manca', t, [-.7, 2.5, 1.4], [-.5, 2.4, 2.2], [-1.0, 1.9, -8], [-.8, 2.0, -8], 50); lumeA(); }],
+  ['farmacia', t => { farmacia5(); cosa5(FGL5, 'foglietto0', t, -1.7, .02, -2.6, .25); rip5(FAR5, 'farmacia', t, [2.6, 3.8, 5.8], [-.4, 2.7, 3.0], [.2, 1.6, -8], [-.8, 1.0, -8], 56); lumeA(); }],
+  ['manca', t => { farmacia5(); cosa5(FGL5, 'foglietto1', t, -1.7, .02, -2.6, .25); rip5(FAR5, 'manca', t, [-.7, 2.5, 1.4], [-.5, 2.4, 2.2], [-1.0, 1.2, -8], [-.8, 1.3, -8], 50); lumeA(); }],
   ['dopo', t => dopo528(t)],
   ['firma', t => { tende5({ acqua: ACQUA5 }); leo(TEN5, -3.1, -3.2, .05, ges5('leonora1', t, .7, .5, .1, .4)); pag5(-1.2, -2.5, -.6, 0, t); rip5(TEN5, 'firma', t, [-1.7, 2.8, 2.7], [-2.2, 2.7, 1.8], [-1.9, 1.9, -5], [-2.3, 1.95, -5], 50); giorno5(); }],
   ['titolo', t => titolo(t, () => INQ[2][2](DUR.farmacia), 'La parola dopo', 'Quinto anno, ventottesima tappa. Il foglietto delle istruzioni')]].map(([n, f]) => [DUR[n], n, f]);

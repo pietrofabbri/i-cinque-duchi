@@ -5,7 +5,7 @@ function busta529(t) { const [a, b] = PARLA.leonora1, w = b - a, q = sm(a, a + w
 const INQ = [
   ['nodo', t => { tende5({ acqua: ACQUA5 }); alf(TEN5, 4.4, -1.1, -.4, ges5('alfonsoii0', t)); leo(TEN5, 1.2, -1.1, .35, ges5('leonora0', t)); pag5(-1.2, -1.4, .5, 0, t); rip5(TEN5, 'nodo', t, [2.4, 3.5, 6.6], [2.6, 2.8, 4.6], [2.4, 1.6, -5], [2.6, 1.6, -5], 50); giorno5(); velo('#14101c', 1 - rampa(0, .7, t)); }],
   ['legge', t => legge5('legge', 'lettore0', t, 'verde', () => pag5(-1.4, -2.6, -.9, 0, t))],
-  ['perle', t => { const [a, b] = PARLA.collana0; proteina5(t, sm(a + (b - a) * .45, b + 1.4, t)); cosa5(CLL5, 'collana0', t, -1.0, .1, -2.8, .1); rip5(PRT5, 'perle', t, [2.0, 3.6, 6.0], [-.2, 2.8, 3.0], [.2, 2.6, -8], [-.6, 2.1, -8], 54); lumeA(); }],
-  ['forma', t => { proteina5(t, 1); cosa5(CLL5, 'collana1', t, -1.0, .1, -2.8, .1 + .25 * Math.sin(t * .5)); rip5(PRT5, 'forma', t, [.4, 2.5, 1.2], [-.4, 2.5, 1.8], [-.4, 2.0, -8], [-.7, 2.0, -8], 50); lumeA(); }],
+  ['perle', t => { const [a, b] = PARLA.collana0; proteina5(t, sm(a + (b - a) * .45, b + 1.4, t)); cosa5(CLL5, 'collana0', t, -1.0, .1, -2.8, .1); rip5(PRT5, 'perle', t, [1.7, 3.4, 5.2], [-.2, 2.8, 3.0], [.2, 1.5, -8], [-.6, 1.3, -8], 54); lumeA(); }],
+  ['forma', t => { proteina5(t, 1); cosa5(CLL5, 'collana1', t, -1.0, .1, -2.8, .1 + .25 * Math.sin(t * .5)); rip5(PRT5, 'forma', t, [.4, 2.5, 1.2], [-.4, 2.5, 1.8], [-.4, 1.4, -8], [-.7, 1.4, -8], 50); lumeA(); }],
   ['busta', t => busta529(t)],
   ['titolo', t => titolo(t, () => INQ[2][2](DUR.perle), 'Prima scrivo, poi guardo', 'Quinto anno, ventinovesima tappa. Una proteina')]].map(([n, f]) => [DUR[n], n, f]);
