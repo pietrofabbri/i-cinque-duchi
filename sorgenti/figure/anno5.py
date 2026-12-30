@@ -47,6 +47,9 @@ def dijkstra():
 def shannon():
     F=Fig();O=V(0,2.45,.03);ca='#e8b898';cp='#2f2a2c';_t(F,O,'shannon',cp,'#5a7a8a',ca,luce=.45,largo=.106);calotta_capelli(F,O,cp,fronte=.205,lati=.216,lungo=-.10,spesso=.016);sopracciglia(F,O,cp,.010)
     completo(F,'#5a6a86','#c9a24a','x',carne=ca,panta='#4a566e',seme=520,mani=(.45,.45));return F
+def church():   # volto inventato: nessuna fotografia libera; lineamenti di un cortigiano di Schifanoia, capelli bianchi e occhiali tondi
+    F=Fig();O=V(0,2.42,.03);ca='#e8bc9c';cp='#e2ded6';testa_vera(F,tuple(O),'c3','schifanoia-aprile-palio.jpg',cp,'#5a6a7a',carne=ca,taglio='niente',collo=.085,largo=.122,uniforme=.94,luce=.45);calotta_capelli(F,O,cp,fronte=.245,lati=.218,lungo=-.11,spesso=.013);sopracciglia(F,O,'#cfc9be',.011);occhiali(F,O,'#4a4a52')
+    completo(F,'#3f4a5e','#6a2f3a','x',carne=ca,panta='#3f4a5e',gilet='#5a6478',seme=521,mani=(.35,.55));return F
 def salva5(*N):
     """scrive figure.pkl e volti.png con borso, paggio, alfonso2, leonora e le figure date per nome"""
     import pickle,time;D={};G=globals()

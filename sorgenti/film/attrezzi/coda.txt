@@ -94,7 +94,7 @@
 407 leibniz 17 comune lettore nave4 alessandria hannover
 408 linneo 19 comune lettore nave4 alessandria uppsala
 409 mansa 16 comune lettore nave4 alessandria cairo pozzi
-410 ercole 16 comune lettore nave4 alessandria deposito
+410 ercole4 16 comune lettore nave4 alessandria deposito
 411 khwarizmi 17 comune lettore nave4 alessandria baghdad
 412 confucio 14 comune lettore nave4 alessandria qufu
 413 ipazia 15 comune lettore nave4 alessandria
@@ -125,3 +125,8 @@
 508 korolev 12 comune lettore kit5 tende5 steppa5
 509 snow 12 comune lettore kit5 tende5 broadstreet5
 510 lavatrice 12 comune lettore kit5 tende5 palco5
+511 gattofoto 12 comune lettore kit5 tende5 archivio5
+512 borges 12 comune lettore kit5 tende5 babele5
+513 macchinaturing 12 comune lettore kit5 tende5 prato5
+514 church 12 comune lettore kit5 tende5 princeton5
+515 cifrasette 12 comune lettore kit5 tende5 banca5
