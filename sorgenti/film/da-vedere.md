@@ -325,3 +325,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto viene dal busto antico; il bosco e la panca sono disegnati da noi
 - Le dieci domande per mille nomi: il conto è esatto, l’elenco è inventato
+
+## Film 307, Belisario e il conto dei saluti
+
+- E con mille soldati?
+- Chi ha scritto questa storia?
