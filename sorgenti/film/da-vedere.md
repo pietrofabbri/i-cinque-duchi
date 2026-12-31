@@ -519,3 +519,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 ## Film 415, Omero, i pezzi pronti
 
 - Il volto segue i busti antichi, che sono immaginari
+
+## Film 416, Ashoka, sulla pietra
+
+- Il volto è immaginato
+- Ascoltare «adesso si capisce»: un programma sente una sillaba in più, un altro no
+- Il luogo unisce la roccia di Dhauli e lo stupa di Sanchi
