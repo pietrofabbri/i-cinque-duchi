@@ -593,3 +593,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - Il volto segue la fotografia della tessera del sindacato dei giornalisti
 - Il ministero è quello del romanzo, immaginato da noi
 - Ascoltare «SQL injection»
+
+## Film 430, La riga trenta
+
+- La nave e il cassetto sono inventati: vero è che di moltissime persone non resta il nome
+- Ascoltare «NULL»
