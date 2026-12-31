@@ -172,7 +172,7 @@ const pozzo = modello(B => { // il pozzo del giardino, il secchio, chi beve
 const ico = (d, w) => svg(d, w);
 return {
   da: [3.4, 21.4], cost: { ax: -13.4, az: 8.6, x: -13.4, z: 10.3 }, pag: { ax: 7.6, az: 20.6, x: 6, z: 22 },
-  fuori: 1, mare: 1, nome: 'Certaldo, la via dei mattoni', breve: 'Certaldo', del: 'di Certaldo', gira: 'Gira per Certaldo', film: 'boccaccio3.mp4', copertina: 'copertina-boccaccio3.jpg',
+  fuori: 1, mare: 1, nome: 'Certaldo, la via dei mattoni', breve: 'Certaldo', del: 'di Certaldo', gira: 'Gira per Certaldo', film: 'boccaccio.mp4', copertina: 'copertina-boccaccio.jpg',
   titolo: 'Tappa 3-22, Certaldo. Chi apre chiuda',
   chiuso: 'La via continua. Ci sono altre novantanove novelle, e questa è ancora aperta.', voci: { boccaccio: ['Boccaccio', '#a8433c'] }, entra: PARLATO322.entra, esce: PARLATO322.esce, costruisci, GLO: GLO322, PRV: PRV322, RIC: RIC322, CARTE: CARTE322,
   ICO: { marcatore: ico('<path d="M22 14L6 32l16 18M42 14l16 18-16 18M37 10L27 54" stroke-width="5"/>'),
