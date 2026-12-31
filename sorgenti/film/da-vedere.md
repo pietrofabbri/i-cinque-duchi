@@ -439,3 +439,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Va letto da una persona della comunità ebraica prima di pubblicarlo
 - Primo Levi non è un personaggio e non parla: c’è solo una sua fotografia
+
+## Film 329, i tipografi di Roma, con privilegio
+
+- Il tipografo è una figura inventata
+- La battuta su Roma e i libri vietati riassume l’Indice del 1559
