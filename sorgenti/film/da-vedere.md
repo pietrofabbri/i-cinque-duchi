@@ -564,3 +564,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - Il volto segue i ritratti antichi
 - Ascoltare «Cappelli, catini, olio e miele. Hanno riso»: il programma sente «Anno riso»
 - Sacchi e prezzi della tabella sono esempi
+
+## Film 425, Frederick Douglass, la colonna che manca
+
+- Il volto segue le fotografie, che lo mostrano molto più anziano di quando fuggì
+- Ascoltare «Nome e cognome?»: la «e» si sente poco
+- Le righe della tabella sono esempi, le colonne sono quelle del censimento
