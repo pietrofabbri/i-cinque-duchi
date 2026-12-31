@@ -608,3 +608,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - I numeri del conto sono arrotondati per stimare, non dati di archivio
 - Ascoltare «deh» nel verso di Ariosto e «cinquemila no»
+
+## Film 502, Karl Popper, metà della metà
+
+- Popper è disegnato da vecchio, ma la bottega è di quando era ragazzo
+- I colori del volto sono immaginati: la fotografia è in bianco e nero
