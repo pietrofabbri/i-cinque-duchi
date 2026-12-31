@@ -487,3 +487,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto viene dai suoi ritratti
 - Dice che le razze umane non esistono: battuta da rileggere con attenzione
+
+## Film 409, Mansa Musa, un pozzo alla volta
+
+- Il volto è inventato: l’unica immagine antica è un piccolo disegno su una mappa
