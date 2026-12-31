@@ -598,3 +598,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La nave e il cassetto sono inventati: vero è che di moltissime persone non resta il nome
 - Ascoltare «NULL»
+
+## Film 429, Marie Curie, il quaderno di piombo
+
+- Il volto segue una fotografia in bianco e nero: i colori sono immaginati
+- Ascoltare «Marie Curie» e «a mani nude»
