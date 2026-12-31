@@ -628,3 +628,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Ascoltare «Stanisław Ulam» e «nel laghetto»
 - I colori del volto sono immaginati: la fotografia è in bianco e nero
+
+## Film 506, La tavoletta di Babilonia, chi non ha firmato
+
+- Sulla tavoletta vera il lato segnato è trenta: qui si dice uno per semplicità
+- Il luogo è immaginato: non si sa dove la tavoletta fu scritta
