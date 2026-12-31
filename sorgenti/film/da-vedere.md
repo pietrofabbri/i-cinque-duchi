@@ -633,3 +633,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Sulla tavoletta vera il lato segnato è trenta: qui si dice uno per semplicità
 - Il luogo è immaginato: non si sa dove la tavoletta fu scritta
+
+## Film 507, La margherita nera, un passo alla volta
+
+- La margherita che parla è inventata; il conto di Lovelock e Watson è vero
+- Ascoltare la fine di «il conto impazzisce»
