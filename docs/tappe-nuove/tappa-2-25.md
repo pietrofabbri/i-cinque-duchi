@@ -42,7 +42,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-25.js, sorgenti/film/tappa-2-25
 ## Da verificare
 
 - **Nascita di Rossetti, «1447 circa»:** le fonti non sono d'accordo.
-- **Arma virumque cano; Prometeo, páthei máthos; origine del nome dello iodio:** a memoria.
+- **Arma virumque cano; Prometeo, páthei máthos; origine del nome dello iodio:** a memoria. **Riscontrato il 31/12/2026:** il nome viene dal viola dei vapori: torna ([Wikipedia](https://it.wikipedia.org/wiki/Iodio)).
 - **Diecimila spettatori e quattro ore per i Menecmi:** dalla nostra scheda.
 - **Scuole diverse e varianti della LIS:** a memoria. Va letto da una persona sorda.
 - **Le frasi ferraresi inventate:** da sentire da chi parla ferrarese.

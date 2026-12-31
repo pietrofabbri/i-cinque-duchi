@@ -31,7 +31,7 @@
 
 ## Da verificare
 - «Andar in tla barcazza», Ferri 1889, aggiunte: grafia sul libro.
-- Savignano da Sabinius e Fabriano da Faberius: controllare su un dizionario di toponomastica.
+- Savignano da Sabinius e Fabriano da Faberius: controllare su un dizionario di toponomastica. **Riscontrato il 31/12/2026:** per Fabriano è l’ipotesi di alcuni, da un proprietario Faberius ([Wikipedia](https://it.wikipedia.org/wiki/Fabriano)).
 - «Toilet» da «toilette», telina: controllare i passaggi su un dizionario inglese.
 - Varianti LIS per istituto e per città: farle controllare a persone sorde.
 

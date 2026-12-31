@@ -33,12 +33,12 @@ documenti collegati: dati/tappe-nuove/tappa-2-13.js, sorgenti/film/tappa-2-13
 
 ## Da verificare
 
-- **Villa Pubblica al Campo Marzio** come luogo del censimento: a memoria. Il film lo mette nel Foro.
+- **Villa Pubblica al Campo Marzio** come luogo del censimento: a memoria. Il film lo mette nel Foro. **Riscontrato il 31/12/2026:** torna: lì stavano i censori e si faceva il censimento ogni cinque anni ([Wikipedia](https://it.wikipedia.org/wiki/Villa_Publica)).
 - **Amatriciana:** Amatrice in Abruzzo fino al 1927, gricia, data 1790: a memoria. **Riscontrato il 30/12/2026:** il 1927 torna ([Wikipedia](https://it.wikipedia.org/wiki/Amatrice)). Gricia e 1790 restano da verificare. **Riscontrato il 30/12/2026:** il 1790 è l'anno del libro di Leonardi, prima pasta col pomodoro, non dell'amatriciana con questo nome ([Wikipedia](https://it.wikipedia.org/wiki/Amatriciana)).
 - **«Più bòn»:** costruito da noi.
-- **Censimento ogni cinque anni, date 443 e 22 a.C.:** a memoria.
+- **Censimento ogni cinque anni, date 443 e 22 a.C.:** a memoria. **Riscontrato il 31/12/2026:** il 443 per la nascita dei censori torna ([Wikipedia](https://it.wikipedia.org/wiki/Censore)).
 - **Le guardie e i cani che dormono:** Livio dice che non si accorsero; «dormono» è una semplificazione.
-- **Nome dell'ossigeno** e l'errore di chi lo scelse: a memoria.
+- **Nome dell'ossigeno** e l'errore di chi lo scelse: a memoria. **Riscontrato il 31/12/2026:** torna: lo scelse Lavoisier nel 1777, perché credeva che stesse in tutti gli acidi ([Wikipedia](https://it.wikipedia.org/wiki/Ossigeno)).
 - **Tubature abusive tagliate:** Plutarco e Livio, a memoria. **Riscontrato il 31/12/2026:** torna in [Plutarco, Catone il Censore](https://www.gutenberg.org/ebooks/674): fece tagliare i tubi che portavano l’acqua pubblica nelle case private.
 - **NON dopo il verbo in LIS:** da far vedere a una persona sorda.
 - **Frasi latine e greche:** costruite da noi.

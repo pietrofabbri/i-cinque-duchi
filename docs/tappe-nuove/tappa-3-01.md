@@ -46,7 +46,7 @@ La rappresentazione con bias (`B2.4.5`) non c'è ancora: è rimandata alla virgo
 - **Vocali lunghe e corte in ferrarese** (pan/pànn, nàs, sass): ricavate da come Ferri scrive le doppie. Servono orecchie ferraresi.
 - **Versi di Ennio e di Omero** (Odissea 4, 354-355), genitivi in -oio: a memoria. **Riscontrato il 31/12/2026:** l’isola di Faro davanti all’Egitto torna in [Odissea IV](https://www.gutenberg.org/ebooks/1727). La grafia greca resta da rileggere.
 - **Anno 2038 alle 4.14 italiane, ritorno al 1901:** calcolato da noi.
-- **Origine di «pull out all the stops»; Ctesibio figlio di un barbiere; i libri presi alle navi:** a memoria.
+- **Origine di «pull out all the stops»; Ctesibio figlio di un barbiere; i libri presi alle navi:** a memoria. **Riscontrato il 31/12/2026:** per Ctesibio torna, da Vitruvio ([Wikipedia](https://it.wikipedia.org/wiki/Ctesibio)).
 - **Articolo 81 e riforma del 2012:** riassunto con parole nostre, da confrontare con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **Ordine della frase in LIS e «dove» in fondo:** a memoria. Va letto da una persona sorda.
 

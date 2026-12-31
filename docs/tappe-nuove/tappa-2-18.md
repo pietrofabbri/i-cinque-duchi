@@ -44,7 +44,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-18.js, sorgenti/film/tappa-2-18
 - **I vaccinari pagati con la coda:** a memoria. **Riscontrato il 30/12/2026:** la coda viene dal rione Regola, dove stavano i vaccinari ([Wikipedia](https://it.wikipedia.org/wiki/Coda_alla_vaccinara)). La paga con la coda resta da verificare.
 - **Le case a cinque piani, i centoventi gradini, il muro dietro i fori, il rione Monti:** a memoria.
 - **Dittatore a vita per un mese:** a memoria. **Riscontrato il 31/12/2026:** la carica a vita torna in [Plutarco, Cesare](https://www.gutenberg.org/ebooks/674) e la casa modesta nella Suburra in [Svetonio, Cesare 46](https://www.gutenberg.org/ebooks/6400). La durata resta indicativa: la nomina è di metà febbraio.
-- **I Presidenti rieletti sono due:** a memoria; articolo 85 riassunto con parole nostre.
+- **I Presidenti rieletti sono due:** a memoria; articolo 85 riassunto con parole nostre. **Riscontrato il 31/12/2026:** il primo è Napolitano, nel 2013 ([Wikipedia](https://it.wikipedia.org/wiki/Giorgio_Napolitano)); il secondo è Mattarella, nel 2022.
 - **«L'ha fat al so pan in pinzza»:** Ferri dà l'infinito, la frase coniugata è nostra. «Cà granda» è una costruzione nostra.
 - **La «poesia segnata»:** rime di configurazione e ritmo, da far vedere a una persona sorda.
 - **«Ain't», «rad»:** uso descritto a memoria.

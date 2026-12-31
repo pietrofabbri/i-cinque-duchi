@@ -29,7 +29,7 @@
 
 ## Da verificare
 - La frase ferrarese «Mi a fagh al pan, ti la minestra» è nostra.
-- «Epì oínopa pónton»: formula omerica citata a memoria, da ricontrollare sul testo.
+- «Epì oínopa pónton»: formula omerica citata a memoria, da ricontrollare sul testo. **Riscontrato il 31/12/2026:** la formula torna; nel nominativo è «oînops póntos» ([Wikipedia inglese](https://en.wikipedia.org/wiki/Wine-dark_sea_(Homer))).
 - Le domande LIS, con una persona sorda; il testo dell'articolo 8 è in parole nostre.
 
 ## Domande per Pietro

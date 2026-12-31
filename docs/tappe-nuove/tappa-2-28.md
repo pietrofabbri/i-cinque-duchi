@@ -41,7 +41,7 @@ Informatica ha sei prove invece di cinque: il programma mette in questa tappa mo
 ## Da verificare
 
 - **168 a.C. per la cattura di Perseo:** a memoria. **Riscontrato il 30/12/2026:** Perseo regna fino al 168 a.C., l'anno di Pidna ([Wikipedia](https://it.wikipedia.org/wiki/Perseo_di_Macedonia)).
-- **Caballus e testa nel latino tardo e medievale; album:** a memoria.
+- **Caballus e testa nel latino tardo e medievale; album:** a memoria. **Riscontrato il 31/12/2026:** «album» come tavoletta imbiancata torna ([Wikipedia](https://it.wikipedia.org/wiki/Album)).
 - **«Ci vuoi del zucchero?», «Vieni su di sopra»:** esempi nostri di italiano parlato a Ferrara, da sentire da chi è del posto.
 - **Attenzione visiva e classe con compagni sordi:** a memoria. Va letto da una persona sorda.
 - **Anassimandro, Talete, alfa privativo in «apatia»:** a memoria.

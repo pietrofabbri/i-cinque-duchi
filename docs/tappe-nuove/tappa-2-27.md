@@ -42,7 +42,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-27.js, sorgenti/film/tappa-2-27
 
 - **Date di Giustiniano, consacrazione di San Vitale nel 547, Dante a Ravenna:** a memoria. **Riscontrato il 30/12/2026:** il 547 torna ([Wikipedia](https://en.wikipedia.org/wiki/Basilica_of_San_Vitale)).
 - **Giustiniano mai stato a Ravenna:** a memoria.
-- **D·M, H·S·E e la scritta del Pantheon; Eratostene; il verso di Burns:** a memoria.
+- **D·M, H·S·E e la scritta del Pantheon; Eratostene; il verso di Burns:** a memoria. **Riscontrato il 31/12/2026:** il verso di Burns e la scritta del Pantheon tornano ([To a Mouse](https://en.wikipedia.org/wiki/To_a_Mouse), [Pantheon](https://it.wikipedia.org/wiki/Pantheon_(Roma))).
 - **Bigiare, fare sega, fare filone:** a memoria.
 - **La ricetta dell'anatra di valle:** la nostra scheda non ha una fonte precisa.
 - **LIS, impersonamento e ordine del racconto:** a memoria. Va letto da una persona sorda.
