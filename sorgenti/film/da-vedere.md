@@ -653,3 +653,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La lavatrice che parla è inventata; Rosling non compare
 - Ascoltare il verso «Oh quante sono incantatrici»
+
+## Film 511, La foto del gatto, meno quadrato
+
+- La foto è disegnata e inventata. I quattordici milioni di ImageNet sono il totale raggiunto dopo il 2009
+- Ascoltare «de la possente Alcina»
