@@ -478,3 +478,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto viene dal ritratto cinese fatto dopo la sua morte
 - Da ascoltare: «Chi gliel’ha data?», detta in fretta
+
+## Film 407, Leibniz, lo stesso ordine
+
+- Il volto viene dai suoi ritratti
