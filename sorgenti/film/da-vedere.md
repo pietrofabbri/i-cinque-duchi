@@ -535,3 +535,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto segue i ritratti veneziani e ottomani
 - La moschea più grande è quella che porta il suo nome
+
+## Film 419, Ibn al-Haytham, la stanza buia
+
+- Il volto è immaginato: non ci sono ritratti del suo tempo
+- Ascoltare il nome «Ibn al-Haytham»
