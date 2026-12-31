@@ -525,3 +525,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - Il volto è immaginato
 - Ascoltare «adesso si capisce»: un programma sente una sillaba in più, un altro no
 - Il luogo unisce la roccia di Dhauli e lo stupa di Sanchi
+
+## Film 417, Ambedkar, la vasca di tutti
+
+- Il volto segue le fotografie
+- Ascoltare «E se la regola è già scritta?» e «Qualcuno ha aggiunto»
