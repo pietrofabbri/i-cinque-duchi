@@ -618,3 +618,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Newton è disegnato da adulto, ma nel 1665 aveva 22 anni
 - Ascoltare «Boh. Diciotto?» del paggio, voce molto bassa
+
+## Film 504, La lastra di Vera Rubin, una striscia per ogni ora
+
+- La lastra che parla è inventata: Vera Rubin non compare
+- Ascoltare «a strisce»
