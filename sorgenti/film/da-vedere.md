@@ -424,3 +424,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto viene dalle immagini antiche di Aldo
 - I versi di Virgilio sono tradotti e accorciati da noi
+
+## Film 326, Le uova di Caxton
+
+- Di William Caxton non risulta un ritratto sicuro: il volto è di fantasia
+- Il racconto delle uova viene dal prologo di Caxton, accorciato da noi
