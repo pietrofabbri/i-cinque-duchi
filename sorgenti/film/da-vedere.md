@@ -454,3 +454,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Da ascoltare: «Quello non l’ho scritto»
 - Di Gilgamesh non esiste un ritratto: il volto segue le statue mesopotamiche
+
+## Film 402, Ibn Battuta, uno alla volta
+
+- Da ascoltare: il nome «Ibn Battuta»
+- Di Ibn Battuta non esiste un ritratto: il volto è inventato
