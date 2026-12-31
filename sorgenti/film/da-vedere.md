@@ -449,3 +449,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto viene dal ritratto di Tiziano
 - Le trenta casse sono inventate: vere sono le lettere e le raccolte
+
+## Film 401, Gilgamesh, la porta nel disegno
+
+- Da ascoltare: «Quello non l’ho scritto»
+- Di Gilgamesh non esiste un ritratto: il volto segue le statue mesopotamiche
