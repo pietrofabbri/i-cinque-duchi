@@ -546,3 +546,10 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - I due censori e Teresa sono personaggi inventati
 - La neve è una scelta di scena: il tempo di quella notte non è stato verificato
 - Ascoltare «Compili il foglio»
+
+## Film 421, Isabella di Castiglia, in fila
+
+- Il volto segue i ritratti
+- Da far leggere a una persona della comunità ebraica prima di pubblicare
+- Ascoltare «Sono partiti»: il programma sente «Sono partito»
+- Le porte delle città nella tabella sono numeri di esempio
