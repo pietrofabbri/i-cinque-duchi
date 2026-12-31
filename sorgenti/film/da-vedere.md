@@ -444,3 +444,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il tipografo è una figura inventata
 - La battuta su Roma e i libri vietati riassume l’Indice del 1559
+
+## Film 330, Isabella d’Este, la casella numero uno
+
+- Il volto viene dal ritratto di Tiziano
+- Le trenta casse sono inventate: vere sono le lettere e le raccolte
