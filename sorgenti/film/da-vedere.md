@@ -473,3 +473,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Da ascoltare: «Quante stanze ha il tuo palazzo?», la «ha» si sente poco
 - Il volto viene dalle miniature del suo tempo
+
+## Film 406, Gengis Khan, quello che passa
+
+- Il volto viene dal ritratto cinese fatto dopo la sua morte
+- Da ascoltare: «Chi gliel’ha data?», detta in fretta
