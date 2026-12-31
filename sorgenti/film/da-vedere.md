@@ -510,3 +510,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto di Ipazia è inventato: non esistono ritratti sicuri
 - Il faro è una ricostruzione
+
+## Film 414, Moctezuma, foglie e radice
+
+- Il volto è immaginato: i ritratti sono posteriori
+- Ascoltare «Dicono che è cieco»: il programma sente «eco»
