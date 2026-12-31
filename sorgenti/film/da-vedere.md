@@ -491,3 +491,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 ## Film 409, Mansa Musa, un pozzo alla volta
 
 - Il volto è inventato: l’unica immagine antica è un piccolo disegno su una mappa
+
+## Film 410, prova di corte, il foglio bianco
+
+- Il deposito è inventato: è vero che nel 1598 l’archivio va a Modena
