@@ -468,3 +468,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto segue le sue statue
 - Il cartiglio è un disegno semplificato
+
+## Film 405, Akbar, una porta sola
+
+- Da ascoltare: «Quante stanze ha il tuo palazzo?», la «ha» si sente poco
+- Il volto viene dalle miniature del suo tempo
