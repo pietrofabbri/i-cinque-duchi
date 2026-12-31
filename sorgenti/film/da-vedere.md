@@ -434,3 +434,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto viene dal ritratto attribuito a Kucharski
 - Volume abbassato di poco dopo il montaggio
+
+## Film 328, Primo Levi, le domande dei ragazzi
+
+- Va letto da una persona della comunità ebraica prima di pubblicarlo
+- Primo Levi non è un personaggio e non parla: c’è solo una sua fotografia
