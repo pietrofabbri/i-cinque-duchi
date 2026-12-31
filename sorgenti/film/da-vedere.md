@@ -463,3 +463,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 ## Film 403, Qin Shi Huang, due passi di chi?
 
 - Il volto segue immagini cinesi di molti secoli dopo: un ritratto dal vero non esiste
+
+## Film 404, Hatshepsut, con la barba
+
+- Il volto segue le sue statue
+- Il cartiglio è un disegno semplificato
