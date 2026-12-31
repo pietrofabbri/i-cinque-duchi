@@ -500,3 +500,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Da ascoltare: il nome «Al-Khwarizmi»
 - Un ritratto non esiste: il volto è inventato
+
+## Film 412, Confucio, gli spazi
+
+- Il volto segue immagini cinesi di molti secoli dopo
+- Il tempio è come oggi, più tardo di Confucio
