@@ -17,3 +17,5 @@ QUADRI=[
 ('caselle',0,[v('borges1',.6),v('paggio1',.6),v('paggio2',.6)]),
 ('firma',0,[v('leonora0',.6)]),
 ('titolo',4.4,[])]
+
+TENERE={'paggio1':4,'paggio2':2}   # la 4 e' la prova 1 con la «a» allungata da allunga.py; nella 2 la parola senza «a» si sente

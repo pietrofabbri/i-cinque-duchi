@@ -658,3 +658,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La foto è disegnata e inventata. I quattordici milioni di ImageNet sono il totale raggiunto dopo il 2009
 - Ascoltare «de la possente Alcina»
+
+## Film 513, La macchina di Turing, ho aggiunto uno
+
+- La macchina che parla è inventata; Turing non compare
+- Ascoltare «né in rima»
