@@ -558,3 +558,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto segue la figura scolpita sulla stele
 - I prezzi della tabella sono esempi, non vengono dal codice
+
+## Film 423, Vasco da Gama, il porto pieno
+
+- Il volto segue i ritratti antichi
+- Ascoltare «Cappelli, catini, olio e miele. Hanno riso»: il programma sente «Anno riso»
+- Sacchi e prezzi della tabella sono esempi
