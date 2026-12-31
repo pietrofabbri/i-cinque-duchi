@@ -613,3 +613,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Popper è disegnato da vecchio, ma la bottega è di quando era ragazzo
 - I colori del volto sono immaginati: la fotografia è in bianco e nero
+
+## Film 503, Isaac Newton, sbagliato ma da che parte?
+
+- Newton è disegnato da adulto, ma nel 1665 aveva 22 anni
+- Ascoltare «Boh. Diciotto?» del paggio, voce molto bassa
