@@ -540,3 +540,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto è immaginato: non ci sono ritratti del suo tempo
 - Ascoltare il nome «Ibn al-Haytham»
+
+## Film 420, I censori del 1861, una casella sola
+
+- I due censori e Teresa sono personaggi inventati
+- La neve è una scelta di scena: il tempo di quella notte non è stato verificato
+- Ascoltare «Compili il foglio»
