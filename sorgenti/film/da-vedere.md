@@ -623,3 +623,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La lastra che parla è inventata: Vera Rubin non compare
 - Ascoltare «a strisce»
+
+## Film 505, John von Neumann, cento fagioli a caso
+
+- Ascoltare «Stanisław Ulam» e «nel laghetto»
+- I colori del volto sono immaginati: la fotografia è in bianco e nero
