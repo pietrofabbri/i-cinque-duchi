@@ -576,3 +576,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - Il volto è inventato: viene dal ritratto dell’imperatore Yongle, senza barba né baffi
 - Ascoltare il nome «Zheng He»
 - Nomi delle navi e numeri della tabella sono esempi
+
+## Film 426, Malintzin, la parola in comune
+
+- Il volto di Malintzin è immaginato, quello di Cortés segue un ritratto
+- Ascoltare «Malintzin» e «nahuatl»
+- Le parole maya e nahuatl vanno lette da chi conosce le lingue
