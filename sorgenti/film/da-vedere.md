@@ -505,3 +505,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto segue immagini cinesi di molti secoli dopo
 - Il tempio è come oggi, più tardo di Confucio
+
+## Film 413, Ipazia, aperta e chiusa
+
+- Il volto di Ipazia è inventato: non esistono ritratti sicuri
+- Il faro è una ricostruzione
