@@ -482,3 +482,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 ## Film 407, Leibniz, lo stesso ordine
 
 - Il volto viene dai suoi ritratti
+
+## Film 408, Linneo, le caselle
+
+- Il volto viene dai suoi ritratti
+- Dice che le razze umane non esistono: battuta da rileggere con attenzione
