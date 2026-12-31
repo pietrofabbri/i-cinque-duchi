@@ -530,3 +530,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto segue le fotografie
 - Ascoltare «E se la regola è già scritta?» e «Qualcuno ha aggiunto»
+
+## Film 418, Solimano, quanti a quanti
+
+- Il volto segue i ritratti veneziani e ottomani
+- La moschea più grande è quella che porta il suo nome
