@@ -22,7 +22,7 @@ Luogo: Venezia, la bottega di Aldo. Personaggio: Aldo Manuzio. Cassa numero 15. 
 
 ## Da verificare
 - Petrarca (1501) e Dante (1502) curati da Bembo e stampati da Aldo: conoscenza generale, senza fonte aperta. **Riscontrato il 30/12/2026:** tornano tutte e due le date ([Wikipedia](https://it.wikipedia.org/wiki/Pietro_Bembo)).
-- Quanti parlavano italiano nel 1861: il gioco dice «fra due e dieci su cento» perché gli studiosi non sono d'accordo. Controllare le due stime.
+- Quanti parlavano italiano nel 1861: il gioco dice «fra due e dieci su cento» perché gli studiosi non sono d'accordo. Controllare le due stime. **Riscontrato il 31/12/2026:** le due stime sono circa 2,5% (De Mauro) e circa un decimo (Castellani), come le riassume [D’Onghia](https://corsidilaurea.uniroma1.it/sites/default/files/donghia_da_quanto_tempo_gli_italiani_parlano_ita.pdf). «Fra due e dieci su cento» va bene.
 - «Butassù» e «cióch» sembrano quasi uguali nelle definizioni di Ferri: chiedere a chi parla ferrarese se si scambiano davvero.
 - Le parole latine (caballus, focus, bucca, domus, auricula, male habitus): conoscenza generale.
 - «VETRO SOFFIARE DOVE», «TU LAVORARE DOVE» e il modo di segnare la pioggia forte: **da far vedere a una persona sorda segnante**.

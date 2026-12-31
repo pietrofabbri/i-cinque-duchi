@@ -34,7 +34,7 @@
 
 ## Da verificare
 - I classificatori e il riferimento nello spazio in LIS: con una persona sorda.
-- La data della correzione di Erasmo (1518) va confrontata con l'edizione.
+- La data della correzione di Erasmo (1518) va confrontata con l'edizione. **Riscontrato il 31/12/2026:** Erasmo curò Svetonio per Froben, a Basilea, nel [1518](https://fina.oeaw.ac.at/Erasmus_1518); la congettura «esto» è sua ([Alea iacta est](https://it.wikipedia.org/wiki/Alea_iacta_est)). Che compaia già in quell’edizione resta da vedere sul libro.
 - «Sgrisulàr» detto oggi: con chi parla ferrarese.
 
 ## Domande per Pietro

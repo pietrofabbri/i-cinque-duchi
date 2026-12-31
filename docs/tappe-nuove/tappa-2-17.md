@@ -39,7 +39,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-17.js, sorgenti/film/tappa-2-17
 
 ## Da verificare
 
-- **I trecento uccisi e le gambe delle sedie:** a memoria, da Plutarco.
+- **I trecento uccisi e le gambe delle sedie:** a memoria, da Plutarco. **Riscontrato il 31/12/2026:** torna in [Plutarco, Tiberio Gracco](https://www.gutenberg.org/ebooks/674): più di trecento morti, bastoni e un piede di sgabello.
 - **I cinquanta ragazzi e quello di dodici anni:** Macrobio III, 14, 7. Il gioco diceva «cinquecento», a memoria: corretto in cinquanta. **Riscontrato il 30/12/2026:** «pueris virginibusque quinquaginta» ([testo latino](https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Macrobius/Saturnalia/3*.html)). Qualche edizione potrebbe leggere un altro numero.
 - **Le pietre per salire a cavallo:** dalla nostra scheda, da Plutarco.
 - **Le pietre di confine con i nomi dei commissari:** a memoria.

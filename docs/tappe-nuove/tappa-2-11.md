@@ -36,7 +36,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-11.js, sorgenti/film/tappa-2-11
 
 - **Menaica:** mesi, rete, uscita di sera e vasi di terracotta sono a memoria. Vanno confrontati con la pagina del Presidio Slow Food, che da qui non si apre. **Riscontrato il 30/12/2026:** tornano rete, uscita al calar del sole e vasetti di terracotta; il Presidio dice da marzo ad agosto, con aprile-luglio come periodo tipico ([Slow Food](https://www.fondazioneslowfood.com/it/presidi-slow-food/alici-di-menaica/)).
 - **Chi si può far accompagnare a casa, nella poesia di Senofane:** a memoria.
-- **Affresco delle due porte:** biblioteca dell'Escorial, date 1586-1592 a memoria.
+- **Affresco delle due porte:** biblioteca dell'Escorial, date 1586-1592 a memoria. **Riscontrato il 31/12/2026:** Tibaldi lavorò in Spagna dal 1586 per sei anni e affrescò la biblioteca ([Wikipedia inglese](https://en.wikipedia.org/wiki/Pellegrino_Tibaldi)); la voce italiana dà 1588-1595 per chiostro e biblioteca. La data resta indicativa.
 - **«in t'» davanti a «un»:** regola ricavata dagli esempi di Ferri.
 - **«Adventura»** come origine di avventura: a memoria.
 - **Frasi latine con *ventura* e *profectura*:** costruite da noi.

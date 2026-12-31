@@ -34,7 +34,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-16.js, sorgenti/film/tappa-2-16
 
 ## Da verificare
 
-- **Il sonaglio di Archita:** a memoria, da Aristotele.
+- **Il sonaglio di Archita:** a memoria, da Aristotele. **Riscontrato il 31/12/2026:** torna in [Aristotele, Politica VIII](https://www.gutenberg.org/ebooks/6762): serve perché i bambini non rompano le cose di casa.
 - **Il lavoriero di Comacchio** come «zógh»: Ferri traduce con «lavorièro», il legame con Comacchio è nostro.
 - **Le sorgenti nel Mar Piccolo e le cozze chiuse da buttare:** a memoria. **Riscontrato il 30/12/2026:** le sorgenti, chiamate «citri», tornano ([Wikipedia](https://it.wikipedia.org/wiki/Mar_Piccolo)).
 - **Data del tempio dorico:** indicativa. Il tempio intero è inventato.

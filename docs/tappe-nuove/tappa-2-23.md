@@ -43,7 +43,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-23.js, sorgenti/film/tappa-2-23
 
 - **LIS:** l'esempio e la frase «gli articoli non si usano» vanno letti da una persona sorda che segna.
 - **«Chi va pian, va san» e «Mètt zo cal vas»:** frasi nostre, non trovate in Ferri.
-- **La trama di Antigone e il verso sulle cose straordinarie:** a memoria.
+- **La trama di Antigone e il verso sulle cose straordinarie:** a memoria. **Riscontrato il 31/12/2026:** torna: è il primo canto del coro nell’[Antigone](https://www.gutenberg.org/ebooks/31).
 - **Il cielo blu e l'origine di «dinosauro»:** a memoria, detto in modo semplice. **Riscontrato il 30/12/2026:** la parola è di Owen, 1842 ([Wikipedia](https://it.wikipedia.org/wiki/Dinosauria)).
 - **«Per un libro servivano mesi, e un gregge»:** ordine di grandezza, senza una fonte precisa.
 - **Articolo 101 e ricorso alla Corte costituzionale:** riassunto con parole nostre. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.

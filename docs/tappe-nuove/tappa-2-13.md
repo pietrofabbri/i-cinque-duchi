@@ -39,7 +39,7 @@ documenti collegati: dati/tappe-nuove/tappa-2-13.js, sorgenti/film/tappa-2-13
 - **Censimento ogni cinque anni, date 443 e 22 a.C.:** a memoria.
 - **Le guardie e i cani che dormono:** Livio dice che non si accorsero; «dormono» è una semplificazione.
 - **Nome dell'ossigeno** e l'errore di chi lo scelse: a memoria.
-- **Tubature abusive tagliate:** Plutarco e Livio, a memoria.
+- **Tubature abusive tagliate:** Plutarco e Livio, a memoria. **Riscontrato il 31/12/2026:** torna in [Plutarco, Catone il Censore](https://www.gutenberg.org/ebooks/674): fece tagliare i tubi che portavano l’acqua pubblica nelle case private.
 - **NON dopo il verbo in LIS:** da far vedere a una persona sorda.
 - **Frasi latine e greche:** costruite da noi.
 - **Articolo 48:** è riassunto; va confrontato con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.

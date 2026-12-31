@@ -42,7 +42,7 @@ La virgola fissa (`B2.5.1`) e i formati ridotti non ci sono: la tappa è già pi
 
 - **Il GH finale che suona quasi CH in ferrarese:** regola comune ai dialetti vicini, da far sentire a un parlante. «Sach» è la nostra scrittura di Bigoni «sak».
 - **Le lamentele di Copernico sulle nebbie; il canonico che si occupa di mulini, pane e tasse:** a memoria.
-- **Quante volte torna l'Aurora in Omero («una ventina»):** a memoria.
+- **Quante volte torna l'Aurora in Omero («una ventina»):** a memoria. **Riscontrato il 31/12/2026:** nella traduzione inglese dell’Odissea la formula si trova [21 volte](https://www.gutenberg.org/ebooks/1727). «Una ventina» va bene.
 - **«Gaudia» e «gioia» attraverso il francese:** a memoria.
 - **Articolo 56 e riforma del 2020:** riassunto con parole nostre, da confrontare con il testo. **Riscontrato il 30/12/2026** con il testo della Camera dei deputati: il senso torna.
 - **I segni BERE, CASA, LIBRO:** a memoria. Va visto da una persona sorda.
