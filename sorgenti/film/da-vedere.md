@@ -648,3 +648,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La pianta è semplificata: i segni non corrispondono alle case vere
 - Ascoltare «eran scolpite» nel verso
+
+## Film 510, La lavatrice di Hans Rosling, stessi numeri e due disegni
+
+- La lavatrice che parla è inventata; Rosling non compare
+- Ascoltare il verso «Oh quante sono incantatrici»
