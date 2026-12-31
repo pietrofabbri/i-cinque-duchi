@@ -663,3 +663,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La macchina che parla è inventata; Turing non compare
 - Ascoltare «né in rima»
+
+## Film 512, Jorge Luis Borges, Naaaaave
+
+- Ascoltare «Naaaaave»: la vocale è stata allungata con un programma
+- Ascoltare «Nve»
+- I colori del volto sono immaginati: la fotografia è in bianco e nero
