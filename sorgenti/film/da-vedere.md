@@ -638,3 +638,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La margherita che parla è inventata; il conto di Lovelock e Watson è vero
 - Ascoltare la fine di «il conto impazzisce»
+
+## Film 508, Sergej Korolëv, cadere senza arrivare
+
+- I colori del volto sono immaginati: la fotografia è in bianco e nero
+- Ascoltare «l’aria l’ha frenata» e «dondolii»
