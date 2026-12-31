@@ -515,3 +515,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto è immaginato: i ritratti sono posteriori
 - Ascoltare «Dicono che è cieco»: il programma sente «eco»
+
+## Film 415, Omero, i pezzi pronti
+
+- Il volto segue i busti antichi, che sono immaginari
