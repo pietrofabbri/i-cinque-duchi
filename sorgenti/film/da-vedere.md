@@ -587,3 +587,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il volto segue le fotografie
 - Il bordo grigio degli spicchi sono le altre cause di morte: nel film non ha un nome
+
+## Film 428, George Orwell, la scatola chiusa
+
+- Il volto segue la fotografia della tessera del sindacato dei giornalisti
+- Il ministero è quello del romanzo, immaginato da noi
+- Ascoltare «SQL injection»
