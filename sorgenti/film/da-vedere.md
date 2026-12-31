@@ -570,3 +570,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - Il volto segue le fotografie, che lo mostrano molto più anziano di quando fuggì
 - Ascoltare «Nome e cognome?»: la «e» si sente poco
 - Le righe della tabella sono esempi, le colonne sono quelle del censimento
+
+## Film 424, Zheng He, una colonna in più
+
+- Il volto è inventato: viene dal ritratto dell’imperatore Yongle, senza barba né baffi
+- Ascoltare il nome «Zheng He»
+- Nomi delle navi e numeri della tabella sono esempi
