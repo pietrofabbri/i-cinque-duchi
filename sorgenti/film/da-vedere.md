@@ -643,3 +643,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - I colori del volto sono immaginati: la fotografia è in bianco e nero
 - Ascoltare «l’aria l’ha frenata» e «dondolii»
+
+## Film 509, John Snow, chi beveva birra
+
+- La pianta è semplificata: i segni non corrispondono alle case vere
+- Ascoltare «eran scolpite» nel verso
