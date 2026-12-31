@@ -582,3 +582,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - Il volto di Malintzin è immaginato, quello di Cortés segue un ritratto
 - Ascoltare «Malintzin» e «nahuatl»
 - Le parole maya e nahuatl vanno lette da chi conosce le lingue
+
+## Film 427, Florence Nightingale, i dodici spicchi
+
+- Il volto segue le fotografie
+- Il bordo grigio degli spicchi sono le altre cause di morte: nel film non ha un nome
