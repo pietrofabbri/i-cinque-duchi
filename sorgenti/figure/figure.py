@@ -100,10 +100,14 @@ def tessera_occhio(col,n=512):
 # ---- testa con un volto vero ----  la forma e i colori vengono da un ritratto (vedi volto.py)
 import sys as _s
 TESSERE=[]          # tessere 512x512 dei volti, una accanto all'altra
-def testa_vera(F,o,nome,foto,capelli,occhi,carne=None,taglio='caschetto',collo=.06,largo=.128,capo=None,h=.0095,**k):
+def testa_vera(F,o,nome,foto,capelli,occhi,carne=None,taglio='caschetto',collo=.06,largo=.128,capo=None,h=.0095,vivo=0,labbra=None,**k):   # vivo: per le fotografie in bianco e nero, porta il colore della carne su tutto il viso
     from volto import leggi,uv_di,OVALE,AS,QUI,RIT;from scipy.interpolate import LinearNDInterpolator as LI,NearestNDInterpolator as NI
     o=V(*o);d=leggi(QUI+nome+'.npz',RIT+foto,**{('occhi' if a=='occhi_' else a):b for a,b in k.items()});C=d['C'];pl=d['pelle']
     if carne is not None:g=(hx(carne)/pl)**.8;C=np.clip(C*g,0,1);pl=np.clip(pl*g,0,1)
+    if vivo and carne is not None:
+        from skimage.color import rgb2lab,lab2rgb;lb=rgb2lab(C);tn=rgb2lab(hx(carne)[None,None])[0,0];ab=tn[1:]*np.clip(lb[...,:1]/tn[0],.35,1.05);lb[...,1:]=lb[...,1:]*(1-vivo)+ab*vivo
+        if labbra:yy,xx=np.mgrid[0:C.shape[0],0:C.shape[1]]/C.shape[0];lb[...,1]+=9*np.exp(-((xx-.5)/.088)**4-((yy-1+labbra)/.030)**4)   # un po' di rosa sulle labbra
+        C=np.clip(lab2rgb(lb),0,1);pl=np.median(C[:40].reshape(-1,3),0)
     it=len(TESSERE);TESSERE.extend([C,tessera_occhio(occhi)]);tess=lambda p:np.stack([(np.clip(uv_di(p)[:,0],.004,.996)+it),np.clip(uv_di(p)[:,1],.004,.996)],-1)
     v,t=d['v'],d['t'];th=lambda p:np.arctan2(p[:,0]-AS[0],p[:,2]-AS[1]);ra=lambda p:np.hypot(p[:,0]-AS[0],p[:,2]-AS[1])
     e=np.sort(np.concatenate([t[:,[0,1]],t[:,[1,2]],t[:,[2,0]]]),1);E,c=np.unique(e,axis=0,return_counts=True);bo=np.unique(E[c==1]);cd=[x[0] for x in d['occhi']];lo=np.min([ln((v[bo]-c_)[:,:2]) for c_ in cd],0);ov=bo[lo>.085];BO=v[ov]   # contorno del viso
