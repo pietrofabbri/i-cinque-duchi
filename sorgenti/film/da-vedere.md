@@ -762,3 +762,4 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - Riguardati tutti i 147 film, venti fotogrammi l'uno: scritte, conti, date e disegni.
 - Ridisegnati tre film. Nell'1-8 un «+1» usciva dallo schermo. Nel 2-19 una riga rossa restava sola sul foglio. Nel 4-27 il grafico aveva un bordo grigio senza spiegazione.
 - I film restano bozze: nessuno ha ancora ascoltato le voci.
+- Tutte le battute dei 147 film ripassate con un riconoscimento del parlato più preciso: le parole si riconoscono quasi sempre. Da ascoltare a orecchio, perché il programma le confonde: 1-10 «Adesso riportala a chi l'ha scritta», 2-01 «Io, Ötzi», 3-14 «E perché proprio Alfredo?», 3-29 «Questo invece è proibito».
