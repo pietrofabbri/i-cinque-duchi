@@ -771,3 +771,12 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 **Livelli del terzo anno, riletti tutti (1/1/2027).** Tre punti corretti: nella 3-12 il confronto fra «matri scribo» e «scribo ad matrem» diceva tre parole in meno, è una; nella 3-16 «50000A» sono sei segni, non sette; nella 3-18 «yo, what's up» era contato in due modi diversi. L'articolo 64 della Costituzione compare due volte, nella 3-16 e nella 3-23, da due lati diversi: lasciato così, perché gli altri articoli in vigore sono già usati.
 
 **Livelli del quarto anno, riletti tutti (1/1/2027).** Quindici punti corretti, quasi tutti conti che non tornavano: parole contate male in un commento (4-02, 4-19, 4-20, 4-22, 4-25, 4-27, 4-28), un'età sbagliata di un anno nella domanda su Douglass (4-25), «sette lingue» invece di sei (4-26), la distanza fra Ashoka e Samudragupta (4-16). Gli altri sono frasi che non si capivano alla prima. I testi sono stati letti, non provati da una persona.
+
+### Livelli del quinto anno, riletti tutti (1/1/2027)
+
+I testi dei trenta livelli sono stati letti dall'inizio alla fine; nessuna persona li ha ancora provati.
+
+- **Errori di contenuto corretti:** 5-18 (esempio sulle lingue figlie del latino, ora «paglia» al posto di «notte»; il conteggio delle vocali di latte e letto), 5-20 (il latino della finta «Aqua Vitalis Memoria»), 5-24 (il conto con il 31; il significato di CODA), 5-30 (le parole sono quattro, non sei).
+- **Esercizio ripetuto:** 5-16, cambiate due coppie di falsi amici.
+- **Frasi poco chiare:** 5-04, 5-08, 5-09, 5-10, 5-11, 5-12, 5-27, 5-28, 5-29; anche la 3-27.
+- **Difetto visibile:** in cinque livelli (1-10, 2-23, 2-24, 5-15, 5-17) un pulsante o una scheda mostrava le parentesi quadre del glossario. Ora la parola è pulita e la spiegazione si apre dal testo accanto.
