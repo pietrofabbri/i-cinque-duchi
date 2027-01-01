@@ -675,3 +675,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - Il volto di Church è inventato: non ho trovato fotografie libere
 - Ascoltare «non si de’ dire» nel verso
 - Il gioco del tre per uno più uno non è di Church: è più tardo
+
+## Film 515, Un sette su un assegno, controllare è un attimo
+
+- Il sette che parla è inventato; Yann LeCun è nominato ma non compare
+- Ascoltare «Firmo questo»
