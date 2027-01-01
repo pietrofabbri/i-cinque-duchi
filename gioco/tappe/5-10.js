@@ -87,7 +87,7 @@ const RIC510 = {
   IT: { d: 'La stellina davanti a *laks- dice…', o: [[null, 'ricostruita', 1], [null, 'pesce fresco', 0, 'Quello lo dice l’occhio.'], [null, 'da non dire', 0, 'Dillo pure: laks.']], si: 'Mai trovata scritta.' },
   FE: { d: 'Il lavoriero è…', o: [[null, 'una trappola per anguille', 1], [null, 'uno che lavora tanto', 0, 'Quello è mio zio.'], [null, 'un compito a casa', 0, 'Anche lì si entra e non si esce.']], si: 'Si entra, e buonanotte.' },
   LA: { d: 'Se tante opere hanno una copia sola, allora…', o: [[null, 'tante altre sono perse del tutto', 1], [null, 'quelle erano poco importanti', 0, 'Catullo?'], [null, 'si copiava male', 0, 'Si copiava con le dita gelate.']], si: 'Le farfalle mai viste.' },
-  EN: { d: '«Cheese» viene dal latino…', o: [[null, 'caseus', 1], [null, 'chiesa', 0, 'Quella è «church». E viene dal greco.'], [null, 'cis', 0, 'Dì cheese, e fai la foto.']], si: 'Cacio.' },
+  EN: { d: '«Cheese» viene dal latino…', o: [[null, 'caseus', 1], [null, 'chiesa', 0, 'Quella è «church». E viene dal greco.'], [null, 'cis', 0, 'Di’ cheese, e fai la foto.']], si: 'Cacio.' },
   LIS: { d: 'Quale segno imbroglia il confronto?', o: [[null, 'naso', 1], [null, 'verde', 0, 'Quello va bene, ognuno ha il suo.'], [null, 'fratello', 0, 'Buono anche lui.']], si: 'Tutti lo indicano.' },
   EL: { d: '«Voglio bere» in greco moderno è, alla lettera…', o: [[null, 'voglio che bevo', 1], [null, 'voglio il bere', 0, 'Così fanno i Tedeschi con la maiuscola.'], [null, 'bevo volentieri', 0, 'Grazie. Ma no.']], si: 'Thélo na pío.' } };
 const PARLATO510 = {
