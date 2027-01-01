@@ -730,3 +730,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Le battute di Shannon sono inventate
 - Ascoltare «Lesse la carta quattro volte e sei»
+
+## Film 526, Sbaglia, ma con chi?, la maschera bianca
+
+- Joy Buolamwini è nominata ma non parla e non si vede
+- 1 e 35 su cento sono i due estremi misurati nel 2018, arrotondati
+- Ascoltare «Sei da me molto discosto»
