@@ -767,3 +767,5 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 **Testi dei livelli del primo anno** (dalla 1-4 alla 1-30), riletti tutti il 1° gennaio con gli occhi di uno studente. Tre frasi corrette: nella 1-13 una risposta sbagliata non tornava con i conti (600 pollici, non 300); nella 1-23 «una lettera» era più di una; nella 1-30 la frase latina ha otto parole, non sette. Il resto va bene così. La LIS e il ferrarese li deve ancora leggere chi li parla.
 
 **Testi dei livelli del secondo anno:** riletti tutti e trenta con gli occhi di uno studente (1 gennaio). Corrette quattro frasi: una domanda poco chiara nella 2-1, due modi di dire nella 2-6 e nella 2-13, un conto nella 2-28.
+
+**Livelli del terzo anno, riletti tutti (1/1/2027).** Tre punti corretti: nella 3-12 il confronto fra «matri scribo» e «scribo ad matrem» diceva tre parole in meno, è una; nella 3-16 «50000A» sono sei segni, non sette; nella 3-18 «yo, what's up» era contato in due modi diversi. L'articolo 64 della Costituzione compare due volte, nella 3-16 e nella 3-23, da due lati diversi: lasciato così, perché gli altri articoli in vigore sono già usati.

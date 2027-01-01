@@ -89,7 +89,7 @@ const RIC316 = {
   LIS: { d: 'In un gruppo con chi segna si parla…', o: [[null, 'uno alla volta', 1], [null, 'più forte', 0, 'Vi sentono in cortile.'], [null, 'di spalle', 0, 'E allora che si vede?']], si: 'E ci si guarda.' },
   EL: { d: 'La sabbia d’Egitto ha conservato soprattutto…', o: [[null, 'ricevute e lettere', 1], [null, 'gelati', 0, 'Al contrario.'], [null, 'tragedie complete', 0, 'Poche, e strappate.']], si: 'Gusti da ragioniere.' } };
 const PARLATO316 = {
-  entra: [['alfonso', 'La galleria è finita. Si passa benissimo.'], ['lucrezia', 'Arriva in cucina. L’ha trovata il cuoco.'], ['gutenberg', 'Mi mancano le A. Ne ho usate cinquantamila.'], ['lettore', 'Scriva: cinquantamila A. Sono sette segni.'], ['gutenberg', 'Con sette segni la Bibbia non esce.']],
+  entra: [['alfonso', 'La galleria è finita. Si passa benissimo.'], ['lucrezia', 'Arriva in cucina. L’ha trovata il cuoco.'], ['gutenberg', 'Mi mancano le A. Ne ho usate cinquantamila.'], ['lettore', 'Scriva: cinquantamila A. Sono sei segni.'], ['gutenberg', 'Con sei segni la Bibbia non esce.']],
   esce: [['lettore', 'Compresso e riaperto. C’è tutto. Anche gli errori.'], ['gutenberg', 'Gli errori li ho fatti in centottanta copie. Uguali.'], ['lucrezia', 'La cassa ventiquattro.'], ['gutenberg', 'Musica. Una messa con dentro il nome di un duca.'], ['alfonso', 'Il mio?'], ['lucrezia', 'Tuo padre.']] };
 
 // ===== TAPPA 3-16: L'OFFICINA, GUTENBERG =====
