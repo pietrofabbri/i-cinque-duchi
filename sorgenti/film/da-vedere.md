@@ -685,3 +685,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il ponte che parla è inventato; Radia Perlman è nominata ma non compare
 - Ascoltare il verso «che ’l ponte e la riviera»
+
+## Film 517, Il furgone e le tre reti, la lettera è la stessa
+
+- Il furgone che parla è inventato; Cerf e Kahn sono nominati ma non compaiono
+- Il ponte sullo sfondo è una scelta nostra
