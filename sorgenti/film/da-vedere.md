@@ -680,3 +680,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il sette che parla è inventato; Yann LeCun è nominato ma non compare
 - Ascoltare «Firmo questo»
+
+## Film 516, Radia Perlman, un ponte si spegne
+
+- Il ponte che parla è inventato; Radia Perlman è nominata ma non compare
+- Ascoltare il verso «che ’l ponte e la riviera»
