@@ -710,3 +710,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Nel 1956 Dijkstra aveva 26 anni: il volto viene da una foto più tarda
 - Ascoltare «il camin dritto»
+
+## Film 522, Mi senti?, nove pagine senza volto
+
+- Le nove pagine che parlano sono inventate
+- Ascoltare «Modena, mi senti?» e «a quel d’essi»
