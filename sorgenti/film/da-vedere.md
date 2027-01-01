@@ -21,7 +21,7 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - **Melodia inventata:** la canzone di Salinguerra non è un canto antico.
 - **Voce:** dal 27 dicembre c'è un solo narratore, che parla in prima persona per tutti i personaggi. Il timbro l'ho controllato solo con le misure: va ascoltato.
 - **Il chiostro** è disegnato com'è oggi, non com'era nel 1020. La scritta a schermo dice che Guido insegnava a Pomposa.
-- **Dove si vede:** `gioco/film.html`. La tappa 4 del gioco non c'è ancora, quindi il film non parte da un livello.
+- **Dove si vede:** in `gioco/film.html` e all'inizio della tappa 4 del gioco.
 
 ## Film 5, Bartolomeo Chiozzi
 
