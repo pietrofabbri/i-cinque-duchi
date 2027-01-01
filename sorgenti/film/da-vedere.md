@@ -725,3 +725,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il lucchetto che parla è inventato; i numeri 33, 3 e 7 tornano
 - Ascoltare «Ariodante ardea per tutto il core»
+
+## Film 525, Largo e lungo, Claude Shannon e il topo
+
+- Le battute di Shannon sono inventate
+- Ascoltare «Lesse la carta quattro volte e sei»
