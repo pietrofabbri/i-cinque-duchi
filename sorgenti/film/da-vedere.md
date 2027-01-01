@@ -741,3 +741,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La manopola che parla è inventata; i tre autori sono nominati ma non si vedono
 - Ascoltare «Cacciate il cuoco» e «vocal tomba di Merlino»
+
+## Film 528, La parola dopo, il foglietto delle istruzioni
+
+- Il foglietto che parla è inventato; le percentuali del disegno sono un esempio
+- Ascoltare «ma quel c’ha detto, non può far non detto»
