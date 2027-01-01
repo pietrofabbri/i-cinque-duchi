@@ -700,3 +700,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il pacchetto che parla è inventato
 - Ascoltare «sulla schiena ho l’indirizzo» e il verso di Rinaldo
+
+## Film 520, Cominciamo da un muro, la casa di Pirro Ligorio
+
+- Le battute di Alfonso e Leonora sono inventate
+- Ascoltare «di Zibeltaro e de l’Erculeo segno»
