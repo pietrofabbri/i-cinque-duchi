@@ -746,3 +746,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il foglietto che parla è inventato; le percentuali del disegno sono un esempio
 - Ascoltare «ma quel c’ha detto, non può far non detto»
+
+## Film 529, Prima scrivo, poi guardo, una proteina
+
+- La proteina che parla è inventata; Hassabis e Jumper sono nominati ma non si vedono
+- Ascoltare «Firmo» alla fine e «tutti gli danno»
