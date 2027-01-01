@@ -690,3 +690,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il furgone che parla è inventato; Cerf e Kahn sono nominati ma non compaiono
 - Il ponte sullo sfondo è una scelta nostra
+
+## Film 518, Il cavo giallo, uno per volta
+
+- Il cavo che parla è inventato
+- Ascoltare il verso «in Turpin che n’avvenisse»
