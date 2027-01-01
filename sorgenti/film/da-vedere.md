@@ -736,3 +736,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - Joy Buolamwini è nominata ma non parla e non si vede
 - 1 e 35 su cento sono i due estremi misurati nel 2018, arrotondati
 - Ascoltare «Sei da me molto discosto»
+
+## Film 527, Girare di poco, sessanta milioni di manopole
+
+- La manopola che parla è inventata; i tre autori sono nominati ma non si vedono
+- Ascoltare «Cacciate il cuoco» e «vocal tomba di Merlino»
