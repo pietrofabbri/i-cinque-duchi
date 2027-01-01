@@ -751,3 +751,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - La proteina che parla è inventata; Hassabis e Jumper sono nominati ma non si vedono
 - Ascoltare «Firmo» alla fine e «tutti gli danno»
+
+## Film 530, Sei pagine bianche, l’ultima tappa
+
+- I nove traslochi del disegno sono inventati; Kahneman è nominato ma non si vede
+- Ascoltare «io ho sei pagine bianche» e «Ehi! La nave si è mossa!»

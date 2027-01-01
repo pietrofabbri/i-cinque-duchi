@@ -12,7 +12,7 @@ Le schede dei livelli contengono 286 domande. Qui ci sono quelle che contano di 
 
 4. **Gli articoli della Costituzione.** Li abbiamo proposti noi, uno per livello. Li approvi in blocco, tranne quelli che segni?
 5. **Le domande che possono toccare qualcuno in classe.** Le teniamo aperte, senza risposta giusta. Va bene, o ne togliamo? I livelli da guardare: 1-18, 1-19, 1-21, 1-22, 2-23, 2-29, 3-05, 3-22, 4-10, 4-17, 4-22, 4-29, 5-05, 5-25, 5-29.
-6. **Persone vissute da poco.** Natta, Borges, Rosling e Lovelock sono morti da poco, o hanno parenti in vita. Fei-Fei Li e LeCun sono vivi e sono solo nominati. Va bene?
+6. **Persone vissute da poco.** Natta, Borges, Rosling e Lovelock sono morti da poco, o hanno parenti in vita. Chi è vivo è solo nominato, non si vede e non parla: Fei-Fei Li, LeCun, Berners-Lee, Buolamwini, Gebru, Hassabis, Jumper, Hinton e pochi altri. Va bene?
 7. **La grafia del ferrarese.** Usiamo Ferri, 1889. Ne preferisci un'altra? Vale per tutti i livelli.
 8. **I cibi.** In alcuni livelli il cibo non c'entra con il luogo: 1-9, 1-11, 1-12, 1-17. Li cambiamo?
 9. **La licenza.** Nella repo non è scritto con che licenza escono gioco e testi.
