@@ -720,3 +720,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - L’etichetta che parla è inventata: la scritta vera era in inglese
 - Ascoltare «colei, che Logistilla è nominata»
+
+## Film 524, La chiave resta a casa, James Ellis
+
+- Il lucchetto che parla è inventato; i numeri 33, 3 e 7 tornano
+- Ascoltare «Ariodante ardea per tutto il core»
