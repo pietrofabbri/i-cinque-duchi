@@ -715,3 +715,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Le nove pagine che parlano sono inventate
 - Ascoltare «Modena, mi senti?» e «a quel d’essi»
+
+## Film 523, Non spegnere, un’etichetta al CERN
+
+- L’etichetta che parla è inventata: la scritta vera era in inglese
+- Ascoltare «colei, che Logistilla è nominata»
