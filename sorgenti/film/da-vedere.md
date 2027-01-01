@@ -695,3 +695,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Il cavo che parla è inventato
 - Ascoltare il verso «in Turpin che n’avvenisse»
+
+## Film 519, In ordine sparso, i pacchetti di Donald Davies
+
+- Il pacchetto che parla è inventato
+- Ascoltare «sulla schiena ho l’indirizzo» e il verso di Rinaldo
