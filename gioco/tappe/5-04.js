@@ -89,7 +89,7 @@ const RIC504 = {
   LA: { d: 'Dal riassunto di un libro perduto non sai…', o: [[null, 'come era scritto', 1], [null, 'di che cosa parlava', 0, 'Quello sì.'], [null, 'che esisteva', 0, 'Quello è il minimo.']], si: 'Il sapore non passa.' },
   EN: { d: '«Some were good.» Hai capito «non tutti». Era detto?', o: [[null, 'no, lasciato capire', 1], [null, 'sì', 0, 'Rileggi: solo «some».'], [null, 'era una canzone', 0, 'Con quel testo?']], si: 'E può ancora ritirarlo.' },
   LIS: { d: 'In LIS la parola interrogativa sta spesso…', o: [[null, 'in fondo', 1], [null, 'davanti', 0, 'In italiano.'], [null, 'nelle scarpe', 0, 'Strette.']], si: 'E le teorie si adeguano.' },
-  EL: { d: 'Il versetto dell’angelo manca nei più antichi. Forse era…', o: [[null, 'una nota al margine', 1], [null, 'un errore di stampa', 0, 'Quattordici secoli prima della stampa.'], [null, 'Franco', 0, 'Franco parla di sale.']], si: 'Scivolata dentro.' } };
+  EL: { d: 'Il versetto dell’angelo manca nei più antichi. Forse era…', o: [[null, 'una nota al margine', 1], [null, 'un errore di stampa', 0, 'Più di mille anni prima della stampa.'], [null, 'Franco', 0, 'Franco parla di sale.']], si: 'Scivolata dentro.' } };
 const PARLATO504 = {
   entra: [['paggio', 'Quanta acqua è uscita stanotte? Prima correva, poi meno.'], ['leonora', 'Ho una misura ogni ora. E in mezzo?'], ['lastra', 'In mezzo ci sono io. Cioè: ci sono abituata. La luce non arriva tutta insieme.'], ['alfonsoii', 'Parla. Il vetro.']],
   esce: [['leonora', 'Centoventi secchi, più o meno dieci. Firmo.'], ['alfonsoii', 'E chi l’ha lasciato aperto?'], ['paggio', 'Quello non si integra.'], ['lastra', 'Le stelle in fondo girano ancora troppo in fretta. Se trovate perché, scrivetemi.']] };
