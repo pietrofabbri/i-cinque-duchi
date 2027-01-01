@@ -756,3 +756,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - I nove traslochi del disegno sono inventati; Kahneman è nominato ma non si vede
 - Ascoltare «io ho sei pagine bianche» e «Ehi! La nave si è mossa!»
+
+## Terza passata, 1 gennaio
+
+- Riguardati tutti i 147 film, venti fotogrammi l'uno: scritte, conti, date e disegni.
+- Ridisegnati tre film. Nell'1-8 un «+1» usciva dallo schermo. Nel 2-19 una riga rossa restava sola sul foglio. Nel 4-27 il grafico aveva un bordo grigio senza spiegazione.
+- I film restano bozze: nessuno ha ancora ascoltato le voci.
