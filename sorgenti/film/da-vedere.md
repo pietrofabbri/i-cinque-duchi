@@ -669,3 +669,9 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 - Ascoltare «Naaaaave»: la vocale è stata allungata con un programma
 - Ascoltare «Nve»
 - I colori del volto sono immaginati: la fotografia è in bianco e nero
+
+## Film 514, Alonzo Church, non lo so
+
+- Il volto di Church è inventato: non ho trovato fotografie libere
+- Ascoltare «non si de’ dire» nel verso
+- Il gioco del tre per uno più uno non è di Church: è più tardo
