@@ -780,3 +780,5 @@ I testi dei trenta livelli sono stati letti dall'inizio alla fine; nessuna perso
 - **Esercizio ripetuto:** 5-16, cambiate due coppie di falsi amici.
 - **Frasi poco chiare:** 5-04, 5-08, 5-09, 5-10, 5-11, 5-12, 5-27, 5-28, 5-29; anche la 3-27.
 - **Difetto visibile:** in cinque livelli (1-10, 2-23, 2-24, 5-15, 5-17) un pulsante o una scheda mostrava le parentesi quadre del glossario. Ora la parola è pulita e la spiegazione si apre dal testo accanto.
+
+**Prova automatica di tutti i livelli (1/1/2027):** un programma ha giocato i 147 livelli, dal 1-4 al 5-30, su schermo grande, su telefono piccolo (360×640) e su telefono girato (844×390). Si finiscono tutti. Quattro parole lunghe uscivano dai pulsanti sul telefono piccolo: sistemate. Il programma sceglie le risposte giuste: non dice se le prove sono belle o troppo difficili.
