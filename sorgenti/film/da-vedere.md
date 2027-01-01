@@ -705,3 +705,8 @@ I film si rifanno uno alla volta: `avanzamento.json` dice quali sono già rivist
 
 - Le battute di Alfonso e Leonora sono inventate
 - Ascoltare «di Zibeltaro e de l’Erculeo segno»
+
+## Film 521, La strada più corta di oggi, Edsger Dijkstra
+
+- Nel 1956 Dijkstra aveva 26 anni: il volto viene da una foto più tarda
+- Ascoltare «il camin dritto»
