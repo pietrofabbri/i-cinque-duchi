@@ -782,3 +782,5 @@ I testi dei trenta livelli sono stati letti dall'inizio alla fine; nessuna perso
 - **Difetto visibile:** in cinque livelli (1-10, 2-23, 2-24, 5-15, 5-17) un pulsante o una scheda mostrava le parentesi quadre del glossario. Ora la parola è pulita e la spiegazione si apre dal testo accanto.
 
 **Prova automatica di tutti i livelli (1/1/2027):** un programma ha giocato i 147 livelli, dal 1-4 al 5-30, su schermo grande, su telefono piccolo (360×640) e su telefono girato (844×390). Si finiscono tutti. Quattro parole lunghe uscivano dai pulsanti sul telefono piccolo: sistemate. Il programma sceglie le risposte giuste: non dice se le prove sono belle o troppo difficili.
+
+**Date del primo anno ricontrollate (1/1/2027):** tredici film confrontati con Wikipedia e Treccani, nessun errore trovato. Restano da ricontrollare Obizzo II (1-07), Tancredi Mosti (1-23) e Chiozzi (1-05): Wikipedia ha rifiutato le pagine per troppe richieste. Un tentativo di presentare lo script con un altro nome è stato bloccato dai permessi e non va ripetuto: meglio aprire le pagine a mano.
